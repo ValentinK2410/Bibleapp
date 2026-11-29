@@ -87,6 +87,12 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
     var submerged = false
         private set
 
+    /**
+     * Водный мир: в толще воды стрелки ведут мяч во все стороны.
+     * На суше и в других главах физика прежняя.
+     */
+    var freeSwim = false
+
     /** Мяч сидит в тележке: кнопки влево/вправо везут её, прыжок высаживает. */
     val ridingCart: Boolean get() = rideIndex >= 0
 
@@ -308,8 +314,11 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
             return
         }
         coyote = if (wasGrounded) COYOTE_TIME else (coyote - dt).coerceAtLeast(0f)
+        val inFreeWater = freeSwim && swimProbe() != null
         if (jumpBuffer > 0f) {
-            if (coyote > 0f) {
+            if (inFreeWater) {
+                jumpBuffer = 0f
+            } else if (coyote > 0f) {
                 ballVy = minOf(ballVy, JUMP_VY)
                 jumpBuffer = 0f
                 coyote = 0f
@@ -329,9 +338,14 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
             }
         }
         val gScale = director.gravityScale
-        val swimming = swimProbe() != null
+        val swimming = inFreeWater || swimProbe() != null
         val climbing = overlapsLadder()
-        if (swimming) {
+        if (swimming && freeSwim) {
+            val swim = (if (diveHeld) 1f else 0f) - (if (jumpHeld) 1f else 0f)
+            ballVy += (WATER_GRAVITY - BUOYANCY * 0.62f) * dt
+            if (swim != 0f) ballVy += swim * SWIM_ACCEL * dt
+            rising = false
+        } else if (swimming) {
             ballVy += (WATER_GRAVITY - BUOYANCY) * dt
             if (diveHeld) ballVy += DIVE_PUSH * dt
             rising = false
@@ -362,9 +376,11 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
         }
         ballVx *= (1f - AIR_DRAG * dt).coerceAtLeast(0f)
         if (swimming) {
-            ballVx *= (1f - WATER_DRAG * dt).coerceAtLeast(0f)
-            ballVy *= (1f - WATER_DRAG * 0.8f * dt).coerceAtLeast(0f)
+            val drag = if (freeSwim) SWIM_DRAG else WATER_DRAG
+            ballVx *= (1f - drag * dt).coerceAtLeast(0f)
+            ballVy *= (1f - drag * 0.8f * dt).coerceAtLeast(0f)
             ballVy = ballVy.coerceIn(-WATER_RISE, WATER_SINK)
+            if (freeSwim) capSwimSpeed()
         }
         grounded = false
         for (crate in crates) crate.onGround = false
@@ -1367,8 +1383,43 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
         return null
     }
 
+    /** В водном мире скорость по диагонали не больше, чем прямо. */
+    private fun capSwimSpeed() {
+        val speed = hypot(ballVx, ballVy)
+        val cap = WATER_MAX
+        if (speed > cap && speed > 0f) {
+            val k = cap / speed
+            ballVx *= k
+            ballVy *= k
+        }
+    }
+
+    private fun splashIfEntered(prevFeet: Float) {
+        if (rideIndex >= 0) return
+        val radius = RedBallScene.BALL_R
+        for (pool in liveWaters()) {
+            if (ballX < pool.l + 2f || ballX > pool.r - 2f) continue
+            val feet = ballY + radius
+            val crossed = prevFeet <= pool.t + 4f && feet >= pool.t - 1f
+            if (!crossed || ballVy < 90f) continue
+            splash(ballX, pool.t, ballVy)
+            wetLanding = true
+            return
+        }
+    }
+
     /** Вода, в которой мяч уже плывёт, или поверхность, если зажато «вниз». */
     private fun swimProbe(): RedBallWater? {
+        if (freeSwim) {
+            val radius = RedBallScene.BALL_R
+            for (pool in liveWaters()) {
+                if (ballX < pool.l || ballX > pool.r) continue
+                val top = ballY - radius
+                val bottom = ballY + radius
+                if (bottom > pool.t + 2f && top < pool.b) return pool
+            }
+            return null
+        }
         if (diveHeld) {
             val feet = poolAt(ballX, ballY + RedBallScene.BALL_R * 0.85f)
             if (feet != null) return feet
@@ -1377,6 +1428,11 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
     }
 
     private fun settleOnWater(prevFeet: Float) {
+        if (freeSwim) {
+            splashIfEntered(prevFeet)
+            afloat = false
+            return
+        }
         if (diveHeld || rideIndex >= 0) {
             afloat = false
             return
@@ -1526,6 +1582,8 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
         private const val WATER_GRAVITY = 700f
         private const val BUOYANCY = 1500f
         private const val DIVE_PUSH = 2200f
+        private const val SWIM_ACCEL = 1680f
+        private const val SWIM_DRAG = 3.6f
         private const val WATER_ACCEL = 620f
         private const val WATER_MAX = 200f
         private const val WATER_DRAG = 2.4f

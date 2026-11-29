@@ -1,5 +1,6 @@
 package com.example.bible.ui
 
+import android.content.res.Configuration
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -49,6 +50,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -222,6 +224,10 @@ internal fun KidsRedBallEditor(
         onCamY(fit.camY.coerceIn(range.minY, range.maxY))
     }
 
+    val compact = LocalConfiguration.current.let { config ->
+        config.orientation == Configuration.ORIENTATION_LANDSCAPE && config.screenHeightDp <= 480
+    }
+
     Box(
         Modifier
             .fillMaxSize()
@@ -258,13 +264,15 @@ internal fun KidsRedBallEditor(
                     )
                 }
             }
-            Text(
-                "Вход ведёт в сцену и в её выход. Выход — место, куда мяч появляется: зайти в него нельзя. Вложенные сцены — кнопка «Сцены».",
-                modifier = Modifier.padding(horizontal = 16.dp),
-                color = Color(0xFF7C2D12),
-                fontSize = 13.sp,
-                lineHeight = 16.sp,
-            )
+            if (!compact) {
+                Text(
+                    "Вход ведёт в сцену и в её выход. Выход — место, куда мяч появляется: зайти в него нельзя. Вложенные сцены — кнопка «Сцены».",
+                    modifier = Modifier.padding(horizontal = 16.dp),
+                    color = Color(0xFF7C2D12),
+                    fontSize = 13.sp,
+                    lineHeight = 16.sp,
+                )
+            }
             Row(
                 Modifier
                     .fillMaxWidth()
@@ -275,8 +283,9 @@ internal fun KidsRedBallEditor(
                     familyCaption,
                     modifier = Modifier.weight(1f),
                     color = Color(0xFF9A3412),
-                    fontSize = 13.sp,
+                    fontSize = if (compact) 12.sp else 13.sp,
                     fontWeight = FontWeight.Bold,
+                    maxLines = if (compact) 1 else Int.MAX_VALUE,
                 )
                 Box(
                     Modifier
@@ -568,6 +577,26 @@ internal fun KidsRedBallEditor(
                     ZoomNub(Icons.Filled.ZoomOut, "Отдалить") { zoomBy(1f / EDITOR_ZOOM_STEP) }
                     ZoomNub(Icons.Filled.FitScreen, "Вся сцена") { fitScene() }
                 }
+                if (compact) {
+                    Column(
+                        Modifier
+                            .align(Alignment.BottomCenter)
+                            .fillMaxWidth()
+                            .background(Color(0xCCFFF7ED))
+                            .padding(bottom = 4.dp),
+                    ) {
+                        Row(
+                            Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 8.dp, vertical = 4.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            EditorAction("Проверить", Color(0xFFDC2626), Modifier.weight(1f), onTest)
+                            EditorAction("Сохранить", Color(0xFF15803D), Modifier.weight(1f), onSave)
+                        }
+                        EditorToolStrip(tool = tool, compact = true, onTool = onTool)
+                    }
+                }
             }
             if (tool == RedBallTool.PROPS) {
                 val selected = draft.pieces.firstOrNull { it.id == selectedId }
@@ -590,47 +619,17 @@ internal fun KidsRedBallEditor(
                     )
                 }
             }
-            Row(
-                Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 12.dp, vertical = 6.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                EditorAction("Проверить", Color(0xFFDC2626), Modifier.weight(1f), onTest)
-                EditorAction("Сохранить", Color(0xFF15803D), Modifier.weight(1f), onSave)
-            }
-            Row(
-                Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState())
-                    .padding(horizontal = 8.dp, vertical = 4.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                for (item in RedBallTool.entries) {
-                    val selected = item == tool
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Box(
-                            Modifier
-                                .size(width = 68.dp, height = 52.dp)
-                                .clip(RoundedCornerShape(16.dp))
-                                .background(if (selected) item.tint else item.tint.copy(alpha = 0.78f))
-                                .then(
-                                    if (selected) Modifier.background(Color.White.copy(alpha = 0.18f)) else Modifier,
-                                )
-                                .kidsPressable(onClick = { onTool(item) }),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            Text(item.emoji, fontSize = 24.sp)
-                        }
-                        Text(
-                            item.label,
-                            color = Color(0xFF7C2D12),
-                            fontSize = 11.sp,
-                            fontWeight = if (selected) FontWeight.Black else FontWeight.Bold,
-                            textAlign = TextAlign.Center,
-                        )
-                    }
+            if (!compact) {
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 12.dp, vertical = 6.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    EditorAction("Проверить", Color(0xFFDC2626), Modifier.weight(1f), onTest)
+                    EditorAction("Сохранить", Color(0xFF15803D), Modifier.weight(1f), onSave)
                 }
+                EditorToolStrip(tool = tool, compact = false, onTool = onTool)
             }
         }
     }
@@ -1079,6 +1078,46 @@ private fun ScrollNub(label: String, description: String, modifier: Modifier, on
         contentAlignment = Alignment.Center,
     ) {
         Text(label, fontSize = 20.sp, fontWeight = FontWeight.Black, color = Color(0xFF7C2D12))
+    }
+}
+
+@Composable
+private fun EditorToolStrip(tool: RedBallTool, compact: Boolean, onTool: (RedBallTool) -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .horizontalScroll(rememberScrollState())
+            .padding(horizontal = 8.dp, vertical = if (compact) 2.dp else 4.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        for (item in RedBallTool.entries) {
+            val selected = item == tool
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Box(
+                    Modifier
+                        .size(width = if (compact) 48.dp else 68.dp, height = if (compact) 44.dp else 52.dp)
+                        .clip(RoundedCornerShape(16.dp))
+                        .background(if (selected) item.tint else item.tint.copy(alpha = 0.78f))
+                        .then(
+                            if (selected) Modifier.background(Color.White.copy(alpha = 0.18f)) else Modifier,
+                        )
+                        .semantics { contentDescription = item.label }
+                        .kidsPressable(onClick = { onTool(item) }),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(item.emoji, fontSize = if (compact) 20.sp else 24.sp)
+                }
+                if (!compact) {
+                    Text(
+                        item.label,
+                        color = Color(0xFF7C2D12),
+                        fontSize = 11.sp,
+                        fontWeight = if (selected) FontWeight.Black else FontWeight.Bold,
+                        textAlign = TextAlign.Center,
+                    )
+                }
+            }
+        }
     }
 }
 
