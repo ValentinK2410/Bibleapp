@@ -150,23 +150,34 @@ object AppSectionUsage {
 
     fun routeFor(id: String): String? = catalog.find { it.id == id }?.route
 
-    fun parse(json: String): Map<String, Pair<Int, Long>> {
-        if (json.isBlank()) return emptyMap()
+    /** null — строка не разобрана и её нельзя заменить пустой картой. */
+    fun parseResult(json: String): Map<String, Pair<Int, Long>>? {
+        val text = json.trim()
+        if (text.isEmpty() || text == "{}") return emptyMap()
         return try {
-            val obj = JSONObject(json)
+            val obj = JSONObject(text)
             buildMap {
                 val keys = obj.keys()
                 while (keys.hasNext()) {
                     val id = keys.next()
-                    val row = obj.optJSONObject(id) ?: continue
-                    val opens = row.optInt("n", 0)
-                    if (opens > 0) put(id, opens to row.optLong("ts", 0L))
+                    if (id.isBlank()) continue
+                    val row = obj.optJSONObject(id)
+                    val opens = if (row != null) {
+                        row.flexInt("n", "opens", "count")
+                    } else {
+                        obj.flexInt(id)
+                    }
+                    if (opens <= 0) continue
+                    val at = row?.flexLong("ts", "timestamp", "time") ?: 0L
+                    put(id, opens to at)
                 }
             }
         } catch (_: Exception) {
-            emptyMap()
+            null
         }
     }
+
+    fun parse(json: String): Map<String, Pair<Int, Long>> = parseResult(json).orEmpty()
 
     fun toJson(usage: Map<String, Pair<Int, Long>>): String {
         val obj = JSONObject()

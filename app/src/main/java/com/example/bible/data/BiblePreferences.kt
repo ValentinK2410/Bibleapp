@@ -308,25 +308,23 @@ data class HistoryEntry(
         private const val MAX_HISTORY = 50_000
 
         fun fromJson(j: JSONObject): HistoryEntry = HistoryEntry(
-            translation = j.getString("t"),
-            bookId = j.getString("b"),
-            bookName = j.optString("n", ""),
-            chapter = j.getInt("c"),
-            verse = j.getInt("v"),
-            timestamp = j.getLong("ts"),
-            dwellSeconds = j.optInt("ds", 0),
-            toolsUsed = j.optString("tu", ""),
+            translation = j.flexString("t", "translation", "tr"),
+            bookId = j.flexString("b", "bookId", "book"),
+            bookName = j.flexString("n", "bookName", "name"),
+            chapter = j.flexInt("c", "chapter"),
+            verse = j.flexInt("v", "verse"),
+            timestamp = j.flexLong("ts", "timestamp", "time"),
+            dwellSeconds = j.flexInt("ds", "dwellSeconds", "dwell"),
+            toolsUsed = j.flexString("tu", "tools", "toolsUsed"),
         )
 
-        fun parseList(json: String): List<HistoryEntry> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).map { fromJson(arr.getJSONObject(it)) }
-            } catch (_: Exception) {
-                emptyList()
+        /** null — документ не разобран, хранимую строку затирать нельзя. */
+        fun parseListResult(json: String): List<HistoryEntry>? =
+            StoredJson.parseObjectArray(json, "history", "items", "entries") { obj ->
+                fromJson(obj).takeIf { it.bookId.isNotBlank() || it.translation.isNotBlank() }
             }
-        }
+
+        fun parseList(json: String): List<HistoryEntry> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<HistoryEntry>): String {
             val arr = JSONArray()
@@ -363,25 +361,23 @@ data class ReadingTraceEntry(
         private const val MAX_TRACE = 100_000
 
         fun fromJson(j: JSONObject): ReadingTraceEntry = ReadingTraceEntry(
-            timestamp = j.getLong("ts"),
-            translation = j.getString("t"),
-            bookId = j.getString("b"),
-            bookName = j.optString("n", ""),
-            chapter = j.getInt("c"),
-            verse = j.getInt("v"),
-            dwellSeconds = j.optInt("d", 0),
-            tools = j.optString("tu", ""),
+            timestamp = j.flexLong("ts", "timestamp", "time"),
+            translation = j.flexString("t", "translation", "tr"),
+            bookId = j.flexString("b", "bookId", "book"),
+            bookName = j.flexString("n", "bookName", "name"),
+            chapter = j.flexInt("c", "chapter"),
+            verse = j.flexInt("v", "verse"),
+            dwellSeconds = j.flexInt("d", "ds", "dwellSeconds", "dwell"),
+            tools = j.flexString("tu", "tools"),
         )
 
-        fun parseList(json: String): List<ReadingTraceEntry> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).map { fromJson(arr.getJSONObject(it)) }
-            } catch (_: Exception) {
-                emptyList()
+        /** null — документ не разобран, хранимую строку затирать нельзя. */
+        fun parseListResult(json: String): List<ReadingTraceEntry>? =
+            StoredJson.parseObjectArray(json, "trace", "items", "entries") { obj ->
+                fromJson(obj).takeIf { it.bookId.isNotBlank() || it.translation.isNotBlank() }
             }
-        }
+
+        fun parseList(json: String): List<ReadingTraceEntry> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<ReadingTraceEntry>): String {
             val arr = JSONArray()
@@ -980,17 +976,20 @@ class BiblePreferences(
     ) {
         if (verses.none { it > 0 }) return
         appContext.bibleDataStore.edit { prefs ->
-            val current = BibleReadingStats.parseCopies(prefs[Keys.VERSE_COPY_STATS_JSON].orEmpty())
-            val merged = BibleReadingStats.mergeCopies(
-                current = current,
-                translation = translation,
-                bookId = bookId,
-                bookName = bookName,
-                chapter = chapter,
-                verses = verses,
-                now = System.currentTimeMillis(),
-            )
-            prefs[Keys.VERSE_COPY_STATS_JSON] = BibleReadingStats.copiesToJson(merged)
+            val rawCopies = prefs[Keys.VERSE_COPY_STATS_JSON].orEmpty()
+            val current = BibleReadingStats.parseCopiesResult(rawCopies)
+            if (current != null) {
+                val merged = BibleReadingStats.mergeCopies(
+                    current = current,
+                    translation = translation,
+                    bookId = bookId,
+                    bookName = bookName,
+                    chapter = chapter,
+                    verses = verses,
+                    now = System.currentTimeMillis(),
+                )
+                prefs[Keys.VERSE_COPY_STATS_JSON] = BibleReadingStats.copiesToJson(merged)
+            }
             appendUsageEventLocked(
                 prefs,
                 AppUsageEvents.Event(
@@ -1015,9 +1014,11 @@ class BiblePreferences(
         if (id.isBlank()) return
         val now = System.currentTimeMillis()
         appContext.bibleDataStore.edit { prefs ->
-            val current = AppSectionUsage.parse(prefs[Keys.SECTION_USE_JSON].orEmpty())
-            val next = AppSectionUsage.increment(current, id, now)
-            prefs[Keys.SECTION_USE_JSON] = AppSectionUsage.toJson(next)
+            val raw = prefs[Keys.SECTION_USE_JSON].orEmpty()
+            val current = AppSectionUsage.parseResult(raw)
+            if (current != null) {
+                prefs[Keys.SECTION_USE_JSON] = AppSectionUsage.toJson(AppSectionUsage.increment(current, id, now))
+            }
             appendUsageEventLocked(prefs, AppUsageEvents.Event(now, AppUsageEvents.TYPE_OPEN, id))
         }
     }
@@ -1033,7 +1034,8 @@ class BiblePreferences(
     }
 
     private fun appendUsageEventLocked(prefs: MutablePreferences, event: AppUsageEvents.Event) {
-        val current = AppUsageEvents.parse(prefs[Keys.STATS_EVENTS_JSON].orEmpty())
+        val raw = prefs[Keys.STATS_EVENTS_JSON].orEmpty()
+        val current = AppUsageEvents.parseResult(raw) ?: return
         prefs[Keys.STATS_EVENTS_JSON] = AppUsageEvents.toJson(AppUsageEvents.append(current, event))
     }
 
@@ -1231,7 +1233,8 @@ class BiblePreferences(
 
     suspend fun appendReadingTrace(entry: ReadingTraceEntry) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = ReadingTraceEntry.parseList(prefs[Keys.READING_TRACE_JSON].orEmpty()).toMutableList()
+            val cur = ReadingTraceEntry.parseListResult(prefs[Keys.READING_TRACE_JSON].orEmpty())
+                ?.toMutableList() ?: return@edit
             cur.add(entry)
             while (cur.size > READING_TRACE_MAX_ENTRIES) {
                 cur.removeAt(0)
@@ -1242,7 +1245,8 @@ class BiblePreferences(
 
     suspend fun addHistoryEntry(entry: HistoryEntry) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = HistoryEntry.parseList(prefs[Keys.HISTORY_JSON].orEmpty()).toMutableList()
+            val cur = HistoryEntry.parseListResult(prefs[Keys.HISTORY_JSON].orEmpty())
+                ?.toMutableList() ?: return@edit
             val existing = cur.firstOrNull {
                 it.translation == entry.translation && it.bookId == entry.bookId &&
                     it.chapter == entry.chapter && it.verse == entry.verse
@@ -1470,7 +1474,8 @@ class BiblePreferences(
     ) {
         if (dwellDeltaSeconds <= 0 && tools.isEmpty()) return
         appContext.bibleDataStore.edit { prefs ->
-            val cur = HistoryEntry.parseList(prefs[Keys.HISTORY_JSON].orEmpty()).toMutableList()
+            val cur = HistoryEntry.parseListResult(prefs[Keys.HISTORY_JSON].orEmpty())
+                ?.toMutableList() ?: return@edit
             val idx = cur.indexOfFirst {
                 it.translation == translation && it.bookId == bookId &&
                     it.chapter == chapter && it.verse == verse
@@ -1530,7 +1535,8 @@ class BiblePreferences(
 
     suspend fun saveNote(note: UserNote) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserNote.parseList(prefs[Keys.NOTES_JSON].orEmpty()).toMutableList()
+            val cur = UserNote.parseListResult(prefs[Keys.NOTES_JSON].orEmpty())
+                ?.toMutableList() ?: return@edit
             cur.removeAll { it.id == note.id }
             cur.add(note.copy(updatedAt = System.currentTimeMillis()))
             prefs[Keys.NOTES_JSON] = UserNote.toJsonArray(cur)
@@ -1539,7 +1545,7 @@ class BiblePreferences(
 
     suspend fun deleteNote(noteId: String) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserNote.parseList(prefs[Keys.NOTES_JSON].orEmpty())
+            val cur = UserNote.parseListResult(prefs[Keys.NOTES_JSON].orEmpty()) ?: return@edit
             prefs[Keys.NOTES_JSON] = UserNote.toJsonArray(cur.filter { it.id != noteId })
         }
     }
@@ -1549,26 +1555,27 @@ class BiblePreferences(
     }
 
     suspend fun saveDailyJournalEntry(entry: DailyJournalEntry) {
-        var saved = emptyList<DailyJournalEntry>()
+        var saved: List<DailyJournalEntry>? = null
         appContext.bibleDataStore.edit { prefs ->
-            val cur = DailyJournalEntry.parseList(prefs[Keys.DAILY_JOURNAL_JSON].orEmpty()).toMutableList()
+            val cur = DailyJournalEntry.parseListResult(prefs[Keys.DAILY_JOURNAL_JSON].orEmpty())?.toMutableList() ?: return@edit
             cur.removeAll { it.id == entry.id }
             cur.add(0, entry.copy(updatedAt = System.currentTimeMillis()))
             saved = cur.toList()
             prefs[Keys.DAILY_JOURNAL_JSON] = DailyJournalEntry.toJsonArray(cur)
         }
-        JournalAlarmScheduler.reschedule(appContext, saved)
+        saved?.let { JournalAlarmScheduler.reschedule(appContext, it) }
     }
 
     suspend fun deleteDailyJournalEntry(id: String) {
-        var saved = emptyList<DailyJournalEntry>()
+        var saved: List<DailyJournalEntry>? = null
         appContext.bibleDataStore.edit { prefs ->
-            val cur = DailyJournalEntry.parseList(prefs[Keys.DAILY_JOURNAL_JSON].orEmpty())
-                .filter { it.id != id }
-            saved = cur
-            prefs[Keys.DAILY_JOURNAL_JSON] = DailyJournalEntry.toJsonArray(cur)
+            val cur = DailyJournalEntry.parseListResult(prefs[Keys.DAILY_JOURNAL_JSON].orEmpty())
+                ?: return@edit
+            val kept = cur.filter { it.id != id }
+            saved = kept
+            prefs[Keys.DAILY_JOURNAL_JSON] = DailyJournalEntry.toJsonArray(kept)
         }
-        JournalAlarmScheduler.reschedule(appContext, saved)
+        saved?.let { JournalAlarmScheduler.reschedule(appContext, it) }
     }
 
     val userSongs: Flow<List<SongItem>> = appContext.bibleDataStore.data.map { prefs ->
@@ -1577,7 +1584,7 @@ class BiblePreferences(
 
     suspend fun saveSong(song: SongItem) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = SongItem.parseList(prefs[Keys.SONGS_JSON].orEmpty()).toMutableList()
+            val cur = SongItem.parseListResult(prefs[Keys.SONGS_JSON].orEmpty())?.toMutableList() ?: return@edit
             cur.removeAll { it.id == song.id }
             cur.add(0, song)
             prefs[Keys.SONGS_JSON] = SongItem.toJsonArray(cur)
@@ -1586,7 +1593,7 @@ class BiblePreferences(
 
     suspend fun deleteSong(songId: String) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = SongItem.parseList(prefs[Keys.SONGS_JSON].orEmpty())
+            val cur = SongItem.parseListResult(prefs[Keys.SONGS_JSON].orEmpty()) ?: return@edit
             prefs[Keys.SONGS_JSON] = SongItem.toJsonArray(cur.filter { it.id != songId })
         }
     }
@@ -1617,7 +1624,7 @@ class BiblePreferences(
 
     suspend fun saveUserSongPlaylist(playlist: UserSongPlaylist) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserSongPlaylist.parseList(prefs[Keys.USER_SONG_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserSongPlaylist.parseListResult(prefs[Keys.USER_SONG_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlist.id }
             val stamped = playlist.copy(updatedAt = System.currentTimeMillis())
             if (ix >= 0) cur[ix] = stamped else cur.add(0, stamped)
@@ -1631,7 +1638,7 @@ class BiblePreferences(
     ): Boolean {
         var updated = false
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserSongPlaylist.parseList(prefs[Keys.USER_SONG_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserSongPlaylist.parseListResult(prefs[Keys.USER_SONG_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlistId }
             if (ix < 0) return@edit
             cur[ix] = transform(cur[ix]).copy(updatedAt = System.currentTimeMillis())
@@ -1643,7 +1650,7 @@ class BiblePreferences(
 
     suspend fun deleteUserSongPlaylist(id: String) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserSongPlaylist.parseList(prefs[Keys.USER_SONG_PLAYLISTS_JSON].orEmpty())
+            val cur = UserSongPlaylist.parseListResult(prefs[Keys.USER_SONG_PLAYLISTS_JSON].orEmpty()) ?: return@edit
             prefs[Keys.USER_SONG_PLAYLISTS_JSON] = UserSongPlaylist.toJsonArray(cur.filter { it.id != id })
         }
     }
@@ -1787,7 +1794,8 @@ class BiblePreferences(
         mediaId: String,
         kind: UserMediaPlaylistKind,
     ) {
-        val playlists = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())
+        val playlists = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())
+            ?: return
         val now = System.currentTimeMillis()
         val updated = playlists.map { pl ->
             if (pl.kind != kind || mediaId !in pl.itemIds) {
@@ -1808,7 +1816,7 @@ class BiblePreferences(
 
     suspend fun saveUserMediaPlaylist(playlist: UserMediaPlaylist) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlist.id }
             val stamped = playlist.copy(updatedAt = System.currentTimeMillis())
             if (ix >= 0) cur[ix] = stamped else cur.add(0, stamped)
@@ -1823,7 +1831,7 @@ class BiblePreferences(
     ): Boolean {
         var updated = false
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlistId }
             if (ix < 0) return@edit
             cur[ix] = transform(cur[ix]).copy(updatedAt = System.currentTimeMillis())
@@ -1835,7 +1843,7 @@ class BiblePreferences(
 
     suspend fun deleteUserMediaPlaylist(id: String) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())
+            val cur = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty()) ?: return@edit
             prefs[Keys.USER_MEDIA_PLAYLISTS_JSON] = UserMediaPlaylist.toJsonArray(cur.filter { it.id != id })
         }
     }
@@ -1847,7 +1855,7 @@ class BiblePreferences(
     suspend fun addMediaItemsToUserPlaylist(playlistId: String, mediaItemIds: List<String>) {
         if (mediaItemIds.isEmpty()) return
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlistId }
             if (ix < 0) return@edit
             val pl = cur[ix]
@@ -1863,7 +1871,7 @@ class BiblePreferences(
 
     suspend fun removeMediaItemFromUserPlaylist(playlistId: String, mediaItemId: String) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlistId }
             if (ix < 0) return@edit
             val pl = cur[ix]
@@ -1881,7 +1889,7 @@ class BiblePreferences(
      */
     suspend fun setUserMediaPlaylistItemOrder(playlistId: String, orderedItemIds: List<String>) {
         appContext.bibleDataStore.edit { prefs ->
-            val cur = UserMediaPlaylist.parseList(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty()).toMutableList()
+            val cur = UserMediaPlaylist.parseListResult(prefs[Keys.USER_MEDIA_PLAYLISTS_JSON].orEmpty())?.toMutableList() ?: return@edit
             val ix = cur.indexOfFirst { it.id == playlistId }
             if (ix < 0) return@edit
             val pl = cur[ix]

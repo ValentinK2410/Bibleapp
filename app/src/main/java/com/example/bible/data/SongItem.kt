@@ -90,16 +90,16 @@ data class SongItem(
 
     companion object {
         fun fromJson(j: JSONObject): SongItem = SongItem(
-            id = j.getString("id"),
+            id = j.optString("id").ifBlank { UUID.randomUUID().toString() },
             title = j.optString("title", ""),
             artist = j.optString("artist", ""),
             lyrics = j.optString("lyrics", ""),
             audioPaths = run {
                 val paths = linkedSetOf<String>()
-                if (j.has("audios")) {
-                    val arr = j.getJSONArray("audios")
-                    for (i in 0 until arr.length()) {
-                        arr.optString(i)?.takeIf { it.isNotBlank() }?.let { paths.add(it) }
+                val audios = j.optJSONArray("audios")
+                if (audios != null) {
+                    for (i in 0 until audios.length()) {
+                        audios.optString(i)?.takeIf { it.isNotBlank() }?.let { paths.add(it) }
                     }
                 }
                 if (j.has("audio")) {
@@ -107,49 +107,38 @@ data class SongItem(
                 }
                 paths.toList()
             },
-            audioLabels = if (j.has("audioLabels")) {
-                val arr = j.getJSONArray("audioLabels")
+            audioLabels = j.optJSONArray("audioLabels")?.let { arr ->
                 (0 until arr.length()).map { arr.optString(it, "") }
-            } else {
-                emptyList()
-            },
-            audioSourceUrls = if (j.has("audioSourceUrls")) {
-                val arr = j.getJSONArray("audioSourceUrls")
+            } ?: emptyList(),
+            audioSourceUrls = j.optJSONArray("audioSourceUrls")?.let { arr ->
                 (0 until arr.length()).map { arr.optString(it, "") }
-            } else {
-                emptyList()
-            },
-            videoPath = if (j.has("video")) j.getString("video") else null,
-            sourceUrl = if (j.has("url")) j.getString("url") else null,
-            tags = if (j.has("tags")) {
-                val arr = j.getJSONArray("tags")
-                (0 until arr.length()).map { arr.getString(it) }
-            } else emptyList(),
+            } ?: emptyList(),
+            videoPath = j.optString("video").takeIf { it.isNotBlank() },
+            sourceUrl = j.optString("url").takeIf { it.isNotBlank() },
+            tags = j.optJSONArray("tags")?.let { arr ->
+                (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { tag -> tag.isNotBlank() } }
+            } ?: emptyList(),
             createdAt = j.optLong("ca", 0L),
-            lyricCues = if (j.has("lyricCues")) {
-                val arr = j.getJSONArray("lyricCues")
-                (0 until arr.length()).map { idx ->
-                    val o = arr.getJSONObject(idx)
-                    SongLyricCue(
-                        timeMs = o.getLong("t"),
-                        lineIndex = o.getInt("i"),
-                        audioPath = o.optString("a", ""),
-                    )
+            lyricCues = j.optJSONArray("lyricCues")?.let { arr ->
+                (0 until arr.length()).mapNotNull { idx ->
+                    val o = arr.optJSONObject(idx) ?: return@mapNotNull null
+                    runCatching {
+                        SongLyricCue(
+                            timeMs = o.flexLong("t", "timeMs"),
+                            lineIndex = o.flexInt("i", "lineIndex"),
+                            audioPath = o.optString("a", ""),
+                        )
+                    }.getOrNull()
                 }
-            } else {
-                emptyList()
-            },
+            } ?: emptyList(),
         )
 
-        fun parseList(json: String): List<SongItem> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).map { fromJson(arr.getJSONObject(it)) }
-            } catch (_: Exception) {
-                emptyList()
+        fun parseListResult(json: String): List<SongItem>? =
+            StoredJson.parseObjectArray(json, "songs", "items") { obj ->
+                runCatching { fromJson(obj) }.getOrNull()?.takeIf { it.id.isNotBlank() }
             }
-        }
+
+        fun parseList(json: String): List<SongItem> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<SongItem>): String {
             val arr = JSONArray()

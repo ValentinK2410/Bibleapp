@@ -318,13 +318,22 @@ object KidsFamilyStore {
 
     private fun file(context: Context) = File(context.filesDir, "kids_family.json")
 
+    @Volatile
+    private var persistBlocked = false
+
     private fun read(context: Context): KidsFamilyState {
         val f = file(context)
         if (!f.exists()) return KidsFamilyState()
-        return runCatching { decode(JSONObject(f.readText())) }.getOrDefault(KidsFamilyState())
+        return try {
+            decode(JSONObject(f.readText()))
+        } catch (_: Exception) {
+            persistBlocked = true
+            KidsFamilyState()
+        }
     }
 
     private fun write(context: Context, state: KidsFamilyState) {
+        if (persistBlocked) return
         file(context).writeText(encode(state).toString())
     }
 

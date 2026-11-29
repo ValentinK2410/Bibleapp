@@ -16,7 +16,7 @@ import androidx.room.RoomDatabase
         AiChatMessageEntity::class,
         MicroblogPostEntity::class,
     ],
-    version = 6,
+    version = 7,
     exportSchema = true,
 )
 abstract class StudyDatabase : RoomDatabase() {
@@ -44,8 +44,8 @@ abstract class StudyDatabase : RoomDatabase() {
                         StudyDbMigrations.MIGRATION_3_4,
                         StudyDbMigrations.MIGRATION_4_5,
                         StudyDbMigrations.MIGRATION_5_6,
+                        StudyDbMigrations.MIGRATION_6_7,
                     )
-                    .fallbackToDestructiveMigration()
                     .build()
                     .also { instance = it }
             }
