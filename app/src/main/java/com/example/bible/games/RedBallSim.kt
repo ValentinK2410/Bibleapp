@@ -17,6 +17,7 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
     var ballY = 0f
     var ballVx = 0f
     var ballVy = 0f
+    /** Угол лица в радианах. Путь / радиус, по часовой, когда мяч едет вправо. */
     var ballAngle = 0f
 
     /** Сжатие желе: 1 — круг, по X шире при приземлении, по Y выше в прыжке. */
@@ -299,7 +300,7 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
             grounded = true
             wasGrounded = true
             contactFriction = RED_BALL_FRICTION
-            ballAngle += ballVx / RedBallScene.BALL_R * dt
+            advanceRoll(dt)
             val g = director.gravityScale
             for (enemy in enemies) if (enemy.alive && enemy.gravity && !enemy.asleep) enemy.vy += GRAVITY * g * dt
             stepEnemies(dt)
@@ -412,12 +413,16 @@ class RedBallSim(val scene: RedBallScene = RedBallScene.builtin()) {
         }
         stepEnemies(dt)
         settleOnWater(prevFeet)
-        ballAngle += ballVx / RedBallScene.BALL_R * dt
+        advanceRoll(dt)
         if (!wasGrounded && grounded && fallVy > 200f && fallVy > landKick) landKick = fallVy
         wasGrounded = grounded
         if (rideIndex < 0) tryEnterCart()
         if (rideIndex >= 0) seatRider()
         afterMotion(dt, riding = rideIndex >= 0)
+    }
+
+    private fun advanceRoll(dt: Float) {
+        ballAngle += rollAngleDelta(ballVx, ballVy, grounded, RedBallScene.BALL_R, dt)
     }
 
     private fun afterMotion(dt: Float, riding: Boolean) {
