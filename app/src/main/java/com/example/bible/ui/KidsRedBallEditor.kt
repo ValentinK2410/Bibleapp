@@ -4,7 +4,8 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
-import androidx.compose.foundation.gestures.drag
+import androidx.compose.foundation.gestures.calculatePan
+import androidx.compose.foundation.gestures.calculateZoom
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -23,6 +24,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.Undo
+import androidx.compose.material.icons.filled.FitScreen
+import androidx.compose.material.icons.filled.ZoomIn
+import androidx.compose.material.icons.filled.ZoomOut
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Slider
@@ -42,6 +46,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.semantics.contentDescription
@@ -133,6 +138,8 @@ internal fun KidsRedBallEditor(
     var canvasSize by remember { mutableStateOf(IntSize.Zero) }
     var hover by remember { mutableStateOf(Hover(0, 0, 0, 0, false)) }
     var selectedId by remember { mutableStateOf<Long?>(null) }
+    var zoom by remember(draft.id) { mutableFloatStateOf(1f) }
+    val zoomState = rememberUpdatedState(zoom)
     var portalTime by remember { mutableFloatStateOf(0.8f) }
     val hasPortal = draft.pieces.any { it.kind == RedBallPieceKind.PORTAL }
     if (hasPortal) {
@@ -189,6 +196,31 @@ internal fun KidsRedBallEditor(
         }
     }
     val markedPortals = lostPortalIds + brokenExitIds
+
+    fun zoomBy(factor: Float) {
+        val width = canvasSize.width.toFloat()
+        val height = canvasSize.height.toFloat()
+        if (width < 2f || height < 2f) return
+        val oldScale = editorWorldScale(height, draft.cell, zoom)
+        val next = editorZoomClamped(zoom * factor)
+        val newScale = editorWorldScale(height, draft.cell, next)
+        val (nx, ny) = cameraAfterZoom(camX, camY, width / 2f, height / 2f, oldScale, newScale)
+        val range = editorCamRange(width, height, draft, next)
+        zoom = next
+        onCamX(nx.coerceIn(range.minX, range.maxX))
+        onCamY(ny.coerceIn(range.minY, range.maxY))
+    }
+
+    fun fitScene() {
+        val width = canvasSize.width.toFloat()
+        val height = canvasSize.height.toFloat()
+        if (width < 2f || height < 2f) return
+        val fit = editorFitScene(width, height, draft.cell, editorContentBounds(draft))
+        val range = editorCamRange(width, height, draft, fit.zoom)
+        zoom = fit.zoom
+        onCamX(fit.camX.coerceIn(range.minX, range.maxX))
+        onCamY(fit.camY.coerceIn(range.minY, range.maxY))
+    }
 
     Box(
         Modifier
@@ -306,72 +338,55 @@ internal fun KidsRedBallEditor(
                             awaitEachGesture {
                                 val down = awaitFirstDown()
                                 val start = draftState.value
-                                val scale = editorScale(size.height.toFloat(), start.cell)
-                                fun clampedCam(): Pair<Float, Float> {
-                                    val range = editorCamRange(size.width.toFloat(), size.height.toFloat(), draftState.value)
-                                    val x = camXState.value.coerceIn(range.minX, range.maxX)
-                                    val y = camYState.value.coerceIn(range.minY, range.maxY)
-                                    return x to y
+                                var liveZoom = zoomState.value
+                                var liveCamX = camXState.value
+                                var liveCamY = camYState.value
+                                fun scaleOf(z: Float): Float {
+                                    return editorWorldScale(size.height.toFloat(), draftState.value.cell, z)
+                                        .coerceAtLeast(1e-4f)
+                                }
+                                fun pushCamera(x: Float, y: Float, z: Float) {
+                                    val range = editorCamRange(
+                                        size.width.toFloat(),
+                                        size.height.toFloat(),
+                                        draftState.value,
+                                        z,
+                                    )
+                                    liveCamX = x.coerceIn(range.minX, range.maxX)
+                                    liveCamY = y.coerceIn(range.minY, range.maxY)
+                                    liveZoom = z
+                                    onCamXState.value(liveCamX)
+                                    onCamYState.value(liveCamY)
+                                    zoom = liveZoom
                                 }
                                 fun world(p: Offset): Offset {
-                                    val (cx, cy) = clampedCam()
-                                    return Offset(p.x / scale + cx, p.y / scale + cy)
+                                    val s = scaleOf(liveZoom)
+                                    return Offset(p.x / s + liveCamX, p.y / s + liveCamY)
                                 }
                                 val startWorld = world(down.position)
-                                if (tool == RedBallTool.PROPS) {
-                                    selectedId = start.hitPiece(startWorld.x, startWorld.y)?.id
-                                    hover = Hover(0, 0, 0, 0, false)
-                                    return@awaitEachGesture
-                                }
                                 val painting = tool == RedBallTool.GROUND || tool == RedBallTool.SPIKE ||
                                     tool == RedBallTool.CONCRETE || tool == RedBallTool.LADDER
-                                if (tool == RedBallTool.ERASE) {
-                                    var working = start
-                                    fun erase(at: Offset) {
-                                        val next = working.withErasedAt(at.x, at.y)
-                                        if (next.pieces != working.pieces) {
-                                            working = next
-                                            onDraftState.value(working)
-                                        }
-                                    }
-                                    erase(startWorld)
-                                    drag(down.id) { change ->
-                                        change.consume()
-                                        erase(world(change.position))
-                                    }
-                                    if (working.pieces != start.pieces) onCommitState.value(working, start.pieces)
-                                    hover = Hover(0, 0, 0, 0, false)
-                                    return@awaitEachGesture
+                                val hit = if (tool == RedBallTool.PROPS || tool == RedBallTool.ERASE) {
+                                    null
+                                } else {
+                                    start.hitPiece(startWorld.x, startWorld.y)
                                 }
-                                val hit = start.hitPiece(startWorld.x, startWorld.y)
-                                if (hit != null) {
-                                    val startCell = start.cellOf(startWorld.x, startWorld.y)
-                                    var working = start
-                                    drag(down.id) { change ->
-                                        change.consume()
-                                        val cell = start.cellOf(world(change.position).x, world(change.position).y)
-                                        val moved = start.withMoved(
-                                            hit.id,
-                                            hit.c + cell.first - startCell.first,
-                                            hit.r + cell.second - startCell.second,
-                                        )
-                                        if (moved.pieces != working.pieces) {
-                                            working = moved
-                                            onDraftState.value(working)
-                                        }
-                                    }
-                                    if (working.pieces != start.pieces) onCommitState.value(working, start.pieces)
-                                    else if (hit.kind == RedBallPieceKind.PORTAL) {
-                                        selectedId = hit.id
-                                        onToolState.value(RedBallTool.PROPS)
-                                    }
-                                    hover = Hover(0, 0, 0, 0, false)
-                                    return@awaitEachGesture
-                                }
-                                val (originCamX, originCamY) = clampedCam()
-                                var moved = false
-                                var working = start
+                                val startCell = if (hit != null) start.cellOf(startWorld.x, startWorld.y) else 0 to 0
+                                val originCamX = liveCamX
+                                val originCamY = liveCamY
+                                val originZoom = liveZoom
                                 val kind = tool.kind
+                                var working = start
+                                var pinching = false
+                                var moved = false
+                                var dragged = false
+                                fun erase(at: Offset) {
+                                    val next = working.withErasedAt(at.x, at.y)
+                                    if (next.pieces != working.pieces) {
+                                        working = next
+                                        onDraftState.value(working)
+                                    }
+                                }
                                 fun paintAt(at: Offset) {
                                     if (kind == null) return
                                     val cell = start.cellOf(at.x, at.y)
@@ -389,48 +404,126 @@ internal fun KidsRedBallEditor(
                                         onDraftState.value(working)
                                     }
                                 }
-                                drag(down.id) { change ->
-                                    val delta = change.position - down.position
-                                    if (!moved && delta.getDistance() > slop) {
-                                        moved = true
-                                        if (painting) paintAt(startWorld)
-                                    }
-                                    if (painting && kind != null && moved) {
-                                        paintAt(world(change.position))
-                                    } else if (moved) {
-                                        val range = editorCamRange(size.width.toFloat(), size.height.toFloat(), start)
-                                        val nextX = (originCamX - (change.position.x - down.position.x) / scale)
-                                            .coerceIn(range.minX, range.maxX)
-                                        val nextY = (originCamY - (change.position.y - down.position.y) / scale)
-                                            .coerceIn(range.minY, range.maxY)
-                                        onCamXState.value(nextX)
-                                        onCamYState.value(nextY)
-                                    }
-                                    change.consume()
-                                }
-                                if (!moved && kind != null) {
-                                    val cell = start.cellOf(startWorld.x, startWorld.y)
-                                    val placed = start.withPlaced(
-                                        kind,
-                                        cell.first,
-                                        cell.second,
-                                        tool.flip,
-                                        reservedNames.value,
-                                    )
-                                    if (placed.pieces != start.pieces) {
-                                        onCommitState.value(placed, start.pieces)
-                                        if (kind == RedBallPieceKind.PORTAL) {
-                                            val added = placed.pieces.firstOrNull { piece ->
-                                                start.pieces.none { it.id == piece.id }
+                                if (tool == RedBallTool.ERASE) erase(startWorld)
+                                while (true) {
+                                    val event = awaitPointerEvent()
+                                    val pressed = event.changes.filter { it.pressed }
+                                    if (pressed.isEmpty()) break
+                                    if (pressed.size >= 2 || pinching) {
+                                        pinching = true
+                                        val factor = event.calculateZoom()
+                                        val pan = event.calculatePan()
+                                        if (factor.isFinite() && factor > 0f && pan.x.isFinite() && pan.y.isFinite()) {
+                                            val oldScale = scaleOf(liveZoom)
+                                            val nextZoom = editorZoomClamped(liveZoom * factor.coerceIn(0.5f, 2f))
+                                            val newScale = scaleOf(nextZoom)
+                                            var fx = 0f
+                                            var fy = 0f
+                                            for (pointer in pressed) {
+                                                fx += pointer.position.x
+                                                fy += pointer.position.y
                                             }
-                                            if (added != null) {
-                                                selectedId = added.id
-                                                onToolState.value(RedBallTool.PROPS)
+                                            val n = pressed.size.toFloat()
+                                            val shiftedX = liveCamX - pan.x / oldScale
+                                            val shiftedY = liveCamY - pan.y / oldScale
+                                            val (nx, ny) = cameraAfterZoom(
+                                                shiftedX,
+                                                shiftedY,
+                                                fx / n,
+                                                fy / n,
+                                                oldScale,
+                                                newScale,
+                                            )
+                                            pushCamera(nx, ny, nextZoom)
+                                        }
+                                        event.changes.forEach { it.consume() }
+                                        continue
+                                    }
+                                    val pos = pressed.first().position
+                                    pressed.first().consume()
+                                    when {
+                                        tool == RedBallTool.PROPS -> Unit
+                                        tool == RedBallTool.ERASE -> erase(world(pos))
+                                        hit != null -> {
+                                            val delta = pos - down.position
+                                            if (delta.getDistance() > slop) dragged = true
+                                            if (dragged) {
+                                                val cell = start.cellOf(world(pos).x, world(pos).y)
+                                                val movedPiece = start.withMoved(
+                                                    hit.id,
+                                                    hit.c + cell.first - startCell.first,
+                                                    hit.r + cell.second - startCell.second,
+                                                )
+                                                if (movedPiece.pieces != working.pieces) {
+                                                    working = movedPiece
+                                                    onDraftState.value(working)
+                                                }
+                                            }
+                                        }
+                                        else -> {
+                                            val delta = pos - down.position
+                                            if (!moved && delta.getDistance() > slop) {
+                                                moved = true
+                                                if (painting) paintAt(startWorld)
+                                            }
+                                            if (!moved) continue
+                                            if (painting && kind != null) {
+                                                paintAt(world(pos))
+                                            } else {
+                                                val s = scaleOf(originZoom)
+                                                val range = editorCamRange(
+                                                    size.width.toFloat(),
+                                                    size.height.toFloat(),
+                                                    draftState.value,
+                                                    originZoom,
+                                                )
+                                                val nextX = (originCamX - (pos.x - down.position.x) / s)
+                                                    .coerceIn(range.minX, range.maxX)
+                                                val nextY = (originCamY - (pos.y - down.position.y) / s)
+                                                    .coerceIn(range.minY, range.maxY)
+                                                pushCamera(nextX, nextY, originZoom)
                                             }
                                         }
                                     }
-                                } else if (working.pieces != start.pieces) {
-                                    onCommitState.value(working, start.pieces)
+                                }
+                                when {
+                                    tool == RedBallTool.PROPS && !pinching -> {
+                                        selectedId = start.hitPiece(startWorld.x, startWorld.y)?.id
+                                    }
+                                    tool == RedBallTool.ERASE -> {
+                                        if (working.pieces != start.pieces) onCommitState.value(working, start.pieces)
+                                    }
+                                    hit != null -> {
+                                        if (working.pieces != start.pieces) {
+                                            onCommitState.value(working, start.pieces)
+                                        } else if (!pinching && !dragged && hit.kind == RedBallPieceKind.PORTAL) {
+                                            selectedId = hit.id
+                                            onToolState.value(RedBallTool.PROPS)
+                                        }
+                                    }
+                                    !pinching && !moved && kind != null -> {
+                                        val cell = start.cellOf(startWorld.x, startWorld.y)
+                                        val placed = start.withPlaced(
+                                            kind,
+                                            cell.first,
+                                            cell.second,
+                                            tool.flip,
+                                            reservedNames.value,
+                                        )
+                                        if (placed.pieces != start.pieces) {
+                                            onCommitState.value(placed, start.pieces)
+                                            if (kind == RedBallPieceKind.PORTAL) {
+                                                val added = placed.pieces.firstOrNull { piece ->
+                                                    start.pieces.none { it.id == piece.id }
+                                                }
+                                                if (added != null) {
+                                                    selectedId = added.id
+                                                    onToolState.value(RedBallTool.PROPS)
+                                                }
+                                            }
+                                        }
+                                    }
+                                    working.pieces != start.pieces -> onCommitState.value(working, start.pieces)
                                 }
                                 hover = Hover(0, 0, 0, 0, false)
                             }
@@ -449,19 +542,31 @@ internal fun KidsRedBallEditor(
                         portalTime,
                         lostPortalIds = markedPortals,
                         skin = skin,
+                        zoom = zoom,
                     )
                 }
+                val panStep = draft.cell * 4f / editorZoomClamped(zoom)
                 ScrollNub("▲", "Вверх", Modifier.align(Alignment.TopCenter)) {
-                    nudgeCam(canvasSize, draft, camX, camY, 0f, -draft.cell * 4f, onCamX, onCamY)
+                    nudgeCam(canvasSize, draft, camX, camY, 0f, -panStep, onCamX, onCamY, zoom)
                 }
                 ScrollNub("▼", "Вниз", Modifier.align(Alignment.BottomCenter)) {
-                    nudgeCam(canvasSize, draft, camX, camY, 0f, draft.cell * 4f, onCamX, onCamY)
+                    nudgeCam(canvasSize, draft, camX, camY, 0f, panStep, onCamX, onCamY, zoom)
                 }
                 ScrollNub("◀", "Влево", Modifier.align(Alignment.CenterStart)) {
-                    nudgeCam(canvasSize, draft, camX, camY, -draft.cell * 4f, 0f, onCamX, onCamY)
+                    nudgeCam(canvasSize, draft, camX, camY, -panStep, 0f, onCamX, onCamY, zoom)
                 }
                 ScrollNub("▶", "Вправо", Modifier.align(Alignment.CenterEnd)) {
-                    nudgeCam(canvasSize, draft, camX, camY, draft.cell * 4f, 0f, onCamX, onCamY)
+                    nudgeCam(canvasSize, draft, camX, camY, panStep, 0f, onCamX, onCamY, zoom)
+                }
+                Column(
+                    Modifier
+                        .align(Alignment.TopEnd)
+                        .padding(top = 8.dp, end = 8.dp),
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                ) {
+                    ZoomNub(Icons.Filled.ZoomIn, "Приблизить") { zoomBy(EDITOR_ZOOM_STEP) }
+                    ZoomNub(Icons.Filled.ZoomOut, "Отдалить") { zoomBy(1f / EDITOR_ZOOM_STEP) }
+                    ZoomNub(Icons.Filled.FitScreen, "Вся сцена") { fitScene() }
                 }
             }
             if (tool == RedBallTool.PROPS) {
@@ -939,10 +1044,26 @@ private fun nudgeCam(
     dy: Float,
     onCamX: (Float) -> Unit,
     onCamY: (Float) -> Unit,
+    zoom: Float,
 ) {
-    val range = editorCamRange(canvas.width.toFloat(), canvas.height.toFloat(), draft)
+    val range = editorCamRange(canvas.width.toFloat(), canvas.height.toFloat(), draft, zoom)
     onCamX((camX + dx).coerceIn(range.minX, range.maxX))
     onCamY((camY + dy).coerceIn(range.minY, range.maxY))
+}
+
+@Composable
+private fun ZoomNub(icon: ImageVector, description: String, onClick: () -> Unit) {
+    Box(
+        Modifier
+            .size(44.dp)
+            .clip(CircleShape)
+            .background(Color.White.copy(alpha = 0.92f))
+            .semantics { contentDescription = description }
+            .kidsPressable(onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(icon, contentDescription = null, tint = Color(0xFF7C2D12))
+    }
 }
 
 @Composable

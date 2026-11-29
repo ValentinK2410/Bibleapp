@@ -75,25 +75,48 @@ internal fun DrawScope.drawSpritePlay(
     skin: RedBallSkinBitmaps,
 ) {
     val scene = sim.scene
+    val viewW = size.width / scale
+    val viewH = size.height / scale
+    val pad = 220f
+    val viewL = camX - pad
+    val viewT = camY - pad
+    val viewR = camX + viewW + pad
+    val viewB = camY + viewH + pad
+    fun sees(l: Float, t: Float, r: Float, b: Float) = overlapsView(l, t, r, b, viewL, viewT, viewR, viewB)
+    fun seesPoint(x: Float, y: Float, reach: Float) = sees(x - reach, y - reach, x + reach, y + reach)
     drawSpriteSky(camX, scale, liftPx, skin)
     withTransform({
         scale(scale, scale, pivot = Offset.Zero)
         translate(-camX, -camY)
     }) {
         drawSpriteWater(scene, sim.anim, skin)
-        for (water in scene.waters) drawSpritePool(water, sim.anim, skin)
-        for (water in sim.director.floodWaters()) drawSpritePool(water, sim.anim, skin)
+        for (water in scene.waters) {
+            if (sees(water.l, water.t, water.r, water.b)) drawSpritePool(water, sim.anim, skin)
+        }
+        for (water in sim.director.floodWaters()) {
+            if (sees(water.l, water.t, water.r, water.b)) drawSpritePool(water, sim.anim, skin)
+        }
         val dynamic = sim.director.visualSolids()
-        if (dynamic.isNotEmpty()) drawSpriteTerrain(dynamic, emptyList(), emptyList(), skin)
+        if (dynamic.isNotEmpty()) {
+            drawSpriteTerrain(dynamic, emptyList(), emptyList(), skin, viewL, viewT, viewR, viewB)
+        }
         val grounds = ArrayList<RedBallAabb>(scene.solids.size)
         for (solid in scene.solids) {
             if (solid.r <= scene.minX + 0.5f || solid.l >= scene.worldW - 0.5f) continue
             grounds += solid
         }
-        drawSpriteTerrain(grounds, scene.slopes, scene.concrete, skin)
-        for (ladder in scene.ladders) drawSpriteLadder(ladder, skin)
-        for (spike in scene.spikes) drawSpriteSpikes(spike.x, spike.top, spike.w, spike.h, skin)
+        drawSpriteTerrain(grounds, scene.slopes, scene.concrete, skin, viewL, viewT, viewR, viewB)
+        for (ladder in scene.ladders) {
+            if (sees(ladder.l, ladder.t, ladder.r, ladder.b)) drawSpriteLadder(ladder, skin)
+        }
+        for (spike in scene.spikes) {
+            val half = spike.w * 0.5f
+            if (sees(spike.x - half, spike.top, spike.x + half, spike.top + spike.h)) {
+                drawSpriteSpikes(spike.x, spike.top, spike.w, spike.h, skin)
+            }
+        }
         for ((index, spring) in scene.springs.withIndex()) {
+            if (!sees(spring.l, spring.t, spring.r, spring.b)) continue
             drawSpriteSpring(
                 spring.l,
                 spring.t,
@@ -104,21 +127,25 @@ internal fun DrawScope.drawSpritePlay(
             )
         }
         for (star in sim.stars) {
-            if (!star.taken) drawSpriteStar(star.x, star.y, sim.anim, star.attached, skin)
+            if (!star.taken && seesPoint(star.x, star.y, 28f)) {
+                drawSpriteStar(star.x, star.y, sim.anim, star.attached, skin)
+            }
         }
         for (magnet in sim.magnets) {
-            if (!magnet.taken) drawSpriteMagnet(magnet.x, magnet.y, sim.anim, skin)
+            if (!magnet.taken && seesPoint(magnet.x, magnet.y, 36f)) drawSpriteMagnet(magnet.x, magnet.y, sim.anim, skin)
         }
         for (portal in scene.portals) {
+            val box = portal.box
+            if (!sees(box.l, box.t, box.r, box.b)) continue
             val mood = when {
                 portal.role == RedBallPortalRole.EXIT -> SpritePortalMood.EXIT
                 portal.linkId.isBlank() -> SpritePortalMood.ASLEEP
                 else -> SpritePortalMood.OPEN
             }
-            val box = portal.box
             drawSpritePortal(box.l, box.t, box.r, box.b, sim.anim, mood, skin)
         }
         for ((box, mark) in sim.director.marks()) {
+            if (!sees(box.l, box.t, box.r, box.b)) continue
             when (mark) {
                 RedBallMark.PORTAL -> drawSpritePortal(
                     box.l, box.t, box.r, box.b, sim.anim, SpritePortalMood.OPEN, skin,
@@ -130,26 +157,37 @@ internal fun DrawScope.drawSpritePlay(
         }
         if (sim.director.doorVisible) {
             val door = scene.door
-            drawSpriteFlag(door.l, door.t, door.r, door.b, sim.anim, skin)
+            if (sees(door.l, door.t, door.r, door.b)) drawSpriteFlag(door.l, door.t, door.r, door.b, sim.anim, skin)
         }
         for (point in scene.checkpoints) {
+            if (!seesPoint(point.x, point.y, 40f)) continue
             drawCheckpoint(point.x, point.y, point.x == sim.spawnX && point.y == sim.spawnY)
         }
         for (decoy in sim.director.visibleDecoys()) {
-            drawSpriteFlag(decoy.l, decoy.t, decoy.r, decoy.b, sim.anim, skin)
+            if (sees(decoy.l, decoy.t, decoy.r, decoy.b)) {
+                drawSpriteFlag(decoy.l, decoy.t, decoy.r, decoy.b, sim.anim, skin)
+            }
         }
-        for (crate in sim.crates) drawSpriteCrate(crate.x, crate.y, crate.size, skin)
+        for (crate in sim.crates) {
+            if (seesPoint(crate.x, crate.y, crate.size)) drawSpriteCrate(crate.x, crate.y, crate.size, skin)
+        }
         for (cart in sim.carts) {
-            drawCartoonCart(cart.x, cart.y, cart.w, cart.h, cart.spin, skin.bitmapOrNull(RedBallSkinSlot.CART))
+            if (seesPoint(cart.x, cart.y, max(cart.w, cart.h))) {
+                drawCartoonCart(cart.x, cart.y, cart.w, cart.h, cart.spin, skin.bitmapOrNull(RedBallSkinSlot.CART))
+            }
         }
-        for (block in sim.blocks) drawSpriteBoulder(block.x, block.y, block.size, skin)
+        for (block in sim.blocks) {
+            if (seesPoint(block.x, block.y, block.size)) drawSpriteBoulder(block.x, block.y, block.size, skin)
+        }
         for (chaser in sim.director.chasers()) {
             if (chaser.waiting && !chaser.active) continue
+            if (!seesPoint(chaser.x, chaser.y, chaser.size)) continue
             if (chaser.boss) drawSpriteEnemy(chaser.x, chaser.y, chaser.size, sim.anim, skin)
             else drawSpriteBoulder(chaser.x, chaser.y, chaser.size, skin)
         }
         for (enemy in sim.enemies) {
             if (!enemy.alive) continue
+            if (!seesPoint(enemy.x, enemy.y, enemy.size)) continue
             if (enemy.asleep && enemy.disguised) drawSpriteCrate(enemy.x, enemy.y, enemy.size, skin)
             else drawSpriteEnemy(enemy.x, enemy.y, enemy.size, enemy.angle, skin)
         }
@@ -190,6 +228,10 @@ internal fun DrawScope.drawSpriteEditorWorld(
     skin: RedBallSkinBitmaps,
     portalTime: Float,
     lostPortalIds: Set<Long>,
+    viewL: Float = Float.NEGATIVE_INFINITY,
+    viewT: Float = Float.NEGATIVE_INFINITY,
+    viewR: Float = Float.POSITIVE_INFINITY,
+    viewB: Float = Float.POSITIVE_INFINITY,
 ) {
     val cell = draft.cell
     val grounds = ArrayList<RedBallAabb>()
@@ -203,7 +245,7 @@ internal fun DrawScope.drawSpriteEditorWorld(
             else -> Unit
         }
     }
-    drawSpriteTerrain(grounds, slopes, concrete, skin)
+    drawSpriteTerrain(grounds, slopes, concrete, skin, viewL, viewT, viewR, viewB)
     for (piece in draft.pieces) {
         if (
             piece.kind == RedBallPieceKind.GROUND ||
@@ -213,6 +255,7 @@ internal fun DrawScope.drawSpriteEditorWorld(
             continue
         }
         val box = piece.spriteBox(cell)
+        if (!overlapsView(box.l, box.t, box.r, box.b, viewL, viewT, viewR, viewB)) continue
         when (piece.kind) {
             RedBallPieceKind.LADDER -> drawSpriteLadder(box, skin)
             RedBallPieceKind.SPIKE -> drawSpriteSpikes(
@@ -338,10 +381,26 @@ private fun DrawScope.drawSpriteTerrain(
     slopes: List<RedBallSlope>,
     concrete: List<RedBallAabb>,
     skin: RedBallSkinBitmaps,
+    viewL: Float = Float.NEGATIVE_INFINITY,
+    viewT: Float = Float.NEGATIVE_INFINITY,
+    viewR: Float = Float.POSITIVE_INFINITY,
+    viewB: Float = Float.POSITIVE_INFINITY,
 ) {
-    for (ground in grounds) drawGroundSprites(ground, grounds, slopes, skin)
-    for (block in concrete) drawConcreteSprite(block, skin)
-    for (slope in slopes) drawSlopeSprites(slope, skin)
+    for (ground in grounds) {
+        if (!overlapsView(ground.l, ground.t, ground.r, ground.b, viewL, viewT, viewR, viewB)) continue
+        drawGroundSprites(ground, grounds, slopes, skin)
+    }
+    for (block in concrete) {
+        if (!overlapsView(block.l, block.t, block.r, block.b, viewL, viewT, viewR, viewB)) continue
+        drawConcreteSprite(block, skin)
+    }
+    for (slope in slopes) {
+        val l = min(slope.x0, slope.x1)
+        val r = max(slope.x0, slope.x1)
+        val t = min(slope.y0, slope.y1)
+        val b = max(slope.y0, slope.y1)
+        if (overlapsView(l, t, r, b, viewL, viewT, viewR, viewB)) drawSlopeSprites(slope, skin)
+    }
 }
 
 private fun DrawScope.drawGroundSprites(
@@ -503,21 +562,31 @@ private fun DrawScope.drawSpriteHero(sim: RedBallSim, skin: RedBallSkinBitmaps) 
     }
     val sink = ((1f - sy) * r * 0.62f).coerceAtLeast(0f)
     val d = r * 2.06f
+    val cx = sim.ballX
+    val cy = sim.ballY + sink
+    val roll = Math.toDegrees(sim.ballAngle.toDouble()).toFloat()
     placeCentered(
         skin.bitmap(heroSlot(sim)),
-        sim.ballX,
-        sim.ballY + sink,
+        cx,
+        cy,
         d * sx,
         d * sy,
         alpha = sim.hurtBlink(),
-    )
-    if (!sim.dead) drawSpritePupils(sim.ballX, sim.ballY + sink, d, sx, sy, sim.gazeX, sim.gazeY)
+    ) {
+        rotate(roll, Offset.Zero)
+    }
+    if (!sim.dead) {
+        withTransform({ rotate(roll, Offset(cx, cy)) }) {
+            drawSpritePupils(cx, cy, d, sx, sy, sim.gazeX, sim.gazeY)
+        }
+    }
 }
 
 /**
  * У спрайта глаза нарисованы внутри PNG. Поверх кладём белки и зрачки,
  * сдвинутые на [gazeX]/[gazeY], чтобы направление читалось в любой главе.
- * Координаты белков сняты с кадра героя 128×128: левый глаз около (54, 56), правый около (90, 56).
+ * Вызывающий код крутит и спрайт, и этот слой на один угол — взгляд остаётся в глазах,
+ * а сами глаза обходят шар. Координаты белков сняты с кадра 128×128: (54, 56) и (90, 56).
  */
 private fun DrawScope.drawSpritePupils(
     x: Float,

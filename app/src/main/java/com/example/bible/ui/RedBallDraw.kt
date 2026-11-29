@@ -49,47 +49,6 @@ import kotlin.math.min
 import kotlin.math.sin
 import kotlin.math.sqrt
 
-internal const val EDITOR_VIEW_ROWS = 14f
-
-internal fun editorScale(heightPx: Float, cell: Float): Float {
-    if (heightPx <= 1f || cell <= 1f) return 1f
-    return heightPx / (EDITOR_VIEW_ROWS * cell)
-}
-
-internal data class EditorCamRange(
-    val minX: Float,
-    val maxX: Float,
-    val minY: Float,
-    val maxY: Float,
-)
-
-/** Камеру можно увести за край нарисованного: туда и ставят новые клетки, мир растёт. */
-internal fun editorCamRange(widthPx: Float, heightPx: Float, draft: RedBallDraft): EditorCamRange {
-    val cell = draft.cell
-    val scale = editorScale(heightPx, cell)
-    val viewW = if (scale <= 0f) cell else widthPx / scale
-    val viewH = if (scale <= 0f) EDITOR_VIEW_ROWS * cell else heightPx / scale
-    val margin = cell * 8f
-    var left = 0f
-    var top = 0f
-    var right = draft.cols * cell
-    var bottom = draft.rows * cell
-    if (draft.pieces.isNotEmpty()) {
-        left = draft.pieces.minOf { it.c * cell }
-        top = draft.pieces.minOf { it.r * cell }
-        right = draft.pieces.maxOf { (it.c + it.w) * cell }
-        bottom = draft.pieces.maxOf { (it.r + it.h) * cell }
-    }
-    val minX = left - margin
-    val minY = top - margin
-    return EditorCamRange(
-        minX = minX,
-        maxX = (right + margin - viewW).coerceAtLeast(minX),
-        minY = minY,
-        maxY = (bottom + margin - viewH).coerceAtLeast(minY),
-    )
-}
-
 internal fun DrawScope.drawRedBallPlay(sim: RedBallSim, skin: RedBallSkinBitmaps? = null) {
     val scene = sim.scene
     val viewH = 620f
@@ -107,6 +66,13 @@ internal fun DrawScope.drawRedBallPlay(sim: RedBallSim, skin: RedBallSkinBitmaps
     drawFairySky(camX, scale, liftPx = (restCamY - camY) * scale)
     val art = playArt(scene)
     val picture = terrainPicture(scene, art, scale)
+    val pad = 220f
+    val viewL = camX - pad
+    val viewT = camY - pad
+    val viewR = camX + viewW + pad
+    val viewB = camY + viewH + pad
+    fun sees(l: Float, t: Float, r: Float, b: Float) = overlapsView(l, t, r, b, viewL, viewT, viewR, viewB)
+    fun seesPoint(x: Float, y: Float, reach: Float) = sees(x - reach, y - reach, x + reach, y + reach)
     withTransform({
         scale(scale, scale, pivot = Offset.Zero)
         translate(-camX, -camY)
@@ -114,24 +80,37 @@ internal fun DrawScope.drawRedBallPlay(sim: RedBallSim, skin: RedBallSkinBitmaps
         if (picture != null) {
             drawTerrainPicture(picture)
         } else {
-            drawStaticWorld(scene, art)
+            drawStaticWorld(scene, art, viewL, viewT, viewR, viewB)
         }
-        for (water in scene.waters) drawWaterVolume(water, sim.anim)
-        for (water in sim.director.floodWaters()) drawWaterVolume(water, sim.anim)
-        for (slab in sim.director.visualSolids()) drawCampaignSlab(slab)
+        for (water in scene.waters) {
+            if (sees(water.l, water.t, water.r, water.b)) drawWaterVolume(water, sim.anim)
+        }
+        for (water in sim.director.floodWaters()) {
+            if (sees(water.l, water.t, water.r, water.b)) drawWaterVolume(water, sim.anim)
+        }
+        for (slab in sim.director.visualSolids()) {
+            if (sees(slab.l, slab.t, slab.r, slab.b)) drawCampaignSlab(slab)
+        }
         for (star in sim.stars) {
-            if (!star.taken) drawCollectStar(star.x, star.y, 16f, sim.anim, star.attached)
+            if (!star.taken && seesPoint(star.x, star.y, 28f)) {
+                drawCollectStar(star.x, star.y, 16f, sim.anim, star.attached)
+            }
         }
-        for (magnet in sim.magnets) if (!magnet.taken) drawMagnet(magnet.x, magnet.y, sim.anim)
+        for (magnet in sim.magnets) {
+            if (!magnet.taken && seesPoint(magnet.x, magnet.y, 36f)) drawMagnet(magnet.x, magnet.y, sim.anim)
+        }
         for (portal in scene.portals) {
+            val box = portal.box
+            if (!sees(box.l, box.t, box.r, box.b)) continue
             val mood = when {
                 portal.role == RedBallPortalRole.EXIT -> PortalMood.EXIT
                 portal.linkId.isBlank() -> PortalMood.ASLEEP
                 else -> PortalMood.OPEN
             }
-            drawFairyPortal(portal.box.l, portal.box.t, portal.box.r, portal.box.b, sim.anim, mood)
+            drawFairyPortal(box.l, box.t, box.r, box.b, sim.anim, mood)
         }
         for ((box, mark) in sim.director.marks()) {
+            if (!sees(box.l, box.t, box.r, box.b)) continue
             when (mark) {
                 RedBallMark.PORTAL -> drawFairyPortal(box.l, box.t, box.r, box.b, sim.anim, PortalMood.OPEN)
                 RedBallMark.FRIEND -> drawFriendBadge((box.l + box.r) / 2f, box.b - 18f)
@@ -139,25 +118,38 @@ internal fun DrawScope.drawRedBallPlay(sim: RedBallSim, skin: RedBallSkinBitmaps
                 RedBallMark.NONE -> Unit
             }
         }
-        if (sim.director.doorVisible) {
+        if (sim.director.doorVisible && sees(scene.door.l, scene.door.t, scene.door.r, scene.door.b)) {
             drawFinishFlag(scene.door.l, scene.door.t, scene.door.r, scene.door.b, sim.anim)
         }
         for (point in scene.checkpoints) {
+            if (!seesPoint(point.x, point.y, 40f)) continue
             drawCheckpoint(point.x, point.y, point.x == sim.spawnX && point.y == sim.spawnY)
         }
         for (decoy in sim.director.visibleDecoys()) {
-            drawFinishFlag(decoy.l, decoy.t, decoy.r, decoy.b, sim.anim)
+            if (sees(decoy.l, decoy.t, decoy.r, decoy.b)) {
+                drawFinishFlag(decoy.l, decoy.t, decoy.r, decoy.b, sim.anim)
+            }
         }
-        for (crate in sim.crates) drawWoodCrate(crate.x, crate.y, crate.size)
-        for (cart in sim.carts) drawCartoonCart(cart.x, cart.y, cart.w, cart.h, cart.spin, null)
-        for (block in sim.blocks) drawRockBoulder(block.x, block.y, block.size)
+        for (crate in sim.crates) {
+            if (seesPoint(crate.x, crate.y, crate.size)) drawWoodCrate(crate.x, crate.y, crate.size)
+        }
+        for (cart in sim.carts) {
+            if (seesPoint(cart.x, cart.y, max(cart.w, cart.h))) {
+                drawCartoonCart(cart.x, cart.y, cart.w, cart.h, cart.spin, null)
+            }
+        }
+        for (block in sim.blocks) {
+            if (seesPoint(block.x, block.y, block.size)) drawRockBoulder(block.x, block.y, block.size)
+        }
         for (chaser in sim.director.chasers()) {
             if (chaser.waiting && !chaser.active) continue
+            if (!seesPoint(chaser.x, chaser.y, chaser.size)) continue
             if (chaser.boss) drawAngrySquare(chaser.x, chaser.y, chaser.size, sim.anim)
             else drawRockBoulder(chaser.x, chaser.y, chaser.size)
         }
         for (enemy in sim.enemies) {
             if (!enemy.alive) continue
+            if (!seesPoint(enemy.x, enemy.y, enemy.size)) continue
             if (enemy.asleep && enemy.disguised) drawWoodCrate(enemy.x, enemy.y, enemy.size)
             else drawAngrySquare(enemy.x, enemy.y, enemy.size, enemy.angle)
         }
@@ -186,12 +178,15 @@ internal fun DrawScope.drawRedBallPlay(sim: RedBallSim, skin: RedBallSkinBitmaps
                 Size(viewW + 800f, viewH + 800f),
             )
             for (star in sim.stars) {
-                if (!star.taken) drawCollectStar(star.x, star.y, 16f, sim.anim, star.attached)
+                if (!star.taken && seesPoint(star.x, star.y, 28f)) {
+                    drawCollectStar(star.x, star.y, 16f, sim.anim, star.attached)
+                }
             }
-            if (sim.director.doorVisible) {
+            if (sim.director.doorVisible && sees(scene.door.l, scene.door.t, scene.door.r, scene.door.b)) {
                 drawFinishFlag(scene.door.l, scene.door.t, scene.door.r, scene.door.b, sim.anim)
             }
             for (point in scene.checkpoints) {
+                if (!seesPoint(point.x, point.y, 40f)) continue
                 drawCheckpoint(point.x, point.y, point.x == sim.spawnX && point.y == sim.spawnY)
             }
             drawGlossyBall(
@@ -258,9 +253,10 @@ internal fun DrawScope.drawRedBallEditor(
     portalTime: Float = 0.8f,
     lostPortalIds: Set<Long> = emptySet(),
     skin: RedBallSkinBitmaps? = null,
+    zoom: Float = 1f,
 ) {
-    val scale = editorScale(size.height, draft.cell)
-    val range = editorCamRange(size.width, size.height, draft)
+    val scale = editorWorldScale(size.height, draft.cell, zoom)
+    val range = editorCamRange(size.width, size.height, draft, zoom)
     val cam = camX.coerceIn(range.minX, range.maxX)
     val camDown = camY.coerceIn(range.minY, range.maxY)
     val viewW = size.width / scale
@@ -276,33 +272,55 @@ internal fun DrawScope.drawRedBallEditor(
         translate(-cam, -camDown)
     }) {
         val cell = draft.cell
+        val pad = cell * 4f
+        val viewL = cam - pad
+        val viewT = camDown - pad
+        val viewR = cam + viewW + pad
+        val viewB = camDown + viewH + pad
+        fun sees(l: Float, t: Float, r: Float, b: Float) = overlapsView(l, t, r, b, viewL, viewT, viewR, viewB)
         val minC = kotlin.math.floor((cam - cell) / cell).toInt()
         val maxC = kotlin.math.ceil((cam + viewW + cell) / cell).toInt()
         val minR = kotlin.math.floor((camDown - cell) / cell).toInt()
         val maxR = kotlin.math.ceil((camDown + viewH + cell) / cell).toInt()
+        val stride = editorGridStride(cell, scale)
+        val hair = (1.25f / scale).coerceIn(0.4f, 14f)
         val line = Color.White.copy(alpha = 0.28f)
-        val bold = Color.White.copy(alpha = 0.45f)
-        for (c in minC..maxC) {
+        val bold = Color.White.copy(alpha = 0.5f)
+        var c = editorGridStart(minC, stride)
+        while (c <= maxC) {
             val x = c * cell
-            drawLine(if (c % 4 == 0) bold else line, Offset(x, minR * cell), Offset(x, maxR * cell), if (c % 4 == 0) 2f else 1f)
+            val major = if (stride == 1) c % 4 == 0 else (c / stride) % 4 == 0
+            drawLine(if (major) bold else line, Offset(x, minR * cell), Offset(x, maxR * cell), if (major) hair * 1.8f else hair)
+            c += stride
         }
-        for (r in minR..maxR) {
-            val y = r * cell
-            drawLine(if (r % 2 == 0) bold else line, Offset(minC * cell, y), Offset(maxC * cell, y), if (r % 2 == 0) 2f else 1f)
+        var row = editorGridStart(minR, stride)
+        while (row <= maxR) {
+            val y = row * cell
+            val major = if (stride == 1) row % 2 == 0 else (row / stride) % 4 == 0
+            drawLine(if (major) bold else line, Offset(minC * cell, y), Offset(maxC * cell, y), if (major) hair * 1.8f else hair)
+            row += stride
         }
         if (skin != null) {
-            drawSpriteEditorWorld(draft, skin, portalTime, lostPortalIds)
+            drawSpriteEditorWorld(draft, skin, portalTime, lostPortalIds, viewL, viewT, viewR, viewB)
         } else {
             val terrain = art ?: return@withTransform
-            for (ground in terrain.grounds) drawGroundArt(ground)
+            for (ground in terrain.grounds) {
+                if (sees(ground.l, ground.t, ground.r, ground.b)) drawGroundArt(ground)
+            }
             for (piece in draft.pieces) {
                 if (piece.kind != RedBallPieceKind.CONCRETE) continue
                 val box = piece.box(cell)
+                if (!sees(box.l, box.t, box.r, box.b)) continue
                 drawConcreteBlock(box, topIsOpen(box, terrain.concreteBoxes, emptyList()))
             }
-            for (slope in terrain.slopes) drawSlopeArt(slope)
+            for (slope in terrain.slopes) {
+                val sl = min(slope.base0.x, slope.base1.x)
+                val sr = max(slope.base0.x, slope.base1.x)
+                if (sees(sl, slope.minY, sr, slope.maxY)) drawSlopeArt(slope)
+            }
             for (piece in draft.pieces) {
                 val box = piece.box(cell)
+                if (!sees(box.l, box.t, box.r, box.b)) continue
                 when (piece.kind) {
                     RedBallPieceKind.GROUND, RedBallPieceKind.SLOPE, RedBallPieceKind.CONCRETE -> Unit
                     RedBallPieceKind.LADDER -> drawLadder(box)
@@ -335,7 +353,14 @@ internal fun DrawScope.drawRedBallEditor(
                     RedBallPieceKind.START -> {
                         val x = (box.l + box.r) / 2f
                         val y = box.b - RedBallScene.BALL_R
-                        drawGlossyBall(x, y, RedBallScene.BALL_R, 0.4f, y + RedBallScene.BALL_R)
+                        drawGlossyBall(
+                            x,
+                            y,
+                            RedBallScene.BALL_R,
+                            0.4f,
+                            y + RedBallScene.BALL_R,
+                            faceAngle = 0f,
+                        )
                         drawCircle(
                             Color.White,
                             RedBallScene.BALL_R + 5f,
@@ -688,16 +713,43 @@ private fun DrawScope.drawTerrainPicture(picture: TerrainPicture) {
     }
 }
 
-private fun DrawScope.drawStaticWorld(scene: RedBallScene, art: TerrainArt) {
+private fun DrawScope.drawStaticWorld(
+    scene: RedBallScene,
+    art: TerrainArt,
+    viewL: Float = Float.NEGATIVE_INFINITY,
+    viewT: Float = Float.NEGATIVE_INFINITY,
+    viewR: Float = Float.POSITIVE_INFINITY,
+    viewB: Float = Float.POSITIVE_INFINITY,
+) {
     drawVoid(scene)
-    for (ground in art.grounds) drawGroundArt(ground)
+    for (ground in art.grounds) {
+        if (overlapsView(ground.l, ground.t, ground.r, ground.b, viewL, viewT, viewR, viewB)) {
+            drawGroundArt(ground)
+        }
+    }
     for (block in scene.concrete) {
+        if (!overlapsView(block.l, block.t, block.r, block.b, viewL, viewT, viewR, viewB)) continue
         drawConcreteBlock(block, topIsOpen(block, scene.concrete, emptyList()))
     }
-    for (slope in art.slopes) drawSlopeArt(slope)
-    for (ladder in scene.ladders) drawLadder(ladder)
-    for (spike in scene.spikes) drawIronSpike(spike.x, spike.top, spike.w, spike.h)
-    for (spring in scene.springs) drawFairySpring(spring.l, spring.t, spring.r, spring.b)
+    for (slope in art.slopes) {
+        val sl = min(slope.base0.x, slope.base1.x)
+        val sr = max(slope.base0.x, slope.base1.x)
+        if (overlapsView(sl, slope.minY, sr, slope.maxY, viewL, viewT, viewR, viewB)) drawSlopeArt(slope)
+    }
+    for (ladder in scene.ladders) {
+        if (overlapsView(ladder.l, ladder.t, ladder.r, ladder.b, viewL, viewT, viewR, viewB)) drawLadder(ladder)
+    }
+    for (spike in scene.spikes) {
+        val half = spike.w * 0.5f
+        if (overlapsView(spike.x - half, spike.top, spike.x + half, spike.top + spike.h, viewL, viewT, viewR, viewB)) {
+            drawIronSpike(spike.x, spike.top, spike.w, spike.h)
+        }
+    }
+    for (spring in scene.springs) {
+        if (overlapsView(spring.l, spring.t, spring.r, spring.b, viewL, viewT, viewR, viewB)) {
+            drawFairySpring(spring.l, spring.t, spring.r, spring.b)
+        }
+    }
 }
 
 private val soilStroke = Stroke(5.2f, cap = StrokeCap.Round, join = StrokeJoin.Round)
@@ -1735,6 +1787,7 @@ private fun DrawScope.drawGlossyBall(
     squashY: Float = 1f,
     face: BallFace = editorFace,
     alpha: Float = 1f,
+    faceAngle: Float = angle,
 ) {
     val sx = squashX.coerceIn(0.62f, 1.48f)
     val sy = squashY.coerceIn(0.62f, 1.42f)
@@ -1783,7 +1836,9 @@ private fun DrawScope.drawGlossyBall(
                 Offset(x - r * 0.58f, cy - r * 0.72f),
                 Size(r * 0.42f, r * 0.24f),
             )
-            drawBallFace(x, cy, r, face)
+            rotate(Math.toDegrees(faceAngle.toDouble()).toFloat(), Offset(x, cy)) {
+                drawBallFace(x, cy, r, face)
+            }
             drawCircle(
                 Color(0xFF3A1218),
                 r,

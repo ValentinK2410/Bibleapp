@@ -3,10 +3,10 @@ package com.example.bible.games
 import org.json.JSONArray
 import org.json.JSONObject
 import java.util.UUID
-import kotlin.math.abs
 import kotlin.math.floor
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.roundToInt
 
 /** Трение по умолчанию: так мяч тормозил на земле до отдельных коэффициентов. */
 const val RED_BALL_FRICTION = 0.45f
@@ -454,9 +454,6 @@ data class RedBallDraft(
         flip: Boolean,
         reservedPortalNames: Set<String> = emptySet(),
     ): RedBallDraft {
-        if (pieces.size >= MAX_PIECES && kind != RedBallPieceKind.START && kind != RedBallPieceKind.DOOR) {
-            return this
-        }
         val (cc, rr) = kind.snapAnchor(c, r)
         val slopeFlip = flip && kind == RedBallPieceKind.SLOPE
         val props = kind.placedProps()
@@ -709,8 +706,11 @@ data class RedBallDraft(
     }
 
     companion object {
-        const val MAX_PIECES = 900
-        const val CELL_LIMIT = 480
+        /**
+         * Не бюджет сцены: своих блоков, опасностей, порталов и звёзд можно ставить сколько угодно.
+         * Граница только выбрасывает битые координаты из файла, чтобы мир не разъехался.
+         */
+        const val CELL_LIMIT = 100_000
 
         private val HIT_ORDER = listOf(
             RedBallPieceKind.ENEMY,
@@ -945,31 +945,49 @@ private fun floorDiv(a: Int, b: Int): Int {
     return if (a < 0 && a % b != 0) q - 1 else q
 }
 
-/** Склеивает соседние земляные блоки, чтобы мяч не спотыкался о швы сетки. */
+/**
+ * Склеивает соседние земляные блоки, чтобы мяч не спотыкался о швы сетки.
+ * Сначала в ряд, потом в столбец: на большой своей сцене это не квадрат от числа клеток.
+ */
 internal fun mergeAabbs(input: List<RedBallAabb>): List<RedBallAabb> {
-    val items = input.toMutableList()
-    var changed = true
-    while (changed) {
-        changed = false
-        var i = 0
-        while (i < items.size) {
-            var j = i + 1
-            var merged = false
-            while (j < items.size) {
-                val union = tryMerge(items[i], items[j])
-                if (union != null) {
-                    items.removeAt(j)
-                    items[i] = union
-                    changed = true
-                    merged = true
-                    break
-                }
-                j++
-            }
-            if (!merged) i++
+    if (input.size < 2) return input.toList()
+    return mergeSpans(mergeSpans(input, horizontal = true), horizontal = false)
+}
+
+private data class MergeKey(val a: Int, val b: Int, val friction: Int)
+
+private fun mergeSpans(input: List<RedBallAabb>, horizontal: Boolean): List<RedBallAabb> {
+    val groups = HashMap<MergeKey, MutableList<RedBallAabb>>(input.size)
+    for (box in input) {
+        val key = if (horizontal) {
+            MergeKey(box.t.roundToInt(), box.b.roundToInt(), (box.friction * 100f).roundToInt())
+        } else {
+            MergeKey(box.l.roundToInt(), box.r.roundToInt(), (box.friction * 100f).roundToInt())
         }
+        groups.getOrPut(key) { ArrayList() }.add(box)
     }
-    return items
+    val out = ArrayList<RedBallAabb>(groups.size)
+    val eps = 0.6f
+    for (group in groups.values) {
+        if (horizontal) group.sortBy { it.l } else group.sortBy { it.t }
+        var acc = group[0]
+        for (i in 1 until group.size) {
+            val next = group[i]
+            val touch = if (horizontal) next.l <= acc.r + eps else next.t <= acc.b + eps
+            acc = if (touch) {
+                if (horizontal) {
+                    RedBallAabb(min(acc.l, next.l), acc.t, max(acc.r, next.r), acc.b, acc.friction)
+                } else {
+                    RedBallAabb(acc.l, min(acc.t, next.t), acc.r, max(acc.b, next.b), acc.friction)
+                }
+            } else {
+                out.add(acc)
+                next
+            }
+        }
+        out.add(acc)
+    }
+    return out
 }
 
 /**
@@ -995,20 +1013,3 @@ fun RedBallScene.cameraFrame(focusX: Float, focusY: Float, viewW: Float, viewH: 
     return RedBallCameraFrame(camX, camY, width, height)
 }
 
-private fun tryMerge(a: RedBallAabb, b: RedBallAabb): RedBallAabb? {
-    if (abs(a.friction - b.friction) > 0.02f) return null
-    val eps = 0.6f
-    val sameTop = abs(a.t - b.t) < eps
-    val sameBot = abs(a.b - b.b) < eps
-    val sameLeft = abs(a.l - b.l) < eps
-    val sameRight = abs(a.r - b.r) < eps
-    val overlapX = a.l <= b.r + eps && b.l <= a.r + eps
-    val overlapY = a.t <= b.b + eps && b.t <= a.b + eps
-    if (sameTop && sameBot && overlapX) {
-        return RedBallAabb(min(a.l, b.l), a.t, max(a.r, b.r), a.b, a.friction)
-    }
-    if (sameLeft && sameRight && overlapY) {
-        return RedBallAabb(a.l, min(a.t, b.t), a.r, max(a.b, b.b), a.friction)
-    }
-    return null
-}
