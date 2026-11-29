@@ -21,6 +21,7 @@ import android.widget.Toast
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
@@ -65,6 +66,7 @@ import androidx.compose.material.icons.filled.FullscreenExit
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Replay
 import androidx.compose.material.icons.filled.Replay10
 import androidx.compose.material.icons.filled.SkipNext
 import androidx.compose.material.icons.filled.SkipPrevious
@@ -265,6 +267,9 @@ fun LibraryVideoPlayerDialog(
     var currentIx by remember { mutableIntStateOf(safeStart) }
     val loggedMediaId = remember { mutableStateOf<String?>(null) }
     var isPlaying by remember { mutableStateOf(false) }
+    /** Ролик доигран, а следующего в очереди нет: обычный start() с конца его не перезапускает. */
+    var playbackEnded by remember { mutableStateOf(false) }
+    var replayInFlight by remember { mutableStateOf(false) }
     var speed by remember { mutableFloatStateOf(1f) }
     /** Реверс: сначала нативный (−speed + звук), при отказе кодека — перемотка без звука. */
     var reversePlayback by remember { mutableStateOf(false) }
@@ -351,7 +356,10 @@ fun LibraryVideoPlayerDialog(
             durationMs.toLong()
         }
         if (dur < 1_500L && pos < 2_000L) return
-        if (pos >= 400L) {
+        // Конец файла не точка продолжения: повторный seek туда сразу снова завершает ролик.
+        if (videoPlaybackReachedEnd(pos.toInt(), dur.toInt())) {
+            sessionSeekById.remove(id)
+        } else if (pos >= 400L) {
             sessionSeekById[id] = pos
         }
         onProgressRef.value(id, pos, dur.coerceAtLeast(1L))
@@ -361,7 +369,7 @@ fun LibraryVideoPlayerDialog(
         onDispose { flushProgress() }
     }
 
-    suspend fun playIndex(index: Int, surfaceNonNull: Surface): Boolean {
+    suspend fun playIndex(index: Int, surfaceNonNull: Surface, fromStart: Boolean = false): Boolean {
         val list = tracksRef.value
         val pair = list.getOrNull(index) ?: return false
         val file = pair.second
@@ -369,8 +377,10 @@ fun LibraryVideoPlayerDialog(
             mainHandler.post {
                 Toast.makeText(context, "Файл не найден", Toast.LENGTH_SHORT).show()
             }
+            if (fromStart) playbackEnded = true
             return false
         }
+        if (!fromStart) playbackEnded = false
         return try {
             withContext(kotlinx.coroutines.Dispatchers.Main) {
                 if (currentIxAtomic.get() != index) {
@@ -392,17 +402,19 @@ fun LibraryVideoPlayerDialog(
                     videoWidthPx = 0
                     videoHeightPx = 0
                     isPlaying = false
+                    if (fromStart) playbackEnded = true
                 }
                 return false
             }
             withContext(kotlinx.coroutines.Dispatchers.Main) {
                 player.applyForwardSpeedVideo(speedRef.value)
                 durationMs = player.duration.coerceAtLeast(1)
+                if (fromStart) sessionSeekById[pair.first.id] = 0L
                 val seek = maxOf(
                     sessionSeekById[pair.first.id] ?: 0L,
                     initialSeekRef.value[pair.first.id] ?: 0L,
-                ).toInt().coerceAtLeast(0)
-                val clamped = if (seek >= 400) seek.coerceIn(0, durationMs) else 0
+                )
+                val clamped = videoResumePositionMs(seek, durationMs, fromStart)
                 if (clamped > 0) {
                     player.seekToNearestMs(clamped)
                     positionMs = clamped
@@ -436,9 +448,14 @@ fun LibraryVideoPlayerDialog(
                             onProgressRef.value(mediaId, durationMs.toLong(), durationMs.toLong())
                         }
                         if (goNext && ci + 1 < lst.size) {
+                            playbackEnded = false
                             playbackScope.launch { playIndex(ci + 1, surfaceNonNull) }
                         } else {
                             isPlaying = false
+                            playbackEnded = true
+                            positionMs = durationMs
+                            controlsVisible = true
+                            if (mediaId != null) sessionSeekById.remove(mediaId)
                         }
                     }
                 }
@@ -459,6 +476,7 @@ fun LibraryVideoPlayerDialog(
                     }
                 }
                 isPlaying = true
+                playbackEnded = false
                 playbackSessionStarted = true
                 mainHandler.post {
                     try {
@@ -473,10 +491,31 @@ fun LibraryVideoPlayerDialog(
                 isPlaying = false
                 durationMs = 1
                 positionMs = 0
+                if (fromStart) playbackEnded = true
             }
             false
         }
     }
+
+    fun replayCurrent() {
+        if (replayInFlight) return
+        val surface = surfaceHolder ?: return
+        val ix = currentIxAtomic.get()
+        tracksRef.value.getOrNull(ix)?.first?.id?.let { sessionSeekById.remove(it) }
+        positionMs = 0
+        controlsVisible = true
+        replayInFlight = true
+        playbackScope.launch {
+            try {
+                val ok = playIndex(ix, surface, fromStart = true)
+                if (!ok) playbackEnded = true
+            } finally {
+                replayInFlight = false
+                com.example.bible.data.AppMediaButtonSession.refreshPlaybackState()
+            }
+        }
+    }
+
     LaunchedEffect(surfaceHolder, safeStart, trackIdsKey) {
         val surface = surfaceHolder ?: return@LaunchedEffect
         surfaceReady = true
@@ -508,7 +547,9 @@ fun LibraryVideoPlayerDialog(
                     if (player.isPlaying) {
                         positionMs = player.currentPosition
                         val id = tracksRef.value.getOrNull(currentIxAtomic.get())?.first?.id
-                        if (id != null && positionMs >= 400) {
+                        if (id != null && positionMs >= 400 &&
+                            !videoPlaybackReachedEnd(positionMs, durationMs)
+                        ) {
                             sessionSeekById[id] = positionMs.toLong()
                         }
                     }
@@ -630,6 +671,7 @@ fun LibraryVideoPlayerDialog(
 
     fun applySeekTo(targetMs: Int) {
         val target = targetMs.coerceIn(0, durationMs)
+        playbackEnded = false
         reversePlayback = false
         reverseSeekFallback = false
         try {
@@ -643,6 +685,15 @@ fun LibraryVideoPlayerDialog(
 
     fun togglePlayPause() {
         try {
+            val atEnd = playbackEnded || try {
+                videoPlaybackReachedEnd(player.currentPosition, player.duration)
+            } catch (_: Exception) {
+                false
+            }
+            if (!reversePlayback && !isPlaying && atEnd) {
+                replayCurrent()
+                return
+            }
             if (reversePlayback) {
                 when {
                     reverseSeekFallback -> {
@@ -846,8 +897,17 @@ fun LibraryVideoPlayerDialog(
             controlsVisible = false
             try {
                 if (!isPlaying && !reversePlayback) {
-                    player.start()
-                    isPlaying = true
+                    val atEnd = playbackEnded || try {
+                        videoPlaybackReachedEnd(player.currentPosition, player.duration)
+                    } catch (_: Exception) {
+                        false
+                    }
+                    if (atEnd) {
+                        replayCurrent()
+                    } else {
+                        player.start()
+                        isPlaying = true
+                    }
                 }
             } catch (_: Exception) {
             }
@@ -1320,7 +1380,11 @@ fun LibraryVideoPlayerDialog(
 
                         // Центральный транспорт
                         Row(
-                            modifier = Modifier.align(Alignment.Center),
+                            modifier = Modifier
+                                .align(Alignment.Center)
+                                .then(
+                                    if (playbackEnded) Modifier.padding(top = 140.dp) else Modifier,
+                                ),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(20.dp),
                         ) {
@@ -1368,8 +1432,16 @@ fun LibraryVideoPlayerDialog(
                                     modifier = Modifier.fillMaxSize(),
                                 ) {
                                     Icon(
-                                        if (isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
-                                        contentDescription = if (isPlaying) "Пауза" else "Играть",
+                                        when {
+                                            isPlaying -> Icons.Filled.Pause
+                                            playbackEnded -> Icons.Filled.Replay
+                                            else -> Icons.Filled.PlayArrow
+                                        },
+                                        contentDescription = when {
+                                            isPlaying -> "Пауза"
+                                            playbackEnded -> "Смотреть ещё раз"
+                                            else -> "Играть"
+                                        },
                                         tint = Color.White,
                                         modifier = Modifier.size(44.dp),
                                     )
@@ -1569,6 +1641,34 @@ fun LibraryVideoPlayerDialog(
                                 }
                             }
                         }
+                    }
+                }
+                if (playbackEnded) {
+                    val replayShape = RoundedCornerShape(28.dp)
+                    Row(
+                        modifier = Modifier
+                            .align(Alignment.Center)
+                            .clip(replayShape)
+                            .border(1.dp, Color.White.copy(alpha = 0.92f), replayShape)
+                            .background(Color.Black.copy(alpha = 0.78f))
+                            .clickable {
+                                replayCurrent()
+                                pokeControls()
+                            }
+                            .padding(horizontal = 16.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Icon(
+                            Icons.Filled.Replay,
+                            contentDescription = null,
+                            tint = Color.White,
+                        )
+                        Spacer(Modifier.width(8.dp))
+                        Text(
+                            "Смотреть ещё раз",
+                            color = Color.White,
+                            style = MaterialTheme.typography.titleSmall,
+                        )
                     }
                 }
             }
