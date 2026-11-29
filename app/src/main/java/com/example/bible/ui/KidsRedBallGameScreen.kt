@@ -1,5 +1,6 @@
 package com.example.bible.ui
 
+import android.content.res.Configuration
 import android.os.SystemClock
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
@@ -26,10 +27,12 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
@@ -76,6 +79,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -126,6 +130,13 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 private enum class RedBallPage { MENU, LEVELS, CAMPAIGN, EDITOR, PLAY }
+
+/** Телефон в альбомной ориентации: высота около 360 dp, обычное меню не влезает. */
+@Composable
+private fun redBallPhoneLandscape(): Boolean {
+    val config = LocalConfiguration.current
+    return config.orientation == Configuration.ORIENTATION_LANDSCAPE && config.screenHeightDp <= 480
+}
 
 private class PlayRequest(
     val scene: RedBallScene,
@@ -586,69 +597,134 @@ private fun RedBallMenu(
             val backdrop = skin
             if (backdrop != null) drawSpriteSky(0f, 1f, 0f, backdrop) else drawFairySky(0f, 1f)
         }
+        val compact = redBallPhoneLandscape()
         Column(
             Modifier
                 .fillMaxSize()
                 .statusBarsPadding()
                 .navigationBarsPadding()
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = 22.dp, vertical = 8.dp),
+                .padding(horizontal = if (compact) 12.dp else 22.dp, vertical = if (compact) 4.dp else 8.dp),
         ) {
             val titleColor = skinId.menuTitleColor()
             val halo = skinId.skyHalo()
-            IconButton(onClick = onBack) {
-                Box {
-                    if (halo != null) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = null,
-                            tint = Color(skinId.menuHalo),
-                            modifier = Modifier.offset(x = 0.dp, y = 1.dp),
-                        )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(onClick = onBack) {
+                    Box {
+                        if (halo != null) {
+                            Icon(
+                                Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = null,
+                                tint = Color(skinId.menuHalo),
+                                modifier = Modifier.offset(x = 0.dp, y = 1.dp),
+                            )
+                        }
+                        Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад", tint = titleColor)
                     }
-                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад", tint = titleColor)
+                }
+                Column(Modifier.weight(1f)) {
+                    Text(
+                        "Красный мяч",
+                        fontWeight = FontWeight.Black,
+                        fontSize = if (compact) 22.sp else 34.sp,
+                        color = titleColor,
+                        style = LocalTextStyle.current.withSkyHalo(halo),
+                    )
+                    Text(
+                        "Кати мяч до двери, шагни в портал или собери свою горку.",
+                        color = skinId.menuSubtitleColor(),
+                        fontSize = if (compact) 13.sp else 16.sp,
+                        maxLines = if (compact) 1 else Int.MAX_VALUE,
+                        style = LocalTextStyle.current.withSkyHalo(halo),
+                    )
                 }
             }
-            Text(
-                "Красный мяч",
-                fontWeight = FontWeight.Black,
-                fontSize = 34.sp,
-                color = titleColor,
-                style = LocalTextStyle.current.withSkyHalo(halo),
-            )
-            Text(
-                "Кати мяч до двери, шагни в портал или собери свою горку.",
-                color = skinId.menuSubtitleColor(),
-                fontSize = 16.sp,
-                style = LocalTextStyle.current.withSkyHalo(halo),
-            )
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(if (compact) 4.dp else 12.dp))
             RedBallSkinPicker(skinId, onSkin, labelColor = titleColor, labelHalo = halo)
-            Spacer(Modifier.height(16.dp))
-            MenuCard("Сказка", "Десять длинных уровней. У флага сразу следующий", Color(0xFF7C3AED), onCampaign)
-            Spacer(Modifier.height(12.dp))
-            MenuCard("Играть", "Готовая горка: ящик, пружина и дверь", Color(0xFFDC2626), onPlayBuiltin)
-            Spacer(Modifier.height(12.dp))
-            MenuCard("Мои уровни", "Главные сцены: сыграть, поправить или открыть вложенные", Color(0xFFC2410C), onMyLevels)
-            Spacer(Modifier.height(12.dp))
-            MenuCard("Создать уровень", "Земля, горки, ящики, шипы, дверь и портал", Color(0xFF15803D), onCreate)
+            Spacer(Modifier.height(if (compact) 8.dp else 16.dp))
+            if (compact) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    MenuCard(
+                        "Сказка",
+                        "Десять уровней, следующий сразу",
+                        Color(0xFF7C3AED),
+                        onCampaign,
+                        Modifier.weight(1f),
+                        compact = true,
+                    )
+                    MenuCard(
+                        "Играть",
+                        "Готовая горка",
+                        Color(0xFFDC2626),
+                        onPlayBuiltin,
+                        Modifier.weight(1f),
+                        compact = true,
+                    )
+                }
+                Spacer(Modifier.height(8.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    MenuCard(
+                        "Мои уровни",
+                        "Сыграть или поправить",
+                        Color(0xFFC2410C),
+                        onMyLevels,
+                        Modifier.weight(1f),
+                        compact = true,
+                    )
+                    MenuCard(
+                        "Создать",
+                        "Земля, горки, портал",
+                        Color(0xFF15803D),
+                        onCreate,
+                        Modifier.weight(1f),
+                        compact = true,
+                    )
+                }
+            } else {
+                MenuCard("Сказка", "Десять длинных уровней. У флага сразу следующий", Color(0xFF7C3AED), onCampaign)
+                Spacer(Modifier.height(12.dp))
+                MenuCard("Играть", "Готовая горка: ящик, пружина и дверь", Color(0xFFDC2626), onPlayBuiltin)
+                Spacer(Modifier.height(12.dp))
+                MenuCard("Мои уровни", "Главные сцены: сыграть, поправить или открыть вложенные", Color(0xFFC2410C), onMyLevels)
+                Spacer(Modifier.height(12.dp))
+                MenuCard("Создать уровень", "Земля, горки, ящики, шипы, дверь и портал", Color(0xFF15803D), onCreate)
+            }
         }
     }
 }
 
 @Composable
-private fun MenuCard(title: String, subtitle: String, color: Color, onClick: () -> Unit) {
+private fun MenuCard(
+    title: String,
+    subtitle: String,
+    color: Color,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier.fillMaxWidth(),
+    compact: Boolean = false,
+) {
     Column(
-        Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(28.dp))
+        modifier
+            .defaultMinSize(minHeight = 48.dp)
+            .clip(RoundedCornerShape(if (compact) 18.dp else 28.dp))
             .background(color)
             .kidsPressable(onClick = onClick)
-            .padding(horizontal = 20.dp, vertical = 18.dp),
+            .padding(
+                horizontal = if (compact) 12.dp else 20.dp,
+                vertical = if (compact) 8.dp else 18.dp,
+            ),
     ) {
-        Text(title, color = Color.White, fontWeight = FontWeight.Black, fontSize = 24.sp)
-        Spacer(Modifier.height(4.dp))
-        Text(subtitle, color = Color.White.copy(alpha = 0.9f), fontSize = 15.sp, lineHeight = 19.sp)
+        Text(
+            title,
+            color = Color.White,
+            fontWeight = FontWeight.Black,
+            fontSize = if (compact) 16.sp else 24.sp,
+        )
+        Text(
+            subtitle,
+            color = Color.White.copy(alpha = 0.9f),
+            fontSize = if (compact) 12.sp else 15.sp,
+            lineHeight = if (compact) 15.sp else 19.sp,
+        )
     }
 }
 
@@ -670,6 +746,7 @@ private fun RedBallLevelList(
     var renameText by remember { mutableStateOf("") }
     var remove by remember { mutableStateOf<RedBallLevelMeta?>(null) }
     val scope = rememberCoroutineScope()
+    val compact = redBallPhoneLandscape()
 
     Box(
         Modifier
@@ -686,13 +763,23 @@ private fun RedBallLevelList(
                 IconButton(onClick = onBack) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад", tint = Color(0xFF7C2D12))
                 }
-                Text("Мои уровни", fontWeight = FontWeight.Black, fontSize = 26.sp, color = Color(0xFF7C2D12))
+                Text(
+                    "Мои уровни",
+                    fontWeight = FontWeight.Black,
+                    fontSize = if (compact) 20.sp else 26.sp,
+                    color = Color(0xFF7C2D12),
+                )
             }
             Text(
-                "Здесь только главные сцены. Вложенные открываются кнопкой «Сцены» внутри редактора.",
-                modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp),
+                if (compact) {
+                    "Главные сцены. Вложенные — кнопка «Сцены»."
+                } else {
+                    "Здесь только главные сцены. Вложенные открываются кнопкой «Сцены» внутри редактора."
+                },
+                modifier = Modifier.padding(horizontal = 20.dp, vertical = if (compact) 0.dp else 4.dp),
                 color = Color(0xFF9A3412),
-                fontSize = 14.sp,
+                fontSize = if (compact) 12.sp else 14.sp,
+                maxLines = if (compact) 1 else Int.MAX_VALUE,
             )
             if (levels.isEmpty()) {
                 Text(
@@ -703,19 +790,25 @@ private fun RedBallLevelList(
                 )
             }
             LazyColumn(
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
+                modifier = Modifier.weight(1f),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = if (compact) 4.dp else 8.dp),
+                verticalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 12.dp),
             ) {
                 items(levels, key = { it.id }) { level ->
                     Column(
                         Modifier
                             .fillMaxWidth()
-                            .clip(RoundedCornerShape(24.dp))
+                            .clip(RoundedCornerShape(if (compact) 16.dp else 24.dp))
                             .background(Color.White)
-                            .padding(16.dp),
+                            .padding(if (compact) 10.dp else 16.dp),
                     ) {
-                        Text(level.name, fontWeight = FontWeight.Black, fontSize = 20.sp, color = Color(0xFF7C2D12))
-                        Spacer(Modifier.height(10.dp))
+                        Text(
+                            level.name,
+                            fontWeight = FontWeight.Black,
+                            fontSize = if (compact) 16.sp else 20.sp,
+                            color = Color(0xFF7C2D12),
+                        )
+                        Spacer(Modifier.height(if (compact) 6.dp else 10.dp))
                         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             LevelChip("Играть", Color(0xFF15803D)) { onPlay(level.id) }
                             LevelChip("Править", Color(0xFFC2410C)) { onEdit(level.id) }
@@ -811,6 +904,7 @@ private fun RedBallCampaignSelect(
     onPlay: (RedBallCampaignLevel) -> Unit,
 ) {
     val levels = RedBallCampaign.levels
+    val compact = redBallPhoneLandscape()
     Box(
         Modifier
             .fillMaxSize()
@@ -826,17 +920,28 @@ private fun RedBallCampaignSelect(
                 IconButton(onClick = onBack) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Назад", tint = Color(0xFF7C2D12))
                 }
-                Text("Сказка", fontWeight = FontWeight.Black, fontSize = 26.sp, color = Color(0xFF7C2D12))
+                Text(
+                    "Сказка",
+                    fontWeight = FontWeight.Black,
+                    fontSize = if (compact) 20.sp else 26.sp,
+                    color = Color(0xFF7C2D12),
+                )
             }
             Text(
-                "Квадраты квадратят мир. Холмы, лес, пустыня и вода — по порядку.",
-                modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp),
+                if (compact) {
+                    "Холмы, лес, пустыня и вода — по порядку."
+                } else {
+                    "Квадраты квадратят мир. Холмы, лес, пустыня и вода — по порядку."
+                },
+                modifier = Modifier.padding(horizontal = 20.dp, vertical = if (compact) 0.dp else 4.dp),
                 color = Color(0xFF9A3412),
-                fontSize = 14.sp,
+                fontSize = if (compact) 12.sp else 14.sp,
+                maxLines = 1,
             )
             LazyColumn(
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
-                verticalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.weight(1f),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = if (compact) 4.dp else 8.dp),
+                verticalArrangement = Arrangement.spacedBy(if (compact) 6.dp else 10.dp),
             ) {
                 items(levels, key = { "${revision}:${it.id}" }) { level ->
                     val open = progress.isUnlocked(level.index)
@@ -853,12 +958,12 @@ private fun RedBallCampaignSelect(
                                     Modifier
                                 },
                             )
-                            .padding(16.dp),
+                            .padding(if (compact) 10.dp else 16.dp),
                     ) {
                         Text(
                             if (open) "${level.index}. ${level.title}" else "Уровень ${level.index}",
                             fontWeight = FontWeight.Black,
-                            fontSize = 20.sp,
+                            fontSize = if (compact) 16.sp else 20.sp,
                             color = if (open) Color(0xFF7C2D12) else Color(0xFF78716C),
                         )
                         Spacer(Modifier.height(4.dp))
@@ -885,6 +990,7 @@ private fun LevelChip(label: String, color: Color, onClick: () -> Unit) {
             .clip(RoundedCornerShape(999.dp))
             .background(color)
             .kidsPressable(onClick = onClick)
+            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
             .padding(horizontal = 14.dp, vertical = 10.dp),
     ) {
         Text(label, color = Color.White, fontWeight = FontWeight.Black, fontSize = 15.sp)
@@ -1152,6 +1258,9 @@ private fun RedBallPlay(
         if (spot == null) RedBallSim(shown) else RedBallSim(spot.scene).also { it.arrive(spot.x, spot.y) }
     }
     val held = remember { intArrayOf(0, 0, 0) }
+    val upHold = remember { intArrayOf(0, 0) }
+    val waterWorld = skinId == RedBallSkinId.WATER_WORLD
+    sim.freeSwim = waterWorld
     val paused = remember(sim) { mutableStateOf(false) }
     var introOn by remember(sim) { mutableStateOf(!campaign?.intro.isNullOrBlank()) }
     val clearHanded = remember(sim) { mutableStateOf(false) }
@@ -1313,24 +1422,38 @@ private fun RedBallPlay(
                 .padding(top = 10.dp, end = 12.dp)
                 .align(Alignment.TopEnd),
         )
+        val compactHud = redBallPhoneLandscape()
+        val movePad = if (compactHud) 64.dp else 92.dp
+        val divePad = if (compactHud) 56.dp else 74.dp
+        val jumpPad = if (compactHud) 72.dp else 104.dp
         Row(
             Modifier
                 .align(Alignment.BottomStart)
                 .navigationBarsPadding()
-                .padding(start = 16.dp, bottom = 16.dp),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
+                .padding(start = if (compactHud) 8.dp else 16.dp, bottom = if (compactHud) 8.dp else 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(if (compactHud) 6.dp else 12.dp),
+            verticalAlignment = Alignment.Bottom,
         ) {
-            ArrowPad(left = true, onHold = { held[0] = if (it) 1 else 0 })
-            DownPad(onHold = { held[2] = if (it) 1 else 0 })
-            ArrowPad(left = false, onHold = { held[1] = if (it) 1 else 0 })
+            ArrowPad(left = true, pad = movePad, onHold = { held[0] = if (it) 1 else 0 })
+            if (waterWorld) {
+                UpPad(pad = divePad) { down ->
+                    upHold[1] = if (down) 1 else 0
+                    sim.jumpHeld = upHold[0] + upHold[1] > 0
+                    if (down) sim.jump()
+                }
+            }
+            DownPad(pad = divePad, onHold = { held[2] = if (it) 1 else 0 })
+            ArrowPad(left = false, pad = movePad, onHold = { held[1] = if (it) 1 else 0 })
         }
         JumpPad(
             Modifier
                 .align(Alignment.BottomEnd)
                 .navigationBarsPadding()
-                .padding(end = 18.dp, bottom = 14.dp),
+                .padding(end = if (compactHud) 8.dp else 18.dp, bottom = if (compactHud) 6.dp else 14.dp)
+                .size(jumpPad),
             onHold = { down ->
-                sim.jumpHeld = down
+                upHold[0] = if (down) 1 else 0
+                sim.jumpHeld = upHold[0] + upHold[1] > 0
                 if (down) sim.jump()
             },
         )
@@ -1527,18 +1650,26 @@ private fun RedBallPlay(
                 Column(
                     Modifier
                         .align(Alignment.Center)
-                        .padding(24.dp)
+                        .padding(horizontal = 16.dp, vertical = 8.dp)
+                        .fillMaxWidth()
+                        .heightIn(max = (LocalConfiguration.current.screenHeightDp - 16).dp)
+                        .verticalScroll(rememberScrollState())
                         .clip(RoundedCornerShape(28.dp))
                         .background(Color.White)
-                        .padding(horizontal = 28.dp, vertical = 22.dp),
+                        .padding(horizontal = 20.dp, vertical = if (compactHud) 10.dp else 22.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
                 ) {
-                    Text(title, fontWeight = FontWeight.Black, fontSize = 22.sp, color = Color(0xFF7C2D12))
-                    Spacer(Modifier.height(6.dp))
-                    Text("Пауза", fontWeight = FontWeight.Black, fontSize = 28.sp, color = Color(0xFFE11D2E))
-                    Spacer(Modifier.height(12.dp))
+                    Text(title, fontWeight = FontWeight.Black, fontSize = 20.sp, color = Color(0xFF7C2D12))
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        "Пауза",
+                        fontWeight = FontWeight.Black,
+                        fontSize = if (compactHud) 22.sp else 28.sp,
+                        color = Color(0xFFE11D2E),
+                    )
+                    Spacer(Modifier.height(8.dp))
                     RedBallSkinPicker(skinId, onSkin)
-                    Spacer(Modifier.height(16.dp))
+                    Spacer(Modifier.height(if (compactHud) 8.dp else 16.dp))
                     PauseChoice("Дальше", Color(0xFF15803D)) { paused.value = false }
                     Spacer(Modifier.height(8.dp))
                     PauseChoice("Заново", Color(0xFFDC2626)) {
@@ -1773,8 +1904,9 @@ internal fun RedBallSkinPicker(
                     .clip(RoundedCornerShape(999.dp))
                     .background(if (on) Color(0xFF15803D) else Color.White.copy(alpha = 0.92f))
                     .semantics { contentDescription = id.title }
+                    .defaultMinSize(minHeight = 44.dp)
                     .kidsPressable(onClick = { onSelect(id) })
-                    .padding(horizontal = 12.dp, vertical = 6.dp),
+                    .padding(horizontal = 12.dp, vertical = 8.dp),
             ) {
                 Text(
                     id.title,
@@ -1805,7 +1937,7 @@ private fun JumpPad(modifier: Modifier, onHold: (Boolean) -> Unit) {
     val hold = rememberUpdatedState(onHold)
     Box(
         modifier
-            .size(104.dp)
+            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
             .semantics { contentDescription = "Прыжок" }
             .pointerInput(Unit) {
                 awaitEachGesture {
@@ -1839,11 +1971,12 @@ private fun JumpPad(modifier: Modifier, onHold: (Boolean) -> Unit) {
 }
 
 @Composable
-private fun ArrowPad(left: Boolean, onHold: (Boolean) -> Unit) {
+private fun ArrowPad(left: Boolean, pad: androidx.compose.ui.unit.Dp, onHold: (Boolean) -> Unit) {
     val hold = rememberUpdatedState(onHold)
     Box(
         Modifier
-            .size(92.dp)
+            .size(pad)
+            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
             .semantics { contentDescription = if (left) "Влево" else "Вправо" }
             .pointerInput(Unit) {
                 awaitEachGesture {
@@ -1881,11 +2014,49 @@ private fun ArrowPad(left: Boolean, onHold: (Boolean) -> Unit) {
 }
 
 @Composable
-private fun DownPad(onHold: (Boolean) -> Unit) {
+private fun UpPad(pad: androidx.compose.ui.unit.Dp, onHold: (Boolean) -> Unit) {
     val hold = rememberUpdatedState(onHold)
     Box(
         Modifier
-            .size(74.dp)
+            .size(pad)
+            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
+            .semantics { contentDescription = "Вверх" }
+            .pointerInput(Unit) {
+                awaitEachGesture {
+                    awaitFirstDown().consume()
+                    hold.value(true)
+                    waitForUpOrCancellation()?.consume()
+                    hold.value(false)
+                }
+            },
+        contentAlignment = Alignment.Center,
+    ) {
+        Canvas(Modifier.fillMaxSize()) {
+            val stroke = 5.dp.toPx()
+            val inset = size.minDimension * 0.2f
+            val path = Path().apply {
+                moveTo(inset, size.height - inset)
+                lineTo(size.width / 2f, inset)
+                lineTo(size.width - inset, size.height - inset)
+                close()
+            }
+            drawPath(path, Color.White.copy(alpha = 0.14f))
+            drawPath(
+                path,
+                Color(0xFFD7F4FF).copy(alpha = 0.95f),
+                style = Stroke(width = stroke, join = StrokeJoin.Round),
+            )
+        }
+    }
+}
+
+@Composable
+private fun DownPad(pad: androidx.compose.ui.unit.Dp, onHold: (Boolean) -> Unit) {
+    val hold = rememberUpdatedState(onHold)
+    Box(
+        Modifier
+            .size(pad)
+            .defaultMinSize(minWidth = 48.dp, minHeight = 48.dp)
             .semantics { contentDescription = "Вниз" }
             .pointerInput(Unit) {
                 awaitEachGesture {

@@ -116,6 +116,26 @@ class RedBallGazeCartDiveTest {
     }
 
     @Test
+    fun waterWorldSwimsUpDownLeftAndRight() {
+        val sim = RedBallSim(pondScene())
+        sim.freeSwim = true
+        sim.ballX = 700f
+        sim.ballY = 640f
+        sim.ballVx = 0f
+        sim.ballVy = 0f
+        sim.jumpHeld = true
+        repeat(24) { sim.step(1f / 60f, 1f, dive = 0f) }
+        assertTrue("вправо не поплыл: x=${sim.ballX}", sim.ballX > 712f)
+        assertTrue("вверх не поплыл: y=${sim.ballY}", sim.ballY < 620f)
+        sim.jumpHeld = false
+        val x = sim.ballX
+        val y = sim.ballY
+        repeat(24) { sim.step(1f / 60f, -1f, dive = 1f) }
+        assertTrue("влево не поплыл: было $x стало ${sim.ballX}", sim.ballX < x - 6f)
+        assertTrue("вниз не поплыл: было $y стало ${sim.ballY}", sim.ballY > y + 6f)
+    }
+
+    @Test
     fun holdingDownDivesAndSurfaceRefillsBreath() {
         val sim = RedBallSim(pondScene())
         sim.ballX = 700f
