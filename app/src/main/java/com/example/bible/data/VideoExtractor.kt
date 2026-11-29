@@ -583,6 +583,7 @@ object VideoExtractor {
         /** Метка процесса: по ней [cancelProcess] ставит эту загрузку на паузу. */
         processId: String? = null,
         onProgress: (Float, Long) -> Unit = { _, _ -> },
+        onTotalBytes: (Long) -> Unit = {},
     ): File = withContext(Dispatchers.IO) {
         val dir = File(
             Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS),
@@ -638,9 +639,11 @@ object VideoExtractor {
                 if (attemptNo > 1) Thread.sleep(attemptNo * 8_000L)
                 Log.d(TAG, "yt-dlp: $normalizedUrl (raw=$url) audioOnly=$audioOnly q=$videoQuality client=$strategy ipv4=$forceIpv4")
                 try {
-                    attempt = YoutubeDL.getInstance().execute(buildRequest(strategy, forceIpv4), processId) { progress, etaInSeconds, _ ->
+                    attempt = YoutubeDL.getInstance().execute(buildRequest(strategy, forceIpv4), processId) { progress, etaInSeconds, line ->
                         try {
                             onProgress(progress, etaInSeconds)
+                            val total = MediaDownloadSize.totalBytesFromYtDlp(line?.toString())
+                            if (total > 0L) onTotalBytes(total)
                         } catch (t: Throwable) {
                             Log.w(TAG, "onProgress error: ${t.message}")
                         }

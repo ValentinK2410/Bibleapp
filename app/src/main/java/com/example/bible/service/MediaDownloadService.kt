@@ -257,6 +257,7 @@ class MediaDownloadService : Service() {
                 skipIfFileExists = task.skipIfExists,
                 processId = item.id,
                 onProgress = { percent, eta -> publishProgress(item.id, percent, eta) },
+                onTotalBytes = { bytes -> publishTotalBytes(item.id, bytes) },
             )
             importFile(file, label.ifBlank { file.nameWithoutExtension }, item)
         } catch (e: CancellationException) {
@@ -300,11 +301,13 @@ class MediaDownloadService : Service() {
             url = trackUrl,
             songTitle = song.title,
             songArtist = song.artist,
-        ) { percent ->
-            // У fonki нет отдельного процесса, поэтому паузу проверяем прямо в колбэке прогресса.
-            if (stopRequests.containsKey(item.id)) throw RuntimeException(STOP_MARKER)
-            publishProgress(item.id, percent.toFloat(), 0)
-        }
+            onProgress = { percent ->
+                // У fonki нет отдельного процесса, поэтому паузу проверяем прямо в колбэке прогресса.
+                if (stopRequests.containsKey(item.id)) throw RuntimeException(STOP_MARKER)
+                publishProgress(item.id, percent.toFloat(), 0)
+            },
+            onBytes = { _, total -> publishTotalBytes(item.id, total) },
+        )
         runCatching { FonkiExtractor.saveLyrics(song) }
         importFile(file, title, item)
     }
@@ -378,6 +381,13 @@ class MediaDownloadService : Service() {
         if (current.progress >= 0f && kotlin.math.abs(current.progress - percent) < 0.5f) return
         MediaDownloadQueue.updateItem(id) { it.copy(progress = percent, etaSec = etaSec) }
         refreshNotification()
+    }
+
+    private fun publishTotalBytes(id: String, bytes: Long) {
+        if (bytes <= 0L) return
+        val current = MediaDownloadQueue.item(id) ?: return
+        if (current.totalBytes == bytes) return
+        MediaDownloadQueue.updateItem(id) { it.copy(totalBytes = bytes) }
     }
 
     // ------------------------------------------------------------------ управление

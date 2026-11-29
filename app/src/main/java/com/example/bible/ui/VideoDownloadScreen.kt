@@ -125,6 +125,7 @@ import com.example.bible.data.MediaDownloadDedup
 import com.example.bible.data.MediaDownloadItem
 import com.example.bible.data.MediaDownloadItemStatus
 import com.example.bible.data.MediaDownloadQueue
+import com.example.bible.data.MediaDownloadSize
 import com.example.bible.data.MediaDownloadState
 import com.example.bible.data.MediaDownloadTask
 import com.example.bible.data.PlaylistInspection
@@ -1502,6 +1503,11 @@ private fun MediaDownloadQueueRow(
         MediaDownloadItemStatus.SKIPPED -> stringResource(R.string.media_download_skip_existing)
         MediaDownloadItemStatus.FAILED -> item.message.ifBlank { "Ошибка" }
     }
+    val sizeCaption = MediaDownloadSize.sizeCaption(
+        percent = if (item.status == MediaDownloadItemStatus.DONE) 100f else item.progress,
+        totalBytes = item.totalBytes,
+    )
+    val statusLine = if (sizeCaption.isBlank()) statusLabel else "$statusLabel · $sizeCaption"
     val statusColor = when (item.status) {
         MediaDownloadItemStatus.DONE -> MaterialTheme.colorScheme.tertiary
         MediaDownloadItemStatus.FAILED -> MaterialTheme.colorScheme.error
@@ -1537,7 +1543,7 @@ private fun MediaDownloadQueueRow(
                     overflow = TextOverflow.Ellipsis,
                 )
                 Text(
-                    statusLabel,
+                    statusLine,
                     style = MaterialTheme.typography.labelSmall,
                     color = statusColor,
                     maxLines = 2,
