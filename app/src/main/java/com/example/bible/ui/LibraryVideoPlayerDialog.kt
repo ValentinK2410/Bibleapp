@@ -27,11 +27,13 @@ import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -68,6 +70,7 @@ import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Replay
 import androidx.compose.material.icons.filled.Replay10
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SkipNext
 import androidx.compose.material.icons.filled.SkipPrevious
 import androidx.compose.material.icons.filled.Speed
@@ -135,7 +138,7 @@ import kotlin.math.abs
 import kotlin.math.roundToInt
 
 private val VIDEO_SPEED_PRESETS =
-    floatArrayOf(0.5f, 0.75f, 1f, 1.25f, 1.5f, 1.75f, 2f, 2.25f, 2.5f)
+    floatArrayOf(0.5f, 0.75f, 1f, 1.25f, 1.5f, 1.75f, 2f)
 
 /** Цвет просмотренной части шкалы: яркий на любом кадре, как в привычных плеерах. */
 private val PLAYER_ACCENT = Color(0xFFFF4B3E)
@@ -270,12 +273,13 @@ fun LibraryVideoPlayerDialog(
     /** Ролик доигран, а следующего в очереди нет: обычный start() с конца его не перезапускает. */
     var playbackEnded by remember { mutableStateOf(false) }
     var replayInFlight by remember { mutableStateOf(false) }
-    var speed by remember { mutableFloatStateOf(1f) }
+    val savedPlayerSettings = remember { VideoPlayerSettingsStore.read(context) }
+    var speed by remember { mutableFloatStateOf(savedPlayerSettings.second) }
     /** Реверс: сначала нативный (−speed + звук), при отказе кодека — перемотка без звука. */
     var reversePlayback by remember { mutableStateOf(false) }
     var reverseSeekFallback by remember { mutableStateOf(false) }
-    /** false — только текущее; true — переходить к следующему в очереди */
-    var continueQueue by remember { mutableStateOf(true) }
+    /** По умолчанию стоп и крупная кнопка повтора: автопереход прятал повтор в плейлисте. */
+    var endAction by remember { mutableStateOf(savedPlayerSettings.first) }
 
     var durationMs by remember { mutableIntStateOf(1) }
     var positionMs by remember { mutableIntStateOf(0) }
@@ -313,7 +317,7 @@ fun LibraryVideoPlayerDialog(
 
     val trackIdsKey = remember(tracks) { tracks.joinToString("|") { it.first.id } }
 
-    val continueRef = rememberUpdatedState(continueQueue)
+    val endActionRef = rememberUpdatedState(endAction)
     val tracksRef = rememberUpdatedState(tracks)
     val speedRef = rememberUpdatedState(speed)
     val currentIxAtomic = remember { AtomicInteger(safeStart) }
@@ -439,23 +443,33 @@ fun LibraryVideoPlayerDialog(
                     onTrackStartedRef.value(started)
                 }
                 player.setOnCompletionListener {
-                    val goNext = continueRef.value
+                    val action = endActionRef.value
                     val lst = tracksRef.value
                     val ci = currentIxAtomic.get()
                     val mediaId = lst.getOrNull(ci)?.first?.id
+                    val step = resolveVideoEnd(action, ci + 1 < lst.size)
                     mainHandler.post {
                         if (mediaId != null) {
                             onProgressRef.value(mediaId, durationMs.toLong(), durationMs.toLong())
                         }
-                        if (goNext && ci + 1 < lst.size) {
-                            playbackEnded = false
-                            playbackScope.launch { playIndex(ci + 1, surfaceNonNull) }
-                        } else {
-                            isPlaying = false
-                            playbackEnded = true
-                            positionMs = durationMs
-                            controlsVisible = true
-                            if (mediaId != null) sessionSeekById.remove(mediaId)
+                        when (step) {
+                            VideoEndStep.PlayNext -> {
+                                playbackEnded = false
+                                playbackScope.launch { playIndex(ci + 1, surfaceNonNull) }
+                            }
+                            VideoEndStep.Restart -> {
+                                playbackEnded = false
+                                if (mediaId != null) sessionSeekById.remove(mediaId)
+                                playbackScope.launch { playIndex(ci, surfaceNonNull, fromStart = true) }
+                            }
+                            VideoEndStep.ShowReplay -> {
+                                isPlaying = false
+                                playbackEnded = true
+                                positionMs = durationMs
+                                controlsVisible = true
+                                settingsOpen = false
+                                if (mediaId != null) sessionSeekById.remove(mediaId)
+                            }
                         }
                     }
                 }
@@ -1380,11 +1394,7 @@ fun LibraryVideoPlayerDialog(
 
                         // Центральный транспорт
                         Row(
-                            modifier = Modifier
-                                .align(Alignment.Center)
-                                .then(
-                                    if (playbackEnded) Modifier.padding(top = 140.dp) else Modifier,
-                                ),
+                            modifier = Modifier.align(Alignment.Center),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(20.dp),
                         ) {
@@ -1596,17 +1606,45 @@ fun LibraryVideoPlayerDialog(
                                     )
                                 }
                                 Spacer(Modifier.weight(1f))
+                                IconButton(
+                                    onClick = {
+                                        replayCurrent()
+                                        pokeControls()
+                                    },
+                                    modifier = Modifier.size(36.dp),
+                                ) {
+                                    Icon(
+                                        Icons.Filled.Replay,
+                                        contentDescription = "Смотреть с начала",
+                                        tint = Color.White,
+                                        modifier = Modifier.size(22.dp),
+                                    )
+                                }
                                 TextButton(
                                     onClick = {
                                         settingsOpen = true
                                         pokeControls()
                                     },
-                                    contentPadding = PaddingValues(horizontal = 10.dp),
+                                    contentPadding = PaddingValues(horizontal = 8.dp),
                                 ) {
                                     Text(
                                         "${trimSpeedLabel(speed)}×",
                                         color = Color.White,
                                         style = MaterialTheme.typography.labelMedium,
+                                    )
+                                }
+                                IconButton(
+                                    onClick = {
+                                        settingsOpen = true
+                                        pokeControls()
+                                    },
+                                    modifier = Modifier.size(36.dp),
+                                ) {
+                                    Icon(
+                                        Icons.Filled.Settings,
+                                        contentDescription = "Настройки воспроизведения",
+                                        tint = Color.White,
+                                        modifier = Modifier.size(22.dp),
                                     )
                                 }
                                 Box(
@@ -1644,32 +1682,12 @@ fun LibraryVideoPlayerDialog(
                     }
                 }
                 if (playbackEnded) {
-                    val replayShape = RoundedCornerShape(28.dp)
-                    Row(
-                        modifier = Modifier
-                            .align(Alignment.Center)
-                            .clip(replayShape)
-                            .border(1.dp, Color.White.copy(alpha = 0.92f), replayShape)
-                            .background(Color.Black.copy(alpha = 0.78f))
-                            .clickable {
-                                replayCurrent()
-                                pokeControls()
-                            }
-                            .padding(horizontal = 16.dp, vertical = 10.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Icon(
-                            Icons.Filled.Replay,
-                            contentDescription = null,
-                            tint = Color.White,
-                        )
-                        Spacer(Modifier.width(8.dp))
-                        Text(
-                            "Смотреть ещё раз",
-                            color = Color.White,
-                            style = MaterialTheme.typography.titleSmall,
-                        )
-                    }
+                    VideoEndedReplayOverlay(
+                        onReplay = {
+                            replayCurrent()
+                            pokeControls()
+                        },
+                    )
                 }
             }
             }
@@ -1730,7 +1748,16 @@ fun LibraryVideoPlayerDialog(
             if (settingsOpen) {
                 VideoPlayerSettingsPanel(
                     speed = speed,
-                    onSpeed = { speed = it },
+                    onSpeed = {
+                        val next = clampVideoPlaybackSpeed(it)
+                        speed = next
+                        VideoPlayerSettingsStore.saveSpeed(context, next)
+                    },
+                    endAction = endAction,
+                    onEndAction = {
+                        endAction = it
+                        VideoPlayerSettingsStore.saveEndAction(context, it)
+                    },
                     reversePlayback = reversePlayback,
                     reverseSeekFallback = reverseSeekFallback,
                     onToggleReverse = {
@@ -1761,9 +1788,6 @@ fun LibraryVideoPlayerDialog(
                             }
                         } catch (_: Exception) {}
                     },
-                    continueQueue = continueQueue,
-                    onContinueQueue = { continueQueue = it },
-                    showQueueOption = tracks.size > 1,
                     onEnableKidsMode = { enableKidsMode() },
                     onMarkWatched = {
                         tracks.getOrNull(currentIx)?.first?.id?.let { id ->
@@ -1814,57 +1838,106 @@ private tailrec fun Context.findActivityOrNull(): Activity? = when (this) {
     else -> null
 }
 
-/** Настройки поверх видео: скорость, реверс, очередь — как «шестерёнка» в YouTube. */
+/** Крупная кнопка на последнем кадре: и в обычном окне, и на весь экран, и в плейлисте. */
+@Composable
+private fun BoxScope.VideoEndedReplayOverlay(onReplay: () -> Unit) {
+    Column(
+        modifier = Modifier.align(Alignment.Center),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Box(
+            modifier = Modifier
+                .size(96.dp)
+                .clip(CircleShape)
+                .background(Color.Black.copy(alpha = 0.72f))
+                .border(3.dp, Color.White, CircleShape)
+                .clickable(onClick = onReplay),
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(
+                Icons.Filled.Replay,
+                contentDescription = "Смотреть ещё раз",
+                tint = Color.White,
+                modifier = Modifier.size(56.dp),
+            )
+        }
+        Spacer(Modifier.height(10.dp))
+        Text(
+            "Смотреть ещё раз",
+            color = Color.White,
+            style = MaterialTheme.typography.titleMedium,
+            modifier = Modifier
+                .clip(RoundedCornerShape(24.dp))
+                .background(Color.Black.copy(alpha = 0.72f))
+                .clickable(onClick = onReplay)
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+        )
+    }
+}
+
+/** Нижняя панель настроек: скорость и поведение в конце ролика. Цвета из темы. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun VideoPlayerSettingsPanel(
     speed: Float,
     onSpeed: (Float) -> Unit,
+    endAction: VideoEndAction,
+    onEndAction: (VideoEndAction) -> Unit,
     reversePlayback: Boolean,
     reverseSeekFallback: Boolean,
     onToggleReverse: () -> Unit,
-    continueQueue: Boolean,
-    onContinueQueue: (Boolean) -> Unit,
-    showQueueOption: Boolean,
     onEnableKidsMode: () -> Unit,
     onMarkWatched: () -> Unit,
     onClose: () -> Unit,
 ) {
+    val sheetColor = MaterialTheme.colorScheme.surface
+    val onSheet = MaterialTheme.colorScheme.onSurface
+    val muted = MaterialTheme.colorScheme.onSurfaceVariant
     Box(
         Modifier
             .fillMaxSize()
-            .background(Color.Black.copy(alpha = 0.55f))
+            .background(Color.Black.copy(alpha = 0.45f))
             .pointerInput(Unit) { detectTapGestures(onTap = { onClose() }) },
     ) {
         Column(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
                 .fillMaxWidth()
+                .heightIn(max = 520.dp)
                 .clip(RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp))
-                .background(Color(0xFF1B1B1B))
+                .background(sheetColor)
                 .navigationBarsPadding()
                 .verticalScroll(rememberScrollState())
-                .padding(start = 20.dp, end = 20.dp, top = 16.dp, bottom = 24.dp)
+                .padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 20.dp)
                 .pointerInput(Unit) { detectTapGestures(onTap = {}) },
         ) {
+            Box(
+                Modifier
+                    .align(Alignment.CenterHorizontally)
+                    .padding(bottom = 10.dp)
+                    .size(width = 36.dp, height = 4.dp)
+                    .clip(RoundedCornerShape(2.dp))
+                    .background(muted.copy(alpha = 0.45f)),
+            )
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Filled.Speed, contentDescription = null, tint = Color.White)
+                Icon(Icons.Filled.Settings, contentDescription = null, tint = onSheet)
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    "Скорость ${trimSpeedLabel(speed)}×",
-                    color = Color.White,
-                    style = MaterialTheme.typography.titleSmall,
+                    "Настройки",
+                    color = onSheet,
+                    style = MaterialTheme.typography.titleMedium,
+                    modifier = Modifier.weight(1f),
                 )
-                Spacer(Modifier.weight(1f))
                 IconButton(onClick = onClose) {
-                    Icon(Icons.Filled.Close, contentDescription = "Закрыть", tint = Color.White)
+                    Icon(Icons.Filled.Close, contentDescription = "Закрыть", tint = onSheet)
                 }
             }
 
-            Row(
-                Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
+            Text("Скорость", color = muted, style = MaterialTheme.typography.labelLarge)
+            Spacer(Modifier.height(8.dp))
+            FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 VIDEO_SPEED_PRESETS.forEach { s ->
                     FilterChip(
@@ -1875,28 +1948,51 @@ private fun VideoPlayerSettingsPanel(
                 }
             }
 
-            Spacer(Modifier.height(12.dp))
-
-            FilterChip(
-                selected = false,
-                onClick = onEnableKidsMode,
-                label = { Text("Детский режим") },
-                leadingIcon = {
-                    Icon(Icons.Filled.ChildCare, contentDescription = null, modifier = Modifier.height(18.dp))
-                },
-            )
-            Spacer(Modifier.height(6.dp))
+            Spacer(Modifier.height(16.dp))
             Text(
-                "Нажатия, свайпы и перемотка не останавливают видео и не открывают кнопки. Выключить: удерживайте экран около двух секунд и решите пример. Кнопка «назад» тоже спросит пример и закроет видео.",
-                color = Color.White.copy(alpha = 0.7f),
+                "Когда ролик заканчивается",
+                color = muted,
+                style = MaterialTheme.typography.labelLarge,
+            )
+            Spacer(Modifier.height(8.dp))
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                FilterChip(
+                    selected = endAction == VideoEndAction.StopAndReplay,
+                    onClick = { onEndAction(VideoEndAction.StopAndReplay) },
+                    label = { Text("Стоп и повтор") },
+                )
+                FilterChip(
+                    selected = endAction == VideoEndAction.Repeat,
+                    onClick = { onEndAction(VideoEndAction.Repeat) },
+                    label = { Text("Повторять этот") },
+                )
+                FilterChip(
+                    selected = endAction == VideoEndAction.PlayNext,
+                    onClick = { onEndAction(VideoEndAction.PlayNext) },
+                    label = { Text("Следующий в плейлисте") },
+                    leadingIcon = {
+                        Icon(
+                            Icons.AutoMirrored.Filled.PlaylistPlay,
+                            contentDescription = null,
+                            modifier = Modifier.height(18.dp),
+                        )
+                    },
+                )
+            }
+            Text(
+                "Выбор запоминается. Если следующего ролика нет, снова показывается кнопка повтора.",
+                color = muted,
                 style = MaterialTheme.typography.labelSmall,
+                modifier = Modifier.padding(top = 6.dp),
             )
 
-            Spacer(Modifier.height(12.dp))
-
-            Row(
-                Modifier.fillMaxWidth(),
+            Spacer(Modifier.height(14.dp))
+            FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 FilterChip(
                     selected = reversePlayback,
@@ -1914,44 +2010,22 @@ private fun VideoPlayerSettingsPanel(
                         Icon(Icons.Filled.CheckCircle, null, Modifier.height(18.dp))
                     },
                 )
+                FilterChip(
+                    selected = false,
+                    onClick = onEnableKidsMode,
+                    label = { Text("Детский режим") },
+                    leadingIcon = {
+                        Icon(Icons.Filled.ChildCare, contentDescription = null, modifier = Modifier.height(18.dp))
+                    },
+                )
             }
-
             if (reversePlayback && reverseSeekFallback) {
                 Spacer(Modifier.height(8.dp))
                 Text(
                     "Реверс без звука: устройство не поддерживает обратное воспроизведение этого файла.",
-                    color = Color.White.copy(alpha = 0.7f),
+                    color = muted,
                     style = MaterialTheme.typography.labelSmall,
                 )
-            }
-
-            if (showQueueOption) {
-                Spacer(Modifier.height(12.dp))
-                Text(
-                    "После окончания",
-                    color = Color.White.copy(alpha = 0.7f),
-                    style = MaterialTheme.typography.labelMedium,
-                )
-                Spacer(Modifier.height(6.dp))
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(
-                        selected = !continueQueue,
-                        onClick = { onContinueQueue(false) },
-                        label = { Text("Остановиться") },
-                    )
-                    FilterChip(
-                        selected = continueQueue,
-                        onClick = { onContinueQueue(true) },
-                        label = { Text("Далее по списку") },
-                        leadingIcon = {
-                            Icon(
-                                Icons.AutoMirrored.Filled.PlaylistPlay,
-                                null,
-                                Modifier.height(18.dp),
-                            )
-                        },
-                    )
-                }
             }
         }
     }
