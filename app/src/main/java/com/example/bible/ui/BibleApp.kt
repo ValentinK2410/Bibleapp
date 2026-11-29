@@ -221,7 +221,11 @@ import com.example.bible.data.LastLocationSession
 import com.example.bible.data.LastSessionResumeKind
 import com.example.bible.data.ReadingAnchor
 import com.example.bible.data.SharedPrefsLastLocationStore
+import com.example.bible.data.DUAL_READER_ROUTE
+import com.example.bible.data.loadNavEntityCatalog
 import com.example.bible.data.navArgumentsForLastLocation
+import com.example.bible.data.restoredVerseHighlight
+import com.example.bible.data.trimNavPath
 import com.example.bible.data.ReadingTraceEntry
 import com.example.bible.data.isValidForRestore
 import com.example.bible.data.ResumePersistAction
@@ -624,6 +628,86 @@ private fun ErrorScreen(
     }
 }
 
+/** Восстанавливает стек по порядку. Возвращает стих для подсветки, если он был выбран. */
+private suspend fun replaySavedPath(
+    navController: NavHostController,
+    viewModel: BibleViewModel,
+    entries: List<LastLocation>,
+    exists: (LastLocation) -> Boolean,
+): ReadingAnchor? {
+    val trimmed = trimNavPath(entries, exists)
+    for (entry in trimmed) {
+        val route = entry.navigableRoute() ?: break
+        if (entry.restoresGlobalTranslation() && entry.translationCode.isNotBlank()) {
+            viewModel.setTranslation(TranslationId.fromCode(entry.translationCode))
+        }
+        val opened = runCatching {
+            navController.navigate(route) { launchSingleTop = true }
+        }.isSuccess
+        if (!opened) break
+    }
+    return restoredVerseHighlight(trimmed)
+}
+
+/** Старый DataStore: один экран. Если стих уже записан в LastLocation, открываем его, а не начало главы. */
+private suspend fun restoreLegacySession(
+    navController: NavHostController,
+    viewModel: BibleViewModel,
+    preferences: BiblePreferences,
+    lastLocation: LastLocation?,
+    exists: (LastLocation) -> Boolean,
+): ReadingAnchor? {
+    val saved = preferences.loadLastSessionResume() ?: return null
+    if (!saved.isValidForRestore()) {
+        preferences.applyResumePersistAction(ResumePersistAction.ClearStored)
+        return null
+    }
+    val entries = when (saved.kind) {
+        LastSessionResumeKind.READ -> {
+            val reading = lastLocation?.reading
+            val verse = if (
+                saved.scrollVerse <= 0 &&
+                reading != null &&
+                reading.bookId == saved.bookId &&
+                reading.chapter == saved.chapter &&
+                reading.isPrecise()
+            ) {
+                reading.verse
+            } else {
+                saved.scrollVerse
+            }
+            listOfNotNull(
+                LastLocation.capture(
+                    "read/{bookId}/{chapter}/{scrollVerse}",
+                    mapOf(
+                        "bookId" to saved.bookId,
+                        "chapter" to saved.chapter.toString(),
+                        "scrollVerse" to verse.coerceAtLeast(0).toString(),
+                    ),
+                    saved.translationCode,
+                ),
+            )
+        }
+        LastSessionResumeKind.DUAL -> {
+            val base = LastLocation.capture(DUAL_READER_ROUTE, emptyMap(), saved.translationCode)
+            val reading = lastLocation?.reading
+            listOfNotNull(
+                if (base != null && reading != null && base.acceptsAnchor(reading)) {
+                    base.withReading(reading)
+                } else {
+                    base
+                },
+            )
+        }
+        LastSessionResumeKind.NOTE -> listOfNotNull(
+            LastLocation.capture("note_edit/{noteId}", mapOf("noteId" to saved.noteId), ""),
+        )
+    }
+    val highlight = replaySavedPath(navController, viewModel, entries, exists)
+    preferences.applyResumePersistAction(ResumePersistAction.ClearStored)
+    return highlight
+}
+
 /** Неизвестный маршрут не роняет приложение: остаёмся на экране книг. */
 private fun openDeepLinkRoute(navController: NavHostController, route: String) {
     val opened = runCatching {
@@ -751,13 +835,20 @@ private fun BibleNavHost(
 
     val lastLocationContext = LocalContext.current.applicationContext
     val lastLocationStore = remember { SharedPrefsLastLocationStore(lastLocationContext) }
-    val lastLocationSession = remember { LastLocationSession(lastLocationStore.load()) }
+    val lastLocationSession = remember {
+        LastLocationSession(lastLocationStore.load(), lastLocationStore.loadPath())
+    }
     var lastLocation by remember { mutableStateOf(lastLocationSession.current) }
     var lastLocationReadingTick by remember { mutableIntStateOf(0) }
+    var returnHighlight by remember { mutableStateOf<ReadingAnchor?>(null) }
+    val holdPathWrites = remember { mutableStateOf(true) }
     val publishLastLocation: (LastLocation?) -> Unit = { updated ->
         if (updated != null) {
             lastLocationStore.save(updated)
             lastLocation = lastLocationSession.current
+        }
+        if (!holdPathWrites.value) {
+            lastLocationStore.savePath(lastLocationSession.path)
         }
     }
     val onLastReadingPlace: (ReadingAnchor) -> Unit = { anchor ->
@@ -798,6 +889,21 @@ private fun BibleNavHost(
             )
         }
         publishLastLocation(lastLocationSession.onDestination(entry?.id.orEmpty(), captured))
+    }
+    val navBackStack by navController.currentBackStack.collectAsStateWithLifecycle()
+    LaunchedEffect(navBackStack, holdPathWrites.value, translation) {
+        if (holdPathWrites.value) return@LaunchedEffect
+        val captured = navBackStack.mapNotNull { entry ->
+            val pattern = entry.destination.route ?: return@mapNotNull null
+            LastLocation.capture(
+                routePattern = pattern,
+                args = navArgumentsForLastLocation(pattern, entry.arguments),
+                translationCode = translation.code,
+            )
+        }
+        if (lastLocationSession.replaceBackStack(captured)) {
+            lastLocationStore.savePath(lastLocationSession.path)
+        }
     }
     var wasOnReadRoute by remember { mutableStateOf(false) }
     LaunchedEffect(navBackStackEntry?.destination?.route) {
@@ -891,15 +997,32 @@ private fun BibleNavHost(
                                     IconButton(
                                         onClick = {
                                             scope.launch {
-                                                if (
-                                                    returnPlace.restoresGlobalTranslation() &&
-                                                    returnPlace.translationCode.isNotBlank()
-                                                ) {
-                                                    viewModel.setTranslation(
-                                                        TranslationId.fromCode(returnPlace.translationCode),
-                                                    )
+                                                val remembered = lastLocationSession.path.remembered
+                                                val catalog = loadNavEntityCatalog(
+                                                    lastLocationContext,
+                                                    preferences,
+                                                )
+                                                val trimmed = trimNavPath(remembered) { catalog.exists(it) }
+                                                returnHighlight = if (trimmed.isNotEmpty()) {
+                                                    replaySavedPath(
+                                                        navController,
+                                                        viewModel,
+                                                        trimmed,
+                                                    ) { true }
+                                                } else if (catalog.exists(returnPlace)) {
+                                                    if (
+                                                        returnPlace.restoresGlobalTranslation() &&
+                                                        returnPlace.translationCode.isNotBlank()
+                                                    ) {
+                                                        viewModel.setTranslation(
+                                                            TranslationId.fromCode(returnPlace.translationCode),
+                                                        )
+                                                    }
+                                                    openDeepLinkRoute(navController, returnRoute)
+                                                    returnPlace.reading?.takeIf { it.isPrecise() }
+                                                } else {
+                                                    null
                                                 }
-                                                openDeepLinkRoute(navController, returnRoute)
                                             }
                                         },
                                     ) {
@@ -1434,6 +1557,8 @@ private fun BibleNavHost(
                 initialScrollVerse = dualVerse,
                 initialCompanionScrollVerse = dualCompanionVerse,
                 onReadingPlace = onLastReadingPlace,
+                returnHighlight = returnHighlight,
+                onReturnHighlightCleared = { returnHighlight = null },
             )
         }
         composable("azbuka") {
@@ -1896,6 +2021,9 @@ private fun BibleNavHost(
                 onBack = { navController.navigateUp() },
                 onOpenLists = { navController.navigate("song_lists") },
                 onOpenPesnVozrozhdeniya = { navController.navigate("songs_pv") },
+                onOpenSong = { song ->
+                    navController.navigate("songs_open/${android.net.Uri.encode(song.id)}")
+                },
             )
         }
         composable("song_lists") {
@@ -1928,6 +2056,9 @@ private fun BibleNavHost(
                 onBack = { navController.navigateUp() },
                 onOpenLists = { navController.navigate("song_lists") },
                 onOpenPesnVozrozhdeniya = { navController.navigate("songs_pv") },
+                onOpenSong = { song ->
+                    navController.navigate("songs_open/${android.net.Uri.encode(song.id)}")
+                },
                 initialSongId = songId,
             )
         }
@@ -3844,6 +3975,17 @@ private fun BibleNavHost(
                                         viewModel = viewModel,
                                         onOpenDeepSeekSettings = { navController.navigate("ai_settings") },
                                         onOpenGigaChatSettings = { navController.navigate("gigachat_settings") },
+                                        returnHighlightVerse = if (
+                                            isReaderPagerPageActive &&
+                                            returnHighlight?.bookId == bookId &&
+                                            returnHighlight?.chapter == chapterNum &&
+                                            returnHighlight?.translationCode == pageTrans.code
+                                        ) {
+                                            returnHighlight?.verse ?: 0
+                                        } else {
+                                            0
+                                        },
+                                        onReturnHighlightCleared = { returnHighlight = null },
                                     )
                                     }
                                 }
@@ -4558,34 +4700,21 @@ private fun BibleNavHost(
     }
 
     LaunchedEffect(Unit) {
-        val saved = preferences.loadLastSessionResume() ?: return@LaunchedEffect
-        if (!saved.isValidForRestore()) {
-            preferences.applyResumePersistAction(ResumePersistAction.ClearStored)
-            return@LaunchedEffect
+        val catalog = loadNavEntityCatalog(lastLocationContext, preferences)
+        val exists = { entry: LastLocation -> catalog.exists(entry) }
+        val stored = lastLocationSession.path.entries
+        returnHighlight = if (stored.isNotEmpty()) {
+            replaySavedPath(navController, viewModel, stored, exists)
+        } else {
+            restoreLegacySession(
+                navController = navController,
+                viewModel = viewModel,
+                preferences = preferences,
+                lastLocation = lastLocationSession.current,
+                exists = exists,
+            )
         }
-        when (saved.kind) {
-            LastSessionResumeKind.READ -> {
-                viewModel.setTranslation(TranslationId.fromCode(saved.translationCode))
-                navController.navigate("read/${saved.bookId}/${saved.chapter}/${saved.scrollVerse}") {
-                    popUpTo("books") { inclusive = false }
-                    launchSingleTop = true
-                }
-            }
-            LastSessionResumeKind.DUAL -> {
-                viewModel.setTranslation(TranslationId.fromCode(saved.translationCode))
-                navController.navigate("dual") {
-                    popUpTo("books") { inclusive = false }
-                    launchSingleTop = true
-                }
-            }
-            LastSessionResumeKind.NOTE -> {
-                navController.navigate("note_edit/${saved.noteId}") {
-                    popUpTo("books") { inclusive = false }
-                    launchSingleTop = true
-                }
-            }
-        }
-        preferences.applyResumePersistAction(ResumePersistAction.ClearStored)
+        holdPathWrites.value = false
     }
 }
 
@@ -6794,6 +6923,9 @@ private fun ReaderContent(
     viewModel: BibleViewModel,
     onOpenDeepSeekSettings: () -> Unit,
     onOpenGigaChatSettings: () -> Unit = onOpenDeepSeekSettings,
+    /** Стих, который нужно подсветить после восстановления. 0 — без подсветки. */
+    returnHighlightVerse: Int = 0,
+    onReturnHighlightCleared: () -> Unit = {},
 ) {
     val highlightsForReader = remember(textHighlights, translation, bookId, chapter) {
         textHighlights.filter {
@@ -6919,6 +7051,11 @@ private fun ReaderContent(
         0
     }
     val listState = rememberLazyListState(initialFirstVisibleItemIndex = initialListIndex)
+    val shownReturnHighlight = rememberReturnVerseHighlight(
+        requestedVerse = returnHighlightVerse,
+        listState = listState,
+        onCleared = onReturnHighlightCleared,
+    )
     var appliedScrollRequestId by remember { mutableIntStateOf(Int.MIN_VALUE) }
     LaunchedEffect(listState, mimicScrollDy) {
         mimicScrollDy.collect { dy ->
@@ -7135,7 +7272,8 @@ private fun ReaderContent(
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .readerTimemarkVerseHighlight(isTimemarkHighlight),
+                        .readerTimemarkVerseHighlight(isTimemarkHighlight)
+                        .readerReturnVerseHighlight(shownReturnHighlight == verse.number),
                 ) {
                     verse.imageUrl?.let { url ->
                         AsyncImage(

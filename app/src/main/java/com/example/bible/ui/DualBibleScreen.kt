@@ -576,6 +576,8 @@ fun DualBibleScreen(
     initialCompanionScrollVerse: Int = 0,
     /** Верхний видимый стих и оба окна. Нужен кнопке «вернуться». */
     onReadingPlace: ((ReadingAnchor) -> Unit)? = null,
+    returnHighlight: ReadingAnchor? = null,
+    onReturnHighlightCleared: () -> Unit = {},
 ) {
     var panes by remember(initialPanes) {
         mutableStateOf(
@@ -730,6 +732,8 @@ fun DualBibleScreen(
                     readerChrome = dualChrome,
                     initialScrollVerse = initialScrollVerse,
                     onTopVisibleVerse = { pane0Verse = it },
+                    returnHighlight = returnHighlight,
+                    onReturnHighlightCleared = onReturnHighlightCleared,
                 )
             }
 
@@ -793,6 +797,8 @@ fun DualBibleScreen(
                     readerChrome = dualChrome,
                     initialScrollVerse = initialCompanionScrollVerse,
                     onTopVisibleVerse = { pane1Verse = it },
+                    returnHighlight = returnHighlight,
+                    onReturnHighlightCleared = onReturnHighlightCleared,
                 )
             }
         }
@@ -1573,6 +1579,8 @@ internal fun BiblePaneColumn(
     readerChrome: DualReaderChrome? = null,
     initialScrollVerse: Int = 0,
     onTopVisibleVerse: ((Int) -> Unit)? = null,
+    returnHighlight: ReadingAnchor? = null,
+    onReturnHighlightCleared: () -> Unit = {},
 ) {
     val paneContext = LocalContext.current
     var showQuickNav by remember { mutableStateOf(false) }
@@ -1843,6 +1851,12 @@ internal fun BiblePaneColumn(
                     onOpenGigaChatSettings = onOpenGigaChatSettings,
                             initialScrollVerse = initialScrollVerse,
                             onTopVisibleVerse = onTopVisibleVerse,
+                            returnHighlightVerse = returnHighlight.verseForPane(
+                                paneIndex = paneIndex,
+                                bookId = state.bookId,
+                                chapter = state.chapter,
+                            ),
+                            onReturnHighlightCleared = onReturnHighlightCleared,
                         )
                     }
                     !isOnlinePane && chapterLoad is BibleChapterLoadState.Loading -> {
@@ -2098,6 +2112,8 @@ private fun ReaderPane(
     onOpenGigaChatSettings: () -> Unit = onOpenDeepSeekSettings,
     initialScrollVerse: Int = 0,
     onTopVisibleVerse: ((Int) -> Unit)? = null,
+    returnHighlightVerse: Int = 0,
+    onReturnHighlightCleared: () -> Unit = {},
 ) {
     val verseNumbersWithNotes = remember(userNotes, bookId, chapterNum) {
         userNotes.verseNumbersWithNotesInChapter(bookId, chapterNum)
@@ -2214,6 +2230,11 @@ private fun ReaderPane(
             0
         }
         val listState = rememberLazyListState(initialFirstVisibleItemIndex = initialListIndex)
+        val shownReturnHighlight = rememberReturnVerseHighlight(
+            requestedVerse = returnHighlightVerse,
+            listState = listState,
+            onCleared = onReturnHighlightCleared,
+        )
         var placedInitialVerse by remember { mutableStateOf(initialScrollVerse <= 0) }
         var appliedInitialScroll by remember { mutableStateOf(false) }
         LaunchedEffect(initialScrollVerse, displayVerses) {
@@ -2429,6 +2450,7 @@ private fun ReaderPane(
                 ) { verseIdx, verse ->
                     val verseRef = VerseRef(translation, bookId, chapterNum, verse.number)
                     val isLinkHighlight = verse.number in highlightVerses
+                    val isReturnHighlight = shownReturnHighlight == verse.number
                     val notesHere = remember(userNotes, verseRef) {
                         userNotes.filter { it.matchesVerseLocation(verseRef) }.sortedByDescending { it.updatedAt }
                     }
@@ -2448,7 +2470,8 @@ private fun ReaderPane(
                                 } else {
                                     Modifier
                                 },
-                            ),
+                            )
+                            .readerReturnVerseHighlight(isReturnHighlight),
                     ) {
                         verse.imageUrl?.let { url ->
                             AsyncImage(
@@ -2874,4 +2897,19 @@ private fun ReaderPane(
             )
         }
     }
+}
+
+private fun ReadingAnchor?.verseForPane(paneIndex: Int, bookId: String?, chapter: Int?): Int {
+    val anchor = this ?: return 0
+    if (bookId.isNullOrBlank() || chapter == null || chapter < 1) return 0
+    return when (paneIndex) {
+        0 -> if (anchor.bookId == bookId && anchor.chapter == chapter) anchor.verse else 0
+        else -> when {
+            anchor.companionBookId == bookId &&
+                anchor.companionChapter == chapter &&
+                anchor.companionVerse >= 1 -> anchor.companionVerse
+            anchor.bookId == bookId && anchor.chapter == chapter -> anchor.verse
+            else -> 0
+        }
+    }.coerceAtLeast(0)
 }

@@ -6,6 +6,8 @@ import android.os.Bundle
 interface LastLocationStore {
     fun load(): LastLocation?
     fun save(location: LastLocation)
+    fun loadPath(): AppNavPath = AppNavPath()
+    fun savePath(path: AppNavPath) {}
 }
 
 class SharedPrefsLastLocationStore(
@@ -20,9 +22,17 @@ class SharedPrefsLastLocationStore(
         prefs.edit().putString(KEY, location.toJson()).apply()
     }
 
+    override fun loadPath(): AppNavPath =
+        AppNavPath.fromJson(prefs.getString(PATH_KEY, "").orEmpty())
+
+    override fun savePath(path: AppNavPath) {
+        prefs.edit().putString(PATH_KEY, path.toJson()).apply()
+    }
+
     private companion object {
         const val PREFS = "last_app_location"
         const val KEY = "json"
+        const val PATH_KEY = "path"
     }
 }
 

@@ -1,5 +1,6 @@
 package com.example.bible.data
 
+import org.json.JSONArray
 import org.json.JSONObject
 
 /**
@@ -44,6 +45,17 @@ data class LastLocation(
     fun acceptsReadingUpdates(): Boolean {
         val head = routeHead(routePattern)
         return head == "read" || head == "dual"
+    }
+
+    /** Прокрутка относится к этому экрану читалки, а не к другой книге или главе. */
+    fun acceptsAnchor(anchor: ReadingAnchor): Boolean {
+        if (!acceptsReadingUpdates() || !anchor.isPrecise()) return false
+        if (routeHead(routePattern) != "read") return true
+        val book = args["bookId"]
+        val chapter = args["chapter"]
+        if (!book.isNullOrBlank() && book != anchor.bookId) return false
+        if (!chapter.isNullOrBlank() && chapter != "0" && chapter != anchor.chapter.toString()) return false
+        return true
     }
 
     fun withReading(anchor: ReadingAnchor): LastLocation {
@@ -247,8 +259,13 @@ fun encodeRouteComponent(value: String): String {
  */
 class LastLocationSession(
     initial: LastLocation? = null,
+    initialPath: AppNavPath = AppNavPath(),
 ) {
     var current: LastLocation? = initial
+        private set
+
+    /** Текущий стек и последний непустой путь. Диск пишет вызывающий код. */
+    var path: AppNavPath = initialPath
         private set
 
     private var lastEntryKey: String = ""
@@ -294,10 +311,36 @@ class LastLocationSession(
         if (!anchorMatchesOpenReader(base, anchor)) return false
         if (lastEntryKey.isNotEmpty()) refinedByEntry[lastEntryKey] = anchor
         val updated = base.withReading(anchor)
-        if (updated == (pending ?: current)) return false
-        pending = updated
-        pendingAtMs = nowMs
+        val pathBefore = path
+        path = path.withReading(anchor)
+        val locationChanged = updated != (pending ?: current)
+        if (locationChanged) {
+            pending = updated
+            pendingAtMs = nowMs
+        }
+        return locationChanged || path != pathBefore
+    }
+
+    /**
+     * Снимок back stack без главного экрана «Книги».
+     * Пустой стек не стирает [AppNavPath.remembered].
+     * @return true, если путь изменился и его нужно записать.
+     */
+    fun replaceBackStack(captured: List<LastLocation>): Boolean {
+        val anchor = (pending ?: current)?.reading
+        val stamped = stamp(captured, anchor)
+        val remembered = if (stamped.isNotEmpty()) stamped else stamp(path.remembered, anchor)
+        val next = AppNavPath(entries = stamped, remembered = remembered)
+        if (next == path) return false
+        path = next
         return true
+    }
+
+    private fun stamp(entries: List<LastLocation>, anchor: ReadingAnchor?): List<LastLocation> {
+        if (anchor == null) return entries
+        return entries.map { entry ->
+            if (entry.acceptsAnchor(anchor)) entry.withReading(anchor) else entry
+        }
     }
 
     fun flushDue(nowMs: Long): LastLocation? {
@@ -340,6 +383,168 @@ class LastLocationSession(
 
     companion object {
         const val DEBOUNCE_MS = 400L
+    }
+}
+
+/** Маршрут сравнения переводов: те же аргументы, что у NavHost. */
+const val DUAL_READER_ROUTE =
+    "dual?bookId={bookId}&chapter={chapter}&verse={verse}&primary={primary}" +
+        "&companion={companion}&cBook={cBook}&cChapter={cChapter}&cVerse={cVerse}"
+
+/**
+ * Путь навигации целиком.
+ * [entries] — стек в момент ухода (без экрана «Книги»).
+ * [remembered] — последний непустой путь для кнопки «Вернуться».
+ */
+data class AppNavPath(
+    val entries: List<LastLocation> = emptyList(),
+    val remembered: List<LastLocation> = emptyList(),
+) {
+    fun withReading(anchor: ReadingAnchor): AppNavPath {
+        if (!anchor.isPrecise()) return this
+        return copy(entries = entries.stamp(anchor), remembered = remembered.stamp(anchor))
+    }
+
+    fun toJson(): String {
+        val root = JSONObject()
+        root.put("entries", entries.toJsonArray())
+        root.put("remembered", remembered.toJsonArray())
+        return root.toString()
+    }
+
+    companion object {
+        fun fromJson(raw: String): AppNavPath {
+            if (raw.isBlank()) return AppNavPath()
+            return try {
+                val root = JSONObject(raw)
+                if (root.has("route") && !root.has("entries")) {
+                    return AppNavPath(remembered = listOfNotNull(LastLocation.fromJson(raw)))
+                }
+                AppNavPath(
+                    entries = root.optJSONArray("entries").toLocations(),
+                    remembered = root.optJSONArray("remembered").toLocations(),
+                )
+            } catch (_: Exception) {
+                AppNavPath()
+            }
+        }
+    }
+}
+
+/** Оставляет префикс пути до первого экрана, которого больше нет. */
+fun trimNavPath(
+    entries: List<LastLocation>,
+    exists: (LastLocation) -> Boolean = { navEntryStructurallyValid(it) },
+): List<LastLocation> {
+    val out = ArrayList<LastLocation>(entries.size)
+    for (entry in entries) {
+        if (routeHead(entry.routePattern) == "books") continue
+        if (!LastLocation.shouldRecord(entry.routePattern)) continue
+        if (entry.navigableRoute() == null) break
+        if (!exists(entry)) break
+        out += entry
+    }
+    return out
+}
+
+/** Стих для подсветки после восстановления. Глава без выбранного стиха — null. */
+fun restoredVerseHighlight(entries: List<LastLocation>): ReadingAnchor? {
+    for (entry in entries.asReversed()) {
+        val reading = entry.reading ?: continue
+        if (!reading.isPrecise()) continue
+        val head = routeHead(entry.routePattern)
+        if (head == "read" || head == "dual") return reading
+    }
+    return null
+}
+
+/** Книга и глава Библии, глава Гиты, сура Корана. */
+fun navEntryStructurallyValid(entry: LastLocation): Boolean {
+    val head = routeHead(entry.routePattern)
+    val args = entry.args
+    when (head) {
+        "read", "commentary" -> {
+            val bookId = args["bookId"].orEmpty().ifBlank { entry.reading?.bookId.orEmpty() }
+            val canon = BibleCanon.byId(bookId) ?: return false
+            val chapter = args["chapter"]?.toIntOrNull() ?: entry.reading?.chapter ?: 0
+            if (chapter !in 1..canon.chapters) return false
+        }
+        "dual" -> {
+            val bookId = args["bookId"].orEmpty()
+            if (bookId.isNotBlank() && BibleCanon.byId(bookId) == null) return false
+            val chapter = args["chapter"]?.toIntOrNull() ?: 0
+            if (chapter > 0) {
+                val canon = BibleCanon.byId(bookId) ?: return false
+                if (chapter !in 1..canon.chapters) return false
+            }
+        }
+        "gita" -> {
+            val chapter = args["chapter"]?.toIntOrNull()
+            if (chapter != null && chapter !in 1..18) return false
+        }
+        "quran", "quran_arabic_sandbox" -> {
+            val surah = args["surah"]?.toIntOrNull()
+            if (surah != null && surah !in 1..114) return false
+        }
+    }
+    return true
+}
+
+/**
+ * Известные id. Ключа нет в карте — каталог не читали, экран оставляем.
+ * Пустое множество — каталог прочитан и записей нет.
+ */
+class NavEntityCatalog(
+    private val ids: Map<String, Set<String>> = emptyMap(),
+) {
+    fun exists(entry: LastLocation): Boolean {
+        if (!navEntryStructurallyValid(entry)) return false
+        val key = navEntityCatalogKey(entry.routePattern) ?: return true
+        val known = ids[key] ?: return true
+        val id = navEntryEntityId(entry) ?: return false
+        if (id == "new") return true
+        return id in known
+    }
+}
+
+fun navEntityCatalogKey(routePattern: String): String? = when (routeHead(routePattern)) {
+    "songs_open" -> "song"
+    "song_list" -> "song_playlist"
+    "songs_pv_hymn" -> "hymn"
+    "my_note" -> "my_note"
+    "note_edit" -> "user_note"
+    "media_video_playlist" -> "media_video_playlist"
+    "media_audio_playlist" -> "media_audio_playlist"
+    else -> null
+}
+
+fun navEntryEntityId(entry: LastLocation): String? {
+    val args = entry.args
+    return when (routeHead(entry.routePattern)) {
+        "songs_open" -> args["songId"]
+        "song_list", "media_video_playlist", "media_audio_playlist" -> args["playlistId"]
+        "songs_pv_hymn" -> args["hymnId"]
+        "my_note", "note_edit" -> args["noteId"]
+        else -> args["id"] ?: args["noteId"] ?: args["songId"]
+    }?.takeIf { it.isNotBlank() }
+}
+
+private fun List<LastLocation>.stamp(anchor: ReadingAnchor): List<LastLocation> =
+    map { entry -> if (entry.acceptsAnchor(anchor)) entry.withReading(anchor) else entry }
+
+private fun List<LastLocation>.toJsonArray(): JSONArray {
+    val array = JSONArray()
+    for (entry in this) array.put(JSONObject(entry.toJson()))
+    return array
+}
+
+private fun JSONArray?.toLocations(): List<LastLocation> {
+    if (this == null) return emptyList()
+    return buildList {
+        for (i in 0 until length()) {
+            val item = optJSONObject(i) ?: continue
+            LastLocation.fromJson(item.toString())?.let { add(it) }
+        }
     }
 }
 
