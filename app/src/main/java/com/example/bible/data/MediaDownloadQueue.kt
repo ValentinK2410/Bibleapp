@@ -73,6 +73,8 @@ data class MediaDownloadItem(
     val progress: Float = -1f,
     val etaSec: Long = 0,
     val message: String = "",
+    /** Полный размер файла в байтах. Отрицательное значение — размер ещё неизвестен. */
+    val totalBytes: Long = -1L,
 ) {
     val id: String get() = task.id
 
@@ -176,6 +178,13 @@ object MediaDownloadQueue {
             error = null,
             failures = emptyList(),
             lastCompleted = null,
+        )
+    }
+
+    /** Убирает завершённые строки одного раздела (видео или аудио), живые задачи не трогает. */
+    fun clearFinishedWhere(predicate: (MediaDownloadItem) -> Boolean) {
+        _state.value = _state.value.copy(
+            items = _state.value.items.filterNot { it.status.terminal && predicate(it) },
         )
     }
 }

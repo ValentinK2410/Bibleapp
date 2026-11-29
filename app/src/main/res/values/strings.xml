@@ -1108,6 +1108,11 @@
     <string name="media_download_pause_all">Пауза</string>
     <string name="media_download_resume_all">Продолжить</string>
     <string name="media_download_queue_title">Очередь загрузок</string>
+    <string name="media_active_downloads">Скачиваемые файлы</string>
+    <string name="media_active_downloads_empty">Сейчас ничего не скачивается</string>
+    <string name="media_download_item_done">Готово</string>
+    <string name="media_download_item_failed">Ошибка</string>
+    <string name="media_download_item_retry">Повторить</string>
     <string name="media_download_queue_button">Очередь · %1$d</string>
     <string name="media_download_parallel">Одновременно</string>
     <string name="media_download_item_pause">Пауза</string>

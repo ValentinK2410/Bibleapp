@@ -209,6 +209,7 @@ fun AudioLibraryScreen(
                     }
                 },
                 actions = {
+                    ActiveDownloadsButton(audio = true)
                     IconButton(onClick = importHandlers.launchImportPlaylist) {
                         Icon(Icons.Filled.Download, contentDescription = "Импорт полученного")
                     }

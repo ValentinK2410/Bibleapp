@@ -376,6 +376,7 @@ object FonkiExtractor {
         songTitle: String,
         songArtist: String = "",
         trackLabel: String = "",
+        onBytes: (downloaded: Long, total: Long) -> Unit = { _, _ -> },
         onProgress: (Int) -> Unit = {},
     ): File = withContext(Dispatchers.IO) {
         val dir = File(context.filesDir, "songs_audio").apply { mkdirs() }
@@ -415,6 +416,7 @@ object FonkiExtractor {
                     downloaded += bytesRead
                     if (totalSize > 0) {
                         onProgress((downloaded * 100L / totalSize).toInt())
+                        onBytes(downloaded.toLong(), totalSize.toLong())
                     }
                 }
             }

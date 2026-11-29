@@ -249,6 +249,7 @@ fun VideoLibraryScreen(
                     }
                 },
                 actions = {
+                    ActiveDownloadsButton(audio = false)
                     IconButton(onClick = importHandlers.launchImportPlaylist) {
                         Icon(Icons.Filled.Download, contentDescription = "Импорт полученного")
                     }
