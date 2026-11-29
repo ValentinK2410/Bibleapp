@@ -57,7 +57,7 @@ object TimemarkSharePackage {
         bookId: String,
         chapter: Int,
     ): List<TimemarkProject> {
-        val all = TimemarkStore.listAllProjects(context)
+        val all = TimemarkStore.listAllProjects(context) + TimemarkStore.listOverrideProjects(context)
         return when (scope) {
             TimemarkShareScope.CHAPTER -> all.filter {
                 it.translationCode == translationCode && it.bookId == bookId && it.chapter == chapter

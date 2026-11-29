@@ -797,9 +797,9 @@
     <string name="timemark_delete_chapter">Удалить таймкоды этой главы</string>
     <string name="timemark_delete_book">Удалить таймкоды этой книги</string>
     <string name="timemark_delete_chapter_title">Удалить проекты для этой главы?</string>
-    <string name="timemark_delete_chapter_text">Будут удалены все сохранённые проекты таймкодов для выбранной книги, главы и перевода.</string>
+    <string name="timemark_delete_chapter_text">Будут удалены свои правки таймкодов для выбранной книги, главы и перевода. Метки из комплекта приложения останутся.</string>
     <string name="timemark_delete_book_title">Удалить проекты для всей книги?</string>
-    <string name="timemark_delete_book_text">Будут удалены все сохранённые таймкоды для этой книги (все главы и переводы).</string>
+    <string name="timemark_delete_book_text">Будут удалены свои правки таймкодов для этой книги. Метки из комплекта приложения останутся.</string>
     <string name="timemark_toast_projects_deleted">Удалено проектов: %1$d</string>
     <string name="timemark_delete_saved_project_cd">Удалить проект из списка</string>
     <string name="timemark_verses_splitter_cd">Перетащите, чтобы изменить высоту списка стихов</string>
@@ -820,6 +820,11 @@
     <string name="timemark_toast_mark_added">Метка добавлена</string>
     <string name="timemark_untitled_project">Без названия</string>
     <string name="timemark_toast_saved">Сохранено</string>
+    <string name="timemark_toast_wait_marks">Метки главы ещё открываются</string>
+    <string name="timemark_reset_bundled">Вернуть комплектные метки</string>
+    <string name="timemark_reset_bundled_title">Вернуть метки из комплекта?</string>
+    <string name="timemark_reset_bundled_text">Свои правки этой главы будут убраны. Снова откроются метки, которые идут вместе с приложением.</string>
+    <string name="timemark_toast_reset_bundled">Комплектные метки восстановлены</string>
     <string name="timemark_toast_audio_open_failed">Не удалось открыть аудио</string>
     <string name="timemark_toast_loaded">Загружено</string>
     <string name="timemark_attachment_image">изображение</string>

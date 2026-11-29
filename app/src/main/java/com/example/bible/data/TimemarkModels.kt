@@ -34,6 +34,20 @@ data class TimemarkProject(
     val audioFilePath: String,
     val cues: List<TimemarkCue> = emptyList(),
     val updatedAt: Long = System.currentTimeMillis(),
+    /**
+     * `complete` — снимок всех стихов главы (правка пользователя).
+     * Пусто — набор может быть неполным, его накладывают на комплект.
+     */
+    val cueOverlay: String? = null,
+)
+
+/** Метки, с которых редактор открывает главу. */
+data class TimemarkEditorSeed(
+    val cues: List<TimemarkCue>,
+    val bundledCues: List<TimemarkCue>,
+    val hasBundled: Boolean,
+    val title: String,
+    val audioFilePath: String,
 )
 
 /** Какие переводы имеют таймкоды у книги / главы — без фильтра по открытой вкладке. */
