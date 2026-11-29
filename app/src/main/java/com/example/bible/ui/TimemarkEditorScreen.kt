@@ -104,7 +104,8 @@ import com.example.bible.data.BibleLibrary
 import com.example.bible.data.BibleUserImage
 import com.example.bible.data.TimemarkAttachment
 import com.example.bible.data.TimemarkCue
-import com.example.bible.data.TimemarkProject
+import com.example.bible.data.TimemarkEditorSeed
+import com.example.bible.data.TimemarkEffective
 import androidx.core.content.FileProvider
 import com.example.bible.data.TimemarkShareImportError
 import com.example.bible.data.TimemarkShareImportOutcome
@@ -120,7 +121,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
-import java.util.UUID
 
 private const val TAG = "TimemarkEditor"
 
@@ -208,8 +208,47 @@ fun TimemarkEditorScreen(
 
     val cues = remember { mutableStateListOf<TimemarkCue>() }
     var cuesVersion by remember { mutableIntStateOf(0) }
+    var hasBundled by remember { mutableStateOf(false) }
+    var bundledCues by remember { mutableStateOf<List<TimemarkCue>>(emptyList()) }
+    var sessionLoadedFull by remember { mutableStateOf(false) }
+    var showResetBundledDialog by remember { mutableStateOf(false) }
     fun refreshCues() {
         cuesVersion++
+    }
+
+    fun applyEditorSeed(seed: TimemarkEditorSeed, narratorId: String) {
+        cues.clear()
+        cues.addAll(seed.cues)
+        bundledCues = seed.bundledCues
+        hasBundled = seed.hasBundled
+        projectId = TimemarkStore.chapterOverrideId(
+            translationPick.code,
+            bookId,
+            chapterNum,
+            narratorId,
+        )
+        if (seed.title.isNotBlank()) title = seed.title
+        val downloaded = localAudioFile(context, narratorId, bookId, chapterNum)
+        if (downloaded.isFile && downloaded.length() > 1024) {
+            audioPath = downloaded.absolutePath
+        } else if (seed.audioFilePath.isNotBlank() && File(seed.audioFilePath).isFile) {
+            audioPath = seed.audioFilePath
+        }
+        sessionLoadedFull = true
+        refreshCues()
+    }
+
+    LaunchedEffect(bookId, chapterNum, translationPick, effectiveNarratorId) {
+        val book = bookId
+        val chapter = chapterNum
+        val translation = translationPick
+        val narrator = narratorForTranslation(translation, effectiveNarratorId)
+        sessionLoadedFull = false
+        val seed = withContext(Dispatchers.IO) {
+            TimemarkStore.editorSeed(context, translation.code, book, chapter, narrator.id)
+        }
+        if (book != bookId || chapter != chapterNum || translation != translationPick) return@LaunchedEffect
+        applyEditorSeed(seed, narrator.id)
     }
 
     var selectedVerse by remember { mutableIntStateOf(1) }
@@ -637,23 +676,36 @@ fun TimemarkEditorScreen(
                     }
                     IconButton(
                         onClick = {
+                            if (!sessionLoadedFull) {
+                                Toast.makeText(
+                                    context,
+                                    context.getString(R.string.timemark_toast_wait_marks),
+                                    Toast.LENGTH_SHORT,
+                                ).show()
+                                return@IconButton
+                            }
                             val path = audioPath
                             if (path.isNullOrBlank()) {
                                 Toast.makeText(context, context.getString(R.string.timemark_toast_pick_audio), Toast.LENGTH_SHORT).show()
                                 return@IconButton
                             }
-                            val newId = projectId ?: UUID.randomUUID().toString()
-                            val p = TimemarkProject(
-                                id = newId,
+                            val narrator = narratorForTranslation(translationPick, effectiveNarratorId)
+                            val persisted = TimemarkEffective.cuesToPersist(
+                                bundledCues,
+                                cues.toList(),
+                                sessionLoadedFull = true,
+                            )
+                            val saved = TimemarkStore.saveChapterOverride(
+                                context = context,
                                 translationCode = translationPick.code,
                                 bookId = bookId,
                                 chapter = chapterNum,
+                                narratorId = narrator.id,
                                 title = title.ifBlank { context.getString(R.string.timemark_untitled_project) },
                                 audioFilePath = path,
-                                cues = cues.sortedBy { it.timeMs },
+                                cues = persisted,
                             )
-                            TimemarkStore.save(context, p)
-                            projectId = newId
+                            projectId = saved.id
                             Toast.makeText(context, context.getString(R.string.timemark_toast_saved), Toast.LENGTH_SHORT).show()
                         },
                     ) {
@@ -979,6 +1031,14 @@ fun TimemarkEditorScreen(
                         color = MaterialTheme.colorScheme.error,
                     )
                 }
+                if (hasBundled) {
+                    TextButton(onClick = { showResetBundledDialog = true }) {
+                        Text(
+                            stringResource(R.string.timemark_reset_bundled),
+                            style = MaterialTheme.typography.labelMedium,
+                        )
+                    }
+                }
             }
             }
 
@@ -1130,14 +1190,25 @@ fun TimemarkEditorScreen(
                                 TextButton(
                                     onClick = {
                                         val loaded = preview ?: TimemarkStore.load(context, id) ?: return@TextButton
+                                        val sameChapter = loaded.translationCode == translationPick.code &&
+                                            loaded.bookId == bookId &&
+                                            loaded.chapter == chapterNum
+                                        val base = if (sameChapter) bundledCues else emptyList()
                                         projectId = loaded.id
                                         title = loaded.title
                                         bookId = loaded.bookId
                                         chapterNum = loaded.chapter
                                         translationPick = TranslationId.fromCode(loaded.translationCode)
                                         audioPath = loaded.audioFilePath
+                                        val merged = TimemarkEffective.mergeCues(
+                                            base,
+                                            loaded.cues,
+                                            overlayComplete = loaded.cueOverlay == "complete" ||
+                                                TimemarkEffective.coversBundledVerses(loaded.cues, base),
+                                        )
                                         cues.clear()
-                                        cues.addAll(loaded.cues)
+                                        cues.addAll(merged)
+                                        sessionLoadedFull = true
                                         refreshCues()
                                         showLoadDialog = false
                                         Toast.makeText(context, context.getString(R.string.timemark_toast_loaded), Toast.LENGTH_SHORT).show()
@@ -1207,12 +1278,17 @@ fun TimemarkEditorScreen(
                             bookId,
                             chapterNum,
                         )
-                        val pid = projectId
-                        if (pid != null && TimemarkStore.load(context, pid) == null) {
-                            projectId = null
-                            cues.clear()
-                            refreshCues()
-                        }
+                        val narrator = narratorForTranslation(translationPick, effectiveNarratorId)
+                        applyEditorSeed(
+                            TimemarkStore.editorSeed(
+                                context,
+                                translationPick.code,
+                                bookId,
+                                chapterNum,
+                                narrator.id,
+                            ),
+                            narrator.id,
+                        )
                         showDeleteChapterDialog = false
                         Toast.makeText(
                             context,
@@ -1241,12 +1317,17 @@ fun TimemarkEditorScreen(
                 TextButton(
                     onClick = {
                         val n = TimemarkStore.deleteAllProjectsForBook(context, bookId)
-                        val pid = projectId
-                        if (pid != null && TimemarkStore.load(context, pid) == null) {
-                            projectId = null
-                            cues.clear()
-                            refreshCues()
-                        }
+                        val narrator = narratorForTranslation(translationPick, effectiveNarratorId)
+                        applyEditorSeed(
+                            TimemarkStore.editorSeed(
+                                context,
+                                translationPick.code,
+                                bookId,
+                                chapterNum,
+                                narrator.id,
+                            ),
+                            narrator.id,
+                        )
                         showDeleteBookDialog = false
                         Toast.makeText(
                             context,
@@ -1260,6 +1341,45 @@ fun TimemarkEditorScreen(
             },
             dismissButton = {
                 TextButton(onClick = { showDeleteBookDialog = false }) {
+                    Text(stringResource(R.string.timemark_close))
+                }
+            },
+        )
+    }
+
+    if (showResetBundledDialog) {
+        AlertDialog(
+            onDismissRequest = { showResetBundledDialog = false },
+            title = { Text(stringResource(R.string.timemark_reset_bundled_title)) },
+            text = { Text(stringResource(R.string.timemark_reset_bundled_text)) },
+            confirmButton = {
+                TextButton(
+                    onClick = {
+                        val bundled = TimemarkStore.resetChapterToBundled(
+                            context,
+                            translationPick.code,
+                            bookId,
+                            chapterNum,
+                        )
+                        cues.clear()
+                        cues.addAll(bundled?.cues.orEmpty())
+                        bundledCues = bundled?.cues.orEmpty()
+                        hasBundled = bundledCues.isNotEmpty()
+                        sessionLoadedFull = true
+                        refreshCues()
+                        showResetBundledDialog = false
+                        Toast.makeText(
+                            context,
+                            context.getString(R.string.timemark_toast_reset_bundled),
+                            Toast.LENGTH_SHORT,
+                        ).show()
+                    },
+                ) {
+                    Text(stringResource(R.string.timemark_reset_bundled))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showResetBundledDialog = false }) {
                     Text(stringResource(R.string.timemark_close))
                 }
             },

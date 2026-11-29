@@ -25,6 +25,9 @@ object TimemarkStore {
     private fun dir(context: Context): File =
         File(context.filesDir, "timemark_projects").also { it.mkdirs() }
 
+    private fun overrideDir(context: Context): File =
+        File(context.filesDir, "timemark_overrides").also { it.mkdirs() }
+
     private fun invalidatePresenceCache() {
         presenceEpoch.incrementAndGet()
     }
@@ -94,11 +97,12 @@ object TimemarkStore {
         var n = 0
         for (f in listProjectFiles(context).toList()) {
             val p = load(context, f.nameWithoutExtension) ?: continue
-            if (p.bookId == bookId) {
+            if (p.bookId == bookId && !TimemarkEffective.isBundledProjectId(p.id)) {
                 delete(context, p.id)
                 n++
             }
         }
+        n += deleteOverrides(context) { it.bookId == bookId }
         return n
     }
 
@@ -112,10 +116,15 @@ object TimemarkStore {
         var n = 0
         for (f in listProjectFiles(context).toList()) {
             val p = load(context, f.nameWithoutExtension) ?: continue
-            if (p.translationCode == translationCode && p.bookId == bookId && p.chapter == chapter) {
+            if (p.translationCode == translationCode && p.bookId == bookId && p.chapter == chapter &&
+                !TimemarkEffective.isBundledProjectId(p.id)
+            ) {
                 delete(context, p.id)
                 n++
             }
+        }
+        n += deleteOverrides(context) {
+            it.translationCode == translationCode && it.bookId == bookId && it.chapter == chapter
         }
         return n
     }
@@ -147,14 +156,23 @@ object TimemarkStore {
     fun listProjectsForBook(context: Context, bookId: String): List<TimemarkProject> =
         listAllProjects(context).filter { it.bookId == bookId }
 
-    /** Есть ли сохранённые метки (непустые cues) для главы и перевода. */
+    /** Есть ли метки главы: комплект, своя правка или сохранённый проект. */
     fun hasTimemarksForChapter(
         context: Context,
         translationCode: String,
         bookId: String,
         chapter: Int,
-    ): Boolean = listProjectsForChapter(context, translationCode, bookId, chapter)
-        .any { it.cues.isNotEmpty() }
+    ): Boolean {
+        val bundled = loadBundledProject(context, translationCode, bookId, chapter)
+        if (bundled != null && bundled.cues.isNotEmpty()) return true
+        if (listProjectsForChapter(context, translationCode, bookId, chapter).any { it.cues.isNotEmpty() }) {
+            return true
+        }
+        return listOverrideProjects(context).any {
+            it.translationCode == translationCode && it.bookId == bookId && it.chapter == chapter &&
+                it.cues.isNotEmpty()
+        }
+    }
 
     /** Номера глав книги, для которых есть метки в данном переводе. */
     fun chaptersWithTimemarksForBook(
@@ -216,7 +234,8 @@ object TimemarkStore {
     private fun buildPresenceIndex(context: Context): TimemarkPresenceIndex {
         val byBook = mutableMapOf<String, MutableSet<String>>()
         val byChapter = mutableMapOf<String, MutableMap<Int, MutableSet<String>>>()
-        for (file in listProjectFiles(context)) {
+        val files = listProjectFiles(context) + listOverrideFiles(context)
+        for (file in files) {
             val header = readPresenceHeader(file) ?: continue
             if (!header.hasCues) continue
             byBook.getOrPut(header.bookId) { mutableSetOf() }.add(header.translationCode)
@@ -248,9 +267,119 @@ object TimemarkStore {
     ): TimemarkProject? =
         listProjectsForChapter(context, translationCode, bookId, chapter).firstOrNull()
 
+    fun chapterOverrideId(
+        translationCode: String,
+        bookId: String,
+        chapter: Int,
+        narratorId: String,
+    ): String {
+        val narrator = narratorId.ifBlank { "default" }
+        return "ov_${translationCode}_${bookId}_${chapter}_$narrator"
+    }
+
+    /** Комплект из assets. Если assets недоступны — копия в timemark_projects с тем же именем. */
+    fun loadBundledProject(
+        context: Context,
+        translationCode: String,
+        bookId: String,
+        chapter: Int,
+    ): TimemarkProject? {
+        val track = TimemarkEffective.bundledTrackForTranslation(translationCode) ?: return null
+        val name = TimemarkEffective.bundledAssetFileName(bookId, track, chapter)
+        val fromAsset = readAssetText(context, "timemark_projects/$name")
+        if (fromAsset != null) {
+            return runCatching { parseJson(fromAsset) }.getOrNull()
+        }
+        val file = File(dir(context), name)
+        if (!file.isFile) return null
+        return runCatching { parseJson(file.readText()) }.getOrNull()
+    }
+
     /**
-     * Проект таймкодов для главы, если [TimemarkProject.audioFilePath] указывает на ту же
-     * озвучку, что и [localAudioFile] для выбранного диктора.
+     * Что показать в редакторе и что слышит плеер:
+     * своя правка этой озвучки, иначе неполный старый проект поверх комплекта, иначе комплект.
+     */
+    fun editorSeed(
+        context: Context,
+        translationCode: String,
+        bookId: String,
+        chapter: Int,
+        narratorId: String,
+    ): TimemarkEditorSeed {
+        val bundled = loadBundledProject(context, translationCode, bookId, chapter)
+        val effective = findProjectMatchingNarration(
+            context,
+            translationCode,
+            bookId,
+            chapter,
+            narratorId,
+        )
+        return TimemarkEditorSeed(
+            cues = effective?.cues.orEmpty(),
+            bundledCues = bundled?.cues.orEmpty(),
+            hasBundled = !bundled?.cues.isNullOrEmpty(),
+            title = effective?.title.orEmpty(),
+            audioFilePath = effective?.audioFilePath.orEmpty(),
+        )
+    }
+
+    /**
+     * Сохраняет правку отдельно от комплекта. Файл assets и его копия не перезаписываются.
+     * [cues] уже должны быть полным набором главы.
+     */
+    fun saveChapterOverride(
+        context: Context,
+        translationCode: String,
+        bookId: String,
+        chapter: Int,
+        narratorId: String,
+        title: String,
+        audioFilePath: String,
+        cues: List<TimemarkCue>,
+    ): TimemarkProject {
+        val id = chapterOverrideId(translationCode, bookId, chapter, narratorId)
+        val project = TimemarkProject(
+            id = id,
+            translationCode = translationCode,
+            bookId = bookId,
+            chapter = chapter,
+            title = title,
+            audioFilePath = audioFilePath,
+            cues = cues,
+            updatedAt = System.currentTimeMillis(),
+            cueOverlay = "complete",
+        )
+        File(overrideDir(context), "$id.json").writeText(toJson(project))
+        invalidatePresenceCache()
+        return project
+    }
+
+    /** Убирает свои правки главы. Комплектные файлы остаются. */
+    fun resetChapterToBundled(
+        context: Context,
+        translationCode: String,
+        bookId: String,
+        chapter: Int,
+    ): TimemarkProject? {
+        deleteOverrides(context) {
+            it.translationCode == translationCode && it.bookId == bookId && it.chapter == chapter
+        }
+        for (project in listProjectsForChapter(context, translationCode, bookId, chapter)) {
+            if (!TimemarkEffective.isBundledProjectId(project.id)) {
+                delete(context, project.id)
+            }
+        }
+        return loadBundledProject(context, translationCode, bookId, chapter)
+    }
+
+    fun listOverrideProjects(context: Context): List<TimemarkProject> =
+        listOverrideFiles(context).mapNotNull { file ->
+            runCatching { parseJson(file.readText()) }.getOrNull()
+        }
+
+    /**
+     * Проект таймкодов для главы и диктора.
+     * Своя правка и неполный старый файл не затирают стихи комплекта, которых в них нет.
      */
     fun findProjectMatchingNarration(
         context: Context,
@@ -259,22 +388,78 @@ object TimemarkStore {
         chapter: Int,
         narratorId: String,
     ): TimemarkProject? {
-        val candidates = listProjectsForChapter(context, translationCode, bookId, chapter)
-            .filter { it.cues.isNotEmpty() }
-        if (candidates.isEmpty()) return null
+        val bundled = loadBundledProject(context, translationCode, bookId, chapter)
+        val override = loadUserOverride(context, translationCode, bookId, chapter, narratorId)
+        if (override != null) {
+            val cues = TimemarkEffective.mergeCues(
+                bundled?.cues.orEmpty(),
+                override.cues,
+                overlayComplete = override.cueOverlay == "complete",
+            )
+            return override.copy(cues = cues)
+        }
 
+        val userProjects = listProjectsForChapter(context, translationCode, bookId, chapter)
+            .filter { it.cues.isNotEmpty() && !TimemarkEffective.isBundledProjectId(it.id) }
+        val matched = pickNarrationProject(context, narratorId, bookId, chapter, userProjects)
+        if (matched == null) return bundled
+        if (bundled == null) return matched
+        val complete = matched.cueOverlay == "complete" ||
+            TimemarkEffective.coversBundledVerses(matched.cues, bundled.cues)
+        val cues = TimemarkEffective.mergeCues(bundled.cues, matched.cues, overlayComplete = complete)
+        return matched.copy(cues = cues)
+    }
+
+    private fun pickNarrationProject(
+        context: Context,
+        narratorId: String,
+        bookId: String,
+        chapter: Int,
+        candidates: List<TimemarkProject>,
+    ): TimemarkProject? {
+        if (candidates.isEmpty()) return null
         candidates
             .filter { audioFileMatchesChapterNarration(context, narratorId, bookId, chapter, it.audioFilePath) }
             .maxByOrNull { it.updatedAt }
             ?.let { return it }
-
-        // Импорт с другого телефона: один проект на главу или метки без «своего» файла озвучки.
         val expectedName = localAudioFile(context, narratorId, bookId, chapter).name
-        val chapterCompatible = candidates.filter { project ->
-            chapterNarrationCompatible(project, expectedName)
-        }
-        return chapterCompatible.maxByOrNull { it.updatedAt }
+        return candidates
+            .filter { chapterNarrationCompatible(it, expectedName) }
+            .maxByOrNull { it.updatedAt }
     }
+
+    private fun loadUserOverride(
+        context: Context,
+        translationCode: String,
+        bookId: String,
+        chapter: Int,
+        narratorId: String,
+    ): TimemarkProject? {
+        val id = chapterOverrideId(translationCode, bookId, chapter, narratorId)
+        val file = File(overrideDir(context), "$id.json")
+        if (!file.isFile) return null
+        return runCatching { parseJson(file.readText()) }.getOrNull()
+    }
+
+    private fun listOverrideFiles(context: Context): List<File> =
+        overrideDir(context).listFiles()
+            ?.filter { it.isFile && it.name.endsWith(".json") }
+            ?: emptyList()
+
+    private fun deleteOverrides(context: Context, match: (TimemarkProject) -> Boolean): Int {
+        var removed = 0
+        for (file in listOverrideFiles(context)) {
+            val project = runCatching { parseJson(file.readText()) }.getOrNull() ?: continue
+            if (match(project) && file.delete()) removed++
+        }
+        if (removed > 0) invalidatePresenceCache()
+        return removed
+    }
+
+    private fun readAssetText(context: Context, path: String): String? =
+        runCatching {
+            context.assets.open(path).bufferedReader(Charsets.UTF_8).use { it.readText() }
+        }.getOrNull()
 
     /** Метки можно накладывать на озвучку главы, даже если файл лежит не в bible_audio. */
     private fun chapterNarrationCompatible(project: TimemarkProject, expectedAudioName: String): Boolean {
@@ -321,6 +506,7 @@ object TimemarkStore {
         o.put("title", p.title)
         o.put("audioFilePath", p.audioFilePath)
         o.put("updatedAt", p.updatedAt)
+        if (!p.cueOverlay.isNullOrBlank()) o.put("cueOverlay", p.cueOverlay)
         val arr = JSONArray()
         for (c in p.cues) {
             val co = JSONObject()
@@ -382,6 +568,7 @@ object TimemarkStore {
             audioFilePath = o.getString("audioFilePath"),
             cues = cues,
             updatedAt = o.optLong("updatedAt", System.currentTimeMillis()),
+            cueOverlay = o.optString("cueOverlay", "").takeIf { it.isNotBlank() },
         )
     }
 }
