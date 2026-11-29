@@ -1,13 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-   Sample backup rules file; uncomment and customize as necessary.
-   See https://developer.android.com/guide/topics/data/autobackup
-   for details.
-   Note: This file is ignored for devices older than API 31
-   See https://developer.android.com/about/versions/12/backup-restore
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Автобэкап для API 30. По умолчанию в копию входят настройки, DataStore и базы.
+  Крупные и восстановимые каталоги исключены: квота Auto Backup 25 МБ, и если
+  она превышена, не сохраняется вообще ничего, включая статистику.
 -->
 <full-backup-content>
-    <!--
-   <include domain="sharedpref" path="."/>
-   <exclude domain="sharedpref" path="device.xml"/>
--->
+    <exclude domain="database" path="bible_text.db" />
+    <exclude domain="database" path="bible_text.db-wal" />
+    <exclude domain="database" path="bible_text.db-shm" />
+    <exclude domain="sharedpref" path="sms_crypto_secure_prefs.xml" />
+    <exclude domain="file" path="media_catalog" />
+    <exclude domain="file" path="timemark_projects" />
+    <exclude domain="file" path="timemark_audio" />
+    <exclude domain="file" path="timemark_attachments" />
+    <exclude domain="file" path="songs_audio" />
+    <exclude domain="file" path="quran_audio" />
+    <exclude domain="file" path="quran_tafsir" />
+    <exclude domain="file" path="gita_audio" />
+    <exclude domain="file" path="studio" />
+    <exclude domain="file" path="gigachat_images" />
+    <exclude domain="file" path="kids_voice" />
+    <exclude domain="file" path="story_voices" />
+    <exclude domain="file" path="verse_attachments" />
+    <exclude domain="file" path="house_care_photos" />
+    <exclude domain="external" path="." />
 </full-backup-content>

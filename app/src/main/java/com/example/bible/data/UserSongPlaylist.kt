@@ -57,12 +57,11 @@ data class UserSongPlaylist(
             if (isPvRef(ref)) ref.removePrefix(PV_PREFIX).toIntOrNull() else null
 
         fun fromJson(j: JSONObject): UserSongPlaylist {
-            val refs = if (j.has("refs")) {
-                val arr = j.getJSONArray("refs")
-                (0 until arr.length()).map { arr.getString(it) }
-            } else {
-                emptyList()
-            }
+            val refs = j.optJSONArray("refs")?.let { arr ->
+                (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { ref -> ref.isNotBlank() } }
+            } ?: j.optJSONArray("songs")?.let { arr ->
+                (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { ref -> ref.isNotBlank() } }
+            } ?: emptyList()
             return UserSongPlaylist(
                 id = j.optString("id").ifBlank { UUID.randomUUID().toString() },
                 name = j.optString("name", "Список"),
@@ -76,21 +75,12 @@ data class UserSongPlaylist(
             )
         }
 
-        fun parseList(json: String): List<UserSongPlaylist> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).mapNotNull { i ->
-                    try {
-                        fromJson(arr.getJSONObject(i))
-                    } catch (_: Exception) {
-                        null
-                    }
-                }
-            } catch (_: Exception) {
-                emptyList()
+        fun parseListResult(json: String): List<UserSongPlaylist>? =
+            StoredJson.parseObjectArray(json, "playlists", "items") { obj ->
+                runCatching { fromJson(obj) }.getOrNull()
             }
-        }
+
+        fun parseList(json: String): List<UserSongPlaylist> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<UserSongPlaylist>): String {
             val arr = JSONArray()

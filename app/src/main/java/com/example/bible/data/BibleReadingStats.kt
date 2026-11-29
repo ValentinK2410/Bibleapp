@@ -87,30 +87,25 @@ object BibleReadingStats {
             get() = uniqueVerses == 0 && visits == 0 && copies == 0 && topListenedBooks.isEmpty()
     }
 
-    fun parseCopies(json: String): List<VerseCopyStat> {
-        if (json.isBlank()) return emptyList()
-        return try {
-            val arr = JSONArray(json)
-            (0 until arr.length()).mapNotNull { index ->
-                val j = arr.optJSONObject(index) ?: return@mapNotNull null
-                val verse = j.optInt("v", 0)
-                val chapter = j.optInt("c", 0)
-                val count = j.optInt("ncopy", 0)
-                if (verse <= 0 || chapter <= 0 || count <= 0) return@mapNotNull null
-                VerseCopyStat(
-                    translation = j.optString("t", ""),
-                    bookId = j.optString("b", ""),
-                    bookName = j.optString("n", ""),
-                    chapter = chapter,
-                    verse = verse,
-                    count = count,
-                    lastAt = j.optLong("ts", 0L),
-                )
-            }
-        } catch (_: Exception) {
-            emptyList()
+    /** null — статистика копий не разобрана, сырую строку оставляем. */
+    fun parseCopiesResult(json: String): List<VerseCopyStat>? =
+        StoredJson.parseObjectArray(json, "copies", "items") { j ->
+            val verse = j.flexInt("v", "verse")
+            val chapter = j.flexInt("c", "chapter")
+            val count = j.flexInt("ncopy", "count", "copies")
+            if (verse <= 0 || chapter <= 0 || count <= 0) return@parseObjectArray null
+            VerseCopyStat(
+                translation = j.flexString("t", "translation"),
+                bookId = j.flexString("b", "bookId", "book"),
+                bookName = j.flexString("n", "bookName", "name"),
+                chapter = chapter,
+                verse = verse,
+                count = count,
+                lastAt = j.flexLong("ts", "timestamp", "time"),
+            )
         }
-    }
+
+    fun parseCopies(json: String): List<VerseCopyStat> = parseCopiesResult(json).orEmpty()
 
     fun copiesToJson(list: List<VerseCopyStat>): String {
         val arr = JSONArray()

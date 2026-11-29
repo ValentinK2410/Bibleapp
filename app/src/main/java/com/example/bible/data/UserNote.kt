@@ -180,18 +180,22 @@ data class UserNote(
         fun fromJson(j: JSONObject): UserNote {
             val spansArr = j.optJSONArray("spans")
             val spans = if (spansArr != null) {
-                (0 until spansArr.length()).map { NoteSpan.fromJson(spansArr.getJSONObject(it)) }
+                (0 until spansArr.length()).mapNotNull { index ->
+                    spansArr.optJSONObject(index)?.let { runCatching { NoteSpan.fromJson(it) }.getOrNull() }
+                }
             } else {
                 emptyList()
             }
             val journalArr = j.optJSONArray("journal")
             val journal = if (journalArr != null) {
-                (0 until journalArr.length()).map { NoteJournalEntry.fromJson(journalArr.getJSONObject(it)) }
+                (0 until journalArr.length()).mapNotNull { index ->
+                    journalArr.optJSONObject(index)?.let { runCatching { NoteJournalEntry.fromJson(it) }.getOrNull() }
+                }
             } else {
                 emptyList()
             }
             return UserNote(
-                id = j.getString("id"),
+                id = j.optString("id").ifBlank { j.flexString("noteId") }.ifBlank { UUID.randomUUID().toString() },
                 title = j.optString("title", ""),
                 body = j.optString("body", ""),
                 spans = spans,
@@ -199,26 +203,23 @@ data class UserNote(
                 updatedAt = j.optLong("ua", 0L),
                 kind = UserNoteKind.fromJson(j.optString("kind", "")),
                 customKindLabel = j.optString("ck").trim().takeIf { it.isNotEmpty() },
-                linkedQuestionId = if (j.has("lq")) j.getString("lq") else null,
-                verseTranslationCode = if (j.has("vt")) j.getString("vt") else null,
-                verseBookId = if (j.has("vb")) j.getString("vb") else null,
-                verseChapter = if (j.has("vc")) j.getInt("vc") else null,
-                verseVerse = if (j.has("vv")) j.getInt("vv") else null,
-                verseBookName = if (j.has("vbn")) j.getString("vbn") else null,
+                linkedQuestionId = j.optString("lq").takeIf { it.isNotBlank() },
+                verseTranslationCode = j.optString("vt").takeIf { it.isNotBlank() },
+                verseBookId = j.optString("vb").takeIf { it.isNotBlank() },
+                verseChapter = if (j.has("vc")) j.flexInt("vc") else null,
+                verseVerse = if (j.has("vv")) j.flexInt("vv") else null,
+                verseBookName = j.optString("vbn").takeIf { it.isNotBlank() },
                 verseTextSnapshot = if (j.has("vts")) j.optString("vts") else null,
                 journalEntries = journal,
             )
         }
 
-        fun parseList(json: String): List<UserNote> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).map { fromJson(arr.getJSONObject(it)) }
-            } catch (_: Exception) {
-                emptyList()
+        fun parseListResult(json: String): List<UserNote>? =
+            StoredJson.parseObjectArray(json, "notes", "items") { obj ->
+                runCatching { fromJson(obj) }.getOrNull()?.takeIf { it.id.isNotBlank() }
             }
-        }
+
+        fun parseList(json: String): List<UserNote> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<UserNote>): String {
             val arr = JSONArray()

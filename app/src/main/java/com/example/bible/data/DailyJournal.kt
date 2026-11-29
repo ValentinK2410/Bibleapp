@@ -120,12 +120,9 @@ data class DailyJournalEntry(
         fun todayKey(): String = LocalDate.now().format(dayFmt)
 
         fun fromJson(j: JSONObject): DailyJournalEntry {
-            val tags = if (j.has("tags")) {
-                val arr = j.getJSONArray("tags")
-                (0 until arr.length()).map { arr.getString(it).trim() }.filter { it.isNotEmpty() }
-            } else {
-                emptyList()
-            }
+            val tags = j.optJSONArray("tags")?.let { arr ->
+                (0 until arr.length()).mapNotNull { arr.optString(it).trim().takeIf { tag -> tag.isNotEmpty() } }
+            } ?: emptyList()
             val checks = if (j.has("checks")) {
                 val arr = j.getJSONArray("checks")
                 (0 until arr.length()).mapNotNull { i ->
@@ -162,15 +159,12 @@ data class DailyJournalEntry(
             )
         }
 
-        fun parseList(json: String): List<DailyJournalEntry> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).map { fromJson(arr.getJSONObject(it)) }
-            } catch (_: Exception) {
-                emptyList()
+        fun parseListResult(json: String): List<DailyJournalEntry>? =
+            StoredJson.parseObjectArray(json, "entries", "items") { obj ->
+                runCatching { fromJson(obj) }.getOrNull()
             }
-        }
+
+        fun parseList(json: String): List<DailyJournalEntry> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<DailyJournalEntry>): String {
             val arr = JSONArray()

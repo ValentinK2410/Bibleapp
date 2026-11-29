@@ -70,7 +70,8 @@ class HouseCareStore(context: Context) {
     suspend fun migrateWeeklyZones() {
         val raw = app.houseCareDataStore.data.first()[HouseCareKeys.DOCUMENT_JSON] ?: return
         if (!raw.contains("\"dayOfWeek\"") && !raw.contains("\"fifteen-")) return
-        save(normalize(HouseCareData.parse(raw)))
+        val parsed = HouseCareData.parseResult(raw) ?: return
+        save(normalize(parsed))
     }
 
     /** Настройка плитки дня недели; старое фото удаляется, если его заменили или убрали. */
@@ -387,6 +388,8 @@ class HouseCareStore(context: Context) {
     }
 
     private suspend fun mutate(block: (HouseCareData) -> HouseCareData) {
+        val raw = app.houseCareDataStore.data.first()[HouseCareKeys.DOCUMENT_JSON]
+        if (HouseCareData.parseResult(raw) == null) return
         save(block(snapshot()))
     }
 }

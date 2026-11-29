@@ -121,4 +121,75 @@ object StudyDbMigrations {
             )
         }
     }
+
+    /**
+     * Версия 6, созданная Room с нуля, не пишет SQL DEFAULT, хотя миграции 4→5 и 5→6 его ставят.
+     * Проверка схемы после такого расхождения вместе с fallbackToDestructiveMigration стирала
+     * чаты, микроблог и карточки изучения. Здесь таблицы собираются заново с теми же строками
+     * и с DEFAULT, которого ждёт текущая схема. Сообщения переносятся до удаления чатов,
+     * чтобы внешний ключ не оборвал миграцию.
+     */
+    internal val STUDY_USER_TABLES_NORMALIZE_SQL = listOf(
+        """
+        CREATE TABLE IF NOT EXISTS `microblog_posts_new` (
+          `id` TEXT NOT NULL,
+          `title` TEXT NOT NULL DEFAULT '',
+          `body` TEXT NOT NULL,
+          `spansJson` TEXT NOT NULL,
+          `imagesJson` TEXT NOT NULL,
+          `createdAtMs` INTEGER NOT NULL,
+          `updatedAtMs` INTEGER NOT NULL,
+          PRIMARY KEY(`id`)
+        )
+        """.trimIndent(),
+        """
+        INSERT INTO `microblog_posts_new` (
+          `id`, `title`, `body`, `spansJson`, `imagesJson`, `createdAtMs`, `updatedAtMs`
+        )
+        SELECT `id`, `title`, `body`, `spansJson`, `imagesJson`, `createdAtMs`, `updatedAtMs`
+        FROM `microblog_posts`
+        """.trimIndent(),
+        "DROP TABLE `microblog_posts`",
+        "ALTER TABLE `microblog_posts_new` RENAME TO `microblog_posts`",
+        "ALTER TABLE `ai_chat_messages` RENAME TO `ai_chat_messages_old`",
+        "ALTER TABLE `ai_chats` RENAME TO `ai_chats_old`",
+        """
+        CREATE TABLE IF NOT EXISTS `ai_chats` (
+          `id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+          `title` TEXT NOT NULL,
+          `createdAtMs` INTEGER NOT NULL,
+          `updatedAtMs` INTEGER NOT NULL,
+          `provider` TEXT NOT NULL DEFAULT 'deepseek'
+        )
+        """.trimIndent(),
+        """
+        INSERT INTO `ai_chats` (`id`, `title`, `createdAtMs`, `updatedAtMs`, `provider`)
+        SELECT `id`, `title`, `createdAtMs`, `updatedAtMs`, `provider` FROM `ai_chats_old`
+        """.trimIndent(),
+        """
+        CREATE TABLE IF NOT EXISTS `ai_chat_messages` (
+          `id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+          `chatId` INTEGER NOT NULL,
+          `role` TEXT NOT NULL,
+          `content` TEXT NOT NULL,
+          `createdAtMs` INTEGER NOT NULL,
+          FOREIGN KEY(`chatId`) REFERENCES `ai_chats`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE
+        )
+        """.trimIndent(),
+        """
+        INSERT INTO `ai_chat_messages` (`id`, `chatId`, `role`, `content`, `createdAtMs`)
+        SELECT `id`, `chatId`, `role`, `content`, `createdAtMs` FROM `ai_chat_messages_old`
+        """.trimIndent(),
+        "DROP TABLE `ai_chat_messages_old`",
+        "DROP TABLE `ai_chats_old`",
+        "CREATE INDEX IF NOT EXISTS `index_ai_chats_provider` ON `ai_chats` (`provider`)",
+        "CREATE INDEX IF NOT EXISTS `index_ai_chat_messages_chatId` ON `ai_chat_messages` (`chatId`)",
+        "CREATE INDEX IF NOT EXISTS `index_ai_chat_messages_createdAtMs` ON `ai_chat_messages` (`createdAtMs`)",
+    )
+
+    val MIGRATION_6_7 = object : Migration(6, 7) {
+        override fun migrate(db: SupportSQLiteDatabase) {
+            STUDY_USER_TABLES_NORMALIZE_SQL.forEach { db.execSQL(it) }
+        }
+    }
 }

@@ -57,12 +57,9 @@ data class UserMediaPlaylist(
     companion object {
         fun fromJson(j: JSONObject): UserMediaPlaylist {
             val kind = parseKind(j.optString("kind", ""))
-            val items = if (j.has("items")) {
-                val arr = j.getJSONArray("items")
-                (0 until arr.length()).map { arr.getString(it) }
-            } else {
-                emptyList()
-            }
+            val items = j.optJSONArray("items")?.let { arr ->
+                (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { id -> id.isNotBlank() } }
+            } ?: emptyList()
             return UserMediaPlaylist(
                 id = j.optString("id").ifBlank { UUID.randomUUID().toString() },
                 name = j.optString("name", "Плейлист"),
@@ -76,21 +73,12 @@ data class UserMediaPlaylist(
             )
         }
 
-        fun parseList(json: String): List<UserMediaPlaylist> {
-            if (json.isBlank()) return emptyList()
-            return try {
-                val arr = JSONArray(json)
-                (0 until arr.length()).mapNotNull { i ->
-                    try {
-                        fromJson(arr.getJSONObject(i))
-                    } catch (_: Exception) {
-                        null
-                    }
-                }
-            } catch (_: Exception) {
-                emptyList()
+        fun parseListResult(json: String): List<UserMediaPlaylist>? =
+            StoredJson.parseObjectArray(json, "playlists", "items") { obj ->
+                runCatching { fromJson(obj) }.getOrNull()
             }
-        }
+
+        fun parseList(json: String): List<UserMediaPlaylist> = parseListResult(json).orEmpty()
 
         fun toJsonArray(list: List<UserMediaPlaylist>): String {
             val arr = JSONArray()

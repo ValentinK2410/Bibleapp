@@ -1,5 +1,6 @@
 package com.example.bible.data.db
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.Index
 
@@ -16,5 +17,6 @@ data class BibleVerseEntity(
     val text: String,
     val imageUrl: String?,
     /** Нормализованный текст для быстрого поиска (LIKE по этой колонке). */
+    @ColumnInfo(defaultValue = "''")
     val searchNorm: String = "",
 )

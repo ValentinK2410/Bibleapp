@@ -335,7 +335,10 @@ data class MyNotesDocument(
     companion object {
         val Empty = MyNotesDocument()
 
-        fun parse(json: String?): MyNotesDocument {
+        fun parse(json: String?): MyNotesDocument = parseResult(json) ?: Empty
+
+        /** null — текст не разобран. Пустой блокнот при этом не затирает сохранённый документ. */
+        fun parseResult(json: String?): MyNotesDocument? {
             if (json.isNullOrBlank()) return Empty
             return try {
                 val root = JSONObject(json)
@@ -348,7 +351,7 @@ data class MyNotesDocument(
                     grid = root.optBoolean("grid", false),
                 )
             } catch (_: Exception) {
-                Empty
+                null
             }
         }
     }

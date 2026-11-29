@@ -7,7 +7,7 @@ import androidx.room.RoomDatabase
 
 @Database(
     entities = [BibleBookEntity::class, BibleVerseEntity::class, BibleInterlinearWordEntity::class],
-    version = 3,
+    version = 4,
     exportSchema = true,
 )
 abstract class BibleDatabase : RoomDatabase() {
@@ -26,8 +26,7 @@ abstract class BibleDatabase : RoomDatabase() {
                     BibleDatabase::class.java,
                     DB_NAME,
                 )
-                    .addMigrations(MIGRATION_1_2, MIGRATION_2_3)
-                    .fallbackToDestructiveMigration()
+                    .addMigrations(MIGRATION_1_2, MIGRATION_2_3, MIGRATION_3_4)
                     .build()
                     .also { instance = it }
             }

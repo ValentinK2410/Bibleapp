@@ -72,25 +72,20 @@ object AppUsageEvents {
         return kind to name
     }
 
-    fun parse(json: String): List<Event> {
-        if (json.isBlank()) return emptyList()
-        return try {
-            val arr = JSONArray(json)
-            (0 until arr.length()).mapNotNull { index ->
-                val j = arr.optJSONObject(index) ?: return@mapNotNull null
-                val type = j.optString("t", "").ifBlank { return@mapNotNull null }
-                val section = j.optString("s", "").ifBlank { return@mapNotNull null }
-                Event(
-                    timestamp = j.optLong("ts", 0L),
-                    type = type,
-                    sectionId = section,
-                    detail = j.optString("d", ""),
-                )
-            }
-        } catch (_: Exception) {
-            emptyList()
+    /** null — журнал не разобран, следующая запись не должна заменять его пустым списком. */
+    fun parseResult(json: String): List<Event>? =
+        StoredJson.parseObjectArray(json, "events", "items") { j ->
+            val type = j.flexString("t", "type").ifBlank { return@parseObjectArray null }
+            val section = j.flexString("s", "section", "sectionId").ifBlank { return@parseObjectArray null }
+            Event(
+                timestamp = j.flexLong("ts", "timestamp", "time"),
+                type = type,
+                sectionId = section,
+                detail = j.flexString("d", "detail"),
+            )
         }
-    }
+
+    fun parse(json: String): List<Event> = parseResult(json).orEmpty()
 
     fun toJson(events: List<Event>): String {
         val arr = JSONArray()

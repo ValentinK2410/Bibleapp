@@ -148,6 +148,8 @@ data class LastLocation(
             return try {
                 val root = JSONObject(raw)
                 val route = root.optString("route", "")
+                    .ifBlank { root.optString("pattern", "") }
+                    .ifBlank { root.optString("path", "") }
                 if (route.isBlank() || !shouldRecord(route)) return null
                 val argsObj = root.optJSONObject("args")
                 val args = buildMap {
@@ -161,6 +163,8 @@ data class LastLocation(
                     }
                 }
                 val translation = root.optString("tr", "")
+                    .ifBlank { root.optString("translation", "") }
+                    .ifBlank { root.optString("translationCode", "") }
                 val reading = root.optJSONObject("read")?.let { read ->
                     ReadingAnchor(
                         translationCode = read.optString("tr", translation),

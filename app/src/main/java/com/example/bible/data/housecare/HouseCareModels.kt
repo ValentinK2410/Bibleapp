@@ -171,7 +171,13 @@ data class CleaningTask(
             order = j.optInt("order", 0),
             active = j.optJSONObject("active")?.let(CleaningReport::fromJson),
             history = j.optJSONArray("history").let { arr ->
-                if (arr == null) emptyList() else (0 until arr.length()).map { CleaningReport.fromJson(arr.getJSONObject(it)) }
+                if (arr == null) {
+                    emptyList()
+                } else {
+                    (0 until arr.length()).mapNotNull { index ->
+                        arr.optJSONObject(index)?.let { runCatching { CleaningReport.fromJson(it) }.getOrNull() }
+                    }
+                }
             },
         )
     }
@@ -284,7 +290,7 @@ data class CleaningHabit(
             order = j.optInt("order", 0),
             createdAt = j.optLong("createdAt", System.currentTimeMillis()),
             doneDates = j.optJSONArray("doneDates").let { arr ->
-                if (arr == null) emptyList() else (0 until arr.length()).map { arr.getString(it) }
+                if (arr == null) emptyList() else (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { day -> day.isNotBlank() } }
             },
             date = j.optString("date", ""),
         )
@@ -422,38 +428,35 @@ data class HouseCareData(
     companion object {
         val Empty = HouseCareData()
 
-        fun parse(json: String?): HouseCareData {
+        fun parse(json: String?): HouseCareData = parseResult(json) ?: Empty
+
+        /** null — документ не JSON. Пустой разбор при этом не подменяет сохранённый текст. */
+        fun parseResult(json: String?): HouseCareData? {
             if (json.isNullOrBlank()) return Empty
             return try {
                 val root = JSONObject(json)
                 HouseCareData(
-                    places = root.optJSONArray("places").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { HousePlace.fromJson(arr.getJSONObject(it)) }
-                    },
-                    floors = root.optJSONArray("floors").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { HouseFloor.fromJson(arr.getJSONObject(it)) }
-                    },
-                    zones = root.optJSONArray("zones").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { CleaningZone.fromJson(arr.getJSONObject(it)) }
-                    },
-                    tasks = root.optJSONArray("tasks").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { CleaningTask.fromJson(arr.getJSONObject(it)) }
-                    },
-                    tileStyles = root.optJSONArray("tileStyles").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { WeekdayTileStyle.fromJson(arr.getJSONObject(it)) }
-                    },
-                    habits = root.optJSONArray("habits").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { CleaningHabit.fromJson(arr.getJSONObject(it)) }
-                    },
-                    habitTemplates = root.optJSONArray("habitTemplates").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { HabitTemplate.fromJson(arr.getJSONObject(it)) }
-                    },
-                    habitOwnDays = root.optJSONArray("habitOwnDays").let { arr ->
-                        if (arr == null) emptyList() else (0 until arr.length()).map { HabitOwnDay.fromJson(arr.getJSONObject(it)) }
-                    },
+                    places = root.optJSONArray("places").mapLenient(HousePlace::fromJson),
+                    floors = root.optJSONArray("floors").mapLenient(HouseFloor::fromJson),
+                    zones = root.optJSONArray("zones").mapLenient(CleaningZone::fromJson),
+                    tasks = root.optJSONArray("tasks").mapLenient(CleaningTask::fromJson),
+                    tileStyles = root.optJSONArray("tileStyles").mapLenient(WeekdayTileStyle::fromJson),
+                    habits = root.optJSONArray("habits").mapLenient(CleaningHabit::fromJson),
+                    habitTemplates = root.optJSONArray("habitTemplates").mapLenient(HabitTemplate::fromJson),
+                    habitOwnDays = root.optJSONArray("habitOwnDays").mapLenient(HabitOwnDay::fromJson),
                 )
             } catch (_: Exception) {
-                Empty
+                null
+            }
+        }
+
+        private inline fun <T> JSONArray?.mapLenient(parse: (JSONObject) -> T): List<T> {
+            if (this == null) return emptyList()
+            return buildList {
+                for (index in 0 until length()) {
+                    val obj = optJSONObject(index) ?: continue
+                    runCatching { parse(obj) }.getOrNull()?.let { add(it) }
+                }
             }
         }
     }

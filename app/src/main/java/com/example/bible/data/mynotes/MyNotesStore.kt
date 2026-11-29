@@ -29,7 +29,7 @@ class MyNotesStore(context: Context) {
 
     suspend fun update(block: (MyNotesDocument) -> MyNotesDocument) {
         app.myNotesDataStore.edit { prefs ->
-            val current = MyNotesDocument.parse(prefs[MyNotesKeys.DOCUMENT])
+            val current = MyNotesDocument.parseResult(prefs[MyNotesKeys.DOCUMENT]) ?: return@edit
             prefs[MyNotesKeys.DOCUMENT] = block(current).toJson()
         }
     }
