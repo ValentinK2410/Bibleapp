@@ -14,9 +14,13 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -492,6 +496,73 @@ fun UserMediaPlaylistsListScreen(
     PlaylistBusyDialog(busyMessage)
 }
 
+@Composable
+private fun PlaylistDetailChrome(
+    playlist: UserMediaPlaylist,
+    hintText: String,
+    missingWithUrlCount: Int,
+    landscapeSide: Boolean,
+    onDownloadMissing: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Column(modifier) {
+        PlaylistCoverArt(
+            playlist = playlist,
+            modifier = if (landscapeSide) {
+                Modifier
+                    .fillMaxWidth()
+                    .padding(start = 12.dp, end = 8.dp, top = 8.dp, bottom = 8.dp)
+                    .aspectRatio(16f / 9f)
+            } else {
+                Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 8.dp)
+                    .height(168.dp)
+            },
+        )
+        if (playlist.subtitle.isNotBlank()) {
+            Text(
+                playlist.subtitle,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp),
+            )
+        }
+        Text(
+            hintText,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp)
+                .padding(top = 4.dp, bottom = 4.dp),
+        )
+        if (missingWithUrlCount > 0) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 12.dp, vertical = 4.dp),
+                color = MaterialTheme.colorScheme.secondaryContainer,
+                shape = MaterialTheme.shapes.medium,
+            ) {
+                Row(
+                    Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        "Нет $missingWithUrlCount ${if (missingWithUrlCount == 1) "файла" else "файлов"} на устройстве — можно скачать по ссылкам.",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.weight(1f),
+                    )
+                    TextButton(onClick = onDownloadMissing) {
+                        Text("Скачать")
+                    }
+                }
+            }
+        }
+    }
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun UserMediaPlaylistDetailScreen(
@@ -668,77 +739,70 @@ fun UserMediaPlaylistDetailScreen(
                     "+ — добавить · ≡ — порядок · ▶ — в приложении"
             }
 
-        Column(
+        // Обложка 168.dp над списком в альбомной ориентации забирает почти всю высоту.
+        val playlistSideBySide =
+            kind == UserMediaPlaylistKind.VIDEO &&
+                LocalConfiguration.current.orientation == Configuration.ORIENTATION_LANDSCAPE
+        val headerScroll = rememberScrollState()
+        val onDownloadMissing = {
+            busyMessage = "Скачивание…"
+            viewModel.downloadMissingUserMediaPlaylistFiles(
+                playlistId,
+                onProgress = { done, total ->
+                    busyMessage = "Скачивание $done / $total…"
+                },
+                onDone = { ok, fail ->
+                    busyMessage = null
+                    val msg = when {
+                        fail == 0 -> "Скачано файлов: $ok"
+                        ok == 0 -> "Не удалось скачать файлы"
+                        else -> "Скачано $ok, ошибок $fail"
+                    }
+                    Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
+                },
+            )
+        }
+
+        Row(
             modifier = Modifier
                 .padding(padding)
                 .fillMaxSize(),
         ) {
-            PlaylistCoverArt(
-                playlist = playlist,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 12.dp, vertical = 8.dp)
-                    .height(168.dp),
-            )
-            if (playlist.subtitle.isNotBlank()) {
-                Text(
-                    playlist.subtitle,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp),
+            if (playlistSideBySide) {
+                PlaylistDetailChrome(
+                    playlist = playlist,
+                    hintText = hintText,
+                    missingWithUrlCount = missingWithUrlCount,
+                    landscapeSide = true,
+                    onDownloadMissing = onDownloadMissing,
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxHeight()
+                        .verticalScroll(headerScroll),
+                )
+                Box(
+                    Modifier
+                        .padding(vertical = 8.dp)
+                        .width(1.dp)
+                        .fillMaxHeight()
+                        .background(MaterialTheme.colorScheme.outlineVariant),
                 )
             }
-            Text(
-                hintText,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            Column(
                 modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 12.dp)
-                    .padding(top = 4.dp, bottom = 4.dp),
-            )
-            if (missingWithUrlCount > 0) {
-                Surface(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 12.dp, vertical = 4.dp),
-                    color = MaterialTheme.colorScheme.secondaryContainer,
-                    shape = MaterialTheme.shapes.medium,
-                ) {
-                    Row(
-                        Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Text(
-                            "Нет $missingWithUrlCount ${if (missingWithUrlCount == 1) "файла" else "файлов"} на устройстве — можно скачать по ссылкам.",
-                            style = MaterialTheme.typography.bodySmall,
-                            modifier = Modifier.weight(1f),
-                        )
-                        TextButton(
-                            onClick = {
-                                busyMessage = "Скачивание…"
-                                viewModel.downloadMissingUserMediaPlaylistFiles(
-                                    playlistId,
-                                    onProgress = { done, total ->
-                                        busyMessage = "Скачивание $done / $total…"
-                                    },
-                                    onDone = { ok, fail ->
-                                        busyMessage = null
-                                        val msg = when {
-                                            fail == 0 -> "Скачано файлов: $ok"
-                                            ok == 0 -> "Не удалось скачать файлы"
-                                            else -> "Скачано $ok, ошибок $fail"
-                                        }
-                                        Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
-                                    },
-                                )
-                            },
-                        ) {
-                            Text("Скачать")
-                        }
-                    }
+                    .weight(1f)
+                    .fillMaxHeight(),
+            ) {
+                if (!playlistSideBySide) {
+                    PlaylistDetailChrome(
+                        playlist = playlist,
+                        hintText = hintText,
+                        missingWithUrlCount = missingWithUrlCount,
+                        landscapeSide = false,
+                        onDownloadMissing = onDownloadMissing,
+                        modifier = Modifier.fillMaxWidth(),
+                    )
                 }
-            }
             LazyColumn(
                 modifier = Modifier
                     .weight(1f)
@@ -990,6 +1054,7 @@ fun UserMediaPlaylistDetailScreen(
                     }
                 }
                 }
+            }
             }
         }
     }
