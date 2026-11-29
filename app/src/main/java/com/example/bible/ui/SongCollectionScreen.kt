@@ -418,6 +418,7 @@ fun SongCollectionScreen(
     onBack: () -> Unit,
     onOpenLists: () -> Unit = {},
     onOpenPesnVozrozhdeniya: () -> Unit = {},
+    onOpenSong: ((SongItem) -> Unit)? = null,
     initialSongId: String? = null,
 ) {
     val context = LocalContext.current
@@ -891,7 +892,7 @@ fun SongCollectionScreen(
                                         shareSelectedIds.add(song.id)
                                     }
                                 } else {
-                                    selectedSong = song
+                                    if (onOpenSong != null) onOpenSong(song) else selectedSong = song
                                 }
                             },
                             onDelete = { deleteTarget = song },
@@ -946,7 +947,9 @@ fun SongCollectionScreen(
                 song = selectedSong!!,
                 allTags = sortedTags,
                 onAddTag = { viewModel.addSongTag(it) },
-                onBack = { selectedSong = null },
+                onBack = {
+                    if (!initialSongId.isNullOrBlank()) onBack() else selectedSong = null
+                },
                 onEdit = { updated ->
                     viewModel.saveSong(updated)
                     selectedSong = updated
