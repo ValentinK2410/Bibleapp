@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_genesis_39",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 39,
+  "title": "Бытие 39 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_39.mp3",
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14269,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20673,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27258,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37324,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51033,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62901,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69405,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78131,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90959,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97243,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102306,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 111852,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115455,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129304,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 133226,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138550,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 147676,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 156962,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 166108,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175554,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 183419,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 190343,
+      "verseStart": 23
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "align-genesis-GRK-43",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 43,
+  "title": "Бытие 43 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/01_43.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3002,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6124,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18532,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29179,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37844,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 48231,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 57217,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 78390,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 93200,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 106208,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 112032,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 130904,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 144473,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 149996,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 164526,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 178114,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 195786,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 205972,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 227266,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 235872,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 243436,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 259066,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 271274,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 288705,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 300013,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 309199,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 319125,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 329932,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 338678,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 355228,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 365375,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 372659,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 388329,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 398896,
+      "verseStart": 34,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "gh_nrt_genesis_26",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 26,
+  "title": "Бытие 26 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_26.mp3",
+  "cues": [
+    {
+      "timeMs": 5004,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14170,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21155,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33143,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45772,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53357,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55779,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70669,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81036,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93665,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102751,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115440,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123405,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129569,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137055,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 145921,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 151865,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 157389,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 171198,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 177723,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 188730,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 195615,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 209184,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 211606,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 226536,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 235042,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 243828,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 249792,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 260060,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 271788,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 275710,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 283115,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 291861,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 299947,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 308633,
+      "verseStart": 35
+    }
+  ]
+}

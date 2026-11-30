@@ -1,0 +1,91 @@
+{
+  "id": "gh_nrt_genesis_12",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 12,
+  "title": "Бытие 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13529,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21013,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30839,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40185,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52813,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60398,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69944,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82191,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89996,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96560,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102804,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 109989,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117734,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 123017,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 130522,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 139968,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 146632,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 155037,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164563,
+      "verseStart": 20
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "gh_bti_genesis_11",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 11,
+  "title": "Бытие 11 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_11.mp3",
+  "cues": [
+    {
+      "timeMs": 3963,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13609,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20094,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35504,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51195,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60421,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76912,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87179,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95925,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 113517,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125445,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 135051,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139914,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 150201,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 154664,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 164611,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170795,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 181022,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 185645,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 195492,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 201156,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 210622,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 215045,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 224512,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 230135,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 240743,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 251029,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 265439,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 271743,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 284432,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 292217,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 313432,
+      "verseStart": 32
+    }
+  ]
+}

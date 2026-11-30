@@ -1,0 +1,83 @@
+{
+  "id": "gh_syn_genesis_20",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "01_20.mp3",
+  "cues": [
+    {
+      "timeMs": 8186,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18572,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30520,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43189,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52595,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65544,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80193,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 103649,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 116057,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 132628,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 140634,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 149960,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 159847,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 174556,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 186004,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 193349,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 211341,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 222428,
+      "verseStart": 18
+    }
+  ]
+}

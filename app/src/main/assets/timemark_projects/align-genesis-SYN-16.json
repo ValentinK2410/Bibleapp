@@ -1,0 +1,91 @@
+{
+  "id": "align-genesis-SYN-16",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 16,
+  "title": "Бытие 16 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/01_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6964,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15990,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33321,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 50672,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60358,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 80531,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 101444,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 110270,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 123458,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 131443,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 143751,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 158821,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 173430,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 190441,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 205891,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 215817,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

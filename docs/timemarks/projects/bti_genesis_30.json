@@ -1,0 +1,183 @@
+{
+  "id": "gh_bti_genesis_30",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 30,
+  "title": "Бытие 30 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_30.mp3",
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14930,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25398,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37546,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45111,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49594,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65905,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73671,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88021,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98087,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103131,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112237,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117521,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131771,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 151284,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172439,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 197576,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 205801,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 224514,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 230038,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 247150,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 255155,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 264362,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 271747,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 284195,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 294322,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 305010,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 319880,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 325664,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 332689,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 350201,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 365331,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 381042,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 398394,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 404558,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 425652,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 440303,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 452291,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 465940,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 474106,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 491578,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 501985,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 514113,
+      "verseStart": 43
+    }
+  ]
+}

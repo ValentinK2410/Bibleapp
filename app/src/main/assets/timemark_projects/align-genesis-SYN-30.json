@@ -1,0 +1,226 @@
+{
+  "id": "align-genesis-SYN-30",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 30,
+  "title": "Бытие 30 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/01_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3883,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18732,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26978,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38866,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47231,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51574,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 63062,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70166,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82454,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 90700,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 95903,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 101867,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 108291,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 119739,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 135829,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 155182,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 170052,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 177317,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 190245,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 195669,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 209638,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 214861,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 222767,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 230452,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 239918,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 252006,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 264214,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 277723,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 284027,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 291652,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 303720,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 318610,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 337602,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 355914,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 361838,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 378509,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 389896,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 401504,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 412411,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 420717,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 436187,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 446734,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 457221,
+      "verseStart": 43,
+      "attachments": []
+    }
+  ]
+}

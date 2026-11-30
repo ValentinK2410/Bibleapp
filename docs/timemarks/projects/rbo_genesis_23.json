@@ -1,0 +1,91 @@
+{
+  "id": "gh_rbo_genesis_23",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 23,
+  "title": "Бытие 23 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_23.mp3",
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8626,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20954,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25798,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35464,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39427,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52656,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56319,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66766,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80916,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89922,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105753,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108294,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121263,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 122804,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135994,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 150403,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 161671,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 166875,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 178263,
+      "verseStart": 20
+    }
+  ]
+}

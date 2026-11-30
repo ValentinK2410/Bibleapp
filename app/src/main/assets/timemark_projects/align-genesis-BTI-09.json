@@ -1,0 +1,156 @@
+{
+  "id": "align-genesis-BTI-09",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 9,
+  "title": "Бытие 9 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/01_09.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14470,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31962,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42970,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50615,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71850,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 85160,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 97548,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 102071,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 109457,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 122806,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 144721,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 160052,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 169178,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 175943,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 197678,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 216992,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 235685,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 247313,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 256680,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 263705,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 272191,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 285540,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 310978,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 319103,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 331072,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 340278,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 354088,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 359291,
+      "verseStart": 29,
+      "attachments": []
+    }
+  ]
+}

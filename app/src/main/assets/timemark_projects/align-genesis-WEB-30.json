@@ -1,0 +1,226 @@
+{
+  "id": "align-genesis-WEB-30",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 30,
+  "title": "Бытие 30 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/01_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12289,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21215,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30101,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35084,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38287,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49274,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 53777,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 64044,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 69929,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 73871,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 79695,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 82938,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 91884,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 104372,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 119383,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 132032,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 137616,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 146101,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 151345,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 163554,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 169818,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 175402,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 181246,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 189251,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 198758,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 206143,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 216650,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 220953,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 226177,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 238866,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 251775,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 266225,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 280455,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 285618,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 299668,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 307974,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 319201,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 329248,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 336634,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 350343,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 360930,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 368236,
+      "verseStart": 43,
+      "attachments": []
+    }
+  ]
+}

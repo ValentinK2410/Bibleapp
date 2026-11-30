@@ -1,0 +1,183 @@
+{
+  "id": "gh_web_genesis_30",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 30,
+  "title": "Бытие 30 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_30.mp3",
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12289,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21215,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30101,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35084,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38287,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49274,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53777,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64044,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69929,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73871,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 79695,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82938,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 91884,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 104372,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 119383,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 132032,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 137616,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 146101,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 151345,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 163554,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 169818,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 175402,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 181246,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 189251,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 198758,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 206143,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 216650,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 220953,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 226177,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 238866,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 251775,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 266225,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 280455,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 285618,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 299668,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 307974,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 319201,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 329248,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 336634,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 350343,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 360930,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 368236,
+      "verseStart": 43
+    }
+  ]
+}

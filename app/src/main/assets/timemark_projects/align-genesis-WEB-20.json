@@ -1,0 +1,101 @@
+{
+  "id": "align-genesis-WEB-20",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/01_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11287,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18452,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28459,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34283,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44870,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 57478,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71967,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82554,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97244,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 103228,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 111333,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 119779,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 133328,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 141473,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 146917,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 162487,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 169852,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

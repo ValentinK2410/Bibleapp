@@ -1,0 +1,163 @@
+{
+  "id": "gh_bti_genesis_42",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 42,
+  "title": "Бытие 42 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_42.mp3",
+  "cues": [
+    {
+      "timeMs": 3162,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15750,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26077,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26277,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43588,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55216,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69645,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 93800,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100245,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112873,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120578,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128343,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 135948,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 152378,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 159483,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 171571,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192244,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 196927,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 205653,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 216279,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 231929,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 251282,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 266512,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 274097,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 288326,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 304116,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 311261,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 322508,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 342581,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 350646,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 358091,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 362834,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 373140,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 388190,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 405381,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 426255,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 445547,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 457275,
+      "verseStart": 38
+    }
+  ]
+}

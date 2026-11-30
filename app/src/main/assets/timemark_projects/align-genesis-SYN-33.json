@@ -1,0 +1,111 @@
+{
+  "id": "align-genesis-SYN-33",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 33,
+  "title": "Бытие 33 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/01_33.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4363,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19454,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30381,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39628,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50555,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63504,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68307,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 79415,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 94145,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 100990,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 119923,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 132752,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 139917,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 153406,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 166916,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 182226,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 187830,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 200679,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 212807,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 222614,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_genesis_48",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 48,
+  "title": "Бытие 48 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "01_48.mp3",
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15371,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26679,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38308,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54479,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71992,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84841,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 100973,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 108018,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 122869,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 136439,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 146986,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 155833,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 169803,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 189317,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 206129,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 227885,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 246978,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 259367,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 282104,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 301198,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 313246,
+      "verseStart": 22
+    }
+  ]
+}

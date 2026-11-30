@@ -1,0 +1,111 @@
+{
+  "id": "align-genesis-NRT-12",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 12,
+  "title": "Бытие 12 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/01_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13529,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21013,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30839,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40185,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52813,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60398,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 69944,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82191,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89996,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 96560,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 102804,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 109989,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 117734,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 123017,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 130522,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 139968,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 146632,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 155037,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 164563,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

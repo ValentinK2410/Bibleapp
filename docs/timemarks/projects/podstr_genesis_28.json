@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_genesis_28",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 28,
+  "title": "Бытие 28 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_28.mp3",
+  "cues": [
+    {
+      "timeMs": 2242,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13509,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25898,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34063,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47273,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61562,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80375,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87280,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93985,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106793,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 112297,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126067,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139296,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 157168,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 170477,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 186108,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 195755,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 207082,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 218870,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 227296,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 242407,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 248591,
+      "verseStart": 22
+    }
+  ]
+}

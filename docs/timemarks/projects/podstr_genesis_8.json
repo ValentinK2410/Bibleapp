@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_genesis_8",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 8,
+  "title": "Бытие 8 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_08.mp3",
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15871,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24036,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33683,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41508,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51915,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58940,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67426,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75491,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93844,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101489,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114638,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125045,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 143117,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 151903,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154605,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 161750,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 182063,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 187787,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 198955,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 212384,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 234159,
+      "verseStart": 22
+    }
+  ]
+}

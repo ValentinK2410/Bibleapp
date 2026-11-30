@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_genesis_8",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 8,
+  "title": "Бытие 8 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_08.mp3",
+  "cues": [
+    {
+      "timeMs": 2161,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13729,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20353,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29039,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36064,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46171,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51974,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58218,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63822,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78712,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84576,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96264,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105230,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122081,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 128505,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 131487,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137591,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 153782,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 158124,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 168451,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 177317,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 196650,
+      "verseStart": 22
+    }
+  ]
+}

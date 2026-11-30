@@ -1,0 +1,123 @@
+{
+  "id": "gh_podstr_genesis_45",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 45,
+  "title": "Бытие 45 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_45.mp3",
+  "cues": [
+    {
+      "timeMs": 3342,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18232,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26297,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39665,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53354,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66022,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74808,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 86175,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101705,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 116874,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 130343,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 142271,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150096,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161443,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 171129,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 179314,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 190581,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 202489,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 216398,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 230487,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 237551,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 247958,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 259265,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 274615,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 282460,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 289704,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 302332,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 317482,
+      "verseStart": 28
+    }
+  ]
+}

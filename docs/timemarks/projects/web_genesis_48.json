@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_genesis_48",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 48,
+  "title": "Бытие 48 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_48.mp3",
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12969,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21935,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29340,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43069,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55558,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64584,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81655,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86879,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98167,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107253,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116359,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122043,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131689,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 143958,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154765,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 171836,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 182564,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 189829,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 207561,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 220029,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 230256,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-genesis-WEB-13",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 13,
+  "title": "Бытие 13 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/01_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9027,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12990,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20515,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28201,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32504,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39850,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 49237,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 57623,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 69712,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 84643,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92949,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 100895,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 106279,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 118008,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 124073,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 133640,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 141886,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "align-genesis-WEB-46",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 46,
+  "title": "Бытие 46 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/01_46.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3342,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11908,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23196,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34864,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 46152,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56860,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65626,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75793,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 84019,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89142,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 98229,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 103072,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 116661,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 121905,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 127129,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 138056,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 146422,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 157230,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 165956,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 170839,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 179905,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 190933,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 196997,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 199619,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 205483,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 214970,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 225417,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 236485,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 244130,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 255878,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 264605,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 275952,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 285119,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 289922,
+      "verseStart": 34,
+      "attachments": []
+    }
+  ]
+}

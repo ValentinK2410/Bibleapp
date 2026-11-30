@@ -1,0 +1,121 @@
+{
+  "id": "align-genesis-WEB-06",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 6,
+  "title": "Бытие 6 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/01_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2962,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8887,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16492,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28901,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43972,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56221,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62265,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77456,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82240,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 90146,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 95089,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 101314,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 108179,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 120828,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 129694,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 140762,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 154873,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 170064,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 179911,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 190919,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 203168,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 213595,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

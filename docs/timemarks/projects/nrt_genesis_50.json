@@ -1,0 +1,115 @@
+{
+  "id": "gh_nrt_genesis_50",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 50,
+  "title": "Бытие 50 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_50.mp3",
+  "cues": [
+    {
+      "timeMs": 3362,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8466,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15550,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23856,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34643,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49012,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55597,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63562,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73289,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78672,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87978,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101727,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105150,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119019,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131187,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 141534,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 148238,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 168772,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 174315,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 180159,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 190886,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 204155,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 209118,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 219045,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 233154,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 244782,
+      "verseStart": 26
+    }
+  ]
+}

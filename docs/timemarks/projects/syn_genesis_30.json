@@ -1,0 +1,183 @@
+{
+  "id": "gh_syn_genesis_30",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 30,
+  "title": "Бытие 30 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "01_30.mp3",
+  "cues": [
+    {
+      "timeMs": 3883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18732,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26978,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38866,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47231,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51574,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63062,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70166,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82454,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90700,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95903,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101867,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108291,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119739,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135829,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155182,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170052,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 177317,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 190245,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 195669,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 209638,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 214861,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 222767,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 230452,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 239918,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 252006,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 264214,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 277723,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 284027,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 291652,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 303720,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 318610,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 337602,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 355914,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 361838,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 378509,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 389896,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 401504,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 412411,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 420717,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 436187,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 446734,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 457221,
+      "verseStart": 43
+    }
+  ]
+}

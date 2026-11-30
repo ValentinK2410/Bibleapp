@@ -1,0 +1,103 @@
+{
+  "id": "gh_web_genesis_40",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 40,
+  "title": "Бытие 40 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_40.mp3",
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10407,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17091,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23756,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32001,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44249,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49612,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58118,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71347,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77451,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86056,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94081,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 100105,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111833,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 120799,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 129424,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138851,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 147917,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 154301,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164748,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175655,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 181939,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 187162,
+      "verseStart": 23
+    }
+  ]
+}

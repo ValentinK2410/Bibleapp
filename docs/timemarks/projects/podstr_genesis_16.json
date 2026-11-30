@@ -1,0 +1,75 @@
+{
+  "id": "gh_podstr_genesis_16",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 16,
+  "title": "Бытие 16 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_16.mp3",
+  "cues": [
+    {
+      "timeMs": 3423,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10748,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24658,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42471,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50137,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66049,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80639,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88765,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 102736,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110861,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118747,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131697,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141464,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 152852,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 162539,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172787,
+      "verseStart": 16
+    }
+  ]
+}

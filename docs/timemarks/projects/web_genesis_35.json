@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_genesis_35",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 35,
+  "title": "Бытие 35 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_35.mp3",
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15731,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25398,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36825,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46952,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56319,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64044,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74672,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85179,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91003,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103952,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117441,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125487,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130150,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 141037,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 146841,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156108,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 164374,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 175601,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 181025,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 189151,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 195375,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 207944,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 216590,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 219732,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 224435,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 235282,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 243948,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 248131,
+      "verseStart": 29
+    }
+  ]
+}

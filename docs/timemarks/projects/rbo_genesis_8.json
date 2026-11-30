@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_genesis_8",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 8,
+  "title": "Бытие 8 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_08.mp3",
+  "cues": [
+    {
+      "timeMs": 4143,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16612,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23657,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32162,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38567,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49334,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54178,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62263,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68308,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78275,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82778,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91324,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 97768,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110977,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 116001,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 118182,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 123846,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 135895,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 141018,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 148884,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 157450,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 174762,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "gh_rbo_genesis_7",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 7,
+  "title": "Бытие 7 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_07.mp3",
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14830,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27479,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36505,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49114,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52376,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56939,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64064,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70348,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76672,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80795,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 93844,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 99008,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110155,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 123364,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 130529,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 139715,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 148622,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 153745,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 160570,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 166874,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 177681,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 185467,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 198976,
+      "verseStart": 24
+    }
+  ]
+}

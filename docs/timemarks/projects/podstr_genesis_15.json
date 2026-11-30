@@ -1,0 +1,95 @@
+{
+  "id": "gh_podstr_genesis_15",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 15,
+  "title": "Бытие 15 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_15.mp3",
+  "cues": [
+    {
+      "timeMs": 2522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15610,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27417,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35942,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46649,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61798,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68622,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79008,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85773,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96619,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109547,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117132,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127178,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 139646,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150112,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154975,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 162600,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 174867,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 190177,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 194439,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 198462,
+      "verseStart": 21
+    }
+  ]
+}

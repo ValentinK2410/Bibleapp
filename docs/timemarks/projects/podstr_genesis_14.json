@@ -1,0 +1,107 @@
+{
+  "id": "gh_podstr_genesis_14",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 14,
+  "title": "Бытие 14 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_14.mp3",
+  "cues": [
+    {
+      "timeMs": 3382,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13930,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27459,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34124,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42389,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62043,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68828,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82177,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93805,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107595,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120483,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126588,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 134733,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 148303,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 160171,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172199,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 180785,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 195555,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 203761,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 211907,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 220933,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 228798,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 237024,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 246911,
+      "verseStart": 24
+    }
+  ]
+}

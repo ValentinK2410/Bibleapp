@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_genesis_20",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_20.mp3",
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16332,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33144,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 50476,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60904,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74533,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90885,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 109839,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 121967,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 142362,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 151268,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 160275,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 169962,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 186494,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 197221,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 206188,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 223420,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 235168,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "gh_bti_genesis_4",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 4,
+  "title": "Бытие 4 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_04.mp3",
+  "cues": [
+    {
+      "timeMs": 2402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16390,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25636,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30499,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43228,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54975,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63540,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83193,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100044,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 111311,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 123399,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 133905,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 147194,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154618,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 166506,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 191022,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 201508,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 214957,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 229146,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 235750,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 243615,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 251300,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 266830,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 286903,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 295928,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 312159,
+      "verseStart": 26
+    }
+  ]
+}

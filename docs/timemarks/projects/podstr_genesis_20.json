@@ -1,0 +1,83 @@
+{
+  "id": "gh_podstr_genesis_20",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_20.mp3",
+  "cues": [
+    {
+      "timeMs": 1881,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11548,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22036,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34304,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43050,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54038,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71070,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88382,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98329,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 116182,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 122166,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 133494,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141720,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 156730,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 165436,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172201,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 185951,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 195717,
+      "verseStart": 18
+    }
+  ]
+}

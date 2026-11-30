@@ -1,0 +1,107 @@
+{
+  "id": "gh_nrt_genesis_14",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 14,
+  "title": "Бытие 14 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_14.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13710,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26338,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31402,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37666,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51236,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57640,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68488,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78535,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89663,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99149,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105173,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 111178,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125728,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139577,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148944,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 160012,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172640,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 179725,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 188652,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 197638,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 203542,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 212328,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 222615,
+      "verseStart": 24
+    }
+  ]
+}

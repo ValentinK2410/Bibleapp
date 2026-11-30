@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_genesis_13",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 13,
+  "title": "Бытие 13 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12310,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18694,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27501,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32425,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38230,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45535,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54722,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 65350,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74798,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90830,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 97856,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105361,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110505,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 121294,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 128259,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137306,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 145312,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gh_podstr_genesis_12",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 12,
+  "title": "Бытие 12 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_12.mp3",
+  "cues": [
+    {
+      "timeMs": 5664,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18292,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26757,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37704,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50292,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70264,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79770,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94100,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111711,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118795,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 130142,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 141830,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 151996,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161882,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 169968,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 180294,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 191441,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 201247,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 210773,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 221340,
+      "verseStart": 20
+    }
+  ]
+}

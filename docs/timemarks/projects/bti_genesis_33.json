@@ -1,0 +1,91 @@
+{
+  "id": "gh_bti_genesis_33",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 33,
+  "title": "Бытие 33 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_33.mp3",
+  "cues": [
+    {
+      "timeMs": 4243,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21955,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33083,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44111,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57880,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71830,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77073,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87641,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 102751,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109956,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 124266,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139777,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 147782,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 162412,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 179404,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 194654,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 199178,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 213287,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 224155,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 232661,
+      "verseStart": 20
+    }
+  ]
+}

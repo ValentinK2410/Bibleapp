@@ -1,0 +1,95 @@
+{
+  "id": "gh_nrt_genesis_15",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 15,
+  "title": "Бытие 15 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3382,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12848,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26437,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32961,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41507,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53695,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58238,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67324,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74548,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86056,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95242,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100685,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108370,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119938,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126622,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 132205,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 139690,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 149457,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 160544,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 163626,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 166007,
+      "verseStart": 21
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_genesis_6",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 6,
+  "title": "Бытие 6 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_06.mp3",
+  "cues": [
+    {
+      "timeMs": 3583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9948,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19855,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37108,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57023,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 67751,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78619,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 102457,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 108521,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121571,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 127636,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132339,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 140345,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 158779,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 170247,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 178694,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 198669,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 213160,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 223347,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 238639,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 249387,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 262276,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "align-genesis-BTI-16",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 16,
+  "title": "Бытие 16 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/01_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3983,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18654,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 39310,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 55282,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 70954,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 90889,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 104219,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 112586,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 125836,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 132821,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 142949,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 158781,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 175293,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 190024,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 200072,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 206157,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}
