@@ -1,0 +1,91 @@
+{
+  "id": "align-leviticus-RBO-17",
+  "translationCode": "RBO",
+  "bookId": "leviticus",
+  "chapter": 17,
+  "title": "Левит 17 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/03_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7725,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16111,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23616,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45970,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 60740,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 74549,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 87717,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 98705,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 109392,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 127043,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 143474,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 155142,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 170612,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 194587,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 214180,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

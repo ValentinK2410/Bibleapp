@@ -1,0 +1,79 @@
+{
+  "id": "gh_syn_leviticus_3",
+  "translationCode": "SYN",
+  "bookId": "leviticus",
+  "chapter": 3,
+  "title": "Левит 3 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "03_03.mp3",
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17572,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32903,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43850,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56279,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70309,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82677,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89382,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 104012,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120723,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 131891,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139556,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146361,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 159570,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 169597,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 180364,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 191552,
+      "verseStart": 17
+    }
+  ]
+}

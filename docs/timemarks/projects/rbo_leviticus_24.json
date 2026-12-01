@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_leviticus_24",
+  "translationCode": "RBO",
+  "bookId": "leviticus",
+  "chapter": 24,
+  "title": "Левит 24 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "03_24.mp3",
+  "cues": [
+    {
+      "timeMs": 5924,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8726,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19954,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39307,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46872,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57440,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66226,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76753,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88321,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108175,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119703,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136134,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141758,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 144220,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 157829,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 166995,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 186709,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 191853,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 199498,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 204801,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 216850,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 227697,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238665,
+      "verseStart": 23
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "align-leviticus-GRK-12",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/03_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7605,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17753,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21015,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32703,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 41890,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54139,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63825,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

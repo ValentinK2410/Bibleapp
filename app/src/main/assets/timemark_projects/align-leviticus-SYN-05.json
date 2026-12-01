@@ -1,0 +1,106 @@
+{
+  "id": "align-leviticus-SYN-05",
+  "translationCode": "SYN",
+  "bookId": "leviticus",
+  "chapter": 5,
+  "title": "Левит 5 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/03_05.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3182,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17032,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33443,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 48633,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 68087,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74331,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 89681,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 107354,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 121943,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 134372,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 147781,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 170977,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 183346,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 201078,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 204560,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 226095,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 244227,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 257676,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 273907,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

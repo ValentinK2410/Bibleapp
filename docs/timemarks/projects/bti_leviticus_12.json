@@ -1,0 +1,43 @@
+{
+  "id": "gh_bti_leviticus_12",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4283,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6144,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22516,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27640,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46293,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64426,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84140,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 109518,
+      "verseStart": 8
+    }
+  ]
+}

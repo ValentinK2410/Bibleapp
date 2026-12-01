@@ -1,0 +1,96 @@
+{
+  "id": "align-leviticus-GRK-03",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 3,
+  "title": "Левит 3 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/03_03.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3683,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13330,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26320,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36567,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47656,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58224,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65769,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71534,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 81481,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 96872,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 107300,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 114426,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 118268,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 127916,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 138584,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 149011,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 157158,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

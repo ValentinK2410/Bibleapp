@@ -1,0 +1,75 @@
+{
+  "id": "gh_rbo_leviticus_2",
+  "translationCode": "RBO",
+  "bookId": "leviticus",
+  "chapter": 2,
+  "title": "Левит 2 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "03_02.mp3",
+  "cues": [
+    {
+      "timeMs": 5004,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16932,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38267,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48775,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 64646,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75334,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 83140,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 92346,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 102093,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 114902,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 124729,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 135917,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146885,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161616,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 172844,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 180269,
+      "verseStart": 16
+    }
+  ]
+}

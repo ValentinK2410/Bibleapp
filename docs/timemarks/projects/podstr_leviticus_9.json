@@ -1,0 +1,107 @@
+{
+  "id": "gh_podstr_leviticus_9",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 9,
+  "title": "Левит 9 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "03_09.mp3",
+  "cues": [
+    {
+      "timeMs": 6345,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12409,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21816,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32003,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42571,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52098,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60244,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76356,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82000,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94689,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105777,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111181,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 119927,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126192,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 132116,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 141443,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 145186,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 153011,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 164360,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 172546,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 178510,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 187557,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 195943,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 205289,
+      "verseStart": 24
+    }
+  ]
+}

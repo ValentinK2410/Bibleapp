@@ -1,0 +1,131 @@
+{
+  "id": "align-leviticus-GRK-09",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 9,
+  "title": "Левит 9 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/03_09.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6345,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12409,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21816,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32003,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42571,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52098,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60244,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 76356,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82000,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94689,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 105777,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 111181,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 119927,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 126192,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 132116,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 141443,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 145186,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 153011,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 164360,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 172546,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 178510,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 187557,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 195943,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 205289,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}

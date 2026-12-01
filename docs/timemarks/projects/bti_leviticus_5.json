@@ -1,0 +1,87 @@
+{
+  "id": "gh_bti_leviticus_5",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 5,
+  "title": "Левит 5 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_05.mp3",
+  "cues": [
+    {
+      "timeMs": 3943,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 25797,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 44649,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 60760,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 75449,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 83094,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 108451,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 127703,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 140391,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 154280,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 174173,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 200270,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 222585,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 248201,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 251944,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 279942,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 309962,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 328814,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 366498,
+      "verseStart": 19
+    }
+  ]
+}

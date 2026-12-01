@@ -1,0 +1,191 @@
+{
+  "id": "align-leviticus-WEB-08",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 8,
+  "title": "Левит 8 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/03_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3262,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5604,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15270,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21274,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28879,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35264,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39967,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 52955,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59480,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 71148,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 78512,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 88359,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 93763,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 102629,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 109953,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 125484,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 135270,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 144477,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 151041,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 155984,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 162128,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 177959,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 185044,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 196872,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 211661,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 221028,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 234156,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 242762,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 255411,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 267018,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 284910,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 300781,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 305284,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 316752,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 323656,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 335784,
+      "verseStart": 36,
+      "attachments": []
+    }
+  ]
+}

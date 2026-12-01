@@ -1,0 +1,91 @@
+{
+  "id": "gh_nrt_leviticus_10",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 10,
+  "title": "Левит 10 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "03_10.mp3",
+  "cues": [
+    {
+      "timeMs": 7245,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19514,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24257,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37346,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48874,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54738,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73692,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87441,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89202,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100891,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105434,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110417,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 126829,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 136075,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150585,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 165456,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 176163,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 187431,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 194176,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 208506,
+      "verseStart": 20
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "gh_web_leviticus_5",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 5,
+  "title": "Левит 5 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "03_05.mp3",
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12369,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27719,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38647,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51516,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57900,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73511,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85460,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94606,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104893,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115140,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 133393,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 145682,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 157670,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 160272,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 178124,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192995,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 204243,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 218873,
+      "verseStart": 19
+    }
+  ]
+}

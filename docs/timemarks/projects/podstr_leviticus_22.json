@@ -1,0 +1,143 @@
+{
+  "id": "gh_podstr_leviticus_22",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 22,
+  "title": "Левит 22 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "03_22.mp3",
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7085,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16791,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30741,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44810,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53897,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62943,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68466,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73370,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82296,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88300,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96786,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102549,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115438,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 122823,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 128267,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 135792,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 138374,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 154024,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 159208,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 164011,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 176680,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 189068,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 195632,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 203978,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 213024,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 215446,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 226773,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 231637,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 236500,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 242604,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 247387,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 255013,
+      "verseStart": 33
+    }
+  ]
+}

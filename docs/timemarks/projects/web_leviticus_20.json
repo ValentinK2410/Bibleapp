@@ -1,0 +1,119 @@
+{
+  "id": "gh_web_leviticus_20",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 20,
+  "title": "Левит 20 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "03_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5424,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21654,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34162,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41427,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54015,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66364,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72448,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78512,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88598,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98465,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107951,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117397,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 128504,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138471,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 143734,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154461,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 171753,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 185222,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 196049,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 204814,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 214160,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 222486,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 231272,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 244260,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 262092,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 271778,
+      "verseStart": 27
+    }
+  ]
+}

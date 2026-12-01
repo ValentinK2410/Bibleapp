@@ -3024,6 +3024,276 @@
       "file": "projects/bti_jude_1.json"
     },
     {
+      "id": "gh_bti_leviticus_1",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 1,
+      "title": "Левит 1 · Кулаковых",
+      "cueCount": 17,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_1.json"
+    },
+    {
+      "id": "gh_bti_leviticus_10",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 10,
+      "title": "Левит 10 · Кулаковых",
+      "cueCount": 20,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_10.json"
+    },
+    {
+      "id": "gh_bti_leviticus_11",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 11,
+      "title": "Левит 11 · Кулаковых",
+      "cueCount": 47,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_11.json"
+    },
+    {
+      "id": "gh_bti_leviticus_12",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 12,
+      "title": "Левит 12 · Кулаковых",
+      "cueCount": 8,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_12.json"
+    },
+    {
+      "id": "gh_bti_leviticus_13",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 13,
+      "title": "Левит 13 · Кулаковых",
+      "cueCount": 58,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_13.json"
+    },
+    {
+      "id": "gh_bti_leviticus_14",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 14,
+      "title": "Левит 14 · Кулаковых",
+      "cueCount": 56,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_14.json"
+    },
+    {
+      "id": "gh_bti_leviticus_15",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 15,
+      "title": "Левит 15 · Кулаковых",
+      "cueCount": 33,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_15.json"
+    },
+    {
+      "id": "gh_bti_leviticus_16",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 16,
+      "title": "Левит 16 · Кулаковых",
+      "cueCount": 34,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_16.json"
+    },
+    {
+      "id": "gh_bti_leviticus_17",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 17,
+      "title": "Левит 17 · Кулаковых",
+      "cueCount": 16,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_17.json"
+    },
+    {
+      "id": "gh_bti_leviticus_18",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 18,
+      "title": "Левит 18 · Кулаковых",
+      "cueCount": 30,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_18.json"
+    },
+    {
+      "id": "gh_bti_leviticus_19",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 19,
+      "title": "Левит 19 · Кулаковых",
+      "cueCount": 37,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_19.json"
+    },
+    {
+      "id": "gh_bti_leviticus_2",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 2,
+      "title": "Левит 2 · Кулаковых",
+      "cueCount": 16,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_2.json"
+    },
+    {
+      "id": "gh_bti_leviticus_20",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 20,
+      "title": "Левит 20 · Кулаковых",
+      "cueCount": 27,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_20.json"
+    },
+    {
+      "id": "gh_bti_leviticus_21",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 21,
+      "title": "Левит 21 · Кулаковых",
+      "cueCount": 24,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_21.json"
+    },
+    {
+      "id": "gh_bti_leviticus_22",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 22,
+      "title": "Левит 22 · Кулаковых",
+      "cueCount": 33,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_22.json"
+    },
+    {
+      "id": "gh_bti_leviticus_23",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 23,
+      "title": "Левит 23 · Кулаковых",
+      "cueCount": 44,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_23.json"
+    },
+    {
+      "id": "gh_bti_leviticus_24",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 24,
+      "title": "Левит 24 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_24.json"
+    },
+    {
+      "id": "gh_bti_leviticus_25",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 25,
+      "title": "Левит 25 · Кулаковых",
+      "cueCount": 55,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_25.json"
+    },
+    {
+      "id": "gh_bti_leviticus_26",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 26,
+      "title": "Левит 26 · Кулаковых",
+      "cueCount": 46,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_26.json"
+    },
+    {
+      "id": "gh_bti_leviticus_27",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 27,
+      "title": "Левит 27 · Кулаковых",
+      "cueCount": 34,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_27.json"
+    },
+    {
+      "id": "gh_bti_leviticus_3",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 3,
+      "title": "Левит 3 · Кулаковых",
+      "cueCount": 17,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_3.json"
+    },
+    {
+      "id": "gh_bti_leviticus_4",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 4,
+      "title": "Левит 4 · Кулаковых",
+      "cueCount": 35,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_4.json"
+    },
+    {
+      "id": "gh_bti_leviticus_5",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 5,
+      "title": "Левит 5 · Кулаковых",
+      "cueCount": 19,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_5.json"
+    },
+    {
+      "id": "gh_bti_leviticus_6",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 6,
+      "title": "Левит 6 · Кулаковых",
+      "cueCount": 30,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_6.json"
+    },
+    {
+      "id": "gh_bti_leviticus_7",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 7,
+      "title": "Левит 7 · Кулаковых",
+      "cueCount": 38,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_7.json"
+    },
+    {
+      "id": "gh_bti_leviticus_8",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 8,
+      "title": "Левит 8 · Кулаковых",
+      "cueCount": 36,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_8.json"
+    },
+    {
+      "id": "gh_bti_leviticus_9",
+      "translationCode": "BTI",
+      "bookId": "leviticus",
+      "chapter": 9,
+      "title": "Левит 9 · Кулаковых",
+      "cueCount": 24,
+      "narratorId": "bti",
+      "file": "projects/bti_leviticus_9.json"
+    },
+    {
       "id": "gh_bti_luke_1",
       "translationCode": "BTI",
       "bookId": "luke",
@@ -11004,6 +11274,276 @@
       "file": "projects/nrt_jude_1.json"
     },
     {
+      "id": "gh_nrt_leviticus_1",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 1,
+      "title": "Левит 1 · Новый русский",
+      "cueCount": 17,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_1.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_10",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 10,
+      "title": "Левит 10 · Новый русский",
+      "cueCount": 20,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_10.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_11",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 11,
+      "title": "Левит 11 · Новый русский",
+      "cueCount": 47,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_11.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_12",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 12,
+      "title": "Левит 12 · Новый русский",
+      "cueCount": 8,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_12.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_13",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 13,
+      "title": "Левит 13 · Новый русский",
+      "cueCount": 59,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_13.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_14",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 14,
+      "title": "Левит 14 · Новый русский",
+      "cueCount": 57,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_14.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_15",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 15,
+      "title": "Левит 15 · Новый русский",
+      "cueCount": 33,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_15.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_16",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 16,
+      "title": "Левит 16 · Новый русский",
+      "cueCount": 34,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_16.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_17",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 17,
+      "title": "Левит 17 · Новый русский",
+      "cueCount": 16,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_17.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_18",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 18,
+      "title": "Левит 18 · Новый русский",
+      "cueCount": 30,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_18.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_19",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 19,
+      "title": "Левит 19 · Новый русский",
+      "cueCount": 37,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_19.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_2",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 2,
+      "title": "Левит 2 · Новый русский",
+      "cueCount": 16,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_2.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_20",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 20,
+      "title": "Левит 20 · Новый русский",
+      "cueCount": 27,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_20.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_21",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 21,
+      "title": "Левит 21 · Новый русский",
+      "cueCount": 24,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_21.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_22",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 22,
+      "title": "Левит 22 · Новый русский",
+      "cueCount": 33,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_22.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_23",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 23,
+      "title": "Левит 23 · Новый русский",
+      "cueCount": 44,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_23.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_24",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 24,
+      "title": "Левит 24 · Новый русский",
+      "cueCount": 23,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_24.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_25",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 25,
+      "title": "Левит 25 · Новый русский",
+      "cueCount": 55,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_25.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_26",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 26,
+      "title": "Левит 26 · Новый русский",
+      "cueCount": 46,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_26.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_27",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 27,
+      "title": "Левит 27 · Новый русский",
+      "cueCount": 34,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_27.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_3",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 3,
+      "title": "Левит 3 · Новый русский",
+      "cueCount": 17,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_3.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_4",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 4,
+      "title": "Левит 4 · Новый русский",
+      "cueCount": 35,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_4.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_5",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 5,
+      "title": "Левит 5 · Новый русский",
+      "cueCount": 19,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_5.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_6",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 6,
+      "title": "Левит 6 · Новый русский",
+      "cueCount": 30,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_6.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_7",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 7,
+      "title": "Левит 7 · Новый русский",
+      "cueCount": 38,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_7.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_8",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 8,
+      "title": "Левит 8 · Новый русский",
+      "cueCount": 36,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_8.json"
+    },
+    {
+      "id": "gh_nrt_leviticus_9",
+      "translationCode": "NRT",
+      "bookId": "leviticus",
+      "chapter": 9,
+      "title": "Левит 9 · Новый русский",
+      "cueCount": 24,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_leviticus_9.json"
+    },
+    {
       "id": "gh_nrt_luke_1",
       "translationCode": "NRT",
       "bookId": "luke",
@@ -13802,6 +14342,266 @@
       "cueCount": 22,
       "narratorId": "hebrew-ot",
       "file": "projects/podstr_isaiah_8.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_1",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 1,
+      "title": "Левит 1 · Иврит",
+      "cueCount": 17,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_1.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_10",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 10,
+      "title": "Левит 10 · Иврит",
+      "cueCount": 20,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_10.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_11",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 11,
+      "title": "Левит 11 · Иврит",
+      "cueCount": 47,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_11.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_12",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 12,
+      "title": "Левит 12 · Иврит",
+      "cueCount": 8,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_12.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_13",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 13,
+      "title": "Левит 13 · Иврит",
+      "cueCount": 59,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_13.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_14",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 14,
+      "title": "Левит 14 · Иврит",
+      "cueCount": 57,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_14.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_15",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 15,
+      "title": "Левит 15 · Иврит",
+      "cueCount": 33,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_15.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_16",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 16,
+      "title": "Левит 16 · Иврит",
+      "cueCount": 34,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_16.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_17",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 17,
+      "title": "Левит 17 · Иврит",
+      "cueCount": 16,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_17.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_18",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 18,
+      "title": "Левит 18 · Иврит",
+      "cueCount": 30,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_18.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_19",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 19,
+      "title": "Левит 19 · Иврит",
+      "cueCount": 37,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_19.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_2",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 2,
+      "title": "Левит 2 · Иврит",
+      "cueCount": 16,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_2.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_20",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 20,
+      "title": "Левит 20 · Иврит",
+      "cueCount": 27,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_20.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_21",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 21,
+      "title": "Левит 21 · Иврит",
+      "cueCount": 24,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_21.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_22",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 22,
+      "title": "Левит 22 · Иврит",
+      "cueCount": 33,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_22.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_23",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 23,
+      "title": "Левит 23 · Иврит",
+      "cueCount": 44,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_23.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_24",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 24,
+      "title": "Левит 24 · Иврит",
+      "cueCount": 23,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_24.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_25",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 25,
+      "title": "Левит 25 · Иврит",
+      "cueCount": 55,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_25.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_26",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 26,
+      "title": "Левит 26 · Иврит",
+      "cueCount": 46,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_26.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_27",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 27,
+      "title": "Левит 27 · Иврит",
+      "cueCount": 34,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_27.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_3",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 3,
+      "title": "Левит 3 · Иврит",
+      "cueCount": 17,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_3.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_4",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 4,
+      "title": "Левит 4 · Иврит",
+      "cueCount": 35,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_4.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_5",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 5,
+      "title": "Левит 5 · Иврит",
+      "cueCount": 19,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_5.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_7",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 7,
+      "title": "Левит 7 · Иврит",
+      "cueCount": 38,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_7.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_8",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 8,
+      "title": "Левит 8 · Иврит",
+      "cueCount": 36,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_8.json"
+    },
+    {
+      "id": "gh_podstr_leviticus_9",
+      "translationCode": "PODSTR",
+      "bookId": "leviticus",
+      "chapter": 9,
+      "title": "Левит 9 · Иврит",
+      "cueCount": 24,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_leviticus_9.json"
     },
     {
       "id": "gh_rbo_1_corinthians_1",
@@ -16812,6 +17612,276 @@
       "cueCount": 25,
       "narratorId": "rbo",
       "file": "projects/rbo_jude_1.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_1",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 1,
+      "title": "Левит 1 · РБО",
+      "cueCount": 17,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_1.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_10",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 10,
+      "title": "Левит 10 · РБО",
+      "cueCount": 20,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_10.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_11",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 11,
+      "title": "Левит 11 · РБО",
+      "cueCount": 47,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_11.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_12",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 12,
+      "title": "Левит 12 · РБО",
+      "cueCount": 8,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_12.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_13",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 13,
+      "title": "Левит 13 · РБО",
+      "cueCount": 59,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_13.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_14",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 14,
+      "title": "Левит 14 · РБО",
+      "cueCount": 56,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_14.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_15",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 15,
+      "title": "Левит 15 · РБО",
+      "cueCount": 33,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_15.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_16",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 16,
+      "title": "Левит 16 · РБО",
+      "cueCount": 34,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_16.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_17",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 17,
+      "title": "Левит 17 · РБО",
+      "cueCount": 16,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_17.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_18",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 18,
+      "title": "Левит 18 · РБО",
+      "cueCount": 30,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_18.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_19",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 19,
+      "title": "Левит 19 · РБО",
+      "cueCount": 37,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_19.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_2",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 2,
+      "title": "Левит 2 · РБО",
+      "cueCount": 16,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_2.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_20",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 20,
+      "title": "Левит 20 · РБО",
+      "cueCount": 27,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_20.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_21",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 21,
+      "title": "Левит 21 · РБО",
+      "cueCount": 24,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_21.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_22",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 22,
+      "title": "Левит 22 · РБО",
+      "cueCount": 33,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_22.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_23",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 23,
+      "title": "Левит 23 · РБО",
+      "cueCount": 44,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_23.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_24",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 24,
+      "title": "Левит 24 · РБО",
+      "cueCount": 23,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_24.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_25",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 25,
+      "title": "Левит 25 · РБО",
+      "cueCount": 55,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_25.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_26",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 26,
+      "title": "Левит 26 · РБО",
+      "cueCount": 46,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_26.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_27",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 27,
+      "title": "Левит 27 · РБО",
+      "cueCount": 34,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_27.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_3",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 3,
+      "title": "Левит 3 · РБО",
+      "cueCount": 17,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_3.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_4",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 4,
+      "title": "Левит 4 · РБО",
+      "cueCount": 35,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_4.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_5",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 5,
+      "title": "Левит 5 · РБО",
+      "cueCount": 19,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_5.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_6",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 6,
+      "title": "Левит 6 · РБО",
+      "cueCount": 30,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_6.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_7",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 7,
+      "title": "Левит 7 · РБО",
+      "cueCount": 38,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_7.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_8",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 8,
+      "title": "Левит 8 · РБО",
+      "cueCount": 36,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_8.json"
+    },
+    {
+      "id": "gh_rbo_leviticus_9",
+      "translationCode": "RBO",
+      "bookId": "leviticus",
+      "chapter": 9,
+      "title": "Левит 9 · РБО",
+      "cueCount": 24,
+      "narratorId": "rbo",
+      "file": "projects/rbo_leviticus_9.json"
     },
     {
       "id": "gh_rbo_luke_1",
@@ -22194,6 +23264,276 @@
       "file": "projects/syn_jude_1.json"
     },
     {
+      "id": "gh_syn_leviticus_1",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 1,
+      "title": "Левит 1 · Синодальный · Бондаренко",
+      "cueCount": 17,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_1.json"
+    },
+    {
+      "id": "gh_syn_leviticus_10",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 10,
+      "title": "Левит 10 · Синодальный · Бондаренко",
+      "cueCount": 20,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_10.json"
+    },
+    {
+      "id": "gh_syn_leviticus_11",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 11,
+      "title": "Левит 11 · Синодальный · Бондаренко",
+      "cueCount": 47,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_11.json"
+    },
+    {
+      "id": "gh_syn_leviticus_12",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 12,
+      "title": "Левит 12 · Синодальный · Бондаренко",
+      "cueCount": 8,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_12.json"
+    },
+    {
+      "id": "gh_syn_leviticus_13",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 13,
+      "title": "Левит 13 · Синодальный · Бондаренко",
+      "cueCount": 59,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_13.json"
+    },
+    {
+      "id": "gh_syn_leviticus_14",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 14,
+      "title": "Левит 14 · Синодальный · Бондаренко",
+      "cueCount": 56,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_14.json"
+    },
+    {
+      "id": "gh_syn_leviticus_15",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 15,
+      "title": "Левит 15 · Синодальный · Бондаренко",
+      "cueCount": 33,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_15.json"
+    },
+    {
+      "id": "gh_syn_leviticus_16",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 16,
+      "title": "Левит 16 · Синодальный · Бондаренко",
+      "cueCount": 34,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_16.json"
+    },
+    {
+      "id": "gh_syn_leviticus_17",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 17,
+      "title": "Левит 17 · Синодальный · Бондаренко",
+      "cueCount": 16,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_17.json"
+    },
+    {
+      "id": "gh_syn_leviticus_18",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 18,
+      "title": "Левит 18 · Синодальный · Бондаренко",
+      "cueCount": 30,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_18.json"
+    },
+    {
+      "id": "gh_syn_leviticus_19",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 19,
+      "title": "Левит 19 · Синодальный · Бондаренко",
+      "cueCount": 37,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_19.json"
+    },
+    {
+      "id": "gh_syn_leviticus_2",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 2,
+      "title": "Левит 2 · Синодальный · Бондаренко",
+      "cueCount": 16,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_2.json"
+    },
+    {
+      "id": "gh_syn_leviticus_20",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 20,
+      "title": "Левит 20 · Синодальный · Бондаренко",
+      "cueCount": 27,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_20.json"
+    },
+    {
+      "id": "gh_syn_leviticus_21",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 21,
+      "title": "Левит 21 · Синодальный · Бондаренко",
+      "cueCount": 24,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_21.json"
+    },
+    {
+      "id": "gh_syn_leviticus_22",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 22,
+      "title": "Левит 22 · Синодальный · Бондаренко",
+      "cueCount": 33,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_22.json"
+    },
+    {
+      "id": "gh_syn_leviticus_23",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 23,
+      "title": "Левит 23 · Синодальный · Бондаренко",
+      "cueCount": 44,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_23.json"
+    },
+    {
+      "id": "gh_syn_leviticus_24",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 24,
+      "title": "Левит 24 · Синодальный · Бондаренко",
+      "cueCount": 23,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_24.json"
+    },
+    {
+      "id": "gh_syn_leviticus_25",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 25,
+      "title": "Левит 25 · Синодальный · Бондаренко",
+      "cueCount": 55,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_25.json"
+    },
+    {
+      "id": "gh_syn_leviticus_26",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 26,
+      "title": "Левит 26 · Синодальный · Бондаренко",
+      "cueCount": 46,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_26.json"
+    },
+    {
+      "id": "gh_syn_leviticus_27",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 27,
+      "title": "Левит 27 · Синодальный · Бондаренко",
+      "cueCount": 34,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_27.json"
+    },
+    {
+      "id": "gh_syn_leviticus_3",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 3,
+      "title": "Левит 3 · Синодальный · Бондаренко",
+      "cueCount": 17,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_3.json"
+    },
+    {
+      "id": "gh_syn_leviticus_4",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 4,
+      "title": "Левит 4 · Синодальный · Бондаренко",
+      "cueCount": 35,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_4.json"
+    },
+    {
+      "id": "gh_syn_leviticus_5",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 5,
+      "title": "Левит 5 · Синодальный · Бондаренко",
+      "cueCount": 19,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_5.json"
+    },
+    {
+      "id": "gh_syn_leviticus_6",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 6,
+      "title": "Левит 6 · Синодальный · Бондаренко",
+      "cueCount": 30,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_6.json"
+    },
+    {
+      "id": "gh_syn_leviticus_7",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 7,
+      "title": "Левит 7 · Синодальный · Бондаренко",
+      "cueCount": 38,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_7.json"
+    },
+    {
+      "id": "gh_syn_leviticus_8",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 8,
+      "title": "Левит 8 · Синодальный · Бондаренко",
+      "cueCount": 36,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_8.json"
+    },
+    {
+      "id": "gh_syn_leviticus_9",
+      "translationCode": "SYN",
+      "bookId": "leviticus",
+      "chapter": 9,
+      "title": "Левит 9 · Синодальный · Бондаренко",
+      "cueCount": 24,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_leviticus_9.json"
+    },
+    {
       "id": "gh_syn_luke_1",
       "translationCode": "SYN",
       "bookId": "luke",
@@ -27572,6 +28912,276 @@
       "cueCount": 25,
       "narratorId": "web",
       "file": "projects/web_jude_1.json"
+    },
+    {
+      "id": "gh_web_leviticus_1",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 1,
+      "title": "Левит 1 · WEB (англ.)",
+      "cueCount": 17,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_1.json"
+    },
+    {
+      "id": "gh_web_leviticus_10",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 10,
+      "title": "Левит 10 · WEB (англ.)",
+      "cueCount": 20,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_10.json"
+    },
+    {
+      "id": "gh_web_leviticus_11",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 11,
+      "title": "Левит 11 · WEB (англ.)",
+      "cueCount": 47,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_11.json"
+    },
+    {
+      "id": "gh_web_leviticus_12",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 12,
+      "title": "Левит 12 · WEB (англ.)",
+      "cueCount": 8,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_12.json"
+    },
+    {
+      "id": "gh_web_leviticus_13",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 13,
+      "title": "Левит 13 · WEB (англ.)",
+      "cueCount": 59,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_13.json"
+    },
+    {
+      "id": "gh_web_leviticus_14",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 14,
+      "title": "Левит 14 · WEB (англ.)",
+      "cueCount": 57,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_14.json"
+    },
+    {
+      "id": "gh_web_leviticus_15",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 15,
+      "title": "Левит 15 · WEB (англ.)",
+      "cueCount": 33,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_15.json"
+    },
+    {
+      "id": "gh_web_leviticus_16",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 16,
+      "title": "Левит 16 · WEB (англ.)",
+      "cueCount": 34,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_16.json"
+    },
+    {
+      "id": "gh_web_leviticus_17",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 17,
+      "title": "Левит 17 · WEB (англ.)",
+      "cueCount": 16,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_17.json"
+    },
+    {
+      "id": "gh_web_leviticus_18",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 18,
+      "title": "Левит 18 · WEB (англ.)",
+      "cueCount": 30,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_18.json"
+    },
+    {
+      "id": "gh_web_leviticus_19",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 19,
+      "title": "Левит 19 · WEB (англ.)",
+      "cueCount": 37,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_19.json"
+    },
+    {
+      "id": "gh_web_leviticus_2",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 2,
+      "title": "Левит 2 · WEB (англ.)",
+      "cueCount": 16,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_2.json"
+    },
+    {
+      "id": "gh_web_leviticus_20",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 20,
+      "title": "Левит 20 · WEB (англ.)",
+      "cueCount": 27,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_20.json"
+    },
+    {
+      "id": "gh_web_leviticus_21",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 21,
+      "title": "Левит 21 · WEB (англ.)",
+      "cueCount": 24,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_21.json"
+    },
+    {
+      "id": "gh_web_leviticus_22",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 22,
+      "title": "Левит 22 · WEB (англ.)",
+      "cueCount": 33,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_22.json"
+    },
+    {
+      "id": "gh_web_leviticus_23",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 23,
+      "title": "Левит 23 · WEB (англ.)",
+      "cueCount": 44,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_23.json"
+    },
+    {
+      "id": "gh_web_leviticus_24",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 24,
+      "title": "Левит 24 · WEB (англ.)",
+      "cueCount": 23,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_24.json"
+    },
+    {
+      "id": "gh_web_leviticus_25",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 25,
+      "title": "Левит 25 · WEB (англ.)",
+      "cueCount": 55,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_25.json"
+    },
+    {
+      "id": "gh_web_leviticus_26",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 26,
+      "title": "Левит 26 · WEB (англ.)",
+      "cueCount": 46,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_26.json"
+    },
+    {
+      "id": "gh_web_leviticus_27",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 27,
+      "title": "Левит 27 · WEB (англ.)",
+      "cueCount": 34,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_27.json"
+    },
+    {
+      "id": "gh_web_leviticus_3",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 3,
+      "title": "Левит 3 · WEB (англ.)",
+      "cueCount": 17,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_3.json"
+    },
+    {
+      "id": "gh_web_leviticus_4",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 4,
+      "title": "Левит 4 · WEB (англ.)",
+      "cueCount": 35,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_4.json"
+    },
+    {
+      "id": "gh_web_leviticus_5",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 5,
+      "title": "Левит 5 · WEB (англ.)",
+      "cueCount": 19,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_5.json"
+    },
+    {
+      "id": "gh_web_leviticus_6",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 6,
+      "title": "Левит 6 · WEB (англ.)",
+      "cueCount": 30,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_6.json"
+    },
+    {
+      "id": "gh_web_leviticus_7",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 7,
+      "title": "Левит 7 · WEB (англ.)",
+      "cueCount": 38,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_7.json"
+    },
+    {
+      "id": "gh_web_leviticus_8",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 8,
+      "title": "Левит 8 · WEB (англ.)",
+      "cueCount": 36,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_8.json"
+    },
+    {
+      "id": "gh_web_leviticus_9",
+      "translationCode": "WEB",
+      "bookId": "leviticus",
+      "chapter": 9,
+      "title": "Левит 9 · WEB (англ.)",
+      "cueCount": 24,
+      "narratorId": "web",
+      "file": "projects/web_leviticus_9.json"
     },
     {
       "id": "gh_web_luke_1",

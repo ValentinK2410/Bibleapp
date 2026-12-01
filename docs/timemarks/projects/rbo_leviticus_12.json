@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_leviticus_12",
+  "translationCode": "RBO",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "03_12.mp3",
+  "cues": [
+    {
+      "timeMs": 5324,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8107,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20557,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26541,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43955,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58907,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79103,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 98519,
+      "verseStart": 8
+    }
+  ]
+}

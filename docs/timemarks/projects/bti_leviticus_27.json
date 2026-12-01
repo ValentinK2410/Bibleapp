@@ -1,0 +1,147 @@
+{
+  "id": "gh_bti_leviticus_27",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 27,
+  "title": "Левит 27 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_27.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6445,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21815,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34945,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41729,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51236,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63244,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73512,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91904,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104033,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120885,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129591,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 137757,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147463,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164235,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 178265,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 202482,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 214270,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 232503,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 245952,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 256099,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 276734,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 285760,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 300711,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 311658,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 321165,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 334754,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 355229,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 380687,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 390514,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 401121,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 410528,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 421555,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 444651,
+      "verseStart": 34
+    }
+  ]
+}

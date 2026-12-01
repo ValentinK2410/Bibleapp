@@ -1,0 +1,111 @@
+{
+  "id": "align-leviticus-GRK-10",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 10,
+  "title": "Левит 10 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/03_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4003,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18734,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25658,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38027,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51917,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59923,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 76755,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 86042,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88584,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 100772,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 105496,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 112060,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 126451,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 135237,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 149547,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 164338,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 174045,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 185213,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 193459,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 207669,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

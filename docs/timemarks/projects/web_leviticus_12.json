@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_leviticus_12",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "03_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5024,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19135,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24279,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37029,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49239,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65512,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77961,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "align-leviticus-GRK-05",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 5,
+  "title": "Левит 5 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/03_05.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12769,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25718,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34064,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47073,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53538,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65886,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 78975,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 87701,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 98669,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 106775,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 124627,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 136336,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 147683,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 150706,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 167537,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 181267,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 191294,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 204143,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

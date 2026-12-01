@@ -1,0 +1,111 @@
+{
+  "id": "align-leviticus-SYN-10",
+  "translationCode": "SYN",
+  "bookId": "leviticus",
+  "chapter": 10,
+  "title": "Левит 10 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/03_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2942,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21673,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29058,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45328,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60357,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 67422,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 94118,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 106046,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 109368,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 123897,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 132222,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 140147,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 160059,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 172887,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 191919,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 210190,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 224299,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 238368,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 247514,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 265145,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_leviticus_12",
+  "translationCode": "SYN",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "03_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6904,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22794,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27497,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45188,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62939,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82591,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 98321,
+      "verseStart": 8
+    }
+  ]
+}

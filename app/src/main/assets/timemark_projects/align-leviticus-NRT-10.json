@@ -1,0 +1,111 @@
+{
+  "id": "align-leviticus-NRT-10",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 10,
+  "title": "Левит 10 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/03_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7245,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19514,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24257,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 37346,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 48874,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54738,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 73692,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 87441,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 89202,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 100891,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 105434,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 110417,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 126829,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 136075,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 150585,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 165456,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 176163,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 187431,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 194176,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 208506,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

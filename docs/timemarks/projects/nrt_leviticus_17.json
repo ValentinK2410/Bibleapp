@@ -1,0 +1,75 @@
+{
+  "id": "gh_nrt_leviticus_17",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 17,
+  "title": "Левит 17 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "03_17.mp3",
+  "cues": [
+    {
+      "timeMs": 5824,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7885,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14429,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22274,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36123,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52513,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61719,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72346,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80171,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91057,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102665,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112931,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121256,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 132884,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 147873,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161922,
+      "verseStart": 16
+    }
+  ]
+}

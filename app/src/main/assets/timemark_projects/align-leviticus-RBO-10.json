@@ -1,0 +1,111 @@
+{
+  "id": "align-leviticus-RBO-10",
+  "translationCode": "RBO",
+  "bookId": "leviticus",
+  "chapter": 10,
+  "title": "Левит 10 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/03_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5204,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22576,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30502,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 48715,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 66548,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 75334,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 101312,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 115322,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 117704,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 133655,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 140340,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 148446,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 170742,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 182710,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 208089,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 230605,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 247317,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 265289,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 276097,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 296432,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}
