@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-NRT-20",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8605,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18551,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32720,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 44827,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59196,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 66280,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gh_syn_psalms_8",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13811,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26142,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38652,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48060,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58768,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66795,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74701,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80306,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88212,
+      "verseStart": 10
+    }
+  ]
+}

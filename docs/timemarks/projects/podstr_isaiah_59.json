@@ -1,0 +1,95 @@
+{
+  "id": "gh_podstr_isaiah_59",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 59,
+  "title": "Исаия 59 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_59.mp3",
+  "cues": [
+    {
+      "timeMs": 5304,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10967,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20073,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30760,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41227,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52215,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62101,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72588,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83495,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93942,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104529,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114796,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124522,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 135209,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 146597,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 157444,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167471,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 178138,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 187824,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 198811,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 206076,
+      "verseStart": 21
+    }
+  ]
+}

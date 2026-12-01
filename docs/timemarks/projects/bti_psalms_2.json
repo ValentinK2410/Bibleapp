@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_2",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_02.mp3",
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11470,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20877,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27543,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37851,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46098,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54845,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65834,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75983,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85671,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91956,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101344,
+      "verseStart": 12
+    }
+  ]
+}

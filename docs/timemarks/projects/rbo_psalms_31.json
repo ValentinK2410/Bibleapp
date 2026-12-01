@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_31",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 31,
+  "title": "Псалтирь 31 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_31.mp3",
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12830,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20396,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26460,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37268,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51799,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59946,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69893,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77119,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85385,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92250,
+      "verseStart": 11
+    }
+  ]
+}

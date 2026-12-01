@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-BTI-83",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 83,
+  "title": "Псалтирь 83 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_83.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3803,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13410,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20014,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36826,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 53258,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 60603,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71211,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 82899,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 93807,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 104655,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 115382,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 134396,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 152308,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "align-isaiah-GRK-39",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6044,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19573,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 43528,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 60979,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 74268,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 80492,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 94041,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 104747,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

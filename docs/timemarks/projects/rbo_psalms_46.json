@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_psalms_46",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 46,
+  "title": "Псалтирь 46 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_46.mp3",
+  "cues": [
+    {
+      "timeMs": 4764,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8787,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14212,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19956,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24960,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33607,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40273,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46598,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51882,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58347,
+      "verseStart": 10
+    }
+  ]
+}

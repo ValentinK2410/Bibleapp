@@ -1,0 +1,79 @@
+{
+  "id": "gh_bti_isaiah_21",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 21,
+  "title": "Исаия 21 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_21.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23375,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 42367,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 62300,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 74007,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 91198,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 104526,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 123558,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 134385,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 152317,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 171909,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 190361,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 209913,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 221100,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 231267,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 243835,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 254101,
+      "verseStart": 17
+    }
+  ]
+}

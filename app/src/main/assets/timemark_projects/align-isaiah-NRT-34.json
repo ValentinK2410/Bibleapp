@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-NRT-34",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7325,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19872,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31680,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39765,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 53153,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 61798,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 77548,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 88175,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 95339,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 103904,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 118553,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 132582,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 139406,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 150253,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 163041,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 176569,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 192699,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

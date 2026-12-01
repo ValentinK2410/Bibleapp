@@ -1,0 +1,43 @@
+{
+  "id": "gh_podstr_isaiah_39",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_39.mp3",
+  "cues": [
+    {
+      "timeMs": 6044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19573,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 43528,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 60979,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 74268,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 80492,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 94041,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 104747,
+      "verseStart": 8
+    }
+  ]
+}

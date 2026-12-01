@@ -1,0 +1,71 @@
+{
+  "id": "gh_syn_psalms_143",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 143,
+  "title": "Псалтирь 143 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_143.mp3",
+  "cues": [
+    {
+      "timeMs": 7406,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16592,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30323,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39229,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45034,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52419,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59144,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69952,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76457,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85343,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 93049,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 104878,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117087,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 128956,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138763,
+      "verseStart": 15
+    }
+  ]
+}

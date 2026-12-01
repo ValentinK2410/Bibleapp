@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_149",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_149.mp3",
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16434,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27063,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37552,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47640,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59110,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70880,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76585,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84011,
+      "verseStart": 9
+    }
+  ]
+}

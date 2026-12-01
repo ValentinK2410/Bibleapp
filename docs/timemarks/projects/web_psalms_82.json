@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_82",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 82,
+  "title": "Псалтирь 82 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_82.mp3",
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7866,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13731,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18414,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 22958,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32005,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36949,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42673,
+      "verseStart": 8
+    }
+  ]
+}

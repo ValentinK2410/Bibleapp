@@ -1,0 +1,39 @@
+{
+  "id": "gh_nrt_psalms_13",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 13,
+  "title": "Псалтирь 13 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18034,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26941,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36829,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45415,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50299,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56204,
+      "verseStart": 7
+    }
+  ]
+}

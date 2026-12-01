@@ -1,0 +1,51 @@
+{
+  "id": "gh_syn_isaiah_35",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_35.mp3",
+  "cues": [
+    {
+      "timeMs": 6805,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17272,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33422,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42589,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59040,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66344,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76992,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 91841,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 112055,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121541,
+      "verseStart": 10
+    }
+  ]
+}

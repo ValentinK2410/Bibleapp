@@ -1,0 +1,115 @@
+{
+  "id": "gh_rbo_psalms_113",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 113,
+  "title": "Псалтирь 113 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_113.mp3",
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9586,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15010,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18893,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 22615,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28459,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33442,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 39366,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 43849,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 51294,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 57138,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 62722,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 67305,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 70527,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 74830,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 81835,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 87358,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 92962,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 98266,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 104850,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 111935,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 116458,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 122342,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 127385,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 133949,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 138993,
+      "verseStart": 26
+    }
+  ]
+}

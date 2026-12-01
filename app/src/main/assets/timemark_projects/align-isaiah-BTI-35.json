@@ -1,0 +1,61 @@
+{
+  "id": "align-isaiah-BTI-35",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_35.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15111,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 38648,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45833,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 70470,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 76895,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 91986,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 113201,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 133775,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 147665,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

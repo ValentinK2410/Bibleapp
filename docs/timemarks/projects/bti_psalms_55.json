@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_55",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 55,
+  "title": "Псалтирь 55 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_55.mp3",
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19975,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30543,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43113,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47256,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59385,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65630,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75077,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86126,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100437,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 112046,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 121153,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 131861,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 141688,
+      "verseStart": 14
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-WEB-148",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 148,
+  "title": "Псалтирь 148 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_148.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9047,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13631,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19476,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24580,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32206,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39111,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 43195,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 49860,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 55965,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 61269,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 65672,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 69896,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 79504,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

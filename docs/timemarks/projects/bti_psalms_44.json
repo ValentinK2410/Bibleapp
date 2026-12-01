@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_psalms_44",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_44.mp3",
+  "cues": [
+    {
+      "timeMs": 5024,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16973,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33345,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46674,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55661,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 77537,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90727,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 102695,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 120028,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 135760,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 150831,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 160838,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 175929,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 188418,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 199386,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 213076,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 222123,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 234332,
+      "verseStart": 18
+    }
+  ]
+}

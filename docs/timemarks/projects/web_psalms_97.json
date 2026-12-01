@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_97",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 97,
+  "title": "Псалтирь 97 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_97.mp3",
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9967,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16992,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21535,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26999,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33664,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39628,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50015,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56119,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 63424,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73571,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 79515,
+      "verseStart": 12
+    }
+  ]
+}

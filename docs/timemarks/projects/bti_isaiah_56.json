@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_isaiah_56",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_56.mp3",
+  "cues": [
+    {
+      "timeMs": 4163,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23876,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40948,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 65365,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 83397,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 102070,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 123685,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 151203,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 167314,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 175320,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 192452,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 213146,
+      "verseStart": 12
+    }
+  ]
+}

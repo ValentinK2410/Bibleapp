@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-SYN-13",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 13,
+  "title": "Псалтирь 13 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 12268,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 27238,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 36644,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46591,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 58939,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 65624,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 72228,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

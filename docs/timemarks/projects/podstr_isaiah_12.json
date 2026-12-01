@@ -1,0 +1,35 @@
+{
+  "id": "gh_podstr_isaiah_12",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_12.mp3",
+  "cues": [
+    {
+      "timeMs": 6044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21874,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37323,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45828,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61578,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70523,
+      "verseStart": 6
+    }
+  ]
+}

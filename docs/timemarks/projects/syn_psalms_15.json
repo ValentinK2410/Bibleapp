@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_psalms_15",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 15,
+  "title": "Псалтирь 15 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_15.mp3",
+  "cues": [
+    {
+      "timeMs": 9747,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16391,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24577,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31882,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45111,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53877,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61683,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70769,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79275,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89242,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97728,
+      "verseStart": 11
+    }
+  ]
+}

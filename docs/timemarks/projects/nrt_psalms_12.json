@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_psalms_12",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6984,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15808,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25893,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35198,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44302,
+      "verseStart": 6
+    }
+  ]
+}

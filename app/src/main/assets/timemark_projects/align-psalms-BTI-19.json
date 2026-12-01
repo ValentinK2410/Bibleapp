@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-BTI-19",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 19,
+  "title": "Псалтирь 19 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_19.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3982,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11207,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23014,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30918,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44366,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52891,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 67300,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 82849,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 94776,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 107003,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

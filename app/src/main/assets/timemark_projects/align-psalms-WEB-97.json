@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-97",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 97,
+  "title": "Псалтирь 97 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_97.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9967,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16992,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21535,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26999,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 33664,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39628,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50015,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 56119,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 63424,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 73571,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 79515,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

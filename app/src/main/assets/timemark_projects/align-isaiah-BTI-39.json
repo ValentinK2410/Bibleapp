@@ -1,0 +1,51 @@
+{
+  "id": "align-isaiah-BTI-39",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21355,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 55639,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 76353,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 98609,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 110037,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 129410,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 142019,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

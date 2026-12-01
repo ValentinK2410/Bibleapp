@@ -1,0 +1,111 @@
+{
+  "id": "gh_nrt_isaiah_7",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 7,
+  "title": "Исаия 7 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_07.mp3",
+  "cues": [
+    {
+      "timeMs": 7165,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24338,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38509,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53140,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 67430,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74396,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82822,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89787,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101256,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112404,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115486,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 124653,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 130798,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 143988,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 154095,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161261,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 172589,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 188101,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 196527,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 205253,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 216862,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 223147,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 234355,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 245603,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 253810,
+      "verseStart": 25
+    }
+  ]
+}

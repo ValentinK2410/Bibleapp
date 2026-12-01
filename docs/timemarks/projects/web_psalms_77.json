@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_psalms_77",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 77,
+  "title": "Псалтирь 77 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_77.mp3",
+  "cues": [
+    {
+      "timeMs": 3083,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8767,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18074,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25981,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31125,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35048,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43215,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48138,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53243,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 60508,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67414,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 73098,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 77982,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 83467,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 88731,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 95076,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 102462,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 109768,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 117113,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 123458,
+      "verseStart": 20
+    }
+  ]
+}

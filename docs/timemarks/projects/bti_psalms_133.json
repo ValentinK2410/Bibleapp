@@ -1,0 +1,23 @@
+{
+  "id": "gh_bti_psalms_133",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 133,
+  "title": "Псалтирь 133 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_133.mp3",
+  "cues": [
+    {
+      "timeMs": 3724,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20103,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28853,
+      "verseStart": 3
+    }
+  ]
+}

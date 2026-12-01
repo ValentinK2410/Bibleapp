@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_isaiah_39",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_39.mp3",
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13252,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31248,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43518,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54288,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58852,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70562,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80511,
+      "verseStart": 8
+    }
+  ]
+}

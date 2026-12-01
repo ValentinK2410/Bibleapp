@@ -1,0 +1,111 @@
+{
+  "id": "align-isaiah-GRK-32",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 32,
+  "title": "Исаия 32 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_32.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5284,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10748,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20775,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26158,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33344,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38947,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 53678,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62824,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 69389,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 76534,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 83099,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 90964,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 96588,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 103593,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 115161,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 124087,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 129351,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 137037,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 144702,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 150766,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

@@ -82,6 +82,8 @@ HEB_FILE_TRACK = "GRK"
 HEB_TRANSLATION = "PODSTR"
 
 NIQQUD = re.compile(r"[\u0591-\u05c7]")
+# В конце Псалтири Нового русского в текст стиха попал скрипт страницы и «Примечания».
+TAIL_JUNK = re.compile(r"\s*(?:\(function\(\)|Примечания к тексту).*$", re.DOTALL)
 HEBREW_LETTER = {
     "א": "a", "ב": "b", "ג": "g", "ד": "d", "ה": "h", "ו": "v", "ז": "z",
     "ח": "h", "ט": "t", "י": "y", "כ": "k", "ך": "k", "ל": "l", "מ": "m",
@@ -188,7 +190,7 @@ def load_chapters(code: str, book_id: str) -> dict[int, list[dict]]:
                 if not text:
                     text = verse.get("text") or ""
             else:
-                text = verse.get("text") or ""
+                text = TAIL_JUNK.sub("", verse.get("text") or "").strip()
             verses.append({"number": int(verse["number"]), "text": text})
         chapters[int(chapter["number"])] = verses
     return chapters
@@ -392,9 +394,50 @@ class Prefetch:
         return self.ok
 
 
+def align_in_halves(fa, dest: Path, verses: list[dict], romanize, length: float):
+    """Если букв больше, чем кадров звука, выравниваем главу двумя половинами."""
+    if len(verses) < 2:
+        raise RuntimeError("ctc split needs two verses")
+
+    def weight(group: list[dict]) -> int:
+        return sum(len("".join(romanize(verse["text"]))) for verse in group) or 1
+
+    mid = max(1, len(verses) // 2)
+    left, right = verses[:mid], verses[mid:]
+    cut = length * weight(left) / (weight(left) + weight(right))
+    cut = min(max(cut, 1.0), max(length - 1.0, 1.0))
+    left_path = dest.with_suffix(".left.wav")
+    right_path = dest.with_suffix(".right.wav")
+    subprocess.check_call(
+        ["ffmpeg", "-y", "-v", "error", "-i", str(dest), "-t", f"{cut:.3f}", "-ac", "1", "-ar", "16000", str(left_path)],
+        stdout=subprocess.DEVNULL,
+    )
+    subprocess.check_call(
+        ["ffmpeg", "-y", "-v", "error", "-ss", f"{cut:.3f}", "-i", str(dest), "-ac", "1", "-ar", "16000", str(right_path)],
+        stdout=subprocess.DEVNULL,
+    )
+    try:
+        first, conf_left = grk.forced_align(fa, left_path, left, romanize=romanize)
+        second, conf_right = grk.forced_align(fa, right_path, right, romanize=romanize)
+    finally:
+        left_path.unlink(missing_ok=True)
+        right_path.unlink(missing_ok=True)
+    starts = dict(first)
+    confidence = dict(conf_left)
+    for number, moment in second.items():
+        starts[number] = moment + cut
+        confidence[number] = conf_right[number]
+    return starts, confidence
+
+
 def align_chapter(fa, code: str, dest: Path, align_verses: list[dict], emit: list[dict], text_label: str, length: float):
     romanize = romanizer_for(code)
-    starts, confidence = grk.forced_align(fa, dest, align_verses, romanize=romanize)
+    try:
+        starts, confidence = grk.forced_align(fa, dest, align_verses, romanize=romanize)
+    except RuntimeError as exc:
+        if "too long for CTC" not in str(exc):
+            raise
+        starts, confidence = align_in_halves(fa, dest, align_verses, romanize, length)
     spoken_numbers = {verse["number"] for verse in align_verses}
     # Если KJV длиннее WEB, лишние номера не попадают в emit.
     # Если KJV короче, хвост WEB не имеет starts и встаёт следом.
@@ -522,7 +565,16 @@ def main() -> None:
                     continue
                 verses = chapters[chapter]
                 align_src, emit, text_label = alignment_verses(code, book_id, chapter, verses, kjv)
-                cues, mean, weak = align_chapter(fa, code, dest, align_src, emit, text_label, length)
+                try:
+                    cues, mean, weak = align_chapter(fa, code, dest, align_src, emit, text_label, length)
+                except RuntimeError as exc:
+                    row = {
+                        "book": book_id, "code": code, "chapter": chapter,
+                        "skip": "align-failed", "error": str(exc)[:180],
+                    }
+                    log_stat(row)
+                    print(f"{code} {book_id} {chapter}: align failed: {exc}", flush=True)
+                    continue
                 if len(cues) != len(emit):
                     raise RuntimeError(f"{code} {book_id} {chapter}: {len(cues)} cues != {len(emit)} verses")
                 write_project(book_id, book_num, title, code, narrator, label, chapter, cues)

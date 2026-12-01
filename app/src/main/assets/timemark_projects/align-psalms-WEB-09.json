@@ -1,0 +1,111 @@
+{
+  "id": "align-psalms-WEB-09",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 9,
+  "title": "Псалтирь 9 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_09.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1581,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7185,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13210,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18094,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24478,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32384,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 42152,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 48056,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 54901,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 60385,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 67651,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 72794,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 79359,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 87125,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 94551,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 102457,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 112544,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 117368,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 124953,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 131418,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

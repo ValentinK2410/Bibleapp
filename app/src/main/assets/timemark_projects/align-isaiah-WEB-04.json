@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-WEB-04",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_04.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14372,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25041,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 37191,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 49482,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 65075,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

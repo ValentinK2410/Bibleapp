@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_95",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 95,
+  "title": "Псалтирь 95 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_95.mp3",
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9046,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15330,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19793,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25577,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32162,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37485,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46912,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53056,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58339,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67525,
+      "verseStart": 11
+    }
+  ]
+}

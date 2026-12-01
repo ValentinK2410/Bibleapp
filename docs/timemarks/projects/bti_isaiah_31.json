@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_isaiah_31",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_31.mp3",
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 35245,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 50415,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 81417,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 113720,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 135255,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 143140,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 155909,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 174742,
+      "verseStart": 9
+    }
+  ]
+}

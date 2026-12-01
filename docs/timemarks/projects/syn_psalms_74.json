@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_psalms_74",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 74,
+  "title": "Псалтирь 74 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_74.mp3",
+  "cues": [
+    {
+      "timeMs": 4183,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14250,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24017,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30001,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38067,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45952,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52157,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58181,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66146,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82598,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89943,
+      "verseStart": 11
+    }
+  ]
+}

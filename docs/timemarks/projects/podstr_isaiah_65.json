@@ -1,0 +1,111 @@
+{
+  "id": "gh_podstr_isaiah_65",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 65,
+  "title": "Исаия 65 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_65.mp3",
+  "cues": [
+    {
+      "timeMs": 5544,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15551,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23196,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30381,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39388,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48434,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55199,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73011,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86201,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95467,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106115,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115982,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 129851,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 144662,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 154048,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 162614,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 175784,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 184550,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 194397,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202522,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 214571,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 220355,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 231122,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 240689,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 248235,
+      "verseStart": 25
+    }
+  ]
+}

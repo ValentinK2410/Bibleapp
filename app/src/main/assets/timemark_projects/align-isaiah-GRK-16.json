@@ -1,0 +1,81 @@
+{
+  "id": "align-isaiah-GRK-16",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 16,
+  "title": "Исаия 16 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11549,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18714,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28721,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42211,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52298,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 58603,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 68350,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 83081,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95090,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 108139,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113884,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 123791,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 127554,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

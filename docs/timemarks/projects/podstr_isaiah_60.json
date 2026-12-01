@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_isaiah_60",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 60,
+  "title": "Исаия 60 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_60.mp3",
+  "cues": [
+    {
+      "timeMs": 4703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9627,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18412,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22835,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32682,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41788,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53776,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63923,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68866,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82696,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91482,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99987,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 106652,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116539,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129047,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137172,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 146118,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 161929,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 172756,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 184064,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 192770,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 201075,
+      "verseStart": 22
+    }
+  ]
+}

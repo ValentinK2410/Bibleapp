@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-WEB-42",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 42,
+  "title": "Псалтирь 42 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_42.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9887,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16572,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25878,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41530,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54599,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64566,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 73532,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 83940,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 92926,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 102893,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

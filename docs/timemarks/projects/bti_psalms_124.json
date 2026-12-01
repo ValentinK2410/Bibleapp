@@ -1,0 +1,31 @@
+{
+  "id": "gh_bti_psalms_124",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 124,
+  "title": "Псалтирь 124 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_124.mp3",
+  "cues": [
+    {
+      "timeMs": 4283,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22477,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33585,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49117,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60085,
+      "verseStart": 5
+    }
+  ]
+}

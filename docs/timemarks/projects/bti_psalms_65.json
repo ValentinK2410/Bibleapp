@@ -1,0 +1,91 @@
+{
+  "id": "gh_bti_psalms_65",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 65,
+  "title": "Псалтирь 65 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_65.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20814,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30180,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43148,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52134,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63061,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75709,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88717,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96442,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 103227,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110191,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117756,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132546,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 139770,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150898,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 163846,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 174773,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183519,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 191224,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 197228,
+      "verseStart": 20
+    }
+  ]
+}

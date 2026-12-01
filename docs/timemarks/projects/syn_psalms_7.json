@@ -1,0 +1,83 @@
+{
+  "id": "gh_syn_psalms_7",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_07.mp3",
+  "cues": [
+    {
+      "timeMs": 4003,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17673,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29963,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38790,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46195,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56483,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73676,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88007,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94832,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 105240,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 116969,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 122553,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 129999,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 139926,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 146912,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155018,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 161443,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 170590,
+      "verseStart": 18
+    }
+  ]
+}

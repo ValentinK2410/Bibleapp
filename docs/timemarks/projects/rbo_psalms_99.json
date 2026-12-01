@@ -1,0 +1,31 @@
+{
+  "id": "gh_rbo_psalms_99",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 99,
+  "title": "Псалтирь 99 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_99.mp3",
+  "cues": [
+    {
+      "timeMs": 4844,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10790,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15714,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23921,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32209,
+      "verseStart": 5
+    }
+  ]
+}

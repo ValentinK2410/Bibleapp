@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-WEB-125",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 125,
+  "title": "Псалтирь 125 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_125.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3624,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9990,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17817,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26465,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32411,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

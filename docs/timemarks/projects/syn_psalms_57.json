@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_psalms_57",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 57,
+  "title": "Псалтирь 57 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_57.mp3",
+  "cues": [
+    {
+      "timeMs": 4043,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11047,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19612,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27537,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35342,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43006,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49150,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57115,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66261,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74246,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83231,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92056,
+      "verseStart": 12
+    }
+  ]
+}

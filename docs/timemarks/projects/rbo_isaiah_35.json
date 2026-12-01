@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_isaiah_35",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_35.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12168,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25556,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31460,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43468,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47410,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58317,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68384,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81632,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88337,
+      "verseStart": 10
+    }
+  ]
+}

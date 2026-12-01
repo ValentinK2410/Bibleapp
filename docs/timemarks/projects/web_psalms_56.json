@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_56",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 56,
+  "title": "Псалтирь 56 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_56.mp3",
+  "cues": [
+    {
+      "timeMs": 2742,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9308,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15673,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19075,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28023,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32967,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39712,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47118,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54704,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 63771,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67995,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 74560,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 79764,
+      "verseStart": 13
+    }
+  ]
+}

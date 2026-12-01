@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-RBO-131",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 131,
+  "title": "Псалтирь 131 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_131.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11788,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17471,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21674,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25977,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32681,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37685,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 43128,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 48872,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 55536,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 60840,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 70986,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 83034,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 87457,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 92941,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 97204,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 103428,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 109892,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

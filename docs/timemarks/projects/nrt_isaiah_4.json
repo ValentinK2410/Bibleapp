@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_isaiah_4",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_04.mp3",
+  "cues": [
+    {
+      "timeMs": 4103,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24577,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35104,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46652,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59421,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76572,
+      "verseStart": 6
+    }
+  ]
+}

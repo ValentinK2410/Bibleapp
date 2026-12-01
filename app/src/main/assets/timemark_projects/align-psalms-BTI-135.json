@@ -1,0 +1,141 @@
+{
+  "id": "align-psalms-BTI-135",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 135,
+  "title": "Псалтирь 135 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_135.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6264,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18093,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25558,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36246,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45792,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52057,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 59422,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66767,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74773,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85800,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94987,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 102252,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 111439,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 118924,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 126709,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 140279,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 149926,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 158632,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 168419,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 177825,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 185971,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 193216,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 202443,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 212089,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 221596,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 231823,
+      "verseStart": 26,
+      "attachments": []
+    }
+  ]
+}

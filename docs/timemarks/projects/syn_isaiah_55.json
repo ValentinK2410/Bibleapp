@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_isaiah_55",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_55.mp3",
+  "cues": [
+    {
+      "timeMs": 5183,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20952,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38723,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 52751,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60456,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74664,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 81788,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94956,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103081,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 117209,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 132278,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 147727,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 162936,
+      "verseStart": 13
+    }
+  ]
+}

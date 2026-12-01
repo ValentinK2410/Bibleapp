@@ -1,0 +1,115 @@
+{
+  "id": "gh_nrt_isaiah_49",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 49,
+  "title": "Исаия 49 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_49.mp3",
+  "cues": [
+    {
+      "timeMs": 8586,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24096,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37325,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44950,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59340,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 80074,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 100367,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 128986,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 152142,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 167492,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 182562,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 188926,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 197292,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 219787,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 226912,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 241101,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 249407,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 257172,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 279927,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 294777,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 309007,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 330121,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 346532,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 370168,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 376792,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 395845,
+      "verseStart": 26
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "align-isaiah-WEB-63",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_63.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16951,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24135,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38384,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44368,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55695,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66322,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 82452,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 89917,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 101865,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 109269,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 121917,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 130203,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 136647,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 148895,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 163544,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 177293,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 189760,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 197385,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

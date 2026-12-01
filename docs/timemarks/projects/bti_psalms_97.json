@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_97",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 97,
+  "title": "Псалтирь 97 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_97.mp3",
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20494,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31862,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48794,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55378,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61663,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67707,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76053,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82637,
+      "verseStart": 9
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gh_bti_psalms_79",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 79,
+  "title": "Псалтирь 79 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_79.mp3",
+  "cues": [
+    {
+      "timeMs": 5024,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17353,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33525,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43712,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54380,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64507,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72733,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84862,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97031,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 105317,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 113223,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120368,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127353,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 135879,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144365,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 157435,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167502,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 178991,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 191140,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 200707,
+      "verseStart": 20
+    }
+  ]
+}

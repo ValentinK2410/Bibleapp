@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-BTI-25",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5204,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 26238,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 39727,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 48813,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 69046,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 86638,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 106792,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 120981,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 144617,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 171415,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 188687,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 206359,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

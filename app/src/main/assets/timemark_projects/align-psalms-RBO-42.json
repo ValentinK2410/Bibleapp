@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-RBO-42",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 42,
+  "title": "Псалтирь 42 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_42.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4844,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13370,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22697,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31924,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41451,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

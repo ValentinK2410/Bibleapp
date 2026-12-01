@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-NRT-16",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15311,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20975,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30762,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38307,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43391,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52337,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62004,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 67828,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 76134,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 82259,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92066,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 97069,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 107237,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 127551,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

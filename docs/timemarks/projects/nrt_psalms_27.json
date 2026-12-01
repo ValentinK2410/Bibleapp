@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_psalms_27",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 27,
+  "title": "Псалтирь 27 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_27.mp3",
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17270,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27496,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37142,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46808,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55933,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60876,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72002,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78526,
+      "verseStart": 9
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_isaiah_64",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 64,
+  "title": "Исаия 64 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_64.mp3",
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11747,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26456,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36002,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50191,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68302,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82731,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94979,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 105405,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 117753,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 126578,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 138746,
+      "verseStart": 12
+    }
+  ]
+}

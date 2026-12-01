@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_137",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 137,
+  "title": "Псалтирь 137 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_137.mp3",
+  "cues": [
+    {
+      "timeMs": 8847,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16033,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34068,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41394,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49801,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56727,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64313,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77364,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_20",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 20,
+  "title": "Псалтирь 20 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_20.mp3",
+  "cues": [
+    {
+      "timeMs": 2282,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7447,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12212,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19039,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25065,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35055,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43964,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51211,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57877,
+      "verseStart": 9
+    }
+  ]
+}

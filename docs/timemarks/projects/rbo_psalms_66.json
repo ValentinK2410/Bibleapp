@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_66",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 66,
+  "title": "Псалтирь 66 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_66.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10426,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17971,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24675,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30138,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40264,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45747,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51070,
+      "verseStart": 8
+    }
+  ]
+}

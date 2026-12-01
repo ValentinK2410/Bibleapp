@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_psalms_12",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3243,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9908,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20377,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33988,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45177,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54965,
+      "verseStart": 6
+    }
+  ]
+}

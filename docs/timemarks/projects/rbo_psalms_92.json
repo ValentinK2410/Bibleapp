@@ -1,0 +1,31 @@
+{
+  "id": "gh_rbo_psalms_92",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_92.mp3",
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13789,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20093,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26878,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35183,
+      "verseStart": 5
+    }
+  ]
+}

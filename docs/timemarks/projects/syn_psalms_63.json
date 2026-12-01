@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_psalms_63",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 63,
+  "title": "Псалтирь 63 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_63.mp3",
+  "cues": [
+    {
+      "timeMs": 3984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11530,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20858,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25903,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33069,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40936,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49923,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59772,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66157,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 73764,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83593,
+      "verseStart": 11
+    }
+  ]
+}

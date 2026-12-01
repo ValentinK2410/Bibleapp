@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_60",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 60,
+  "title": "Псалтирь 60 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_60.mp3",
+  "cues": [
+    {
+      "timeMs": 2121,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11327,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18372,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24676,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31900,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37424,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45129,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53074,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62480,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67803,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75888,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 80291,
+      "verseStart": 12
+    }
+  ]
+}

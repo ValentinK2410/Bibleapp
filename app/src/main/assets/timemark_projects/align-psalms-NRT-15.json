@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-NRT-15",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 15,
+  "title": "Псалтирь 15 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3303,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10769,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16893,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23379,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35088,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42414,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49339,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55904,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 63931,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 71637,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 79103,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

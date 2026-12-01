@@ -1,0 +1,95 @@
+{
+  "id": "gh_syn_psalms_50",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 50,
+  "title": "Псалтирь 50 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_50.mp3",
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7326,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19395,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30123,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38969,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46215,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60265,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67231,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74436,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82142,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89587,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96673,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104058,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111704,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 119170,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 125474,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 134521,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 140926,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 147591,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 157458,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 164143,
+      "verseStart": 21
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh_nrt_psalms_20",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 20,
+  "title": "Псалтирь 20 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6565,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13310,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18894,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26459,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30682,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37207,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43351,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 48935,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 55380,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 65447,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 70851,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 76234,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80898,
+      "verseStart": 14
+    }
+  ]
+}

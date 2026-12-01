@@ -1,0 +1,43 @@
+{
+  "id": "gh_nrt_isaiah_39",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_39.mp3",
+  "cues": [
+    {
+      "timeMs": 8545,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21874,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 45768,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 59737,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 73285,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 79409,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93918,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 105965,
+      "verseStart": 8
+    }
+  ]
+}

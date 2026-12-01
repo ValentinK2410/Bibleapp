@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_150",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 150,
+  "title": "Псалтирь 150 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_150.mp3",
+  "cues": [
+    {
+      "timeMs": 2142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9649,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15455,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20600,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27046,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34013,
+      "verseStart": 6
+    }
+  ]
+}

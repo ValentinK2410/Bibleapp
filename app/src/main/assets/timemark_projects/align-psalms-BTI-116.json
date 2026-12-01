@@ -1,0 +1,21 @@
+{
+  "id": "align-psalms-BTI-116",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 116,
+  "title": "Псалтирь 116 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_116.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6002,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14886,
+      "verseStart": 2,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "gh_web_psalms_127",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 127,
+  "title": "Псалтирь 127 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_127.mp3",
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14768,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24033,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30797,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37241,
+      "verseStart": 5
+    }
+  ]
+}

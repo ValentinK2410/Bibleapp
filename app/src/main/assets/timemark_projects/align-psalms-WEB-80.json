@@ -1,0 +1,106 @@
+{
+  "id": "align-psalms-WEB-80",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 80,
+  "title": "Псалтирь 80 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_80.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2802,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12770,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19015,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25100,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30905,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35589,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41133,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46898,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 52682,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 58747,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64112,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 68695,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 75181,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 81526,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 87971,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 95277,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 102302,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 109548,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 115773,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

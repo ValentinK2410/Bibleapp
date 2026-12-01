@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_psalms_150",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 150,
+  "title": "Псалтирь 150 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_150.mp3",
+  "cues": [
+    {
+      "timeMs": 4483,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11308,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17412,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21515,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26879,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32683,
+      "verseStart": 6
+    }
+  ]
+}

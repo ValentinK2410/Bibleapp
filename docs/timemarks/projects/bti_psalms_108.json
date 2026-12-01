@@ -1,0 +1,135 @@
+{
+  "id": "gh_bti_psalms_108",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 108,
+  "title": "Псалтирь 108 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_108.mp3",
+  "cues": [
+    {
+      "timeMs": 4503,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18893,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28659,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36784,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46751,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54256,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64022,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73269,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79873,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85817,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95643,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105990,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115777,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126844,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138192,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148819,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 166670,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 181620,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 196130,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 206377,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 220446,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 236737,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 244362,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 254509,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 262534,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 272601,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 282047,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 293955,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 308464,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 318371,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 329638,
+      "verseStart": 31
+    }
+  ]
+}

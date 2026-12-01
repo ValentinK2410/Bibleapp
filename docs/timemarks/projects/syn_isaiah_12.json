@@ -1,0 +1,35 @@
+{
+  "id": "gh_syn_isaiah_12",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_12.mp3",
+  "cues": [
+    {
+      "timeMs": 5284,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18655,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36250,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41094,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54705,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62571,
+      "verseStart": 6
+    }
+  ]
+}

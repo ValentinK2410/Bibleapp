@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_114",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 114,
+  "title": "Псалтирь 114 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_114.mp3",
+  "cues": [
+    {
+      "timeMs": 8106,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14391,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22377,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32085,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39410,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44574,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51760,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59726,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59926,
+      "verseStart": 9
+    }
+  ]
+}

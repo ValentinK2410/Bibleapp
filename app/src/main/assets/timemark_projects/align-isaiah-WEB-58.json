@@ -1,0 +1,81 @@
+{
+  "id": "align-isaiah-WEB-58",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 58,
+  "title": "Исаия 58 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_58.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1901,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11608,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26238,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 40408,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 52117,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 68508,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 80216,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 93546,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 104934,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 117102,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 128390,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 141039,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 155749,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 174242,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

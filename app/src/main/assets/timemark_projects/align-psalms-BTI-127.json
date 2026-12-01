@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-BTI-127",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 127,
+  "title": "Псалтирь 127 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_127.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3483,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16292,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24337,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39508,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47094,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 61204,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

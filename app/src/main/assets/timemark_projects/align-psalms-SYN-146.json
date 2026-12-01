@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-SYN-146",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 146,
+  "title": "Псалтирь 146 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_146.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5725,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16333,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22618,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28183,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34468,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42214,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48419,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 56786,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 65493,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 72038,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 79003,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

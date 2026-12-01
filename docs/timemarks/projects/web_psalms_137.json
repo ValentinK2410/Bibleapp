@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_137",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 137,
+  "title": "Псалтирь 137 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_137.mp3",
+  "cues": [
+    {
+      "timeMs": 3802,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11587,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15589,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29237,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34660,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40804,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52591,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61256,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71222,
+      "verseStart": 9
+    }
+  ]
+}

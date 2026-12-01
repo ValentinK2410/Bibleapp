@@ -1,0 +1,23 @@
+{
+  "id": "gh_rbo_psalms_133",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 133,
+  "title": "Псалтирь 133 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_133.mp3",
+  "cues": [
+    {
+      "timeMs": 4785,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13654,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18118,
+      "verseStart": 3
+    }
+  ]
+}

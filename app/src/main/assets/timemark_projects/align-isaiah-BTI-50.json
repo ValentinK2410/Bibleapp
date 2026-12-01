@@ -1,0 +1,66 @@
+{
+  "id": "align-isaiah-BTI-50",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_50.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 36825,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 76272,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 88521,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 110656,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 120202,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 137514,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 157608,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 177582,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 196475,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 216749,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-RBO-75",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 75,
+  "title": "Псалтирь 75 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_75.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10886,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15449,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19551,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26595,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30937,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 38261,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 44405,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 50228,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 55431,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 63255,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 69138,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 78683,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

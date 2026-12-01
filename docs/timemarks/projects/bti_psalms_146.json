@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_146",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 146,
+  "title": "Псалтирь 146 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_146.mp3",
+  "cues": [
+    {
+      "timeMs": 5684,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21114,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29559,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37624,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45890,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55776,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63441,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74348,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83834,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94221,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101546,
+      "verseStart": 11
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_52",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 52,
+  "title": "Псалтирь 52 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_52.mp3",
+  "cues": [
+    {
+      "timeMs": 2822,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16311,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23536,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28759,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39266,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44069,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55016,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62381,
+      "verseStart": 9
+    }
+  ]
+}

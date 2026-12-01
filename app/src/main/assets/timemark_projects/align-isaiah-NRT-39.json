@@ -1,0 +1,51 @@
+{
+  "id": "align-isaiah-NRT-39",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8545,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21874,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 45768,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 59737,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 73285,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 79409,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 93918,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 105965,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

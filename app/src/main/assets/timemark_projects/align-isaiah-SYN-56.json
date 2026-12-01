@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-SYN-56",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_56.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5925,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16532,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32404,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46615,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57924,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 73335,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 90468,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 108582,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 122172,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 129417,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 140946,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 153475,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

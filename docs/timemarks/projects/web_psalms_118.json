@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_psalms_118",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 118,
+  "title": "Псалтирь 118 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_118.mp3",
+  "cues": [
+    {
+      "timeMs": 2462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8185,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11567,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 15810,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23174,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29918,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36422,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43827,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 48069,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 52552,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 58136,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 64900,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74886,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80869,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 85352,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 92216,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 97760,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 103563,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 109227,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 114950,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 119573,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 124816,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 130680,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 135743,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 142347,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 148671,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 155755,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 164581,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 171725,
+      "verseStart": 29
+    }
+  ]
+}

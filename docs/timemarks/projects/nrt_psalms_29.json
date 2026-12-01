@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_psalms_29",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 29,
+  "title": "Псалтирь 29 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_29.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8006,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16752,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22937,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31123,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36327,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46114,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50497,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60244,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65668,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76356,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82281,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 89386,
+      "verseStart": 13
+    }
+  ]
+}

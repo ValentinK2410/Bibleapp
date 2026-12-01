@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-WEB-54",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 54,
+  "title": "Исаия 54 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_54.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2482,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16172,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25899,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35166,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47616,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 57863,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66330,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70733,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 78679,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89067,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 100715,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 110403,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 116707,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 122071,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 131578,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 141346,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 151914,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

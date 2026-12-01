@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_isaiah_51",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 51,
+  "title": "Исаия 51 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_51.mp3",
+  "cues": [
+    {
+      "timeMs": 7905,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24637,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 44430,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 72169,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 89340,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 109434,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 143777,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 163611,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 184425,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 205279,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 221730,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 244185,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 259375,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 287614,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 300023,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 318235,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 347055,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 364306,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 377996,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 394987,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 413760,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 423166,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 446562,
+      "verseStart": 23
+    }
+  ]
+}

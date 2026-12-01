@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_75",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 75,
+  "title": "Псалтирь 75 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_75.mp3",
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11809,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15311,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22676,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28440,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32864,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37987,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43731,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57061,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 62545,
+      "verseStart": 10
+    }
+  ]
+}

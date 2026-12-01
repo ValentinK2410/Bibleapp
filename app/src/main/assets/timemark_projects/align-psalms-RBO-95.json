@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-RBO-95",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 95,
+  "title": "Псалтирь 95 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_95.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4764,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9667,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16833,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22657,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30663,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36267,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 42692,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50218,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 56743,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 63448,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 74496,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 81581,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 86425,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

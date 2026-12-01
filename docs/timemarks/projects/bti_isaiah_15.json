@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_isaiah_15",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_15.mp3",
+  "cues": [
+    {
+      "timeMs": 4984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22457,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 39869,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 50297,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 64448,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 83762,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 94650,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 107439,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 116766,
+      "verseStart": 9
+    }
+  ]
+}

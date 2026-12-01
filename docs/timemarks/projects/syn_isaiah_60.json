@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_isaiah_60",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 60,
+  "title": "Исаия 60 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_60.mp3",
+  "cues": [
+    {
+      "timeMs": 5804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17131,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32201,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41607,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52474,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66162,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80512,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 95621,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 102526,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 125140,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 139349,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152698,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 165066,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 178855,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 199008,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 215158,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 231728,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 248559,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 264830,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 280880,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 295229,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 309038,
+      "verseStart": 22
+    }
+  ]
+}

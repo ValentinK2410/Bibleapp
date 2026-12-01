@@ -1,0 +1,79 @@
+{
+  "id": "gh_web_psalms_7",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_07.mp3",
+  "cues": [
+    {
+      "timeMs": 2102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9907,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16492,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22477,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30442,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40850,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50697,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59684,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69151,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78738,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82761,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88465,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94629,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 102335,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 109320,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 114084,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 121829,
+      "verseStart": 17
+    }
+  ]
+}

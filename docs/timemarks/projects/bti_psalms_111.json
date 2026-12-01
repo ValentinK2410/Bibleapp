@@ -1,0 +1,51 @@
+{
+  "id": "gh_bti_psalms_111",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 111,
+  "title": "Псалтирь 111 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_111.mp3",
+  "cues": [
+    {
+      "timeMs": 4504,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16133,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25080,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36790,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48359,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58687,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68015,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78503,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92815,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107346,
+      "verseStart": 10
+    }
+  ]
+}

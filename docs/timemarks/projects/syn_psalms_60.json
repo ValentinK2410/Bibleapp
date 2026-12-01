@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_60",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 60,
+  "title": "Псалтирь 60 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_60.mp3",
+  "cues": [
+    {
+      "timeMs": 4442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12227,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20211,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32137,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39701,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47526,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56811,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64435,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73399,
+      "verseStart": 9
+    }
+  ]
+}

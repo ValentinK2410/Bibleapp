@@ -1,0 +1,66 @@
+{
+  "id": "align-isaiah-SYN-50",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_50.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6044,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 26659,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 52418,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 60264,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 76315,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 84201,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 94248,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 106757,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 120067,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 131055,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 145345,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

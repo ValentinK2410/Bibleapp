@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_isaiah_25",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_25.mp3",
+  "cues": [
+    {
+      "timeMs": 5804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21714,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34343,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43429,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60240,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74269,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 87938,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 96104,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111794,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129886,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 139833,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 153642,
+      "verseStart": 12
+    }
+  ]
+}

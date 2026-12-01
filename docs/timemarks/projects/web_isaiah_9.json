@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_isaiah_9",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 9,
+  "title": "Исаия 9 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_09.mp3",
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19095,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28662,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39590,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47817,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57164,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73336,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89969,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94252,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101598,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110865,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116990,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 129499,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 135083,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 140888,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148193,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154118,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 171771,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 182119,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 190806,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 200754,
+      "verseStart": 21
+    }
+  ]
+}

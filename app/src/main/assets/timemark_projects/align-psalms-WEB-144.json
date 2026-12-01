@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-WEB-144",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 144,
+  "title": "Псалтирь 144 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_144.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3383,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8887,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19355,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27241,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33766,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38610,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43753,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51199,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 57784,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 66311,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 73216,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 81382,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 92231,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 102138,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 111926,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

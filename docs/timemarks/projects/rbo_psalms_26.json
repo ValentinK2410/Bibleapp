@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_26",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 26,
+  "title": "Псалтирь 26 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_26.mp3",
+  "cues": [
+    {
+      "timeMs": 4764,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15332,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23759,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32345,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45015,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53942,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64530,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70715,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79562,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92492,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98257,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105342,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113689,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119093,
+      "verseStart": 14
+    }
+  ]
+}

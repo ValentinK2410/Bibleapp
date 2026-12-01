@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_psalms_24",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 24,
+  "title": "Псалтирь 24 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_24.mp3",
+  "cues": [
+    {
+      "timeMs": 4723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9547,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16892,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24257,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29741,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40889,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46173,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56300,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62224,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68309,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76174,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83480,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 89624,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 95448,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 102513,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 109418,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 115262,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 120766,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 125910,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 130853,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 138859,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 145223,
+      "verseStart": 22
+    }
+  ]
+}

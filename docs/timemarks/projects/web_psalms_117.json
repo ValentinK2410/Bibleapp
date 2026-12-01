@@ -1,0 +1,19 @@
+{
+  "id": "gh_web_psalms_117",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 117,
+  "title": "Псалтирь 117 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_117.mp3",
+  "cues": [
+    {
+      "timeMs": 2321,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8085,
+      "verseStart": 2
+    }
+  ]
+}

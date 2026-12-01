@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-BTI-136",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 136,
+  "title": "Псалтирь 136 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_136.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5204,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16574,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24040,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42274,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50501,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 62691,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 80605,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 96578,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 113092,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

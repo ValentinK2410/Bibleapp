@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-BTI-27",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_27.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3042,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 26858,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32041,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 44169,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57318,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 69306,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 85477,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 100827,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 116297,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 145496,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 164048,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 187824,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 204675,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

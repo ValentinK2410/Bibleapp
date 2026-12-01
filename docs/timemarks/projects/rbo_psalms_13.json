@@ -1,0 +1,39 @@
+{
+  "id": "gh_rbo_psalms_13",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 13,
+  "title": "Псалтирь 13 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18133,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26098,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33504,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44471,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49875,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55759,
+      "verseStart": 7
+    }
+  ]
+}

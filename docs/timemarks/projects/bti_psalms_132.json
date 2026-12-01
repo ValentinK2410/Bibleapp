@@ -1,0 +1,23 @@
+{
+  "id": "gh_bti_psalms_132",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 132,
+  "title": "Псалтирь 132 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_132.mp3",
+  "cues": [
+    {
+      "timeMs": 4664,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22137,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38129,
+      "verseStart": 3
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_psalms_37",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 37,
+  "title": "Псалтирь 37 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_37.mp3",
+  "cues": [
+    {
+      "timeMs": 3403,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9067,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18413,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23997,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36686,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44832,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50737,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57181,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63446,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72972,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83540,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92527,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102794,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116584,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 124950,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 132435,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 142703,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 154411,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 160275,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 167801,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 177167,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 186134,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 192238,
+      "verseStart": 23
+    }
+  ]
+}

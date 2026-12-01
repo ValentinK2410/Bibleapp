@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_74",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 74,
+  "title": "Псалтирь 74 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_74.mp3",
+  "cues": [
+    {
+      "timeMs": 5204,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16132,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28841,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37187,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46213,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54099,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63205,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70791,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78116,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96609,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104795,
+      "verseStart": 11
+    }
+  ]
+}

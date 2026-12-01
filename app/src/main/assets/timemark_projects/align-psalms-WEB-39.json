@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-WEB-39",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 39,
+  "title": "Псалтирь 39 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2382,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11749,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18934,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26820,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34546,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47976,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 57863,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 64428,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 69932,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 75377,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 81461,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 94111,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 105619,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

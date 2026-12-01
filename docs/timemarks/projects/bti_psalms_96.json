@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_96",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 96,
+  "title": "Псалтирь 96 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_96.mp3",
+  "cues": [
+    {
+      "timeMs": 4424,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13972,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23380,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29485,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38853,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46320,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55388,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70901,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82271,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92079,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105731,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112136,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-SYN-34",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5764,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19453,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29680,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39727,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55998,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 66985,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 82436,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 92843,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 100868,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 108253,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 121162,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 134751,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 144637,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 156445,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 170175,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 183103,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 202977,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

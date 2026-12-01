@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_psalms_5",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 5,
+  "title": "Псалтирь 5 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_05.mp3",
+  "cues": [
+    {
+      "timeMs": 3903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10907,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16070,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21614,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30360,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36143,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42107,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48832,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57757,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66403,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76630,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86156,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96783,
+      "verseStart": 13
+    }
+  ]
+}

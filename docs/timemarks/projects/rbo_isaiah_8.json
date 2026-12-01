@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_isaiah_8",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 8,
+  "title": "Исаия 8 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_08.mp3",
+  "cues": [
+    {
+      "timeMs": 4543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16352,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23257,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33424,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45133,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47755,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55681,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68090,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79258,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90486,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98251,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107098,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115684,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121789,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 134498,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140902,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 148388,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 157274,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 167942,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 182032,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 190358,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 200386,
+      "verseStart": 22
+    }
+  ]
+}

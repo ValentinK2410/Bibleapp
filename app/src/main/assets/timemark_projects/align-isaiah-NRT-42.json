@@ -1,0 +1,136 @@
+{
+  "id": "align-isaiah-NRT-42",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 42,
+  "title": "Исаия 42 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_42.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7245,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20515,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 27160,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36427,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45813,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63406,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 80138,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 90726,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 100453,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 114543,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 129034,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 145406,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 151130,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 165060,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 178430,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 188077,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 206970,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 221901,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 227085,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 240495,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 247420,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 255226,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 273399,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 279243,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 293093,
+      "verseStart": 25,
+      "attachments": []
+    }
+  ]
+}

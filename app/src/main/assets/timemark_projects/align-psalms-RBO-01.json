@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-RBO-01",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 1,
+  "title": "Псалтирь 1 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7106,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16033,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22978,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34668,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39632,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46237,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

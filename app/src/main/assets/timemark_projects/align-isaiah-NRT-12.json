@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-NRT-12",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6945,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17734,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34126,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38550,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51700,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59366,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

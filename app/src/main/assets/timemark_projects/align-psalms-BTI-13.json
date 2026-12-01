@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-BTI-13",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 13,
+  "title": "Псалтирь 13 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3342,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 24777,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40087,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 52116,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 68587,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 75071,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 85478,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

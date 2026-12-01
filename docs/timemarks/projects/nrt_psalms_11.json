@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_psalms_11",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_11.mp3",
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8847,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15712,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21357,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26220,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34307,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45095,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53602,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60207,
+      "verseStart": 9
+    }
+  ]
+}

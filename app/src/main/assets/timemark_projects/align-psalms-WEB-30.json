@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-30",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 30,
+  "title": "Псалтирь 30 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2122,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9787,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14030,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24397,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30141,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44091,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 50415,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61563,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 67727,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 78054,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 85719,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 94205,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_isaiah_41",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 41,
+  "title": "Исаия 41 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_41.mp3",
+  "cues": [
+    {
+      "timeMs": 2262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13349,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27138,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33062,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44649,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51694,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57418,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69786,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77851,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89939,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103708,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113415,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123041,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130686,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139152,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148318,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 158805,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 168771,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 179498,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 189225,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 200372,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 206656,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 218744,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 229071,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 235815,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 248043,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 262053,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 269918,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 277323,
+      "verseStart": 29
+    }
+  ]
+}

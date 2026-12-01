@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-WEB-100",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 100,
+  "title": "Псалтирь 100 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_100.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6064,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 10928,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21595,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29481,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh_syn_isaiah_11",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_11.mp3",
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13750,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25918,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38607,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56520,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65526,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 83019,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94427,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103573,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120685,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 133934,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 158231,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 170340,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 186331,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 200301,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 214831,
+      "verseStart": 16
+    }
+  ]
+}

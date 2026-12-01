@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_79",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 79,
+  "title": "Псалтирь 79 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_79.mp3",
+  "cues": [
+    {
+      "timeMs": 3002,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12550,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22177,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29703,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37089,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45395,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51980,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57104,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68233,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80682,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91430,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100818,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 109725,
+      "verseStart": 13
+    }
+  ]
+}

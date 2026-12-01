@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_isaiah_27",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_27.mp3",
+  "cues": [
+    {
+      "timeMs": 5384,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22877,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30382,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40830,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56501,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66648,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80038,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 91226,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101273,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 124110,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 135998,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 154952,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 172344,
+      "verseStart": 13
+    }
+  ]
+}

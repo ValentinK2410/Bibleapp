@@ -1,0 +1,139 @@
+{
+  "id": "gh_bti_psalms_21",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 21,
+  "title": "Псалтирь 21 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_21.mp3",
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15190,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27999,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37906,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48272,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54377,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64704,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75111,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83236,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94764,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103950,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114317,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121542,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 128046,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135971,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148620,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 161909,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 171415,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 182883,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 190968,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 199234,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 207479,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 220808,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 230575,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 245185,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 259714,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 270742,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 284231,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 294418,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 301102,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 316573,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 323998,
+      "verseStart": 32
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_isaiah_20",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3943,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17793,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34764,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51996,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 69329,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 77895,
+      "verseStart": 6
+    }
+  ]
+}

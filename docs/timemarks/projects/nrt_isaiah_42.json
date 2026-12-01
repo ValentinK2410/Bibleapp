@@ -1,0 +1,111 @@
+{
+  "id": "gh_nrt_isaiah_42",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 42,
+  "title": "Исаия 42 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_42.mp3",
+  "cues": [
+    {
+      "timeMs": 7245,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20515,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27160,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36427,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45813,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63406,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80138,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90726,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100453,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 114543,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 129034,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 145406,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 151130,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 165060,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 178430,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 188077,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 206970,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 221901,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 227085,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 240495,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 247420,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 255226,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 273399,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 279243,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 293093,
+      "verseStart": 25
+    }
+  ]
+}

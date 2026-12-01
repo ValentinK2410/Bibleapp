@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_psalms_83",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 83,
+  "title": "Псалтирь 83 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_83.mp3",
+  "cues": [
+    {
+      "timeMs": 4403,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12909,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18453,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29761,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43471,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50836,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59982,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68969,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74532,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82638,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89523,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102032,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115041,
+      "verseStart": 13
+    }
+  ]
+}

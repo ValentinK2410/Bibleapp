@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-BTI-95",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 95,
+  "title": "Псалтирь 95 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_95.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13129,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23576,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31502,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41529,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51616,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60422,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 69188,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79375,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89762,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 107695,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 117501,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 125127,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

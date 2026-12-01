@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_11",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_11.mp3",
+  "cues": [
+    {
+      "timeMs": 2082,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8787,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16273,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21657,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31405,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39051,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48799,
+      "verseStart": 7
+    }
+  ]
+}

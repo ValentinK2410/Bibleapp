@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_psalms_8",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3622,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10386,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18832,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28658,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35442,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43887,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51231,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57175,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61158,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66681,
+      "verseStart": 10
+    }
+  ]
+}

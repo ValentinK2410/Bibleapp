@@ -1,0 +1,123 @@
+{
+  "id": "gh_web_psalms_35",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 35,
+  "title": "Псалтирь 35 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_35.mp3",
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8286,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12168,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22195,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30140,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35303,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41267,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 49633,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58899,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64843,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77271,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82695,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 88379,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 98906,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 107972,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 121060,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 127204,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 135690,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 142014,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 150640,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 158465,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 166711,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 175476,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 182641,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 188125,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 196631,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 209119,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 222067,
+      "verseStart": 28
+    }
+  ]
+}

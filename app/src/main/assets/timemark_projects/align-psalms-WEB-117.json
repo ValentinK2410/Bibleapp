@@ -1,0 +1,21 @@
+{
+  "id": "align-psalms-WEB-117",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 117,
+  "title": "Псалтирь 117 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_117.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2321,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8085,
+      "verseStart": 2,
+      "attachments": []
+    }
+  ]
+}

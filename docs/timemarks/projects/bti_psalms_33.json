@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_psalms_33",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 33,
+  "title": "Псалтирь 33 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_33.mp3",
+  "cues": [
+    {
+      "timeMs": 3603,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16151,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24637,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31422,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39227,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47593,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57039,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67066,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75272,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85158,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95766,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106453,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115359,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 120963,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126887,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134052,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 142878,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 151704,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 159109,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 167955,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175820,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 181924,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 190911,
+      "verseStart": 23
+    }
+  ]
+}

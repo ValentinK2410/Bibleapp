@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-RBO-125",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 125,
+  "title": "Псалтирь 125 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_125.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4404,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13552,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22879,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27543,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34169,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39193,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

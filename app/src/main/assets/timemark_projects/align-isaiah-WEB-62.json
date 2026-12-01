@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-WEB-62",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_62.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13351,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22438,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28363,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42675,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52262,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61230,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 67815,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 81126,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 90113,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 101062,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113712,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh_web_psalms_91",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 91,
+  "title": "Псалтирь 91 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_91.mp3",
+  "cues": [
+    {
+      "timeMs": 3042,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9186,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17071,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22915,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31261,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37305,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44410,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52655,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58639,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64743,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 70988,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 76491,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82615,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 90881,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 100167,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 109513,
+      "verseStart": 16
+    }
+  ]
+}

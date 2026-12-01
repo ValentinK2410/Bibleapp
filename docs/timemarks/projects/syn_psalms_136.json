@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_136",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 136,
+  "title": "Псалтирь 136 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_136.mp3",
+  "cues": [
+    {
+      "timeMs": 6705,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15913,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21978,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34848,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40593,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46818,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59308,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72599,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81266,
+      "verseStart": 9
+    }
+  ]
+}

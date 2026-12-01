@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_psalms_125",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 125,
+  "title": "Псалтирь 125 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_125.mp3",
+  "cues": [
+    {
+      "timeMs": 3643,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19494,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34765,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45492,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56320,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64846,
+      "verseStart": 6
+    }
+  ]
+}

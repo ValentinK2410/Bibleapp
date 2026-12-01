@@ -1,0 +1,135 @@
+{
+  "id": "gh_rbo_isaiah_40",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 40,
+  "title": "Исаия 40 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_40.mp3",
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9667,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22976,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31482,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40288,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48754,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59462,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66867,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74512,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85880,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96408,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105394,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116021,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119784,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130311,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138797,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147723,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 152727,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 157510,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164695,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 176043,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 185590,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 196778,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 201941,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 213790,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 218913,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 235565,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 246312,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 260322,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 264345,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 269829,
+      "verseStart": 31
+    }
+  ]
+}

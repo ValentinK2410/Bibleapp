@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-RBO-78",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 78,
+  "title": "Псалтирь 78 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_78.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15249,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22534,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27997,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34141,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42746,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49090,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54073,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 63078,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 73925,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 84011,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 90615,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 97039,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

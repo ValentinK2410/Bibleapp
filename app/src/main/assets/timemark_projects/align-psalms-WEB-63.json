@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-WEB-63",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 63,
+  "title": "Псалтирь 63 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_63.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2922,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14171,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20395,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25940,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31524,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38149,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 45194,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51159,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 56783,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 62587,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 67931,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

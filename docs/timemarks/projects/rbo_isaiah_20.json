@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_isaiah_20",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_20.mp3",
+  "cues": [
+    {
+      "timeMs": 4684,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13150,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25699,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35707,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48997,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56863,
+      "verseStart": 6
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_2",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_02.mp3",
+  "cues": [
+    {
+      "timeMs": 4524,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9508,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16895,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21819,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27844,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33309,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42397,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51305,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58471,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65577,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71322,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 74745,
+      "verseStart": 12
+    }
+  ]
+}

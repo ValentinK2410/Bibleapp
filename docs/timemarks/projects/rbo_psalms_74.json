@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_74",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 74,
+  "title": "Псалтирь 74 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_74.mp3",
+  "cues": [
+    {
+      "timeMs": 5084,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11529,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19756,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24419,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30945,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36829,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44896,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50240,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55764,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66773,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73899,
+      "verseStart": 11
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_99",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 99,
+  "title": "Псалтирь 99 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_99.mp3",
+  "cues": [
+    {
+      "timeMs": 1962,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9308,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14332,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18755,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28643,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34728,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43295,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50841,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60689,
+      "verseStart": 9
+    }
+  ]
+}

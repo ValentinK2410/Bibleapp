@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-BTI-149",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_149.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16434,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 27063,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 37552,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47640,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59110,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70880,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 76585,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 84011,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

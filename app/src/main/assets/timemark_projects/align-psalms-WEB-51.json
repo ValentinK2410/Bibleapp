@@ -1,0 +1,106 @@
+{
+  "id": "align-psalms-WEB-51",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 51,
+  "title": "Псалтирь 51 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_51.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11229,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15252,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20556,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31545,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 37730,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 45155,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51360,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 57565,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61608,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 67353,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 72917,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 79202,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 85967,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 94754,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 101199,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 107905,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 116411,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 121595,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_13",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 13,
+  "title": "Псалтирь 13 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_13.mp3",
+  "cues": [
+    {
+      "timeMs": 1881,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9606,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18352,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24876,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33641,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39985,
+      "verseStart": 6
+    }
+  ]
+}

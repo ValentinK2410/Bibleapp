@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-BTI-40",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 40,
+  "title": "Псалтирь 40 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_40.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10567,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19573,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32903,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43430,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53657,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 63203,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 76553,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 85959,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 92023,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 101049,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 109555,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 118021,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 125586,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

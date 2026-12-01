@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_psalms_45",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 45,
+  "title": "Псалтирь 45 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_45.mp3",
+  "cues": [
+    {
+      "timeMs": 3323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17734,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23558,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31504,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38810,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45835,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54422,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63409,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70154,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78020,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88568,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 98836,
+      "verseStart": 12
+    }
+  ]
+}

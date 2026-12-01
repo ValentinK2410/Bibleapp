@@ -1,0 +1,19 @@
+{
+  "id": "gh_syn_psalms_116",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 116,
+  "title": "Псалтирь 116 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_116.mp3",
+  "cues": [
+    {
+      "timeMs": 6886,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15693,
+      "verseStart": 2
+    }
+  ]
+}

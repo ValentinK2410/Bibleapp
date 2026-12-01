@@ -1,0 +1,79 @@
+{
+  "id": "gh_web_isaiah_34",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_34.mp3",
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12389,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21775,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29981,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43911,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53077,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68888,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78515,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85319,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93385,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104993,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116961,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124006,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 134353,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 147022,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 158690,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170939,
+      "verseStart": 17
+    }
+  ]
+}

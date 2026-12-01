@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-WEB-115",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 115,
+  "title": "Псалтирь 115 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_115.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11927,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15970,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21012,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26015,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30778,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36061,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 44807,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 52391,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 59916,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64939,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 70942,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 78547,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 83029,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 87612,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 91294,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 98298,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 103041,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

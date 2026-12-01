@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_6",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_06.mp3",
+  "cues": [
+    {
+      "timeMs": 2222,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13810,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22857,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32584,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39388,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47694,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56120,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66808,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75635,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86002,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 94668,
+      "verseStart": 11
+    }
+  ]
+}

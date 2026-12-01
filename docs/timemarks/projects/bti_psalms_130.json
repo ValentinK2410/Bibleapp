@@ -1,0 +1,23 @@
+{
+  "id": "gh_bti_psalms_130",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 130,
+  "title": "Псалтирь 130 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_130.mp3",
+  "cues": [
+    {
+      "timeMs": 4004,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 30672,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 51794,
+      "verseStart": 3
+    }
+  ]
+}

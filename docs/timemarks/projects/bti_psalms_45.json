@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_45",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 45,
+  "title": "Псалтирь 45 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_45.mp3",
+  "cues": [
+    {
+      "timeMs": 3703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13751,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22759,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30205,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46498,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53564,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63472,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75282,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83388,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90955,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102804,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115275,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_137",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 137,
+  "title": "Псалтирь 137 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_137.mp3",
+  "cues": [
+    {
+      "timeMs": 4785,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11651,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23823,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28908,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34733,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40619,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46124,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55453,
+      "verseStart": 8
+    }
+  ]
+}

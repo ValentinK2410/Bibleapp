@@ -1,0 +1,95 @@
+{
+  "id": "gh_bti_isaiah_26",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 26,
+  "title": "Исаия 26 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_26.mp3",
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24277,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34885,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44291,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53137,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65786,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75793,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84739,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98669,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118463,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 139338,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 161874,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 173041,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 184870,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 203563,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 219974,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 234725,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 249255,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 268168,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 296708,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 314461,
+      "verseStart": 21
+    }
+  ]
+}

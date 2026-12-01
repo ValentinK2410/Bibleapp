@@ -1,0 +1,75 @@
+{
+  "id": "gh_web_psalms_81",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 81,
+  "title": "Псалтирь 81 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_81.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7965,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12668,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18632,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 22835,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 31701,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37184,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48812,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55156,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61140,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68805,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 74089,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 79832,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 85416,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 90299,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 97244,
+      "verseStart": 16
+    }
+  ]
+}

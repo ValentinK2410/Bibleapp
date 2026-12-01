@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_41",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 41,
+  "title": "Псалтирь 41 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_41.mp3",
+  "cues": [
+    {
+      "timeMs": 2462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8467,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17795,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25521,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32166,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37711,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46038,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50781,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59509,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69937,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76763,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82607,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 90033,
+      "verseStart": 13
+    }
+  ]
+}

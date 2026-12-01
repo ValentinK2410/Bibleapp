@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_100",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 100,
+  "title": "Псалтирь 100 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_100.mp3",
+  "cues": [
+    {
+      "timeMs": 4264,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11971,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20059,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26265,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30989,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38656,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48726,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54771,
+      "verseStart": 8
+    }
+  ]
+}

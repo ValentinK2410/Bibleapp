@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_psalms_20",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 20,
+  "title": "Псалтирь 20 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12909,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22235,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30181,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39327,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46552,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53637,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61683,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69088,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77013,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87621,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94245,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103131,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110076,
+      "verseStart": 14
+    }
+  ]
+}

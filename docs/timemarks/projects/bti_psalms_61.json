@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_psalms_61",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 61,
+  "title": "Псалтирь 61 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_61.mp3",
+  "cues": [
+    {
+      "timeMs": 3743,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12730,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22638,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30204,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45296,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62109,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72338,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80304,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88911,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100820,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118274,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132926,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 142794,
+      "verseStart": 13
+    }
+  ]
+}

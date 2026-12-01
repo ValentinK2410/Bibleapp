@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-RBO-08",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3622,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10386,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18832,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28658,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35442,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43887,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 51231,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 57175,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61158,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 66681,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

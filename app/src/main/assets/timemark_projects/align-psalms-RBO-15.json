@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-RBO-15",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 15,
+  "title": "Псалтирь 15 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4082,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11246,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18610,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24153,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36680,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43303,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48586,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55770,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61653,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 68937,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 74800,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

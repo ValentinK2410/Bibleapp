@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-SYN-31",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7085,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23796,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 36884,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 56877,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 82354,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 91299,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 97003,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 106349,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 118917,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

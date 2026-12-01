@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-RBO-137",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 137,
+  "title": "Псалтирь 137 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_137.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4785,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11651,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23823,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28908,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34733,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 40619,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46124,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55453,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

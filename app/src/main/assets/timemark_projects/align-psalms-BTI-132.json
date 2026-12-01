@@ -1,0 +1,26 @@
+{
+  "id": "align-psalms-BTI-132",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 132,
+  "title": "Псалтирь 132 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_132.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4664,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22137,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 38129,
+      "verseStart": 3,
+      "attachments": []
+    }
+  ]
+}

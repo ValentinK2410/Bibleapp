@@ -1,0 +1,59 @@
+{
+  "id": "gh_podstr_isaiah_62",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_62.mp3",
+  "cues": [
+    {
+      "timeMs": 5424,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15752,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24859,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31363,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44613,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53220,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65869,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72834,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84783,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94350,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104938,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115386,
+      "verseStart": 12
+    }
+  ]
+}

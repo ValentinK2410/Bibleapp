@@ -1,0 +1,26 @@
+{
+  "id": "align-psalms-RBO-130",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 130,
+  "title": "Псалтирь 130 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_130.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4344,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19279,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30771,
+      "verseStart": 3,
+      "attachments": []
+    }
+  ]
+}

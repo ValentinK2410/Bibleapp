@@ -1,0 +1,23 @@
+{
+  "id": "gh_web_psalms_133",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 133,
+  "title": "Псалтирь 133 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_133.mp3",
+  "cues": [
+    {
+      "timeMs": 3184,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9272,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18743,
+      "verseStart": 3
+    }
+  ]
+}

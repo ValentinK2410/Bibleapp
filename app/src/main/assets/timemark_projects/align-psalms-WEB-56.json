@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-WEB-56",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 56,
+  "title": "Псалтирь 56 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_56.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2742,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9308,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15673,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19075,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28023,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32967,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39712,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47118,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 54704,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 63771,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 67995,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 74560,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 79764,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

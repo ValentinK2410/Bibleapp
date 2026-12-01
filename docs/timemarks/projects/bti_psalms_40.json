@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_40",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 40,
+  "title": "Псалтирь 40 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_40.mp3",
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10567,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19573,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32903,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43430,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53657,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63203,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76553,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85959,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92023,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101049,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 109555,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 118021,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125586,
+      "verseStart": 14
+    }
+  ]
+}

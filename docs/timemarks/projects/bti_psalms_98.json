@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_98",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 98,
+  "title": "Псалтирь 98 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_98.mp3",
+  "cues": [
+    {
+      "timeMs": 4263,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20456,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27842,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38831,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55044,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65473,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 81125,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94216,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 110969,
+      "verseStart": 9
+    }
+  ]
+}

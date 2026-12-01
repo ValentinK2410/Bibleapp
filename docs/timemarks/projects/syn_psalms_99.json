@@ -1,0 +1,31 @@
+{
+  "id": "gh_syn_psalms_99",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 99,
+  "title": "Псалтирь 99 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_99.mp3",
+  "cues": [
+    {
+      "timeMs": 8724,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12866,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19909,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31995,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43220,
+      "verseStart": 5
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-WEB-111",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 111,
+  "title": "Псалтирь 111 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_111.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12111,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17595,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22199,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29125,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34470,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40275,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47141,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 53526,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61733,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

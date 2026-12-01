@@ -1,0 +1,135 @@
+{
+  "id": "gh_syn_isaiah_40",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 40,
+  "title": "Исаия 40 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_40.mp3",
+  "cues": [
+    {
+      "timeMs": 5364,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12248,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28419,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43168,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55096,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65003,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75990,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85436,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93421,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110092,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 121840,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132467,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 145956,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 151479,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 162767,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 173274,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 179978,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 189264,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 195368,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202953,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 214981,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 226328,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 243540,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 251965,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 266955,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 274540,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 296615,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 309203,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 323272,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 327795,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 333098,
+      "verseStart": 31
+    }
+  ]
+}

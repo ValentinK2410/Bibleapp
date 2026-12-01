@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_isaiah_8",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 8,
+  "title": "Исаия 8 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_08.mp3",
+  "cues": [
+    {
+      "timeMs": 5584,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14890,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21595,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31161,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40748,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44750,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54016,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67506,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78733,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88059,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96185,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103630,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113236,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 118700,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 127926,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134231,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137993,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 143317,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 153764,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164911,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 173257,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 184004,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-BTI-140",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 140,
+  "title": "Псалтирь 140 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_140.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3843,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17032,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28619,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38746,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59280,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 87999,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 98166,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 112856,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 127966,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 137152,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

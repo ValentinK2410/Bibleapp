@@ -1,0 +1,55 @@
+{
+  "id": "gh_nrt_isaiah_61",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_61.mp3",
+  "cues": [
+    {
+      "timeMs": 8426,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 27358,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36804,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 59419,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 72327,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 80552,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93781,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 110011,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 123840,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 137229,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 158163,
+      "verseStart": 11
+    }
+  ]
+}

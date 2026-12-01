@@ -1,0 +1,115 @@
+{
+  "id": "gh_syn_isaiah_49",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 49,
+  "title": "Исаия 49 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_49.mp3",
+  "cues": [
+    {
+      "timeMs": 5904,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21895,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37546,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47173,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61263,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78214,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 100169,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 122185,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 139677,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 150925,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 162172,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 167476,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 175362,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 187850,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 195696,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 208324,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 214769,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 221353,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 238345,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 250354,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 262962,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 279274,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 293403,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 311216,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 321463,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 339856,
+      "verseStart": 26
+    }
+  ]
+}

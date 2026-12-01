@@ -1,0 +1,91 @@
+{
+  "id": "gh_rbo_psalms_65",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 65,
+  "title": "Псалтирь 65 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_65.mp3",
+  "cues": [
+    {
+      "timeMs": 4764,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11669,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15512,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22678,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31865,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37810,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44736,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54243,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60008,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64411,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 69916,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 74279,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 81985,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 86949,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 91373,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 100940,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 107345,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 112349,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 116593,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 120536,
+      "verseStart": 20
+    }
+  ]
+}

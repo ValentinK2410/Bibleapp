@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-NRT-149",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_149.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4264,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11150,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18216,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23621,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29846,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35051,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41016,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46501,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 51986,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

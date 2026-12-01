@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_11",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_11.mp3",
+  "cues": [
+    {
+      "timeMs": 3422,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13269,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24677,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35044,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42989,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58159,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71468,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81875,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89140,
+      "verseStart": 9
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-BTI-35",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 35,
+  "title": "Псалтирь 35 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_35.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3882,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12027,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29338,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38604,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47229,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59357,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 69403,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 84312,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 93978,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 104705,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 113871,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 125418,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 134683,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

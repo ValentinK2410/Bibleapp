@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_29",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 29,
+  "title": "Псалтирь 29 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_29.mp3",
+  "cues": [
+    {
+      "timeMs": 2622,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8546,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15030,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22955,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27318,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33943,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42208,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45951,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52856,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 63203,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 69367,
+      "verseStart": 11
+    }
+  ]
+}

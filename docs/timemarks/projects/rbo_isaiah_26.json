@@ -1,0 +1,95 @@
+{
+  "id": "gh_rbo_isaiah_26",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 26,
+  "title": "Исаия 26 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_26.mp3",
+  "cues": [
+    {
+      "timeMs": 5023,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15370,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20453,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25616,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33081,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41486,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48371,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52713,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62379,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74967,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88056,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103705,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 112151,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121337,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129362,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137947,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 145752,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 152917,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 162643,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 179293,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 187819,
+      "verseStart": 21
+    }
+  ]
+}

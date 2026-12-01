@@ -1,0 +1,31 @@
+{
+  "id": "gh_bti_psalms_42",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 42,
+  "title": "Псалтирь 42 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_42.mp3",
+  "cues": [
+    {
+      "timeMs": 3722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16251,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28879,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43729,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59419,
+      "verseStart": 5
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_1",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 1,
+  "title": "Псалтирь 1 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_01.mp3",
+  "cues": [
+    {
+      "timeMs": 4624,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12510,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18695,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29984,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35168,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41533,
+      "verseStart": 6
+    }
+  ]
+}

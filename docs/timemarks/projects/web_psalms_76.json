@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_76",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 76,
+  "title": "Псалтирь 76 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_76.mp3",
+  "cues": [
+    {
+      "timeMs": 2522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6584,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 10987,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19113,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23195,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30420,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36124,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42928,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 47812,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 53916,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 61501,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69406,
+      "verseStart": 12
+    }
+  ]
+}

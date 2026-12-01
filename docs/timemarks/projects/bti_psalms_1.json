@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_psalms_1",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 1,
+  "title": "Псалтирь 1 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_01.mp3",
+  "cues": [
+    {
+      "timeMs": 5624,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16212,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25778,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40629,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49956,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57821,
+      "verseStart": 6
+    }
+  ]
+}

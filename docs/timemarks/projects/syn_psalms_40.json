@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_psalms_40",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 40,
+  "title": "Псалтирь 40 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_40.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17112,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28680,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37486,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46292,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53016,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63283,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70888,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76312,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84537,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91662,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 98907,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106372,
+      "verseStart": 14
+    }
+  ]
+}

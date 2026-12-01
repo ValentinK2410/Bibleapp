@@ -1,0 +1,71 @@
+{
+  "id": "gh_syn_isaiah_47",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 47,
+  "title": "Исаия 47 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_47.mp3",
+  "cues": [
+    {
+      "timeMs": 6904,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23875,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33261,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41406,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49331,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57976,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73706,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83712,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98121,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 119694,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 137986,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 151314,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 165142,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 179952,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 195001,
+      "verseStart": 15
+    }
+  ]
+}

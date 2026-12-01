@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-WEB-17",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 17,
+  "title": "Псалтирь 17 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2122,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10548,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17593,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30843,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37948,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43872,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 51398,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 60545,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 66869,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 73054,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 78838,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 84863,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 93089,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 101995,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 118347,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

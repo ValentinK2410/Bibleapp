@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_psalms_96",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 96,
+  "title": "Псалтирь 96 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_96.mp3",
+  "cues": [
+    {
+      "timeMs": 6604,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16290,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24635,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30918,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37762,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46087,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53091,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63737,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73003,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82028,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92975,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99418,
+      "verseStart": 12
+    }
+  ]
+}

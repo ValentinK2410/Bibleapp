@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-BTI-137",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 137,
+  "title": "Псалтирь 137 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_137.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4344,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19776,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 41833,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 53943,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 65212,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 75340,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 86689,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 110548,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

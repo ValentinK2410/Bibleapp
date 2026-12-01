@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_isaiah_24",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 24,
+  "title": "Исаия 24 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_24.mp3",
+  "cues": [
+    {
+      "timeMs": 7305,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18714,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38649,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47915,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56161,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66569,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77617,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84082,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91768,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98493,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104277,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114064,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 119628,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131097,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 141204,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 151151,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 173388,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 179933,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 194864,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 201188,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 215539,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 223925,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 234733,
+      "verseStart": 23
+    }
+  ]
+}

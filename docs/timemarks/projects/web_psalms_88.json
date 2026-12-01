@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_psalms_88",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 88,
+  "title": "Псалтирь 88 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_88.mp3",
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7004,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11607,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16670,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 22193,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 31618,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36961,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 44065,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52370,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61575,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 69100,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 75583,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82307,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 88071,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 94474,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 101738,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 106041,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 111564,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "align-isaiah-NRT-30",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 30,
+  "title": "Исаия 30 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7665,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22156,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32263,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39668,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45332,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56700,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 79176,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 89103,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 100571,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 108717,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 120745,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 128811,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 140679,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 153528,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 169279,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 185351,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 201822,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 216353,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 237828,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 254960,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 268930,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 279377,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 295548,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 312200,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 319465,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 330353,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 349106,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 363256,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 380108,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 396300,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 414132,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 420937,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 435967,
+      "verseStart": 33,
+      "attachments": []
+    }
+  ]
+}

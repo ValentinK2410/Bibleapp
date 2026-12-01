@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-SYN-15",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23874,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 38122,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 47347,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59354,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 72802,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 82528,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 90172,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 100418,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

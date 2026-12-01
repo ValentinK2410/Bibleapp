@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_66",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 66,
+  "title": "Псалтирь 66 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_66.mp3",
+  "cues": [
+    {
+      "timeMs": 3423,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11689,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20196,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27821,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34727,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45355,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53141,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60166,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh_rbo_psalms_143",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 143,
+  "title": "Псалтирь 143 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_143.mp3",
+  "cues": [
+    {
+      "timeMs": 4002,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14549,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24935,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34381,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39724,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45428,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51111,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56835,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61217,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68802,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76006,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83451,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 91216,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 100481,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 109207,
+      "verseStart": 15
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "gh_bti_psalms_117",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 117,
+  "title": "Псалтирь 117 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_117.mp3",
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14531,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21015,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28961,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39248,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50656,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59923,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71832,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79737,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88223,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96349,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106296,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123929,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133596,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 142663,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 153230,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164979,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 175706,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 185754,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 197922,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 206228,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 214594,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 222380,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 229245,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 240993,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 250820,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 263349,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 281703,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 292690,
+      "verseStart": 29
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-NRT-06",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3183,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11609,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17353,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26461,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34507,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 40952,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 47137,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55523,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61408,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 68033,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 73237,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

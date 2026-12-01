@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_psalms_110",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 110,
+  "title": "Псалтирь 110 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_110.mp3",
+  "cues": [
+    {
+      "timeMs": 4583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11608,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17772,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23475,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28959,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35203,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40566,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46470,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52995,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 62221,
+      "verseStart": 10
+    }
+  ]
+}

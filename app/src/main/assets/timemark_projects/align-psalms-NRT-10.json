@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-NRT-10",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 10,
+  "title": "Псалтирь 10 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3363,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13511,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22518,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27061,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37750,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 45876,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54783,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

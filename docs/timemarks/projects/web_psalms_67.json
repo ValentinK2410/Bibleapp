@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_67",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 67,
+  "title": "Псалтирь 67 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_67.mp3",
+  "cues": [
+    {
+      "timeMs": 2482,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8628,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14012,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18316,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28145,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32428,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38594,
+      "verseStart": 7
+    }
+  ]
+}

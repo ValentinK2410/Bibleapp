@@ -1,0 +1,71 @@
+{
+  "id": "gh_rbo_psalms_16",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_16.mp3",
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16311,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21334,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30940,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38145,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43588,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49552,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55836,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60839,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67423,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 70886,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 76729,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82293,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 90698,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 108230,
+      "verseStart": 15
+    }
+  ]
+}

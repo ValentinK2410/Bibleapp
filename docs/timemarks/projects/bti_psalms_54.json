@@ -1,0 +1,107 @@
+{
+  "id": "gh_bti_psalms_54",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 54,
+  "title": "Псалтирь 54 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_54.mp3",
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15911,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23636,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32242,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42830,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48053,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56840,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66266,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71690,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 79215,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87621,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96907,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103052,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115140,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 124186,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 131572,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 145761,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 153427,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 161713,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 175002,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 189092,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 195516,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 208465,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 218372,
+      "verseStart": 24
+    }
+  ]
+}

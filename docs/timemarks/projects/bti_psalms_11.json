@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_11",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_11.mp3",
+  "cues": [
+    {
+      "timeMs": 3142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11649,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20956,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27741,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36667,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47815,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65448,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79239,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87565,
+      "verseStart": 9
+    }
+  ]
+}

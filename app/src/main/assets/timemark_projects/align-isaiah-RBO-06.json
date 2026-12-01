@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-RBO-06",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 6,
+  "title": "Исаия 6 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4483,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15210,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26338,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35985,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41588,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55118,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61842,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71309,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 83317,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95525,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 112017,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 125826,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 131049,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

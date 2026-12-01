@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-BTI-141",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 141,
+  "title": "Псалтирь 141 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_141.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4082,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 25815,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34040,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 52430,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 68219,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 82928,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 97676,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_126",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 126,
+  "title": "Псалтирь 126 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_126.mp3",
+  "cues": [
+    {
+      "timeMs": 3322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8966,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19492,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25215,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29918,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33681,
+      "verseStart": 6
+    }
+  ]
+}

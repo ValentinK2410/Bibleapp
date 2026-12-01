@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_psalms_1",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 1,
+  "title": "Псалтирь 1 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_01.mp3",
+  "cues": [
+    {
+      "timeMs": 7106,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16033,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22978,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34668,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39632,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46237,
+      "verseStart": 6
+    }
+  ]
+}

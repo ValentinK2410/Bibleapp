@@ -1,0 +1,107 @@
+{
+  "id": "gh_bti_psalms_138",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 138,
+  "title": "Псалтирь 138 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_138.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18914,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26479,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37827,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46193,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54659,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62805,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70611,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79497,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87683,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96529,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107177,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121607,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129693,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144204,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154911,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 175406,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183012,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 204927,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 216576,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 225522,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 240973,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 250140,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 260587,
+      "verseStart": 24
+    }
+  ]
+}

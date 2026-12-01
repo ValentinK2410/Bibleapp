@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-RBO-14",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 14,
+  "title": "Псалтирь 14 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_14.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4143,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14610,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21354,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27839,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36665,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

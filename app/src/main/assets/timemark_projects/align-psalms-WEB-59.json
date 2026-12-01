@@ -1,0 +1,96 @@
+{
+  "id": "align-psalms-WEB-59",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 59,
+  "title": "Псалтирь 59 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_59.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2342,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7385,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11268,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19414,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25918,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36326,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41169,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47814,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 52997,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 58441,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64906,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 72611,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 80597,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 90364,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 96408,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 102612,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 111799,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

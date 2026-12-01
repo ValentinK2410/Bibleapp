@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_psalms_32",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 32,
+  "title": "Псалтирь 32 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_32.mp3",
+  "cues": [
+    {
+      "timeMs": 4003,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12349,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20155,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26760,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34786,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43272,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52499,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60545,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69492,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77197,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84423,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94030,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105599,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111623,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117728,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 126554,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138383,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 148751,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 156176,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164682,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 170667,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 178413,
+      "verseStart": 22
+    }
+  ]
+}

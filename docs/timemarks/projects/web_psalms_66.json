@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_psalms_66",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 66,
+  "title": "Псалтирь 66 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_66.mp3",
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5304,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 9127,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17494,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24959,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30644,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36868,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45835,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50219,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 55723,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 60967,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 65470,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 75338,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 79401,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 83765,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 93532,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 99957,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 104961,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 109224,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 114668,
+      "verseStart": 20
+    }
+  ]
+}

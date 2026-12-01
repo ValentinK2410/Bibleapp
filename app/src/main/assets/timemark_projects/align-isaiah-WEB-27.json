@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-WEB-27",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_27.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3082,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15731,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21516,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28541,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37127,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43631,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52558,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61604,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 69870,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85341,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 97850,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113421,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 124630,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

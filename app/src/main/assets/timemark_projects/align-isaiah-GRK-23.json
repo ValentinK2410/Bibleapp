@@ -1,0 +1,101 @@
+{
+  "id": "align-isaiah-GRK-23",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 23,
+  "title": "Исаия 23 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_23.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5104,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13850,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18974,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26380,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37268,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42231,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 45674,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54260,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 63707,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 71133,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 75997,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 84183,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 94811,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 107700,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 112624,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 123592,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 132619,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 144387,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

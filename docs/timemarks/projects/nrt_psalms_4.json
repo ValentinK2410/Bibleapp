@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_psalms_4",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 4,
+  "title": "Псалтирь 4 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_04.mp3",
+  "cues": [
+    {
+      "timeMs": 3163,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8487,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22578,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31425,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39271,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46057,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50560,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58887,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66013,
+      "verseStart": 9
+    }
+  ]
+}

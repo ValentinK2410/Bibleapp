@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_98",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 98,
+  "title": "Псалтирь 98 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_98.mp3",
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12788,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17511,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24015,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33100,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40825,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51651,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58355,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66721,
+      "verseStart": 9
+    }
+  ]
+}

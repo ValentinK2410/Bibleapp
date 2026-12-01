@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_123",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 123,
+  "title": "Псалтирь 123 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_123.mp3",
+  "cues": [
+    {
+      "timeMs": 12609,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18974,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23997,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30222,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35306,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40269,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47535,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57722,
+      "verseStart": 8
+    }
+  ]
+}

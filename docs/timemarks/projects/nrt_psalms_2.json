@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_psalms_2",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_02.mp3",
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8645,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16490,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21413,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27237,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33161,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39405,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47730,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55174,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 60197,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67122,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 71605,
+      "verseStart": 12
+    }
+  ]
+}

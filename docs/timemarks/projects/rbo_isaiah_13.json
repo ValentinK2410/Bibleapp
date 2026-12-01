@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_isaiah_13",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 13,
+  "title": "Исаия 13 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_13.mp3",
+  "cues": [
+    {
+      "timeMs": 4703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10307,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19113,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29360,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41048,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49634,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55758,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59621,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71949,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83357,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92023,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103230,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110575,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 120862,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130089,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135953,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 141957,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 148361,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 155606,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 166153,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 177381,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 186727,
+      "verseStart": 22
+    }
+  ]
+}

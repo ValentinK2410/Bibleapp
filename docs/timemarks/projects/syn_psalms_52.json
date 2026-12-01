@@ -1,0 +1,39 @@
+{
+  "id": "gh_syn_psalms_52",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 52,
+  "title": "Псалтирь 52 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_52.mp3",
+  "cues": [
+    {
+      "timeMs": 3983,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13150,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27181,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36748,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48257,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60106,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78359,
+      "verseStart": 7
+    }
+  ]
+}

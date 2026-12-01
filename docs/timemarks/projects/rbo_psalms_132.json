@@ -1,0 +1,23 @@
+{
+  "id": "gh_rbo_psalms_132",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 132,
+  "title": "Псалтирь 132 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_132.mp3",
+  "cues": [
+    {
+      "timeMs": 4325,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12413,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20781,
+      "verseStart": 3
+    }
+  ]
+}

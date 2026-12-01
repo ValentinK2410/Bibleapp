@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-47",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 47,
+  "title": "Псалтирь 47 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_47.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2301,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7624,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12626,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17088,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24311,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 28913,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36277,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 41819,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 47162,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

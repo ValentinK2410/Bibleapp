@@ -1,0 +1,123 @@
+{
+  "id": "gh_syn_psalms_34",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 34,
+  "title": "Псалтирь 34 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_34.mp3",
+  "cues": [
+    {
+      "timeMs": 7926,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17633,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23197,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34185,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45913,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54379,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62425,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73893,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88104,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97190,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110320,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118325,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124130,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 135298,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 147046,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 159395,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164719,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 175627,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 184693,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 197302,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 205528,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 213154,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 220419,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 229005,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 236070,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 244877,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 255945,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 269154,
+      "verseStart": 28
+    }
+  ]
+}

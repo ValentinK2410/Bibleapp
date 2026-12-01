@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_isaiah_62",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_62.mp3",
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13351,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22438,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28363,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42675,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52262,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61230,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67815,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81126,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90113,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101062,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113712,
+      "verseStart": 12
+    }
+  ]
+}

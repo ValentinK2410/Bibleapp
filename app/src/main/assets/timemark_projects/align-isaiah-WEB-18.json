@@ -1,0 +1,46 @@
+{
+  "id": "align-isaiah-WEB-18",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2102,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6605,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24858,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34825,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 46433,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58022,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 69089,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

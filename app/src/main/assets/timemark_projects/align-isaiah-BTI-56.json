@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-BTI-56",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_56.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4163,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23876,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40948,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 65365,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 83397,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 102070,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 123685,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 151203,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 167314,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 175320,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 192452,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 213146,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

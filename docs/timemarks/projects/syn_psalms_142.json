@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_psalms_142",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 142,
+  "title": "Псалтирь 142 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_142.mp3",
+  "cues": [
+    {
+      "timeMs": 9888,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21016,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29683,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39230,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45055,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53642,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61648,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72296,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84445,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90630,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102079,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111686,
+      "verseStart": 12
+    }
+  ]
+}

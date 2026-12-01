@@ -1,0 +1,67 @@
+{
+  "id": "gh_web_isaiah_58",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 58,
+  "title": "Исаия 58 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_58.mp3",
+  "cues": [
+    {
+      "timeMs": 1901,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11608,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26238,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40408,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52117,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68508,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80216,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 93546,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 104934,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 117102,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 128390,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 141039,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 155749,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 174242,
+      "verseStart": 14
+    }
+  ]
+}

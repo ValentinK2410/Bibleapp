@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-GRK-27",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_27.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19134,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22917,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31584,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40670,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46034,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 53760,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 59544,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 67050,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 83762,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94770,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 109401,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 121050,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

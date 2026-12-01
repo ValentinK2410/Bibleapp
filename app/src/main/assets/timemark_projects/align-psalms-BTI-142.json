@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-BTI-142",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 142,
+  "title": "Псалтирь 142 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_142.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3542,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21214,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31320,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42528,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 49412,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63621,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 77430,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 92200,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 114554,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 123060,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 138389,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 152719,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh_podstr_isaiah_27",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_27.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19134,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22917,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31584,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40670,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46034,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53760,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59544,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 67050,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83762,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 94770,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 109401,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121050,
+      "verseStart": 13
+    }
+  ]
+}

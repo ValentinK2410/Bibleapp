@@ -1,0 +1,19 @@
+{
+  "id": "gh_rbo_psalms_116",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 116,
+  "title": "Псалтирь 116 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_116.mp3",
+  "cues": [
+    {
+      "timeMs": 4824,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10508,
+      "verseStart": 2
+    }
+  ]
+}

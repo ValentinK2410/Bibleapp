@@ -1,0 +1,115 @@
+{
+  "id": "gh_bti_psalms_113",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 113,
+  "title": "Псалтирь 113 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_113.mp3",
+  "cues": [
+    {
+      "timeMs": 5984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15990,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24296,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31841,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39646,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47851,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56116,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63161,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73868,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87877,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95161,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103727,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 112232,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121638,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130124,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 147255,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 157642,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 167368,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 176314,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 186900,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 201290,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 211216,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 221323,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 229408,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 236873,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 244718,
+      "verseStart": 26
+    }
+  ]
+}

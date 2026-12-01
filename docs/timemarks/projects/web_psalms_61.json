@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_61",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 61,
+  "title": "Псалтирь 61 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_61.mp3",
+  "cues": [
+    {
+      "timeMs": 1821,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5323,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12828,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17511,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24535,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30939,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36083,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42587,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-BTI-131",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 131,
+  "title": "Псалтирь 131 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_131.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3883,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18453,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 27700,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32443,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37887,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46594,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54719,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 67188,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79057,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89745,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 97971,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 110520,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 129113,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 137819,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 148527,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 155792,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 167761,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 177848,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

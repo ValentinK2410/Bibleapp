@@ -1,0 +1,107 @@
+{
+  "id": "gh_rbo_psalms_54",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 54,
+  "title": "Псалтирь 54 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_54.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12109,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16852,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21495,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31482,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35806,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40489,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46033,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51216,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 55920,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 62384,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69249,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74793,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80737,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 85101,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 89804,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 97629,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 101532,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 107476,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 113201,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 124228,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 128692,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 136297,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 143722,
+      "verseStart": 24
+    }
+  ]
+}

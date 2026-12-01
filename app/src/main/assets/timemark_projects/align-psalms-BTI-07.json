@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-BTI-07",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_07.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2982,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11268,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20594,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27999,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36045,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43970,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55918,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71149,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79194,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 87920,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 97727,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 103551,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 109174,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 116960,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 123985,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 134652,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 142357,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 150823,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

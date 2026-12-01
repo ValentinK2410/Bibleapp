@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_128",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 128,
+  "title": "Псалтирь 128 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_128.mp3",
+  "cues": [
+    {
+      "timeMs": 8608,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14734,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20579,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26805,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31970,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38075,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45302,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52229,
+      "verseStart": 8
+    }
+  ]
+}

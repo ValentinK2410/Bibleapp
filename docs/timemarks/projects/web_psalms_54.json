@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_54",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 54,
+  "title": "Псалтирь 54 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_54.mp3",
+  "cues": [
+    {
+      "timeMs": 2622,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7185,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11088,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20716,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26200,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32565,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39290,
+      "verseStart": 7
+    }
+  ]
+}

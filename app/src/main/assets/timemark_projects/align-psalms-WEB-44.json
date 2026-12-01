@@ -1,0 +1,141 @@
+{
+  "id": "align-psalms-WEB-44",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_44.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2562,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10988,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20615,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35066,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40370,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47776,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 53080,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 59745,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68772,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 75196,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 81561,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 88166,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 94431,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 100795,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 106420,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 112044,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 119970,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 127075,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 131879,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 138424,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 144468,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 150973,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 159039,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 165404,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 170568,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 177633,
+      "verseStart": 26,
+      "attachments": []
+    }
+  ]
+}

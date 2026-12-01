@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_26",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 26,
+  "title": "Псалтирь 26 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_26.mp3",
+  "cues": [
+    {
+      "timeMs": 3662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21934,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33642,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45329,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 63841,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78271,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93621,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 100825,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 112833,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 125001,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 133767,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 140751,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 152419,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 162445,
+      "verseStart": 14
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_51",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 51,
+  "title": "Псалтирь 51 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_51.mp3",
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10166,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20313,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30439,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39384,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44748,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49991,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62739,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71864,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87274,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101182,
+      "verseStart": 11
+    }
+  ]
+}

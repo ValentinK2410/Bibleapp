@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_psalms_39",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 39,
+  "title": "Псалтирь 39 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_39.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9306,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18473,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29480,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45211,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55698,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75591,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90161,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97626,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106752,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117279,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136833,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 152003,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 171016,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 178661,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 191449,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 199755,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 215846,
+      "verseStart": 18
+    }
+  ]
+}

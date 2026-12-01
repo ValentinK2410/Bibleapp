@@ -1,0 +1,106 @@
+{
+  "id": "align-isaiah-NRT-63",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_63.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 10087,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 27879,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33382,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 50133,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59059,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 73649,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 85557,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 104429,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 115997,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 133028,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 142475,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 158405,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 168632,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 174836,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 188425,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 204276,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 220266,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 236917,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 246524,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

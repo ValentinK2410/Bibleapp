@@ -1,0 +1,26 @@
+{
+  "id": "align-psalms-WEB-133",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 133,
+  "title": "Псалтирь 133 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_133.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3184,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9272,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18743,
+      "verseStart": 3,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-RBO-56",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_56.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17111,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28739,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 40527,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50053,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 64803,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 76911,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 95123,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 105109,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 110213,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 119999,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 131887,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

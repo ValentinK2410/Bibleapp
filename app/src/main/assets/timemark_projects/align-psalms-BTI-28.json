@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-BTI-28",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_28.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17913,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29301,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41830,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47534,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54619,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61584,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65487,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 73833,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 90165,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 101733,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

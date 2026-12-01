@@ -1,0 +1,66 @@
+{
+  "id": "align-isaiah-GRK-61",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_61.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5685,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19315,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25921,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42154,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50741,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 57506,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68835,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 79564,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90012,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 101781,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 115072,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-RBO-145",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 145,
+  "title": "Псалтирь 145 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_145.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8507,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14312,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19676,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26782,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 33228,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41534,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47860,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 55486,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 63573,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

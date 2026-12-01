@@ -1,0 +1,51 @@
+{
+  "id": "align-isaiah-SYN-39",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16490,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37642,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 54933,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 68881,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 78027,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 93496,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 104542,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

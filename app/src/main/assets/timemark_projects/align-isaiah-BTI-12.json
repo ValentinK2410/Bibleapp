@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-BTI-12",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4943,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20173,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 36744,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43848,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59619,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 69285,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

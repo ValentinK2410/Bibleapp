@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_isaiah_17",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 17,
+  "title": "Исаия 17 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_17.mp3",
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11408,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20655,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34785,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41470,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50657,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63887,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70371,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81499,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92888,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105397,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118947,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 130235,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 143885,
+      "verseStart": 14
+    }
+  ]
+}

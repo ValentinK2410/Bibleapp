@@ -1,0 +1,55 @@
+{
+  "id": "gh_podstr_isaiah_50",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_50.mp3",
+  "cues": [
+    {
+      "timeMs": 4944,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18475,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37089,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44255,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56765,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63310,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71497,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80484,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88430,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97257,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108506,
+      "verseStart": 11
+    }
+  ]
+}

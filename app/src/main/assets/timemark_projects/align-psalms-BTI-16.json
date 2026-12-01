@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-BTI-16",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3362,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19734,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29381,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43891,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 53417,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59462,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 69028,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 83738,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 89683,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97768,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 106654,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113499,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 122626,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 133753,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 159291,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

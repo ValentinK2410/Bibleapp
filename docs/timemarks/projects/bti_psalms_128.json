@@ -1,0 +1,43 @@
+{
+  "id": "gh_bti_psalms_128",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 128,
+  "title": "Псалтирь 128 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_128.mp3",
+  "cues": [
+    {
+      "timeMs": 4524,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20276,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30824,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41032,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48458,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56404,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64991,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75239,
+      "verseStart": 8
+    }
+  ]
+}

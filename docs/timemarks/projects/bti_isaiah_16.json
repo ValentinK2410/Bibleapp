@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_isaiah_16",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 16,
+  "title": "Исаия 16 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_16.mp3",
+  "cues": [
+    {
+      "timeMs": 0,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12068,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22155,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35984,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57658,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73128,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90560,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 111394,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 135450,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 155603,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 181420,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 192007,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 204675,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 210459,
+      "verseStart": 14
+    }
+  ]
+}

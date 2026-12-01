@@ -1,0 +1,103 @@
+{
+  "id": "gh_syn_psalms_37",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 37,
+  "title": "Псалтирь 37 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_37.mp3",
+  "cues": [
+    {
+      "timeMs": 3903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13710,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23657,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30882,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39828,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48574,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53317,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59161,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66747,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74632,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82658,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91003,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 99189,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110697,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117542,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 125227,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 131452,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 141779,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 147163,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 154348,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 160912,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 168658,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 174622,
+      "verseStart": 23
+    }
+  ]
+}

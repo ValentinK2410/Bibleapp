@@ -1,0 +1,116 @@
+{
+  "id": "align-psalms-SYN-134",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 134,
+  "title": "Псалтирь 134 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_134.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8705,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14249,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20212,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29678,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36622,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43767,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52312,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62098,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 67161,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 75606,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 80529,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 88514,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 97379,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 105624,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 112708,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 118792,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 125316,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 132120,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 139545,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 148950,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 158536,
+      "verseStart": 21,
+      "attachments": []
+    }
+  ]
+}

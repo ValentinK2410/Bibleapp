@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_120",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 120,
+  "title": "Псалтирь 120 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_120.mp3",
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7085,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12609,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18473,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23356,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29040,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33643,
+      "verseStart": 7
+    }
+  ]
+}

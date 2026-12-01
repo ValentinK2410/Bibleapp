@@ -1,0 +1,26 @@
+{
+  "id": "align-psalms-RBO-132",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 132,
+  "title": "Псалтирь 132 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_132.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4325,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12413,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20781,
+      "verseStart": 3,
+      "attachments": []
+    }
+  ]
+}

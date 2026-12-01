@@ -1,0 +1,31 @@
+{
+  "id": "gh_web_psalms_100",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 100,
+  "title": "Псалтирь 100 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_100.mp3",
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6064,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 10928,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21595,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29481,
+      "verseStart": 5
+    }
+  ]
+}

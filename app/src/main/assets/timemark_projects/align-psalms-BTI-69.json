@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-BTI-69",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 69,
+  "title": "Псалтирь 69 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_69.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14970,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22475,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32762,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38526,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54837,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

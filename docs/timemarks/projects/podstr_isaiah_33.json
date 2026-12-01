@@ -1,0 +1,107 @@
+{
+  "id": "gh_podstr_isaiah_33",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 33,
+  "title": "Исаия 33 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_33.mp3",
+  "cues": [
+    {
+      "timeMs": 5104,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17433,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24078,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29201,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36206,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42171,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50357,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56221,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 65307,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74995,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80559,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86403,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94088,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 98732,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 109440,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 124170,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 133937,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 140902,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 148608,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 156874,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 172665,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 188517,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 193200,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 206290,
+      "verseStart": 24
+    }
+  ]
+}

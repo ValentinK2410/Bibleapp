@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-RBO-119",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 119,
+  "title": "Псалтирь 119 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_119.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12568,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17611,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23995,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28999,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34022,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 38225,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-BTI-22",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 22,
+  "title": "Псалтирь 22 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_22.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12989,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19814,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29421,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43531,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56801,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

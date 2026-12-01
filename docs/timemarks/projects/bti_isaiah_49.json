@@ -1,0 +1,115 @@
+{
+  "id": "gh_bti_isaiah_49",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 49,
+  "title": "Исаия 49 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_49.mp3",
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24738,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40269,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51677,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 74513,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 101212,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 129512,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 177206,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 204906,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 224040,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 242192,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 249878,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 263708,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 280620,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 290507,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 310361,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 321549,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 330555,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 358936,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 376408,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 392940,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 420039,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 441835,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 474898,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 484125,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 506881,
+      "verseStart": 26
+    }
+  ]
+}

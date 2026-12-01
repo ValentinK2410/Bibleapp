@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-RBO-44",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_44.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5043,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13769,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23995,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33461,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38344,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49091,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55535,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63139,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74126,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 82411,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 90456,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 97380,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 104585,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 111649,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 117613,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 124597,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 130161,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 137145,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

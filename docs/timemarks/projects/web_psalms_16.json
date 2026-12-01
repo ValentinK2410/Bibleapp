@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_16",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_16.mp3",
+  "cues": [
+    {
+      "timeMs": 2402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6505,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13910,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19775,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30222,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37127,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43592,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51498,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58723,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65748,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73194,
+      "verseStart": 11
+    }
+  ]
+}

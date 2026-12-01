@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_85",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 85,
+  "title": "Псалтирь 85 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_85.mp3",
+  "cues": [
+    {
+      "timeMs": 2862,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8666,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14691,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21055,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27099,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32944,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37987,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42390,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52498,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58602,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64006,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69590,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74774,
+      "verseStart": 13
+    }
+  ]
+}

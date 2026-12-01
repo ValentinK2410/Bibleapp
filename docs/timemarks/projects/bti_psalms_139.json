@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_139",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 139,
+  "title": "Псалтирь 139 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_139.mp3",
+  "cues": [
+    {
+      "timeMs": 4423,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12368,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22995,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31701,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43008,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55596,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69645,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83334,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93921,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112373,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 123480,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 138109,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 153820,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 165807,
+      "verseStart": 14
+    }
+  ]
+}

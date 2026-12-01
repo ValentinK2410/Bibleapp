@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_isaiah_55",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_55.mp3",
+  "cues": [
+    {
+      "timeMs": 7265,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22955,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36944,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 50213,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57258,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71767,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78032,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 92581,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 99846,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108912,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 123041,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 135810,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 148838,
+      "verseStart": 13
+    }
+  ]
+}

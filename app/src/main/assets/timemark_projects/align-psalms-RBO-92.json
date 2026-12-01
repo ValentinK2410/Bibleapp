@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-RBO-92",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_92.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13789,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20093,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26878,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35183,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

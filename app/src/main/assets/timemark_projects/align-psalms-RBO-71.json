@@ -1,0 +1,111 @@
+{
+  "id": "align-psalms-RBO-71",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 71,
+  "title": "Псалтирь 71 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_71.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12089,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18173,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24398,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31242,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36046,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40789,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46894,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 51357,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 57181,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64006,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 69710,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 76535,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 81278,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 86822,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 97490,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 105315,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 117044,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 122808,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 132835,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

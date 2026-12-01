@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-BTI-123",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 123,
+  "title": "Псалтирь 123 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_123.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3483,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18533,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24378,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30862,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36466,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 40729,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49696,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 59923,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

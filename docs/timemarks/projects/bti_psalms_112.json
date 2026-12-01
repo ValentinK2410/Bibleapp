@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_112",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 112,
+  "title": "Псалтирь 112 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_112.mp3",
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14470,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21514,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29680,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37225,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46751,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52875,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59940,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68966,
+      "verseStart": 9
+    }
+  ]
+}

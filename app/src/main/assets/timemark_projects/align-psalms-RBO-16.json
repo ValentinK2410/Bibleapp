@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-RBO-16",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16311,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21334,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30940,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38145,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43588,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49552,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55836,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 60839,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 67423,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 70886,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 76729,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 82293,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 90698,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 108230,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-SYN-53",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 53,
+  "title": "Исаия 53 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_53.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7165,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16271,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31241,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46851,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60761,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74850,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 85537,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 104110,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 121121,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 135351,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 154304,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 170294,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

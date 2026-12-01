@@ -1,0 +1,131 @@
+{
+  "id": "align-psalms-BTI-54",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 54,
+  "title": "Псалтирь 54 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_54.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15911,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23636,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32242,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42830,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 48053,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56840,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66266,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 71690,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 79215,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 87621,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 96907,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 103052,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 115140,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 124186,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 131572,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 145761,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 153427,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 161713,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 175002,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 189092,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 195516,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 208465,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 218372,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}

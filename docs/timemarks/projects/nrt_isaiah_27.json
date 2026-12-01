@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_isaiah_27",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_27.mp3",
+  "cues": [
+    {
+      "timeMs": 7765,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26937,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31120,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41407,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51173,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60399,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69605,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80892,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91539,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 113172,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125280,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139489,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150737,
+      "verseStart": 13
+    }
+  ]
+}

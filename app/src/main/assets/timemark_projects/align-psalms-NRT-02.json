@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-NRT-02",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_02.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8645,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16490,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21413,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27237,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 33161,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39405,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47730,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 55174,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 60197,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 67122,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 71605,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

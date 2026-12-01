@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_8",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_08.mp3",
+  "cues": [
+    {
+      "timeMs": 1822,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18235,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25080,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31045,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37290,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43395,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47438,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54184,
+      "verseStart": 9
+    }
+  ]
+}

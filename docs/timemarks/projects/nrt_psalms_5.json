@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_psalms_5",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 5,
+  "title": "Псалтирь 5 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_05.mp3",
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7426,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12429,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18954,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28001,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34806,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41410,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47575,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57482,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66429,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77637,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 89145,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104177,
+      "verseStart": 13
+    }
+  ]
+}

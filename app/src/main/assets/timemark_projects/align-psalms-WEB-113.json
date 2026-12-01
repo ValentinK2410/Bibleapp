@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-113",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 113,
+  "title": "Псалтирь 113 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_113.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9227,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13310,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19375,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 23578,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 26961,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 31784,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 37049,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 42012,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_psalms_29",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 29,
+  "title": "Псалтирь 29 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_29.mp3",
+  "cues": [
+    {
+      "timeMs": 3883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10688,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21256,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30483,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41270,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50918,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69631,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75876,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89706,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95911,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108940,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116506,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 126573,
+      "verseStart": 13
+    }
+  ]
+}

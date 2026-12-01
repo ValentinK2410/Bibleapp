@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-WEB-12",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2141,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10786,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22393,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26956,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36141,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 41784,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

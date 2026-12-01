@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_112",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 112,
+  "title": "Псалтирь 112 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_112.mp3",
+  "cues": [
+    {
+      "timeMs": 4743,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10366,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14789,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18691,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24534,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29457,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34340,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 39123,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 43546,
+      "verseStart": 9
+    }
+  ]
+}

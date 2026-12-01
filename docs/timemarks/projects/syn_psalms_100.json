@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_100",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 100,
+  "title": "Псалтирь 100 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_100.mp3",
+  "cues": [
+    {
+      "timeMs": 9807,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17252,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29481,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41030,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48235,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58883,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71692,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80618,
+      "verseStart": 8
+    }
+  ]
+}

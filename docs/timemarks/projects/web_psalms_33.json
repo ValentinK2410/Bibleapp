@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_psalms_33",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 33,
+  "title": "Псалтирь 33 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_33.mp3",
+  "cues": [
+    {
+      "timeMs": 2842,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8566,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15230,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19753,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24036,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30680,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36704,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 44329,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50353,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57418,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64263,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 71207,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 79052,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 83856,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 88379,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 94122,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 102388,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 110473,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 116717,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 122861,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 128825,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 134789,
+      "verseStart": 22
+    }
+  ]
+}

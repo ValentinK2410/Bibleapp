@@ -1,0 +1,111 @@
+{
+  "id": "align-isaiah-SYN-32",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 32,
+  "title": "Исаия 32 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_32.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5744,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14930,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26737,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35123,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44849,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51293,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66162,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77309,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 86435,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97542,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 112212,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 121738,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 127542,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 135367,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 148715,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 162304,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 169969,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 179235,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 186739,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 192943,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-SYN-25",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5804,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21714,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34343,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43429,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60240,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74269,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 87938,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 96104,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 111794,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 129886,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 139833,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 153642,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

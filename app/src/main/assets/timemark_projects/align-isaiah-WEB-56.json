@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-WEB-56",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_56.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2462,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10809,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19996,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32266,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39212,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51522,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 63151,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77903,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 87370,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 93155,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 103503,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 114452,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

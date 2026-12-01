@@ -1,0 +1,186 @@
+{
+  "id": "align-psalms-BTI-67",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 67,
+  "title": "Псалтирь 67 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_67.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11248,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20054,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34183,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42389,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55177,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62883,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77893,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 85498,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 98847,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 109894,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 121262,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 130368,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 156506,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 166673,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 175359,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 189989,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 203057,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 223371,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 232557,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 245967,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 255433,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 263979,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 276967,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 287975,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 300243,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 309149,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 322418,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 332525,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 342132,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 362966,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 372132,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 379057,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 391805,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 405354,
+      "verseStart": 36,
+      "attachments": []
+    }
+  ]
+}

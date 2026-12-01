@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_45",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 45,
+  "title": "Псалтирь 45 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_45.mp3",
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11187,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15490,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21354,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27918,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33961,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40566,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47310,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54074,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59818,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 66282,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 74167,
+      "verseStart": 12
+    }
+  ]
+}

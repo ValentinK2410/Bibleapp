@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_65",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 65,
+  "title": "Псалтирь 65 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_65.mp3",
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8766,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13809,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20674,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31922,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42249,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48353,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56498,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 65264,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76712,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87980,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94344,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 100788,
+      "verseStart": 13
+    }
+  ]
+}

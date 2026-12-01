@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-WEB-108",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 108,
+  "title": "Псалтирь 108 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_108.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8725,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13728,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18992,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24555,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 29398,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36402,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 45388,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 53272,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61557,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 66981,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 75546,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 80469,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

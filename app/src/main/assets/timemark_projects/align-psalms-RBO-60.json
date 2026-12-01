@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-60",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 60,
+  "title": "Псалтирь 60 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_60.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4884,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9788,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14272,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22279,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27083,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35450,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40995,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47400,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 53665,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

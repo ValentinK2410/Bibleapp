@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_isaiah_50",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_50.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19133,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40708,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46892,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58860,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64264,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72850,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82656,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92743,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 102730,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 114638,
+      "verseStart": 11
+    }
+  ]
+}

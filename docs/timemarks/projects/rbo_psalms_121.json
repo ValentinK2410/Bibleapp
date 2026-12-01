@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_121",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 121,
+  "title": "Псалтирь 121 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_121.mp3",
+  "cues": [
+    {
+      "timeMs": 4345,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13033,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16857,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21562,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30591,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35817,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42143,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48530,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53755,
+      "verseStart": 9
+    }
+  ]
+}

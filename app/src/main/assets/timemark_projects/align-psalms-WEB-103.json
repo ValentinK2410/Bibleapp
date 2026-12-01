@@ -1,0 +1,121 @@
+{
+  "id": "align-psalms-WEB-103",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 103,
+  "title": "Псалтирь 103 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_103.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9567,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12890,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17233,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25179,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32805,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37929,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 43734,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 50539,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 56303,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 62488,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 69133,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 76279,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 82563,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 89929,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 96534,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 104080,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 113367,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 119552,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 125416,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 134183,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 141048,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

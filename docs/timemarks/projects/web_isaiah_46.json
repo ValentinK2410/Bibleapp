@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_isaiah_46",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 46,
+  "title": "Исаия 46 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_46.mp3",
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13809,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21535,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29600,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41228,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47352,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58299,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73109,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79794,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86899,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98066,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112796,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116959,
+      "verseStart": 13
+    }
+  ]
+}

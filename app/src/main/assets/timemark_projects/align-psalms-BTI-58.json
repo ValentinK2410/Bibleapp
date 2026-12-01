@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-BTI-58",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 58,
+  "title": "Псалтирь 58 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_58.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4503,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20055,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28060,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33765,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45873,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55480,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68710,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 76255,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 89065,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97631,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 105277,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 117565,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 133137,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 149248,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 166701,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 173446,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 181832,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 201446,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

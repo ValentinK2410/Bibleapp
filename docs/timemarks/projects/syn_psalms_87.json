@@ -1,0 +1,87 @@
+{
+  "id": "gh_syn_psalms_87",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 87,
+  "title": "Псалтирь 87 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_87.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18492,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26036,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34422,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41786,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48551,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61259,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65982,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73526,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83713,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 93759,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102705,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110530,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117014,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 127040,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135345,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 143270,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 149935,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 156198,
+      "verseStart": 19
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_isaiah_12",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_12.mp3",
+  "cues": [
+    {
+      "timeMs": 6945,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17734,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34126,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38550,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51700,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59366,
+      "verseStart": 6
+    }
+  ]
+}

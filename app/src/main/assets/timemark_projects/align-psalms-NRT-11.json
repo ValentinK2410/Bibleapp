@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-NRT-11",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8847,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15712,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21357,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26220,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34307,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 45095,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 53602,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 60207,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh_bti_psalms_91",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 91,
+  "title": "Псалтирь 91 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_91.mp3",
+  "cues": [
+    {
+      "timeMs": 4003,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10047,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20895,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27319,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37026,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45332,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54398,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61563,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74993,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82118,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 93305,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100090,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110317,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 120324,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126689,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134514,
+      "verseStart": 16
+    }
+  ]
+}

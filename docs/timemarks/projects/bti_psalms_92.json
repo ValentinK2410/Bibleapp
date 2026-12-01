@@ -1,0 +1,31 @@
+{
+  "id": "gh_bti_psalms_92",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_92.mp3",
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22656,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32002,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41108,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55538,
+      "verseStart": 5
+    }
+  ]
+}

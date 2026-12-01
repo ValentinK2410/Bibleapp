@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_isaiah_64",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 64,
+  "title": "Исаия 64 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_64.mp3",
+  "cues": [
+    {
+      "timeMs": 160,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10467,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28600,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41789,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60181,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 77373,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 96426,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 115619,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 131510,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 149843,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 161351,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 179383,
+      "verseStart": 12
+    }
+  ]
+}

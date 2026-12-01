@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-RBO-64",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 64,
+  "title": "Псалтирь 64 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_64.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5104,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9567,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15952,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21436,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27040,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39049,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 50157,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54500,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59784,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 67510,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 77857,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 84702,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 91007,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 96331,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

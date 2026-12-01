@@ -1,0 +1,81 @@
+{
+  "id": "align-isaiah-WEB-16",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 16,
+  "title": "Исаия 16 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10027,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18173,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29201,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43311,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54719,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65266,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75774,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 93646,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 108117,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 124808,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 132894,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 142481,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 147565,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

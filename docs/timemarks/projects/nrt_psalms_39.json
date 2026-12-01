@@ -1,0 +1,83 @@
+{
+  "id": "gh_nrt_psalms_39",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 39,
+  "title": "Псалтирь 39 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_39.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6845,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12610,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21356,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30904,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39410,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54462,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62688,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68052,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74457,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82904,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94392,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102799,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117010,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 123354,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 133782,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 139767,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150455,
+      "verseStart": 18
+    }
+  ]
+}

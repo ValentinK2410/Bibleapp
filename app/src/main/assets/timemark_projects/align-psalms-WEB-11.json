@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-WEB-11",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2082,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8787,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16273,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21657,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31405,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39051,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48799,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

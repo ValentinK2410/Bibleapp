@@ -1,0 +1,67 @@
+{
+  "id": "gh_web_psalms_48",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 48,
+  "title": "Псалтирь 48 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_48.mp3",
+  "cues": [
+    {
+      "timeMs": 2301,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8325,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17650,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21212,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24934,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30077,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35620,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 40482,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50828,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 54790,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 62915,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69118,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74201,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80444,
+      "verseStart": 14
+    }
+  ]
+}

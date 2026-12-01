@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_41",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 41,
+  "title": "Псалтирь 41 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_41.mp3",
+  "cues": [
+    {
+      "timeMs": 3463,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10067,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21736,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30242,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40589,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58722,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72972,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83520,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91385,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 105415,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115563,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 127351,
+      "verseStart": 12
+    }
+  ]
+}

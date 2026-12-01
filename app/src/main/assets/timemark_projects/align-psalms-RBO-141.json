@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-RBO-141",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 141,
+  "title": "Псалтирь 141 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_141.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15312,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19936,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28022,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36309,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44335,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 51041,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

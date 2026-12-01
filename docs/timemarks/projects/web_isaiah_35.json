@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_isaiah_35",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_35.mp3",
+  "cues": [
+    {
+      "timeMs": 2402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9787,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23956,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28619,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39607,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44870,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54296,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65584,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80754,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89460,
+      "verseStart": 10
+    }
+  ]
+}

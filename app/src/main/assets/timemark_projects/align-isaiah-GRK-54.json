@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-GRK-54",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 54,
+  "title": "Исаия 54 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_54.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14730,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25298,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32943,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44371,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52957,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61863,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 67187,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76253,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 87301,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 99029,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 107435,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 115361,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 119964,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 128550,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 134294,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 145922,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

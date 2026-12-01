@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-20",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 20,
+  "title": "Псалтирь 20 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2282,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7447,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12212,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19039,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25065,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35055,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43964,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51211,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 57877,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

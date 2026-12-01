@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-BTI-27",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 27,
+  "title": "Псалтирь 27 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_27.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3522,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22855,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34123,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45891,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 58739,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 73970,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 80614,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 98126,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 107232,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "gh_bti_psalms_122",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 122,
+  "title": "Псалтирь 122 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_122.mp3",
+  "cues": [
+    {
+      "timeMs": 3803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17254,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35229,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44917,
+      "verseStart": 4
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_psalms_38",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 38,
+  "title": "Псалтирь 38 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_38.mp3",
+  "cues": [
+    {
+      "timeMs": 2802,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8787,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13550,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20576,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27481,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33506,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39831,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45595,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52581,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59566,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68113,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 75278,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 84785,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 93252,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 99797,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 106122,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 115449,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 120793,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 125697,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 132562,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 140889,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 147213,
+      "verseStart": 22
+    }
+  ]
+}

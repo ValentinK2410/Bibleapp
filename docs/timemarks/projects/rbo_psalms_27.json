@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_27",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 27,
+  "title": "Псалтирь 27 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_27.mp3",
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16230,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23355,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32701,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43388,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53134,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58397,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70044,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76068,
+      "verseStart": 9
+    }
+  ]
+}

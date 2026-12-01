@@ -1,0 +1,59 @@
+{
+  "id": "gh_podstr_isaiah_53",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 53,
+  "title": "Исаия 53 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_53.mp3",
+  "cues": [
+    {
+      "timeMs": 4263,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9507,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20716,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31223,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40731,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50298,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58604,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69952,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80080,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88887,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101896,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111664,
+      "verseStart": 12
+    }
+  ]
+}

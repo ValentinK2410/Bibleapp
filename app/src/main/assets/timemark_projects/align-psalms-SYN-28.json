@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-SYN-28",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_28.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 12629,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20575,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30283,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39109,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44833,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52659,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62146,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66529,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74515,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86404,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94190,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

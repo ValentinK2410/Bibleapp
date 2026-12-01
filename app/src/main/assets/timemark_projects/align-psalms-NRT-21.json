@@ -1,0 +1,171 @@
+{
+  "id": "align-psalms-NRT-21",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 21,
+  "title": "Псалтирь 21 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_21.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3503,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8987,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17313,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24938,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30082,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34585,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41630,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 48135,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 54760,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61965,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 68549,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 74574,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 79517,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 85121,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 90445,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 99752,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 107698,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 114683,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 120387,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 126191,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 133176,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 138140,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 143103,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 149088,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 158774,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 168401,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 175507,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 184693,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 193259,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 197482,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 210132,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 216396,
+      "verseStart": 32,
+      "attachments": []
+    }
+  ]
+}

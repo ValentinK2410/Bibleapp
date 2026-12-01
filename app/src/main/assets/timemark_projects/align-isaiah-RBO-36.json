@@ -1,0 +1,121 @@
+{
+  "id": "align-isaiah-RBO-36",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 36,
+  "title": "Исаия 36 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_36.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4943,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14990,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30020,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39707,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50034,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59360,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 74910,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 90601,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 99907,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 111475,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 121402,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 133710,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 150121,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 159047,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 165751,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 175998,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 189968,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 199754,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 210021,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 218106,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 226772,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 233777,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

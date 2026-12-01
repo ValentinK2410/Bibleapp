@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_140",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 140,
+  "title": "Псалтирь 140 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_140.mp3",
+  "cues": [
+    {
+      "timeMs": 2902,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7445,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13409,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21635,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30081,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40908,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48393,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54177,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64144,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 70749,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 79295,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88241,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94966,
+      "verseStart": 13
+    }
+  ]
+}

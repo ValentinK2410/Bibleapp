@@ -1,0 +1,23 @@
+{
+  "id": "gh_web_psalms_134",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 134,
+  "title": "Псалтирь 134 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_134.mp3",
+  "cues": [
+    {
+      "timeMs": 2862,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9247,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14030,
+      "verseStart": 3
+    }
+  ]
+}

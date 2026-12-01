@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_143",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 143,
+  "title": "Псалтирь 143 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_143.mp3",
+  "cues": [
+    {
+      "timeMs": 3423,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10469,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16914,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26782,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32267,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39012,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47199,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56006,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 67355,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72059,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80046,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86932,
+      "verseStart": 12
+    }
+  ]
+}

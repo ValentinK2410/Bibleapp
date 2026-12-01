@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_2",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_02.mp3",
+  "cues": [
+    {
+      "timeMs": 2142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6485,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13410,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19015,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24779,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30243,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34927,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43694,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50559,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57704,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 63949,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69033,
+      "verseStart": 12
+    }
+  ]
+}

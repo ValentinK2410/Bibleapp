@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_psalms_2",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_02.mp3",
+  "cues": [
+    {
+      "timeMs": 7526,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14592,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24259,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30224,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37530,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46937,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54183,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64471,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74139,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82385,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88730,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94375,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gh_syn_psalms_79",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 79,
+  "title": "Псалтирь 79 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_79.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17171,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28198,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39165,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46009,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52373,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59017,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66222,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73767,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80331,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87375,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 93259,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 99623,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 107988,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 114873,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 123438,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 131743,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 139228,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 149474,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 156879,
+      "verseStart": 20
+    }
+  ]
+}

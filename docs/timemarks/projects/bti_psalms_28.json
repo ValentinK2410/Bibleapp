@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_28",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_28.mp3",
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17913,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29301,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41830,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47534,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54619,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61584,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65487,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73833,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90165,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101733,
+      "verseStart": 11
+    }
+  ]
+}

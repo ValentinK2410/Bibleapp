@@ -1,0 +1,87 @@
+{
+  "id": "gh_syn_isaiah_63",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_63.mp3",
+  "cues": [
+    {
+      "timeMs": 5564,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 27378,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35143,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53215,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60019,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74128,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84255,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 100886,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 112433,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 132346,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 141772,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 157923,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 167709,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 174293,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 188302,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 206014,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 223685,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 237795,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 245380,
+      "verseStart": 19
+    }
+  ]
+}

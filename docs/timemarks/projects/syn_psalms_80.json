@@ -1,0 +1,79 @@
+{
+  "id": "gh_syn_psalms_80",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 80,
+  "title": "Псалтирь 80 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_80.mp3",
+  "cues": [
+    {
+      "timeMs": 4163,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14491,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22337,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29302,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36267,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42612,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54341,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60705,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73615,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83923,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91068,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101936,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108581,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117588,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126094,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134641,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 144388,
+      "verseStart": 17
+    }
+  ]
+}

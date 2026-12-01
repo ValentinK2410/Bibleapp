@@ -1,0 +1,67 @@
+{
+  "id": "gh_nrt_psalms_26",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 26,
+  "title": "Псалтирь 26 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_26.mp3",
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14631,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25839,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35306,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50297,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60264,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74634,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79878,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87684,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99592,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105056,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113102,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 120788,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126832,
+      "verseStart": 14
+    }
+  ]
+}

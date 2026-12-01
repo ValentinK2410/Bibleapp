@@ -1,0 +1,75 @@
+{
+  "id": "gh_rbo_psalms_91",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 91,
+  "title": "Псалтирь 91 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_91.mp3",
+  "cues": [
+    {
+      "timeMs": 4864,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8928,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14032,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18556,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 22780,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28184,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34490,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 38493,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 45980,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 50203,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 56429,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 62714,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 68880,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 75305,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 81090,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 85114,
+      "verseStart": 16
+    }
+  ]
+}

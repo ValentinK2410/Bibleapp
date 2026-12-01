@@ -1,0 +1,95 @@
+{
+  "id": "gh_rbo_psalms_134",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 134,
+  "title": "Псалтирь 134 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_134.mp3",
+  "cues": [
+    {
+      "timeMs": 4864,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10428,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15631,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21556,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26799,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32844,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38588,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45713,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50136,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57421,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 61785,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 68629,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74374,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 81058,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 86642,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 91366,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 94928,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 99191,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 104916,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 111400,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 118826,
+      "verseStart": 21
+    }
+  ]
+}

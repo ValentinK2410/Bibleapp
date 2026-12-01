@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-RBO-63",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 63,
+  "title": "Псалтирь 63 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_63.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5143,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8525,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14989,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20313,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25996,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 33141,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40225,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 48170,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 53794,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 59317,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 66141,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

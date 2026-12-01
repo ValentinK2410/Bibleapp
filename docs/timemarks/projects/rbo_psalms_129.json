@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_129",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 129,
+  "title": "Псалтирь 129 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_129.mp3",
+  "cues": [
+    {
+      "timeMs": 4684,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10888,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17173,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26360,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31283,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36867,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44973,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53079,
+      "verseStart": 8
+    }
+  ]
+}

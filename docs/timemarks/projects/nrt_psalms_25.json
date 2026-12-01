@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_psalms_25",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 25,
+  "title": "Псалтирь 25 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_25.mp3",
+  "cues": [
+    {
+      "timeMs": 3443,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14131,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20236,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26041,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30184,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34928,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41153,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46677,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54483,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59547,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64691,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69615,
+      "verseStart": 12
+    }
+  ]
+}

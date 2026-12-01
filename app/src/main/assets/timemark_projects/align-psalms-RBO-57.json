@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-RBO-57",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 57,
+  "title": "Псалтирь 57 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_57.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5023,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12647,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18691,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26315,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33539,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38622,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 44425,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51089,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 58093,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 63977,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 72341,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 79125,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

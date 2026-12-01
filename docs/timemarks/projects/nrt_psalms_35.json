@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_psalms_35",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 35,
+  "title": "Псалтирь 35 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_35.mp3",
+  "cues": [
+    {
+      "timeMs": 3523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8446,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15932,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22857,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29922,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37067,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42771,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52158,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59924,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66009,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71733,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 78278,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 84142,
+      "verseStart": 13
+    }
+  ]
+}

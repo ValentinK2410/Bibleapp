@@ -1,0 +1,19 @@
+{
+  "id": "gh_bti_psalms_116",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 116,
+  "title": "Псалтирь 116 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_116.mp3",
+  "cues": [
+    {
+      "timeMs": 6002,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14886,
+      "verseStart": 2
+    }
+  ]
+}

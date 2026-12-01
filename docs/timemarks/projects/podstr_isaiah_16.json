@@ -1,0 +1,67 @@
+{
+  "id": "gh_podstr_isaiah_16",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 16,
+  "title": "Исаия 16 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_16.mp3",
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11549,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18714,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28721,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42211,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52298,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58603,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68350,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83081,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95090,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108139,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113884,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123791,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127554,
+      "verseStart": 14
+    }
+  ]
+}

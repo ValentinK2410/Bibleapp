@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-SYN-147",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_147.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6966,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13211,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20857,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27303,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33007,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 37931,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 44197,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 52023,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 60310,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

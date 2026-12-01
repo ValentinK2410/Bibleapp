@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_psalms_147",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_147.mp3",
+  "cues": [
+    {
+      "timeMs": 4643,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9386,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14969,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20513,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25536,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30079,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35602,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 41566,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 47690,
+      "verseStart": 9
+    }
+  ]
+}

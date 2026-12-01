@@ -1,0 +1,87 @@
+{
+  "id": "gh_web_psalms_51",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 51,
+  "title": "Псалтирь 51 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_51.mp3",
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11229,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15252,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20556,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31545,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37730,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45155,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51360,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57565,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61608,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67353,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 72917,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 79202,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 85967,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 94754,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 101199,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 107905,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 116411,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 121595,
+      "verseStart": 19
+    }
+  ]
+}

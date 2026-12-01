@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_128",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 128,
+  "title": "Псалтирь 128 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_128.mp3",
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15152,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20335,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24459,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29743,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34906,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39990,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45154,
+      "verseStart": 8
+    }
+  ]
+}

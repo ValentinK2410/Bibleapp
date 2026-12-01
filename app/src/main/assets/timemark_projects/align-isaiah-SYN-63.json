@@ -1,0 +1,106 @@
+{
+  "id": "align-isaiah-SYN-63",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_63.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5564,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 27378,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35143,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 53215,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60019,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74128,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 84255,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 100886,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 112433,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 132346,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 141772,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 157923,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 167709,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 174293,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 188302,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 206014,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 223685,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 237795,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 245380,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

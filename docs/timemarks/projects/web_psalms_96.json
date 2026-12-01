@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_96",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 96,
+  "title": "Псалтирь 96 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_96.mp3",
+  "cues": [
+    {
+      "timeMs": 2002,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7427,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13572,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17816,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23841,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28926,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34891,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 40636,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 46961,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 53167,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 63756,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 70782,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 77668,
+      "verseStart": 13
+    }
+  ]
+}

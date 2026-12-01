@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_isaiah_15",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_15.mp3",
+  "cues": [
+    {
+      "timeMs": 7065,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20314,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35264,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45030,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56238,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74670,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 83336,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89640,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98306,
+      "verseStart": 9
+    }
+  ]
+}

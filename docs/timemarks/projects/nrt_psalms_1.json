@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_psalms_1",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 1,
+  "title": "Псалтирь 1 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_01.mp3",
+  "cues": [
+    {
+      "timeMs": 8065,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17650,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24154,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36461,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41144,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46467,
+      "verseStart": 6
+    }
+  ]
+}

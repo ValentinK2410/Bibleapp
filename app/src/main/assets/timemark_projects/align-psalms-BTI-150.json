@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-BTI-150",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 150,
+  "title": "Псалтирь 150 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_150.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6205,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19095,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28382,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36549,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45336,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54903,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

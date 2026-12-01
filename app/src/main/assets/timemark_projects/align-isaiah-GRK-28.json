@@ -1,0 +1,156 @@
+{
+  "id": "align-isaiah-GRK-28",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 28,
+  "title": "Исаия 28 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_28.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6164,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16431,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28059,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32703,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 46692,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54157,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60922,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75112,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79935,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86540,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 95086,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 99629,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 107394,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 121904,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 129850,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 142718,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 155107,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 165034,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 176982,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 187129,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 194494,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 207303,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 220432,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 225255,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 231339,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 242327,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 245849,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 258658,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 268565,
+      "verseStart": 29,
+      "attachments": []
+    }
+  ]
+}

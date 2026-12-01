@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_20",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 20,
+  "title": "Псалтирь 20 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3943,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10848,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21675,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29601,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41829,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53737,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61903,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70209,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80276,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89963,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105774,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113899,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 126428,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133793,
+      "verseStart": 14
+    }
+  ]
+}

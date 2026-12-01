@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-BTI-31",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 35245,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 50415,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 81417,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 113720,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 135255,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 143140,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 155909,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 174742,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

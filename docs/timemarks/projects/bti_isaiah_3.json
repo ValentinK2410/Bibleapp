@@ -1,0 +1,111 @@
+{
+  "id": "gh_bti_isaiah_3",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 3,
+  "title": "Исаия 3 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_03.mp3",
+  "cues": [
+    {
+      "timeMs": 5404,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23236,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32082,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45711,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55117,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71288,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 87719,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 107492,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 124323,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 145337,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 154383,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 165211,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 187205,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 205137,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 226512,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 241762,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 265658,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 281588,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 294477,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 305685,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 308526,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 312969,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 318673,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 343110,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 350555,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-RBO-140",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 140,
+  "title": "Псалтирь 140 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_140.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3923,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13751,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21697,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26841,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33346,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47878,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54082,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61728,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68354,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 72137,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

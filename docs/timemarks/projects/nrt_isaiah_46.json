@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_isaiah_46",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 46,
+  "title": "Исаия 46 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_46.mp3",
+  "cues": [
+    {
+      "timeMs": 8446,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22216,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31662,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43891,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58301,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68829,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 85480,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101532,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 108277,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 119384,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 133154,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 149266,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 155250,
+      "verseStart": 13
+    }
+  ]
+}

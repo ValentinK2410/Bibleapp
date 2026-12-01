@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-SYN-62",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_62.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6905,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20915,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31902,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41069,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 65346,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 79715,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 93185,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 101170,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 117081,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 130731,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 143680,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 158110,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

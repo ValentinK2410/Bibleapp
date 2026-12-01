@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-WEB-92",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_92.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8526,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13790,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20675,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27040,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 33064,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 38608,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46274,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 51018,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 59224,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 66449,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 75636,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 82521,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 88105,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 94049,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

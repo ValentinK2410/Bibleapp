@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-NRT-01",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 1,
+  "title": "Псалтирь 1 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8065,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17650,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24154,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36461,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41144,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46467,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

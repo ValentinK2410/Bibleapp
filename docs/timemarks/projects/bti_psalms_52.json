@@ -1,0 +1,39 @@
+{
+  "id": "gh_bti_psalms_52",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 52,
+  "title": "Псалтирь 52 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_52.mp3",
+  "cues": [
+    {
+      "timeMs": 4203,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13090,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30102,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42791,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54339,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70691,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 87724,
+      "verseStart": 7
+    }
+  ]
+}

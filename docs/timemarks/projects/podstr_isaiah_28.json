@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_isaiah_28",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 28,
+  "title": "Исаия 28 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_28.mp3",
+  "cues": [
+    {
+      "timeMs": 6164,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16431,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28059,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32703,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46692,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54157,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60922,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75112,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79935,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86540,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95086,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99629,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107394,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121904,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129850,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 142718,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 155107,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 165034,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 176982,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 187129,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 194494,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 207303,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 220432,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 225255,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 231339,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 242327,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 245849,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 258658,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 268565,
+      "verseStart": 29
+    }
+  ]
+}

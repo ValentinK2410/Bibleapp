@@ -1,0 +1,136 @@
+{
+  "id": "align-isaiah-GRK-65",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 65,
+  "title": "Исаия 65 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_65.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5544,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15551,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23196,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30381,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39388,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 48434,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55199,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 73011,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 86201,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95467,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 106115,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 115982,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 129851,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 144662,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 154048,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 162614,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 175784,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 184550,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 194397,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 202522,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 214571,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 220355,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 231122,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 240689,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 248235,
+      "verseStart": 25,
+      "attachments": []
+    }
+  ]
+}

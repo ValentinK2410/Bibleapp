@@ -1,0 +1,27 @@
+{
+  "id": "gh_syn_psalms_122",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 122,
+  "title": "Псалтирь 122 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_122.mp3",
+  "cues": [
+    {
+      "timeMs": 8027,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13311,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28623,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35609,
+      "verseStart": 4
+    }
+  ]
+}

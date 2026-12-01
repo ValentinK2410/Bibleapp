@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_isaiah_62",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_62.mp3",
+  "cues": [
+    {
+      "timeMs": 3983,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22356,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37446,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48354,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 69528,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 88461,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 106494,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 117762,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 141238,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 158610,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 177663,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 198938,
+      "verseStart": 12
+    }
+  ]
+}

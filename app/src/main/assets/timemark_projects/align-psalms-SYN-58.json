@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-SYN-58",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 58,
+  "title": "Псалтирь 58 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_58.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16852,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26739,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33364,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43692,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51537,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62585,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 68330,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 77636,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 83661,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 90486,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 98331,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 108819,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 118326,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 129354,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 134978,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 139962,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 154032,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

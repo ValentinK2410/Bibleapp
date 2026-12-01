@@ -1,0 +1,31 @@
+{
+  "id": "gh_rbo_psalms_124",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 124,
+  "title": "Псалтирь 124 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_124.mp3",
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13930,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22076,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31002,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36026,
+      "verseStart": 5
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_psalms_49",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 49,
+  "title": "Псалтирь 49 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_49.mp3",
+  "cues": [
+    {
+      "timeMs": 3662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22895,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31341,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42548,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53235,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65003,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77691,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 93002,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 99726,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106591,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 113835,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 121560,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 133608,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 139352,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149839,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 159946,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 174896,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 184722,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 194188,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202894,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 212901,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 234015,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 249125,
+      "verseStart": 23
+    }
+  ]
+}

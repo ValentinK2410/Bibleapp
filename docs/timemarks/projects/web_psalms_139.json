@@ -1,0 +1,107 @@
+{
+  "id": "gh_web_psalms_139",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 139,
+  "title": "Псалтирь 139 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_139.mp3",
+  "cues": [
+    {
+      "timeMs": 3622,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7065,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13669,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20213,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26978,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33502,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39967,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45450,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53796,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58179,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64283,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 71668,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 81394,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 88399,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 100607,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 107552,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 123542,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 130067,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 139093,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 145937,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 151461,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 158886,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 164489,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 170874,
+      "verseStart": 24
+    }
+  ]
+}

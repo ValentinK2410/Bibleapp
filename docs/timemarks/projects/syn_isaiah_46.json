@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_isaiah_46",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 46,
+  "title": "Исаия 46 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_46.mp3",
+  "cues": [
+    {
+      "timeMs": 6945,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26358,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33422,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45410,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59239,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66204,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79673,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 92401,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100927,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110714,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 126724,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139953,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 144796,
+      "verseStart": 13
+    }
+  ]
+}

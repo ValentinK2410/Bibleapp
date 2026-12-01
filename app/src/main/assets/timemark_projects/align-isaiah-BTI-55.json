@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-BTI-55",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_55.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5584,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 26237,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 51394,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 70827,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 79753,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 102668,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 115296,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 135549,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 147117,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 159565,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 178117,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 197950,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 215882,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

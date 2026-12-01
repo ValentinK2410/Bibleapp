@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-NRT-26",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 26,
+  "title": "Псалтирь 26 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_26.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14631,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25839,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35306,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50297,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 60264,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 74634,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 79878,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 87684,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 99592,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 105056,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113102,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 120788,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 126832,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

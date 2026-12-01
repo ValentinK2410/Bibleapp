@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_isaiah_13",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 13,
+  "title": "Исаия 13 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_13.mp3",
+  "cues": [
+    {
+      "timeMs": 5143,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9006,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16410,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23474,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32960,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40565,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45368,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51351,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61157,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 71964,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82130,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92376,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 97019,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106425,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 115010,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 120213,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 128538,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 135783,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 143167,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 151593,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 160098,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 170464,
+      "verseStart": 22
+    }
+  ]
+}

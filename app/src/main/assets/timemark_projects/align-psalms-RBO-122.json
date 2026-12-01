@@ -1,0 +1,31 @@
+{
+  "id": "align-psalms-RBO-122",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 122,
+  "title": "Псалтирь 122 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_122.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4105,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10833,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23247,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29555,
+      "verseStart": 4,
+      "attachments": []
+    }
+  ]
+}

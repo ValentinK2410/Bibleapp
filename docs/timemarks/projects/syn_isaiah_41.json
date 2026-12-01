@@ -1,0 +1,127 @@
+{
+  "id": "gh_syn_isaiah_41",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 41,
+  "title": "Исаия 41 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_41.mp3",
+  "cues": [
+    {
+      "timeMs": 5604,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19414,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35866,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43491,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62825,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69730,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75574,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88983,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97830,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109478,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 124549,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 137618,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146865,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 163496,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 177947,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 187714,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 201543,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 215754,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 224720,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 234687,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 250959,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 259004,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 279279,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 295050,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 303436,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 315425,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 334658,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 344065,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 353492,
+      "verseStart": 29
+    }
+  ]
+}

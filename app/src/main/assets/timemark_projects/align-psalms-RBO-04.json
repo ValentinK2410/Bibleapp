@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-04",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 4,
+  "title": "Псалтирь 4 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_04.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3683,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10848,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19095,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29563,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38089,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47256,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52641,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63089,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 69934,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

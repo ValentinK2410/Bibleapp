@@ -1,0 +1,31 @@
+{
+  "id": "gh_web_psalms_15",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 15,
+  "title": "Псалтирь 15 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_15.mp3",
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9406,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16051,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24217,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38166,
+      "verseStart": 5
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "gh_nrt_psalms_14",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 14,
+  "title": "Псалтирь 14 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_14.mp3",
+  "cues": [
+    {
+      "timeMs": 3983,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14512,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23120,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31407,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41275,
+      "verseStart": 5
+    }
+  ]
+}

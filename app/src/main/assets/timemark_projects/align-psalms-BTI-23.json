@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-BTI-23",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 23,
+  "title": "Псалтирь 23 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_23.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16892,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23776,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32282,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45231,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55258,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64545,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77774,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 89382,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 103972,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

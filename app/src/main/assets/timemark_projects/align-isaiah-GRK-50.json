@@ -1,0 +1,66 @@
+{
+  "id": "align-isaiah-GRK-50",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_50.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4944,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18475,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37089,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 44255,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 56765,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63310,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71497,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80484,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88430,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97257,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 108506,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

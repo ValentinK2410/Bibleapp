@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_psalms_7",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_07.mp3",
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13109,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21175,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28981,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35926,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39869,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51517,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61424,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68169,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77415,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87142,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92246,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96849,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 101473,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 106956,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 112881,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 117584,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 123288,
+      "verseStart": 18
+    }
+  ]
+}

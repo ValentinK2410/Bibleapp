@@ -1,0 +1,39 @@
+{
+  "id": "gh_rbo_psalms_52",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 52,
+  "title": "Псалтирь 52 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_52.mp3",
+  "cues": [
+    {
+      "timeMs": 4785,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11571,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20099,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26946,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33372,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43202,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52711,
+      "verseStart": 7
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "gh_syn_psalms_68",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 68,
+  "title": "Псалтирь 68 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_68.mp3",
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12389,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19393,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32582,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44050,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60421,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68367,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80935,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89041,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95745,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105732,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112277,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 118701,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 124985,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 141737,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 152344,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 162271,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172077,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 180643,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 187208,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 196654,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 208823,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 216748,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 224113,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 231838,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 238403,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 244107,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 253113,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 260338,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 266882,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 274267,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 284134,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 295402,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 303927,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 311453,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 320559,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 330846,
+      "verseStart": 37
+    }
+  ]
+}

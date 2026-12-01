@@ -1,0 +1,46 @@
+{
+  "id": "align-isaiah-RBO-18",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9908,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28562,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39390,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 54441,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 67812,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 77479,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gh_syn_isaiah_18",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_18.mp3",
+  "cues": [
+    {
+      "timeMs": 5403,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11647,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33180,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46448,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60456,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74284,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 86512,
+      "verseStart": 7
+    }
+  ]
+}

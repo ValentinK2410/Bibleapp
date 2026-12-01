@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_130",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 130,
+  "title": "Псалтирь 130 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_130.mp3",
+  "cues": [
+    {
+      "timeMs": 2882,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6444,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13109,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19893,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24796,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30920,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39446,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47531,
+      "verseStart": 8
+    }
+  ]
+}

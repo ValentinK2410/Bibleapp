@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_isaiah_60",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 60,
+  "title": "Исаия 60 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_60.mp3",
+  "cues": [
+    {
+      "timeMs": 2322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8526,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18953,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24817,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37446,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50235,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63464,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76113,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82057,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97648,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110117,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 122285,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 130371,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142459,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 158410,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 168437,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 178945,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 193555,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 205703,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 216891,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 227418,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 238426,
+      "verseStart": 22
+    }
+  ]
+}

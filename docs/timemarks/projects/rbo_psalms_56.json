@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_56",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 56,
+  "title": "Псалтирь 56 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_56.mp3",
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13711,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23359,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28183,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38351,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47698,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54144,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65493,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71898,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78703,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84828,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 90193,
+      "verseStart": 12
+    }
+  ]
+}

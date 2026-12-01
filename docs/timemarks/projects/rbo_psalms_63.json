@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_63",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 63,
+  "title": "Псалтирь 63 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_63.mp3",
+  "cues": [
+    {
+      "timeMs": 5143,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8525,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14989,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20313,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25996,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33141,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40225,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48170,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53794,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59317,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 66141,
+      "verseStart": 11
+    }
+  ]
+}

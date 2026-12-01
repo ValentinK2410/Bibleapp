@@ -1,0 +1,31 @@
+{
+  "id": "gh_rbo_psalms_42",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 42,
+  "title": "Псалтирь 42 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_42.mp3",
+  "cues": [
+    {
+      "timeMs": 4844,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13370,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22697,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31924,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41451,
+      "verseStart": 5
+    }
+  ]
+}

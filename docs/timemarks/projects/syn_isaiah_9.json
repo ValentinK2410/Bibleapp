@@ -1,0 +1,95 @@
+{
+  "id": "gh_syn_isaiah_9",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 9,
+  "title": "Исаия 9 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_09.mp3",
+  "cues": [
+    {
+      "timeMs": 5364,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21936,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33805,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44693,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56601,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68750,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 125552,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 148508,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 154773,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 163279,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 170525,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 178650,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 195223,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 203288,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 210854,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 219961,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 227726,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 249842,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 261951,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 272699,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 285248,
+      "verseStart": 21
+    }
+  ]
+}

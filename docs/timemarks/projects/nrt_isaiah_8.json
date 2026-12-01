@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_isaiah_8",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 8,
+  "title": "Исаия 8 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_08.mp3",
+  "cues": [
+    {
+      "timeMs": 8446,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18153,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26179,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37107,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47455,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49937,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60725,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74175,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88465,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107479,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120389,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129435,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139703,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 146288,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 162179,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 169525,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 178632,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 187198,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 200668,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 215038,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 224085,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 233712,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_20",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 20,
+  "title": "Псалтирь 20 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3843,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8026,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15431,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22896,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27540,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33284,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39708,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46713,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52337,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57821,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 66627,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 73072,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 79136,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 84400,
+      "verseStart": 14
+    }
+  ]
+}

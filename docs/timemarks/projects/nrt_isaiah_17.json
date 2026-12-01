@@ -1,0 +1,67 @@
+{
+  "id": "gh_nrt_isaiah_17",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 17,
+  "title": "Исаия 17 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_17.mp3",
+  "cues": [
+    {
+      "timeMs": 8667,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18754,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28301,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43212,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50458,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62447,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 83722,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 92209,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 106960,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120350,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 134960,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 153114,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 165163,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 180514,
+      "verseStart": 14
+    }
+  ]
+}

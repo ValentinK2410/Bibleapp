@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-97",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 97,
+  "title": "Псалтирь 97 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_97.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17092,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22475,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32022,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38126,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43270,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48613,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55778,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 58700,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

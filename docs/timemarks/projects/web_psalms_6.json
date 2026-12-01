@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_6",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_06.mp3",
+  "cues": [
+    {
+      "timeMs": 1981,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7786,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14390,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20634,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26238,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32583,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40428,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47313,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53197,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58701,
+      "verseStart": 10
+    }
+  ]
+}

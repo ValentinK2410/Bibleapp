@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-143",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 143,
+  "title": "Псалтирь 143 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_143.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3423,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10469,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16914,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26782,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32267,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39012,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 47199,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 56006,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 67355,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 72059,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 80046,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 86932,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

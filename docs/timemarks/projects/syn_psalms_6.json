@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_psalms_6",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_06.mp3",
+  "cues": [
+    {
+      "timeMs": 3182,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11228,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21696,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32664,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39829,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47835,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54940,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65628,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 72553,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82881,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90486,
+      "verseStart": 11
+    }
+  ]
+}

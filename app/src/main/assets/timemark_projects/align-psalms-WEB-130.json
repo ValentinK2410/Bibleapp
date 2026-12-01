@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-WEB-130",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 130,
+  "title": "Псалтирь 130 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_130.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2882,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6444,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13109,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19893,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24796,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30920,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39446,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47531,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

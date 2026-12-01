@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-RBO-55",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_55.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18793,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35164,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45651,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51375,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 64544,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70509,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 84018,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90362,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 99989,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 110476,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 122905,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 133852,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_isaiah_60",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 60,
+  "title": "Исаия 60 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_60.mp3",
+  "cues": [
+    {
+      "timeMs": 8886,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17791,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27998,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33341,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46070,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58878,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75769,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90758,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97302,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 116335,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 129303,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 142311,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 152638,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 165026,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 180476,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 192924,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 208013,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 225064,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 239173,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 253823,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 266491,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 282161,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-NRT-31",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8506,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 25839,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37748,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 53940,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 77137,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 87565,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 94610,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 103077,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 117447,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

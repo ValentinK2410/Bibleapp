@@ -1,0 +1,187 @@
+{
+  "id": "gh_bti_psalms_104",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 104,
+  "title": "Псалтирь 104 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_104.mp3",
+  "cues": [
+    {
+      "timeMs": 4563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14730,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21734,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34023,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43008,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65663,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74249,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82535,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92141,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102088,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112334,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122541,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130086,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137091,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 146317,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154542,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 165710,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 173154,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 185242,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 192507,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 201934,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 213921,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 223508,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 234015,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 246663,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 255609,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 265375,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 275842,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 282147,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 288551,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 298317,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 306963,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 316489,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 325735,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 333781,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 345148,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 363120,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 373687,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 385735,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 396062,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 403627,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 416095,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 425421,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 432646,
+      "verseStart": 45
+    }
+  ]
+}

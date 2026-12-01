@@ -1,0 +1,51 @@
+{
+  "id": "gh_nrt_isaiah_35",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_35.mp3",
+  "cues": [
+    {
+      "timeMs": 7145,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16271,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34064,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39848,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55778,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61122,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73871,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88801,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 104752,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 114559,
+      "verseStart": 10
+    }
+  ]
+}

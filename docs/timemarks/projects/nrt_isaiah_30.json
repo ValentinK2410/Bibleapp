@@ -1,0 +1,143 @@
+{
+  "id": "gh_nrt_isaiah_30",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 30,
+  "title": "Исаия 30 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_30.mp3",
+  "cues": [
+    {
+      "timeMs": 7665,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22156,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32263,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39668,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45332,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56700,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79176,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89103,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100571,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108717,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120745,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128811,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 140679,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 153528,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 169279,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 185351,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 201822,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 216353,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 237828,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 254960,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 268930,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 279377,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 295548,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 312200,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 319465,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 330353,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 349106,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 363256,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 380108,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 396300,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 414132,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 420937,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 435967,
+      "verseStart": 33
+    }
+  ]
+}

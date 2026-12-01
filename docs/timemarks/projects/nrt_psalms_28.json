@@ -1,0 +1,55 @@
+{
+  "id": "gh_nrt_psalms_28",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_28.mp3",
+  "cues": [
+    {
+      "timeMs": 3502,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11027,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18752,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26857,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32661,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38705,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45869,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48731,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55055,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 63881,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 70225,
+      "verseStart": 11
+    }
+  ]
+}

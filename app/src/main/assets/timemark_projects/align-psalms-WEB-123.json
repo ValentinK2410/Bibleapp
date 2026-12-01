@@ -1,0 +1,31 @@
+{
+  "id": "align-psalms-WEB-123",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 123,
+  "title": "Псалтирь 123 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_123.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8526,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22796,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30081,
+      "verseStart": 4,
+      "attachments": []
+    }
+  ]
+}

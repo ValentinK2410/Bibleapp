@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_isaiah_12",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4943,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20173,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36744,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43848,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59619,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69285,
+      "verseStart": 6
+    }
+  ]
+}

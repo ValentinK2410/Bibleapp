@@ -1,0 +1,67 @@
+{
+  "id": "gh_podstr_isaiah_58",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 58,
+  "title": "Исаия 58 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_58.mp3",
+  "cues": [
+    {
+      "timeMs": 5824,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14550,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29960,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41507,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50974,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65363,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77531,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88939,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100446,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112054,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 122141,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136810,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146897,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 164789,
+      "verseStart": 14
+    }
+  ]
+}

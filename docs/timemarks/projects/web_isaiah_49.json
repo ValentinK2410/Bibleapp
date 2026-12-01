@@ -1,0 +1,115 @@
+{
+  "id": "gh_web_isaiah_49",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 49,
+  "title": "Исаия 49 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_49.mp3",
+  "cues": [
+    {
+      "timeMs": 2862,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12228,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21134,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26657,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37965,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50433,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65422,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 86076,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100485,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112833,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 122800,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 127703,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136529,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 146915,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 153059,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 162886,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 168830,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 175034,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 189863,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 200330,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 210236,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 227348,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 240336,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 257787,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 262891,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 276820,
+      "verseStart": 26
+    }
+  ]
+}

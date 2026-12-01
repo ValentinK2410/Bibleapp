@@ -1,0 +1,67 @@
+{
+  "id": "gh_web_isaiah_16",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 16,
+  "title": "Исаия 16 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_16.mp3",
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10027,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18173,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29201,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43311,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54719,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65266,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75774,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93646,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108117,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 124808,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132894,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 142481,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147565,
+      "verseStart": 14
+    }
+  ]
+}

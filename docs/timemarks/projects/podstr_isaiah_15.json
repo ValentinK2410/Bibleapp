@@ -1,0 +1,47 @@
+{
+  "id": "gh_podstr_isaiah_15",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_15.mp3",
+  "cues": [
+    {
+      "timeMs": 4183,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13188,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24376,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32921,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42807,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56276,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64521,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70145,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78730,
+      "verseStart": 9
+    }
+  ]
+}

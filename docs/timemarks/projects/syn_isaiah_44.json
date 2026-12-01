@@ -1,0 +1,123 @@
+{
+  "id": "gh_syn_isaiah_44",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 44,
+  "title": "Исаия 44 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_44.mp3",
+  "cues": [
+    {
+      "timeMs": 6144,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11808,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26617,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39786,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45309,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63161,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78031,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 95622,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 118137,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 132486,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 138970,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152439,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 168849,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 185540,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 195687,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 212698,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 228168,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 242978,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 253684,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 273958,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 288207,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 299254,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 307739,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 323109,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 337739,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 348866,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 363916,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 369319,
+      "verseStart": 28
+    }
+  ]
+}

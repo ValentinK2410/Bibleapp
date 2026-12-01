@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-WEB-88",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 88,
+  "title": "Псалтирь 88 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_88.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7004,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11607,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 16670,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 22193,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 31618,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36961,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 44065,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 52370,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61575,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 69100,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 75583,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 82307,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 88071,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 94474,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 101738,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 106041,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 111564,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

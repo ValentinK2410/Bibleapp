@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_psalms_93",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 93,
+  "title": "Псалтирь 93 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_93.mp3",
+  "cues": [
+    {
+      "timeMs": 6685,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16512,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24317,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33784,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42470,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51956,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61763,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69589,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80376,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90943,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101611,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111278,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123486,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 134334,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144421,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155568,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 165215,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 173441,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 188732,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 198098,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 209266,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 221054,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 232022,
+      "verseStart": 23
+    }
+  ]
+}

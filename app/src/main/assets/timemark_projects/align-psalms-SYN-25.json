@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-SYN-25",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 25,
+  "title": "Псалтирь 25 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 9086,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19114,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 27560,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35946,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40929,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46773,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 53318,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 60463,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68308,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 74393,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 81097,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 89784,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

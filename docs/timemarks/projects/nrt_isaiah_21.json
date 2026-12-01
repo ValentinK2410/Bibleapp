@@ -1,0 +1,79 @@
+{
+  "id": "gh_nrt_isaiah_21",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 21,
+  "title": "Исаия 21 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_21.mp3",
+  "cues": [
+    {
+      "timeMs": 7125,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22197,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 39850,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51939,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61346,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71894,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79680,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94551,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 105259,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121471,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 136562,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 148651,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 163722,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 173970,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 179194,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 188160,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 199629,
+      "verseStart": 17
+    }
+  ]
+}

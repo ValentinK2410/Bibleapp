@@ -1,0 +1,151 @@
+{
+  "id": "gh_web_psalms_68",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 68,
+  "title": "Псалтирь 68 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_68.mp3",
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9206,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18192,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26938,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38566,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44310,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53536,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60061,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69867,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76832,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84637,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 89921,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96065,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 104911,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 110274,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 115358,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 123303,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 130808,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 141736,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 148240,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 154544,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 162169,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 168534,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 174498,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 180882,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 188127,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 193150,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 202016,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 208140,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 213004,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 225632,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 231836,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 237800,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 245465,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 251850,
+      "verseStart": 35
+    }
+  ]
+}

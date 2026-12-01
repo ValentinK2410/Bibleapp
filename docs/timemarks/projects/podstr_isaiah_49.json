@@ -1,0 +1,115 @@
+{
+  "id": "gh_podstr_isaiah_49",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 49,
+  "title": "Исаия 49 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_49.mp3",
+  "cues": [
+    {
+      "timeMs": 5063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13929,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22995,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29979,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39325,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52573,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65781,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82932,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97281,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106147,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 116573,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 121657,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 129662,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 140428,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 145712,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154938,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 159380,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 165184,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 177392,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 187178,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 194523,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 208671,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 221960,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 236689,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 241652,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 253800,
+      "verseStart": 26
+    }
+  ]
+}

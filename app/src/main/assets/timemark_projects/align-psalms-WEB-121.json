@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-WEB-121",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 121,
+  "title": "Псалтирь 121 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_121.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2281,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6824,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11287,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 16470,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 21112,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 25955,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 30438,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 36121,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

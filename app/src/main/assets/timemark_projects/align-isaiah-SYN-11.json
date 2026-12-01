@@ -1,0 +1,91 @@
+{
+  "id": "align-isaiah-SYN-11",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13750,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25918,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38607,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 56520,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 65526,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 83019,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 94427,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 103573,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 120685,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 133934,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 158231,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 170340,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 186331,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 200301,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 214831,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

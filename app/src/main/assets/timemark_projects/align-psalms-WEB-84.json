@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-84",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 84,
+  "title": "Псалтирь 84 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_84.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2942,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6605,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14171,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24418,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30083,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34906,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41191,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47676,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 54681,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 59925,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 68691,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 77958,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

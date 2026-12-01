@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_isaiah_25",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_25.mp3",
+  "cues": [
+    {
+      "timeMs": 10027,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24937,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37666,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45552,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60402,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75552,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91303,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101911,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 117381,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 133092,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 142339,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152926,
+      "verseStart": 12
+    }
+  ]
+}

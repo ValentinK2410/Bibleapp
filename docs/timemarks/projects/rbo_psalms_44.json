@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_psalms_44",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_44.mp3",
+  "cues": [
+    {
+      "timeMs": 5043,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13769,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23995,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33461,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38344,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49091,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55535,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63139,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74126,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82411,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90456,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 97380,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104585,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111649,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117613,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 124597,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 130161,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 137145,
+      "verseStart": 18
+    }
+  ]
+}

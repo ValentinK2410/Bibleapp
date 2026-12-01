@@ -1,0 +1,51 @@
+{
+  "id": "align-isaiah-RBO-39",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4703,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15451,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34244,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46873,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 58941,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 64565,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 76894,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 85420,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

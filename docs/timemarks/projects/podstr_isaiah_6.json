@@ -1,0 +1,63 @@
+{
+  "id": "gh_podstr_isaiah_6",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 6,
+  "title": "Исаия 6 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_06.mp3",
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14230,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27179,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 63425,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 68448,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 81137,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 89984,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 99170,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 107416,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 115682,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 128531,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 141280,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146484,
+      "verseStart": 13
+    }
+  ]
+}

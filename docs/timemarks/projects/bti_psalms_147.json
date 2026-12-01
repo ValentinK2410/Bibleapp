@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_147",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_147.mp3",
+  "cues": [
+    {
+      "timeMs": 5243,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12628,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20933,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28698,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36062,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44748,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52513,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64340,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75647,
+      "verseStart": 9
+    }
+  ]
+}

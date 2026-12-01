@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_psalms_69",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 69,
+  "title": "Псалтирь 69 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_69.mp3",
+  "cues": [
+    {
+      "timeMs": 4782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10405,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14527,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22831,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29455,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40520,
+      "verseStart": 6
+    }
+  ]
+}

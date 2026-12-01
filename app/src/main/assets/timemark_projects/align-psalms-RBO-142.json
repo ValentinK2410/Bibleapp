@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-RBO-142",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 142,
+  "title": "Псалтирь 142 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_142.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14830,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21055,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27359,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31142,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38247,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 44071,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54037,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 64525,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 69968,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 78454,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 86100,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

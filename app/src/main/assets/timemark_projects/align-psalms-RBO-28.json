@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-RBO-28",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_28.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13308,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22094,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30038,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35462,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 41625,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 50451,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 53553,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61077,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 70803,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 78508,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

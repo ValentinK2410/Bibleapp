@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-147",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_147.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5164,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10248,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15171,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19795,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25439,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30163,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36607,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 42732,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 48997,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

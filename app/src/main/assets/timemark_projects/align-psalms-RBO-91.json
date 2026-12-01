@@ -1,0 +1,91 @@
+{
+  "id": "align-psalms-RBO-91",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 91,
+  "title": "Псалтирь 91 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_91.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4864,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8928,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14032,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18556,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 22780,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 28184,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 34490,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 38493,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 45980,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 50203,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 56429,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 62714,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 68880,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 75305,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 81090,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 85114,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

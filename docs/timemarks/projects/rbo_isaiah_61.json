@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_isaiah_61",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_61.mp3",
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21695,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29921,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51576,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 64004,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71430,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 86640,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101711,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 113419,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 128249,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 143820,
+      "verseStart": 11
+    }
+  ]
+}

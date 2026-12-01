@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-RBO-126",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 126,
+  "title": "Псалтирь 126 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_126.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19633,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33162,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 37985,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41508,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

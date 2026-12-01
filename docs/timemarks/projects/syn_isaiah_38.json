@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_isaiah_38",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 38,
+  "title": "Исаия 38 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_38.mp3",
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 25236,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30940,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45550,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50513,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 67584,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75589,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82434,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103307,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 111693,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 123280,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132927,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 151599,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 160605,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 171232,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 185541,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 197189,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 207135,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 218402,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 230730,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 242038,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 252204,
+      "verseStart": 22
+    }
+  ]
+}

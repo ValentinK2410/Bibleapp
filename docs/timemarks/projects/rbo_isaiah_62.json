@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_isaiah_62",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_62.mp3",
+  "cues": [
+    {
+      "timeMs": 5124,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17232,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28180,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34765,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50036,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63705,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77455,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87062,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100091,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112280,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 124669,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139559,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_isaiah_61",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_61.mp3",
+  "cues": [
+    {
+      "timeMs": 6024,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 35765,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 45873,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 69149,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 80897,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 91485,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 105915,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 120926,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 135716,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 151568,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 169440,
+      "verseStart": 11
+    }
+  ]
+}

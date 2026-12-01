@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-BTI-06",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2222,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13810,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22857,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32584,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39388,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47694,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56120,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66808,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75635,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86002,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94668,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

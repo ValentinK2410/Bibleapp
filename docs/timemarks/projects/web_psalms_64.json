@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_64",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 64,
+  "title": "Псалтирь 64 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_64.mp3",
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8446,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13409,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19373,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25337,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34003,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43149,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47632,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54157,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61201,
+      "verseStart": 10
+    }
+  ]
+}

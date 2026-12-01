@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_isaiah_26",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 26,
+  "title": "Исаия 26 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_26.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11668,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16391,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22916,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27799,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37105,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42769,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48973,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57139,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68367,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 79394,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91042,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96766,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 103671,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 113517,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 124445,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 130509,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 139155,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 151283,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164552,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175079,
+      "verseStart": 21
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_57",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 57,
+  "title": "Псалтирь 57 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_57.mp3",
+  "cues": [
+    {
+      "timeMs": 3303,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15712,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21116,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32766,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45055,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51380,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64010,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69794,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76519,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 81263,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86547,
+      "verseStart": 11
+    }
+  ]
+}

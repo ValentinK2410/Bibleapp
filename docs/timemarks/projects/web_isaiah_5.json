@@ -1,0 +1,131 @@
+{
+  "id": "gh_web_isaiah_5",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 5,
+  "title": "Исаия 5 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_05.mp3",
+  "cues": [
+    {
+      "timeMs": 2562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12129,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30022,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38048,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48675,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61385,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73633,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89465,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98972,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108118,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 116264,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 124690,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 138200,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147447,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 158095,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 165580,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 173546,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 182112,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 188096,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 197823,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 206650,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 211073,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 216597,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 222922,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 238313,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 257006,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 266093,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 275259,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 283986,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 295814,
+      "verseStart": 30
+    }
+  ]
+}

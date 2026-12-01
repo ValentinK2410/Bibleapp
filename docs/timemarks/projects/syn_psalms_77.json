@@ -1,0 +1,299 @@
+{
+  "id": "gh_syn_psalms_77",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 77,
+  "title": "Псалтирь 77 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_77.mp3",
+  "cues": [
+    {
+      "timeMs": 11087,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19973,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26818,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33242,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46271,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57758,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67325,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76291,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88098,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96124,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102488,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107491,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114516,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 120520,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 125923,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 131827,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137651,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 143535,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 148718,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 156223,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 169272,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 180139,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 185983,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 191327,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 197771,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 204936,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 210819,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 217104,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 221967,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 228891,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 234375,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 243361,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 249665,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 254709,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 263995,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 270819,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 277644,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 284568,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 296436,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 304341,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 311626,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 317590,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 324315,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 330879,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 337363,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 344208,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 350892,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 355915,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 360198,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 368824,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 377870,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 383854,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 390338,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 398023,
+      "verseStart": 54
+    },
+    {
+      "timeMs": 405668,
+      "verseStart": 55
+    },
+    {
+      "timeMs": 415875,
+      "verseStart": 56
+    },
+    {
+      "timeMs": 424741,
+      "verseStart": 57
+    },
+    {
+      "timeMs": 431225,
+      "verseStart": 58
+    },
+    {
+      "timeMs": 438830,
+      "verseStart": 59
+    },
+    {
+      "timeMs": 446435,
+      "verseStart": 60
+    },
+    {
+      "timeMs": 453520,
+      "verseStart": 61
+    },
+    {
+      "timeMs": 459844,
+      "verseStart": 62
+    },
+    {
+      "timeMs": 466008,
+      "verseStart": 63
+    },
+    {
+      "timeMs": 472733,
+      "verseStart": 64
+    },
+    {
+      "timeMs": 478817,
+      "verseStart": 65
+    },
+    {
+      "timeMs": 485421,
+      "verseStart": 66
+    },
+    {
+      "timeMs": 491485,
+      "verseStart": 67
+    },
+    {
+      "timeMs": 497289,
+      "verseStart": 68
+    },
+    {
+      "timeMs": 512759,
+      "verseStart": 69
+    },
+    {
+      "timeMs": 519023,
+      "verseStart": 70
+    },
+    {
+      "timeMs": 525848,
+      "verseStart": 71
+    },
+    {
+      "timeMs": 534954,
+      "verseStart": 72
+    }
+  ]
+}

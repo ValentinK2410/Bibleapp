@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_isaiah_36",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 36,
+  "title": "Исаия 36 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_36.mp3",
+  "cues": [
+    {
+      "timeMs": 2402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10488,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21195,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30342,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39729,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49236,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60604,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73534,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83261,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92447,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101534,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113423,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 126292,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133517,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139101,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 147808,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 162919,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 171605,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 181672,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 190779,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 200106,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 207471,
+      "verseStart": 22
+    }
+  ]
+}

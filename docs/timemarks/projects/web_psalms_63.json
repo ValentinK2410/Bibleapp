@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_63",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 63,
+  "title": "Псалтирь 63 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_63.mp3",
+  "cues": [
+    {
+      "timeMs": 2922,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14171,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20395,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25940,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31524,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38149,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45194,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51159,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56783,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 62587,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67931,
+      "verseStart": 11
+    }
+  ]
+}

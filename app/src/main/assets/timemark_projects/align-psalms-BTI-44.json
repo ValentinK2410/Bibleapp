@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-BTI-44",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_44.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5024,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16973,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33345,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46674,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55661,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 77537,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 90727,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 102695,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 120028,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 135760,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 150831,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 160838,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 175929,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 188418,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 199386,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 213076,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 222123,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 234332,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}
