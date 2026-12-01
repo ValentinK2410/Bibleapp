@@ -1,0 +1,106 @@
+{
+  "id": "align-leviticus-NRT-05",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 5,
+  "title": "Левит 5 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/03_05.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 520,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10708,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25078,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36686,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51316,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55939,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 67567,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80636,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90143,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 100490,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 112038,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 129230,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 140998,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 157470,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 160532,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 180046,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 194876,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 205343,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 220594,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

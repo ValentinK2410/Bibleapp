@@ -1,0 +1,91 @@
+{
+  "id": "align-leviticus-BTI-17",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 17,
+  "title": "Левит 17 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/03_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3242,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5024,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14150,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23597,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43211,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 62304,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 78756,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 96649,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 112500,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 123788,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 142802,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 161335,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 176005,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 194298,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 220957,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 241412,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

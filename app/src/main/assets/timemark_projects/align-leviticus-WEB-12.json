@@ -1,0 +1,51 @@
+{
+  "id": "align-leviticus-WEB-12",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/03_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3123,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5024,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19135,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24279,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37029,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49239,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65512,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77961,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

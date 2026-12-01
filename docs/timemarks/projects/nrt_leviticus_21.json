@@ -1,0 +1,107 @@
+{
+  "id": "gh_nrt_leviticus_21",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 21,
+  "title": "Левит 21 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "03_21.mp3",
+  "cues": [
+    {
+      "timeMs": 7065,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18352,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23496,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31301,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36685,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43989,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56598,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64823,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76731,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84236,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99347,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106371,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116098,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 118739,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129006,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 136251,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 139093,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 149160,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 158466,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 161608,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 170254,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 185084,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 190327,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 202215,
+      "verseStart": 24
+    }
+  ]
+}

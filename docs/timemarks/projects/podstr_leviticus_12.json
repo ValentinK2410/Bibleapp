@@ -1,0 +1,43 @@
+{
+  "id": "gh_podstr_leviticus_12",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "03_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7605,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17753,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21015,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32703,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41890,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54139,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63825,
+      "verseStart": 8
+    }
+  ]
+}

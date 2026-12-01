@@ -1,0 +1,155 @@
+{
+  "id": "gh_bti_leviticus_8",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 8,
+  "title": "Левит 8 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6725,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30221,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37306,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44471,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57700,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67106,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83638,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90462,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104152,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115520,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126767,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136414,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 150924,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 163293,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 193113,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 207163,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 218210,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 231940,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 238845,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 250733,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 275290,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 289039,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 305711,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 329027,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 347259,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 368994,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 384565,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 407341,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 428935,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 455013,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 490718,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 498644,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 523140,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 535869,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 561547,
+      "verseStart": 36
+    }
+  ]
+}

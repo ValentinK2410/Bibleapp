@@ -1,0 +1,151 @@
+{
+  "id": "gh_nrt_leviticus_4",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 4,
+  "title": "Левит 4 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "03_04.mp3",
+  "cues": [
+    {
+      "timeMs": 3062,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5264,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13429,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24276,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32802,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37906,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45090,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60621,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68486,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76271,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84817,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 90661,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 99467,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110535,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 119961,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 126125,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 130488,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 136532,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 148280,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 152223,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 161949,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 169314,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 176659,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 182763,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 192029,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 203137,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 214244,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 222050,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 228734,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 236419,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 245906,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 262457,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 268101,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 277047,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 288074,
+      "verseStart": 35
+    }
+  ]
+}

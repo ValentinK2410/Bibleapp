@@ -1,0 +1,79 @@
+{
+  "id": "gh_bti_leviticus_3",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 3,
+  "title": "Левит 3 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_03.mp3",
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23718,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 39150,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 52740,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 63769,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 79501,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 101197,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 108883,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 122533,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 141588,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 152436,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 161123,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 167948,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 181959,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 193468,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 205076,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 222249,
+      "verseStart": 17
+    }
+  ]
+}

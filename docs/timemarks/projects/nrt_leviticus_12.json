@@ -1,0 +1,43 @@
+{
+  "id": "gh_nrt_leviticus_12",
+  "translationCode": "NRT",
+  "bookId": "leviticus",
+  "chapter": 12,
+  "title": "Левит 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "03_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4243,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6004,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14350,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18813,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31841,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43029,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56538,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69106,
+      "verseStart": 8
+    }
+  ]
+}

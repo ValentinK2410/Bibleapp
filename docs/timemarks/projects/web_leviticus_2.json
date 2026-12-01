@@ -1,0 +1,75 @@
+{
+  "id": "gh_web_leviticus_2",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 2,
+  "title": "Левит 2 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "03_02.mp3",
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12489,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29380,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38907,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50635,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57720,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62843,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70048,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77793,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88000,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97727,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108454,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117300,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130750,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 143178,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 149162,
+      "verseStart": 16
+    }
+  ]
+}

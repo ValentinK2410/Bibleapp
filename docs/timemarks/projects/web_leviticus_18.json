@@ -1,0 +1,131 @@
+{
+  "id": "gh_web_leviticus_18",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 18,
+  "title": "Левит 18 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "03_18.mp3",
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 4963,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 9846,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21053,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27757,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36682,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43326,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51031,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56534,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67621,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77127,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 85692,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 91416,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 97099,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 104203,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 112168,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 118232,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 130880,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 138584,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 145969,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 152353,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 161338,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 166501,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 176968,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 184712,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 193578,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 204805,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 210948,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 217993,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 225097,
+      "verseStart": 30
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "gh_syn_leviticus_23",
+  "translationCode": "SYN",
+  "bookId": "leviticus",
+  "chapter": 23,
+  "title": "Левит 23 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "03_23.mp3",
+  "cues": [
+    {
+      "timeMs": 3643,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7265,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20134,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36905,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45271,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51576,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61022,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68467,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80195,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83918,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 100569,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112277,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121584,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 138656,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 156508,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 167575,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 178963,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 196355,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 219331,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 230038,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 249012,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 264562,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 283515,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 287378,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 300167,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 305430,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 308673,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 324023,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 335111,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 342596,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 351782,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 362790,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 375459,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 379001,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 389989,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 396193,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 413265,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 431477,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 444686,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 460597,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 476408,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 489277,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 496522,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 508810,
+      "verseStart": 44
+    }
+  ]
+}

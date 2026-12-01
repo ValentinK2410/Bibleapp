@@ -1,0 +1,87 @@
+{
+  "id": "gh_rbo_leviticus_5",
+  "translationCode": "RBO",
+  "bookId": "leviticus",
+  "chapter": 5,
+  "title": "Левит 5 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "03_05.mp3",
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 27198,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 43830,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 55778,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 73149,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 81035,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 98246,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 115778,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 128026,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 143056,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 163210,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 187666,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 205458,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 225532,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 227974,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 251329,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 273864,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 283211,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 306967,
+      "verseStart": 19
+    }
+  ]
+}

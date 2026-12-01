@@ -1,0 +1,159 @@
+{
+  "id": "gh_bti_leviticus_19",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 19,
+  "title": "Левит 19 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_19.mp3",
+  "cues": [
+    {
+      "timeMs": 3562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6304,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20234,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35084,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46392,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58540,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70568,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85558,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100949,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112857,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 131349,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 138154,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150963,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 160449,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 176820,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 192051,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 204499,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 221611,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 236281,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 259557,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 279510,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 293340,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 313113,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 329524,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 341072,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 355322,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 363287,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 369251,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 382320,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 395609,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 406176,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 419926,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 432674,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 439759,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 459693,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 467418,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 482388,
+      "verseStart": 37
+    }
+  ]
+}

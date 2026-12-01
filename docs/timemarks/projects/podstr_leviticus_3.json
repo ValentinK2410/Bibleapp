@@ -1,0 +1,79 @@
+{
+  "id": "gh_podstr_leviticus_3",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 3,
+  "title": "Левит 3 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "03_03.mp3",
+  "cues": [
+    {
+      "timeMs": 3683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13330,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26320,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36567,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47656,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58224,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65769,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71534,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81481,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96872,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107300,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114426,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 118268,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127916,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138584,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 149011,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 157158,
+      "verseStart": 17
+    }
+  ]
+}

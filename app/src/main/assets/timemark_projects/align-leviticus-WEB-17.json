@@ -1,0 +1,91 @@
+{
+  "id": "align-leviticus-WEB-17",
+  "translationCode": "WEB",
+  "bookId": "leviticus",
+  "chapter": 17,
+  "title": "Левит 17 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/03_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2622,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5204,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15732,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24239,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41172,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58365,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68072,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 81182,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 91350,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 101218,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 114508,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 124836,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 133403,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 146993,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 162285,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 178077,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

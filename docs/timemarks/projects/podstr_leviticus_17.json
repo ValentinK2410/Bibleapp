@@ -1,0 +1,75 @@
+{
+  "id": "gh_podstr_leviticus_17",
+  "translationCode": "PODSTR",
+  "bookId": "leviticus",
+  "chapter": 17,
+  "title": "Левит 17 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "03_17.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8025,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16971,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26557,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41987,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57517,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66903,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77510,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86236,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93741,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107490,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118257,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 128764,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 140471,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 152159,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 162385,
+      "verseStart": 16
+    }
+  ]
+}

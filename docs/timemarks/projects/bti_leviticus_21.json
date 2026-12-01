@@ -1,0 +1,107 @@
+{
+  "id": "gh_bti_leviticus_21",
+  "translationCode": "BTI",
+  "bookId": "leviticus",
+  "chapter": 21,
+  "title": "Левит 21 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "03_21.mp3",
+  "cues": [
+    {
+      "timeMs": 4443,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17553,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26259,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35886,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47815,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58562,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74914,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90706,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 109199,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120087,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 138540,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 149548,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 167201,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 172085,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 186035,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 199985,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 202927,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 222121,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 237852,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 240434,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 251722,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 273298,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 280904,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 299937,
+      "verseStart": 24
+    }
+  ]
+}
