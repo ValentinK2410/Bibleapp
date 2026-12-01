@@ -1,0 +1,75 @@
+{
+  "id": "gh_podstr_numbers_12",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12930,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19594,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25919,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35446,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44393,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54820,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58883,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70272,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 73534,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82921,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91067,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 97231,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 101975,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 114424,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 121990,
+      "verseStart": 16
+    }
+  ]
+}

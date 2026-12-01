@@ -1,0 +1,103 @@
+{
+  "id": "gh_web_numbers_27",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 27,
+  "title": "Числа 27 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_27.mp3",
+  "cues": [
+    {
+      "timeMs": 2682,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18252,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27158,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39886,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50213,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53315,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55917,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67664,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77311,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82154,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87517,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103988,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 112814,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 120459,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 134888,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137990,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 143394,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 155822,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 163947,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 170752,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 177696,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 195167,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 203333,
+      "verseStart": 23
+    }
+  ]
+}

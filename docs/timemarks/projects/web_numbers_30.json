@@ -1,0 +1,75 @@
+{
+  "id": "gh_web_numbers_30",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_30.mp3",
+  "cues": [
+    {
+      "timeMs": 2081,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10067,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22014,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29219,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44829,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58217,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65082,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75408,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90398,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97483,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102206,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113053,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 130264,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 139650,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 154279,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 163005,
+      "verseStart": 16
+    }
+  ]
+}

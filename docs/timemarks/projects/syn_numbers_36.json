@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_numbers_36",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_36.mp3",
+  "cues": [
+    {
+      "timeMs": 3483,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22136,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 39770,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 60825,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 75256,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 86304,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 102616,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 117027,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 134540,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 147189,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 153774,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 167124,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 178872,
+      "verseStart": 13
+    }
+  ]
+}

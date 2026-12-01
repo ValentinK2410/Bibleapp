@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_numbers_20",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 20,
+  "title": "Числа 20 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_20.mp3",
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15110,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20874,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27978,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34123,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47771,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58338,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61100,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82875,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86657,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98445,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110873,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 126203,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 137470,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 146997,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154522,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164728,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 180579,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 187283,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 200532,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 208017,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 216462,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 222707,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 228610,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 240178,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 245802,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 255348,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 261232,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 273600,
+      "verseStart": 29
+    }
+  ]
+}

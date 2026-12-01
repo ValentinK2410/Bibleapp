@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_numbers_27",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 27,
+  "title": "Числа 27 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_27.mp3",
+  "cues": [
+    {
+      "timeMs": 4503,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24698,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34506,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46835,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61005,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63867,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66209,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77177,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87845,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92248,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97612,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116466,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127274,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 136241,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 153834,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156255,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164802,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 178612,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 188920,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 199027,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 206853,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 228028,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238076,
+      "verseStart": 23
+    }
+  ]
+}

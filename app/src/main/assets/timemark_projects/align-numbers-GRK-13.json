@@ -1,0 +1,176 @@
+{
+  "id": "align-numbers-GRK-13",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 13,
+  "title": "Числа 13 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/04_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5804,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8666,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19933,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27118,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32601,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35023,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37605,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 40366,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 43769,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 46650,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 49452,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 53415,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 56217,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 58978,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 62040,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 64782,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 73068,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 81193,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 89378,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 100245,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 113254,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 118557,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 130985,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 143453,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 150958,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 156882,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 169730,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 179917,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 187922,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 198149,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 205774,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 213299,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 228148,
+      "verseStart": 33,
+      "attachments": []
+    }
+  ]
+}

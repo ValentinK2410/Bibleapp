@@ -1,0 +1,75 @@
+{
+  "id": "gh_nrt_numbers_30",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_30.mp3",
+  "cues": [
+    {
+      "timeMs": 6625,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11729,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20915,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27800,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39008,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52658,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58843,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69030,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80359,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86423,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92127,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103375,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116105,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 122149,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 136059,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 143184,
+      "verseStart": 17
+    }
+  ]
+}

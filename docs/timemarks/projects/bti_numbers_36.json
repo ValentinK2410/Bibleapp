@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_numbers_36",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_36.mp3",
+  "cues": [
+    {
+      "timeMs": 5744,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21195,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 42870,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 69508,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 89221,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 101110,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 119082,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 134893,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 153546,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 168276,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 173900,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 184147,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 196595,
+      "verseStart": 13
+    }
+  ]
+}

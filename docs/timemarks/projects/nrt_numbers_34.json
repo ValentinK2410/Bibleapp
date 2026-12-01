@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_numbers_34",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 34,
+  "title": "Числа 34 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_34.mp3",
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5324,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16992,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27339,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39128,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44331,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50216,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54799,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59602,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66407,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71871,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 81257,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 89924,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 100211,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 106575,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 116863,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 118724,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 125209,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 130532,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 136296,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 139899,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 143081,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 146684,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 151607,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 156951,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 161334,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 165877,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 169840,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 173703,
+      "verseStart": 29
+    }
+  ]
+}

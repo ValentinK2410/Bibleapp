@@ -1,0 +1,127 @@
+{
+  "id": "gh_rbo_numbers_20",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 20,
+  "title": "Числа 20 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_20.mp3",
+  "cues": [
+    {
+      "timeMs": 5144,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23456,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29961,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38447,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47853,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60602,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72270,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75212,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96027,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 102511,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115600,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126968,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 144700,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 155428,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 167996,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 177903,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 190632,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 209185,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 220293,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 235843,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 248252,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 258879,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 264103,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 271728,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 286458,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 291782,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 302910,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 311776,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 328908,
+      "verseStart": 29
+    }
+  ]
+}

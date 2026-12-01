@@ -1,0 +1,103 @@
+{
+  "id": "gh_podstr_numbers_27",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 27,
+  "title": "Числа 27 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_27.mp3",
+  "cues": [
+    {
+      "timeMs": 4203,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17871,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26657,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36783,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45348,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49031,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52333,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65341,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73766,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77789,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82332,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99903,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108908,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116933,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130622,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134124,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138887,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 148813,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 157639,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 165544,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 170967,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 184956,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 195062,
+      "verseStart": 23
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "align-numbers-BTI-17",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/04_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4723,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9407,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25318,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35205,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43971,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59121,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 73772,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80717,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 99610,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 113319,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 138617,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 144101,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 155709,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

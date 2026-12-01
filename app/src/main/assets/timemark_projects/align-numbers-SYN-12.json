@@ -1,0 +1,86 @@
+{
+  "id": "align-numbers-SYN-12",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/04_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3442,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15070,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25197,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30841,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42789,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53636,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66245,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 72549,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 86098,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 91182,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 103350,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113257,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 124665,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 130909,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 151643,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

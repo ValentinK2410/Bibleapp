@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_numbers_9",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 9,
+  "title": "Числа 9 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_09.mp3",
+  "cues": [
+    {
+      "timeMs": 3903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14390,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20614,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33644,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40168,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56960,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70129,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83559,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94366,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 116041,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 130992,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 143821,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 170139,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 195837,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 214090,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 224337,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 238087,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 254538,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 265046,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 277815,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 294827,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 311798,
+      "verseStart": 23
+    }
+  ]
+}

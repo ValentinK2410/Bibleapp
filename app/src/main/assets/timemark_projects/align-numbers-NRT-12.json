@@ -1,0 +1,86 @@
+{
+  "id": "align-numbers-NRT-12",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/04_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4583,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11308,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21674,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26878,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35283,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43649,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54556,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 59720,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 71227,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 74529,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 84136,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92221,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 102788,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 107872,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 121841,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

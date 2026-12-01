@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_numbers_19",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 19,
+  "title": "Числа 19 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_19.mp3",
+  "cues": [
+    {
+      "timeMs": 3342,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6765,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18173,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27739,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37926,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44351,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52977,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62143,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70048,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83137,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96086,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102591,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113919,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 132812,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 143079,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 146201,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 158109,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 167256,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 183207,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 197977,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 211406,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 225075,
+      "verseStart": 22
+    }
+  ]
+}

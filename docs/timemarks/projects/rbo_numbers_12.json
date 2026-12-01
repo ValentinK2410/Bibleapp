@@ -1,0 +1,71 @@
+{
+  "id": "gh_rbo_numbers_12",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_12.mp3",
+  "cues": [
+    {
+      "timeMs": 5064,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14250,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24237,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30721,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39887,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50435,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63624,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71649,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87640,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92924,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105292,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113558,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123945,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129809,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 146240,
+      "verseStart": 15
+    }
+  ]
+}

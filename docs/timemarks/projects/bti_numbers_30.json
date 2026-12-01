@@ -1,0 +1,79 @@
+{
+  "id": "gh_bti_numbers_30",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_30.mp3",
+  "cues": [
+    {
+      "timeMs": 4103,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10848,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19995,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38008,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49237,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69091,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 89947,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 98713,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 107740,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 125273,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 135341,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 143707,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 159238,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 183877,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 197367,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 213358,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 225247,
+      "verseStart": 17
+    }
+  ]
+}

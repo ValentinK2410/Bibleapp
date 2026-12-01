@@ -1,0 +1,151 @@
+{
+  "id": "gh_bti_numbers_21",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 21,
+  "title": "Числа 21 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_21.mp3",
+  "cues": [
+    {
+      "timeMs": 4363,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17231,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29179,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49212,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59659,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76090,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 89178,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 110152,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 128584,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 144494,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 150698,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 162025,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 170931,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 187702,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 196888,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 209536,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 220243,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 229269,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 244519,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 250403,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 261210,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 267994,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 285105,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 304538,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 326792,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 334738,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 347346,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 359234,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 372082,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 386071,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 403883,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 408746,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 421154,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 438725,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 460519,
+      "verseStart": 35
+    }
+  ]
+}

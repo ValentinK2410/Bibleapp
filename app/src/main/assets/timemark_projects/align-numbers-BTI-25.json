@@ -1,0 +1,101 @@
+{
+  "id": "align-numbers-BTI-25",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/04_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13069,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26419,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33964,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55699,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 76094,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 98970,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 112239,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 132073,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 141179,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 145362,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 167538,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 176204,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 202402,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 215411,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 223977,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 230222,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 235886,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

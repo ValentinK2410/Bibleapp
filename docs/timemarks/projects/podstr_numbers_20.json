@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_numbers_20",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 20,
+  "title": "Числа 20 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_20.mp3",
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18153,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23196,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31442,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39708,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51896,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62784,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65385,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81757,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86540,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98108,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110597,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125587,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 134173,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144981,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 153366,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164574,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 177803,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 184008,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 196556,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 202841,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 210026,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 215970,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 223635,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 233242,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 238566,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 246991,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 254096,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 267406,
+      "verseStart": 29
+    }
+  ]
+}

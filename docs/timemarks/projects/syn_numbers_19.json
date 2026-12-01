@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_numbers_19",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 19,
+  "title": "Числа 19 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_19.mp3",
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8466,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24617,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33503,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44450,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55377,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66185,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77653,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87739,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106652,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 123123,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131529,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146839,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 170936,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 181843,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 188548,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 200616,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 210202,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 231316,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 248628,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 266460,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 281991,
+      "verseStart": 22
+    }
+  ]
+}

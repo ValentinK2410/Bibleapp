@@ -1,0 +1,103 @@
+{
+  "id": "gh_podstr_numbers_9",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 9,
+  "title": "Числа 9 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_09.mp3",
+  "cues": [
+    {
+      "timeMs": 4283,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13609,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17352,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27758,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35103,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45530,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57218,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69626,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75770,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78732,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89780,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 98345,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107692,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122301,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137872,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148298,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154122,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 166010,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 176977,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 186003,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 196210,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 207778,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 220046,
+      "verseStart": 23
+    }
+  ]
+}

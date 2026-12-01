@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_numbers_25",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_25.mp3",
+  "cues": [
+    {
+      "timeMs": 3062,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9487,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17372,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24017,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34804,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42810,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56920,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65205,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77954,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83678,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86300,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100430,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105774,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117722,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 128149,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138016,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 140538,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 143340,
+      "verseStart": 18
+    }
+  ]
+}

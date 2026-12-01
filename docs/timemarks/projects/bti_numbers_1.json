@@ -1,0 +1,211 @@
+{
+  "id": "gh_bti_numbers_1",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 1,
+  "title": "Числа 1 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_01.mp3",
+  "cues": [
+    {
+      "timeMs": 10407,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 30261,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 42029,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56859,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 75032,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 81856,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88341,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95146,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 102170,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120583,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126627,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132932,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 138896,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144840,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 151484,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164393,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 169837,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 193693,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202199,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 222313,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 230099,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 247971,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 256176,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 274889,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 283435,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 301888,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 310014,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 329967,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 339214,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 356506,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 364431,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 398995,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 417227,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 425113,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 443265,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 451071,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 469063,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 476909,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 495301,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 504568,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 517416,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 529265,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 538271,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 545035,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 549018,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 559405,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 590907,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 619387,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 632916,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 659494,
+      "verseStart": 54
+    }
+  ]
+}

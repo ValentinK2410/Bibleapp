@@ -3694,6 +3694,366 @@
       "file": "projects/bti_mark_9.json"
     },
     {
+      "id": "gh_bti_numbers_1",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 1,
+      "title": "Числа 1 · Кулаковых",
+      "cueCount": 50,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_1.json"
+    },
+    {
+      "id": "gh_bti_numbers_10",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 10,
+      "title": "Числа 10 · Кулаковых",
+      "cueCount": 36,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_10.json"
+    },
+    {
+      "id": "gh_bti_numbers_11",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 11,
+      "title": "Числа 11 · Кулаковых",
+      "cueCount": 35,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_11.json"
+    },
+    {
+      "id": "gh_bti_numbers_12",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 12,
+      "title": "Числа 12 · Кулаковых",
+      "cueCount": 16,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_12.json"
+    },
+    {
+      "id": "gh_bti_numbers_13",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 13,
+      "title": "Числа 13 · Кулаковых",
+      "cueCount": 33,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_13.json"
+    },
+    {
+      "id": "gh_bti_numbers_14",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 14,
+      "title": "Числа 14 · Кулаковых",
+      "cueCount": 45,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_14.json"
+    },
+    {
+      "id": "gh_bti_numbers_15",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 15,
+      "title": "Числа 15 · Кулаковых",
+      "cueCount": 41,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_15.json"
+    },
+    {
+      "id": "gh_bti_numbers_16",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 16,
+      "title": "Числа 16 · Кулаковых",
+      "cueCount": 50,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_16.json"
+    },
+    {
+      "id": "gh_bti_numbers_17",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 17,
+      "title": "Числа 17 · Кулаковых",
+      "cueCount": 13,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_17.json"
+    },
+    {
+      "id": "gh_bti_numbers_18",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 18,
+      "title": "Числа 18 · Кулаковых",
+      "cueCount": 32,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_18.json"
+    },
+    {
+      "id": "gh_bti_numbers_19",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 19,
+      "title": "Числа 19 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_19.json"
+    },
+    {
+      "id": "gh_bti_numbers_2",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 2,
+      "title": "Числа 2 · Кулаковых",
+      "cueCount": 34,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_2.json"
+    },
+    {
+      "id": "gh_bti_numbers_20",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 20,
+      "title": "Числа 20 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_20.json"
+    },
+    {
+      "id": "gh_bti_numbers_21",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 21,
+      "title": "Числа 21 · Кулаковых",
+      "cueCount": 35,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_21.json"
+    },
+    {
+      "id": "gh_bti_numbers_22",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 22,
+      "title": "Числа 22 · Кулаковых",
+      "cueCount": 41,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_22.json"
+    },
+    {
+      "id": "gh_bti_numbers_23",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 23,
+      "title": "Числа 23 · Кулаковых",
+      "cueCount": 30,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_23.json"
+    },
+    {
+      "id": "gh_bti_numbers_24",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 24,
+      "title": "Числа 24 · Кулаковых",
+      "cueCount": 25,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_24.json"
+    },
+    {
+      "id": "gh_bti_numbers_25",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 25,
+      "title": "Числа 25 · Кулаковых",
+      "cueCount": 18,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_25.json"
+    },
+    {
+      "id": "gh_bti_numbers_26",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 26,
+      "title": "Числа 26 · Кулаковых",
+      "cueCount": 58,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_26.json"
+    },
+    {
+      "id": "gh_bti_numbers_27",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 27,
+      "title": "Числа 27 · Кулаковых",
+      "cueCount": 23,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_27.json"
+    },
+    {
+      "id": "gh_bti_numbers_28",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 28,
+      "title": "Числа 28 · Кулаковых",
+      "cueCount": 31,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_28.json"
+    },
+    {
+      "id": "gh_bti_numbers_29",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 29,
+      "title": "Числа 29 · Кулаковых",
+      "cueCount": 39,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_29.json"
+    },
+    {
+      "id": "gh_bti_numbers_3",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 3,
+      "title": "Числа 3 · Кулаковых",
+      "cueCount": 51,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_3.json"
+    },
+    {
+      "id": "gh_bti_numbers_30",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 30,
+      "title": "Числа 30 · Кулаковых",
+      "cueCount": 17,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_30.json"
+    },
+    {
+      "id": "gh_bti_numbers_31",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 31,
+      "title": "Числа 31 · Кулаковых",
+      "cueCount": 54,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_31.json"
+    },
+    {
+      "id": "gh_bti_numbers_32",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 32,
+      "title": "Числа 32 · Кулаковых",
+      "cueCount": 42,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_32.json"
+    },
+    {
+      "id": "gh_bti_numbers_33",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 33,
+      "title": "Числа 33 · Кулаковых",
+      "cueCount": 51,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_33.json"
+    },
+    {
+      "id": "gh_bti_numbers_34",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 34,
+      "title": "Числа 34 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_34.json"
+    },
+    {
+      "id": "gh_bti_numbers_35",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 35,
+      "title": "Числа 35 · Кулаковых",
+      "cueCount": 34,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_35.json"
+    },
+    {
+      "id": "gh_bti_numbers_36",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 36,
+      "title": "Числа 36 · Кулаковых",
+      "cueCount": 13,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_36.json"
+    },
+    {
+      "id": "gh_bti_numbers_4",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 4,
+      "title": "Числа 4 · Кулаковых",
+      "cueCount": 49,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_4.json"
+    },
+    {
+      "id": "gh_bti_numbers_5",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 5,
+      "title": "Числа 5 · Кулаковых",
+      "cueCount": 31,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_5.json"
+    },
+    {
+      "id": "gh_bti_numbers_6",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 6,
+      "title": "Числа 6 · Кулаковых",
+      "cueCount": 27,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_6.json"
+    },
+    {
+      "id": "gh_bti_numbers_7",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 7,
+      "title": "Числа 7 · Кулаковых",
+      "cueCount": 89,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_7.json"
+    },
+    {
+      "id": "gh_bti_numbers_8",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 8,
+      "title": "Числа 8 · Кулаковых",
+      "cueCount": 26,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_8.json"
+    },
+    {
+      "id": "gh_bti_numbers_9",
+      "translationCode": "BTI",
+      "bookId": "numbers",
+      "chapter": 9,
+      "title": "Числа 9 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_numbers_9.json"
+    },
+    {
       "id": "gh_bti_philemon_1",
       "translationCode": "BTI",
       "bookId": "philemon",
@@ -11944,6 +12304,366 @@
       "file": "projects/nrt_mark_9.json"
     },
     {
+      "id": "gh_nrt_numbers_1",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 1,
+      "title": "Числа 1 · Новый русский",
+      "cueCount": 54,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_1.json"
+    },
+    {
+      "id": "gh_nrt_numbers_10",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 10,
+      "title": "Числа 10 · Новый русский",
+      "cueCount": 36,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_10.json"
+    },
+    {
+      "id": "gh_nrt_numbers_11",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 11,
+      "title": "Числа 11 · Новый русский",
+      "cueCount": 35,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_11.json"
+    },
+    {
+      "id": "gh_nrt_numbers_12",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 12,
+      "title": "Числа 12 · Новый русский",
+      "cueCount": 15,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_12.json"
+    },
+    {
+      "id": "gh_nrt_numbers_13",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 13,
+      "title": "Числа 13 · Новый русский",
+      "cueCount": 33,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_13.json"
+    },
+    {
+      "id": "gh_nrt_numbers_14",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 14,
+      "title": "Числа 14 · Новый русский",
+      "cueCount": 45,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_14.json"
+    },
+    {
+      "id": "gh_nrt_numbers_15",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 15,
+      "title": "Числа 15 · Новый русский",
+      "cueCount": 41,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_15.json"
+    },
+    {
+      "id": "gh_nrt_numbers_16",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 16,
+      "title": "Числа 16 · Новый русский",
+      "cueCount": 50,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_16.json"
+    },
+    {
+      "id": "gh_nrt_numbers_17",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 17,
+      "title": "Числа 17 · Новый русский",
+      "cueCount": 13,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_17.json"
+    },
+    {
+      "id": "gh_nrt_numbers_18",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 18,
+      "title": "Числа 18 · Новый русский",
+      "cueCount": 32,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_18.json"
+    },
+    {
+      "id": "gh_nrt_numbers_19",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 19,
+      "title": "Числа 19 · Новый русский",
+      "cueCount": 22,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_19.json"
+    },
+    {
+      "id": "gh_nrt_numbers_2",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 2,
+      "title": "Числа 2 · Новый русский",
+      "cueCount": 34,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_2.json"
+    },
+    {
+      "id": "gh_nrt_numbers_20",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 20,
+      "title": "Числа 20 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_20.json"
+    },
+    {
+      "id": "gh_nrt_numbers_21",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 21,
+      "title": "Числа 21 · Новый русский",
+      "cueCount": 35,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_21.json"
+    },
+    {
+      "id": "gh_nrt_numbers_22",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 22,
+      "title": "Числа 22 · Новый русский",
+      "cueCount": 41,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_22.json"
+    },
+    {
+      "id": "gh_nrt_numbers_23",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 23,
+      "title": "Числа 23 · Новый русский",
+      "cueCount": 30,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_23.json"
+    },
+    {
+      "id": "gh_nrt_numbers_24",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 24,
+      "title": "Числа 24 · Новый русский",
+      "cueCount": 25,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_24.json"
+    },
+    {
+      "id": "gh_nrt_numbers_25",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 25,
+      "title": "Числа 25 · Новый русский",
+      "cueCount": 18,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_25.json"
+    },
+    {
+      "id": "gh_nrt_numbers_26",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 26,
+      "title": "Числа 26 · Новый русский",
+      "cueCount": 65,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_26.json"
+    },
+    {
+      "id": "gh_nrt_numbers_27",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 27,
+      "title": "Числа 27 · Новый русский",
+      "cueCount": 23,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_27.json"
+    },
+    {
+      "id": "gh_nrt_numbers_28",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 28,
+      "title": "Числа 28 · Новый русский",
+      "cueCount": 31,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_28.json"
+    },
+    {
+      "id": "gh_nrt_numbers_29",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 29,
+      "title": "Числа 29 · Новый русский",
+      "cueCount": 39,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_29.json"
+    },
+    {
+      "id": "gh_nrt_numbers_3",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 3,
+      "title": "Числа 3 · Новый русский",
+      "cueCount": 51,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_3.json"
+    },
+    {
+      "id": "gh_nrt_numbers_30",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 30,
+      "title": "Числа 30 · Новый русский",
+      "cueCount": 16,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_30.json"
+    },
+    {
+      "id": "gh_nrt_numbers_31",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 31,
+      "title": "Числа 31 · Новый русский",
+      "cueCount": 54,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_31.json"
+    },
+    {
+      "id": "gh_nrt_numbers_32",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 32,
+      "title": "Числа 32 · Новый русский",
+      "cueCount": 42,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_32.json"
+    },
+    {
+      "id": "gh_nrt_numbers_33",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 33,
+      "title": "Числа 33 · Новый русский",
+      "cueCount": 56,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_33.json"
+    },
+    {
+      "id": "gh_nrt_numbers_34",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 34,
+      "title": "Числа 34 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_34.json"
+    },
+    {
+      "id": "gh_nrt_numbers_35",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 35,
+      "title": "Числа 35 · Новый русский",
+      "cueCount": 34,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_35.json"
+    },
+    {
+      "id": "gh_nrt_numbers_36",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 36,
+      "title": "Числа 36 · Новый русский",
+      "cueCount": 13,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_36.json"
+    },
+    {
+      "id": "gh_nrt_numbers_4",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 4,
+      "title": "Числа 4 · Новый русский",
+      "cueCount": 49,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_4.json"
+    },
+    {
+      "id": "gh_nrt_numbers_5",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 5,
+      "title": "Числа 5 · Новый русский",
+      "cueCount": 31,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_5.json"
+    },
+    {
+      "id": "gh_nrt_numbers_6",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 6,
+      "title": "Числа 6 · Новый русский",
+      "cueCount": 27,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_6.json"
+    },
+    {
+      "id": "gh_nrt_numbers_7",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 7,
+      "title": "Числа 7 · Новый русский",
+      "cueCount": 89,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_7.json"
+    },
+    {
+      "id": "gh_nrt_numbers_8",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 8,
+      "title": "Числа 8 · Новый русский",
+      "cueCount": 26,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_8.json"
+    },
+    {
+      "id": "gh_nrt_numbers_9",
+      "translationCode": "NRT",
+      "bookId": "numbers",
+      "chapter": 9,
+      "title": "Числа 9 · Новый русский",
+      "cueCount": 23,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_numbers_9.json"
+    },
+    {
       "id": "gh_nrt_philemon_1",
       "translationCode": "NRT",
       "bookId": "philemon",
@@ -14602,6 +15322,346 @@
       "cueCount": 24,
       "narratorId": "hebrew-ot",
       "file": "projects/podstr_leviticus_9.json"
+    },
+    {
+      "id": "gh_podstr_numbers_1",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 1,
+      "title": "Числа 1 · Иврит",
+      "cueCount": 54,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_1.json"
+    },
+    {
+      "id": "gh_podstr_numbers_10",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 10,
+      "title": "Числа 10 · Иврит",
+      "cueCount": 36,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_10.json"
+    },
+    {
+      "id": "gh_podstr_numbers_11",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 11,
+      "title": "Числа 11 · Иврит",
+      "cueCount": 35,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_11.json"
+    },
+    {
+      "id": "gh_podstr_numbers_12",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 12,
+      "title": "Числа 12 · Иврит",
+      "cueCount": 16,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_12.json"
+    },
+    {
+      "id": "gh_podstr_numbers_13",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 13,
+      "title": "Числа 13 · Иврит",
+      "cueCount": 33,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_13.json"
+    },
+    {
+      "id": "gh_podstr_numbers_14",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 14,
+      "title": "Числа 14 · Иврит",
+      "cueCount": 45,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_14.json"
+    },
+    {
+      "id": "gh_podstr_numbers_15",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 15,
+      "title": "Числа 15 · Иврит",
+      "cueCount": 41,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_15.json"
+    },
+    {
+      "id": "gh_podstr_numbers_16",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 16,
+      "title": "Числа 16 · Иврит",
+      "cueCount": 35,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_16.json"
+    },
+    {
+      "id": "gh_podstr_numbers_18",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 18,
+      "title": "Числа 18 · Иврит",
+      "cueCount": 32,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_18.json"
+    },
+    {
+      "id": "gh_podstr_numbers_19",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 19,
+      "title": "Числа 19 · Иврит",
+      "cueCount": 22,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_19.json"
+    },
+    {
+      "id": "gh_podstr_numbers_2",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 2,
+      "title": "Числа 2 · Иврит",
+      "cueCount": 34,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_2.json"
+    },
+    {
+      "id": "gh_podstr_numbers_20",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 20,
+      "title": "Числа 20 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_20.json"
+    },
+    {
+      "id": "gh_podstr_numbers_21",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 21,
+      "title": "Числа 21 · Иврит",
+      "cueCount": 35,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_21.json"
+    },
+    {
+      "id": "gh_podstr_numbers_22",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 22,
+      "title": "Числа 22 · Иврит",
+      "cueCount": 41,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_22.json"
+    },
+    {
+      "id": "gh_podstr_numbers_23",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 23,
+      "title": "Числа 23 · Иврит",
+      "cueCount": 30,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_23.json"
+    },
+    {
+      "id": "gh_podstr_numbers_24",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 24,
+      "title": "Числа 24 · Иврит",
+      "cueCount": 25,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_24.json"
+    },
+    {
+      "id": "gh_podstr_numbers_25",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 25,
+      "title": "Числа 25 · Иврит",
+      "cueCount": 18,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_25.json"
+    },
+    {
+      "id": "gh_podstr_numbers_26",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 26,
+      "title": "Числа 26 · Иврит",
+      "cueCount": 65,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_26.json"
+    },
+    {
+      "id": "gh_podstr_numbers_27",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 27,
+      "title": "Числа 27 · Иврит",
+      "cueCount": 23,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_27.json"
+    },
+    {
+      "id": "gh_podstr_numbers_28",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 28,
+      "title": "Числа 28 · Иврит",
+      "cueCount": 31,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_28.json"
+    },
+    {
+      "id": "gh_podstr_numbers_29",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 29,
+      "title": "Числа 29 · Иврит",
+      "cueCount": 39,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_29.json"
+    },
+    {
+      "id": "gh_podstr_numbers_3",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 3,
+      "title": "Числа 3 · Иврит",
+      "cueCount": 51,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_3.json"
+    },
+    {
+      "id": "gh_podstr_numbers_31",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 31,
+      "title": "Числа 31 · Иврит",
+      "cueCount": 54,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_31.json"
+    },
+    {
+      "id": "gh_podstr_numbers_32",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 32,
+      "title": "Числа 32 · Иврит",
+      "cueCount": 42,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_32.json"
+    },
+    {
+      "id": "gh_podstr_numbers_33",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 33,
+      "title": "Числа 33 · Иврит",
+      "cueCount": 56,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_33.json"
+    },
+    {
+      "id": "gh_podstr_numbers_34",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 34,
+      "title": "Числа 34 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_34.json"
+    },
+    {
+      "id": "gh_podstr_numbers_35",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 35,
+      "title": "Числа 35 · Иврит",
+      "cueCount": 34,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_35.json"
+    },
+    {
+      "id": "gh_podstr_numbers_36",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 36,
+      "title": "Числа 36 · Иврит",
+      "cueCount": 13,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_36.json"
+    },
+    {
+      "id": "gh_podstr_numbers_4",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 4,
+      "title": "Числа 4 · Иврит",
+      "cueCount": 49,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_4.json"
+    },
+    {
+      "id": "gh_podstr_numbers_5",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 5,
+      "title": "Числа 5 · Иврит",
+      "cueCount": 31,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_5.json"
+    },
+    {
+      "id": "gh_podstr_numbers_6",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 6,
+      "title": "Числа 6 · Иврит",
+      "cueCount": 27,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_6.json"
+    },
+    {
+      "id": "gh_podstr_numbers_7",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 7,
+      "title": "Числа 7 · Иврит",
+      "cueCount": 89,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_7.json"
+    },
+    {
+      "id": "gh_podstr_numbers_8",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 8,
+      "title": "Числа 8 · Иврит",
+      "cueCount": 26,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_8.json"
+    },
+    {
+      "id": "gh_podstr_numbers_9",
+      "translationCode": "PODSTR",
+      "bookId": "numbers",
+      "chapter": 9,
+      "title": "Числа 9 · Иврит",
+      "cueCount": 23,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_numbers_9.json"
     },
     {
       "id": "gh_rbo_1_corinthians_1",
@@ -18282,6 +19342,366 @@
       "cueCount": 50,
       "narratorId": "rbo",
       "file": "projects/rbo_mark_9.json"
+    },
+    {
+      "id": "gh_rbo_numbers_1",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 1,
+      "title": "Числа 1 · РБО",
+      "cueCount": 54,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_1.json"
+    },
+    {
+      "id": "gh_rbo_numbers_10",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 10,
+      "title": "Числа 10 · РБО",
+      "cueCount": 36,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_10.json"
+    },
+    {
+      "id": "gh_rbo_numbers_11",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 11,
+      "title": "Числа 11 · РБО",
+      "cueCount": 35,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_11.json"
+    },
+    {
+      "id": "gh_rbo_numbers_12",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 12,
+      "title": "Числа 12 · РБО",
+      "cueCount": 15,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_12.json"
+    },
+    {
+      "id": "gh_rbo_numbers_13",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 13,
+      "title": "Числа 13 · РБО",
+      "cueCount": 34,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_13.json"
+    },
+    {
+      "id": "gh_rbo_numbers_14",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 14,
+      "title": "Числа 14 · РБО",
+      "cueCount": 45,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_14.json"
+    },
+    {
+      "id": "gh_rbo_numbers_15",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 15,
+      "title": "Числа 15 · РБО",
+      "cueCount": 41,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_15.json"
+    },
+    {
+      "id": "gh_rbo_numbers_16",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 16,
+      "title": "Числа 16 · РБО",
+      "cueCount": 50,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_16.json"
+    },
+    {
+      "id": "gh_rbo_numbers_17",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 17,
+      "title": "Числа 17 · РБО",
+      "cueCount": 13,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_17.json"
+    },
+    {
+      "id": "gh_rbo_numbers_18",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 18,
+      "title": "Числа 18 · РБО",
+      "cueCount": 32,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_18.json"
+    },
+    {
+      "id": "gh_rbo_numbers_19",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 19,
+      "title": "Числа 19 · РБО",
+      "cueCount": 22,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_19.json"
+    },
+    {
+      "id": "gh_rbo_numbers_2",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 2,
+      "title": "Числа 2 · РБО",
+      "cueCount": 34,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_2.json"
+    },
+    {
+      "id": "gh_rbo_numbers_20",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 20,
+      "title": "Числа 20 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_20.json"
+    },
+    {
+      "id": "gh_rbo_numbers_21",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 21,
+      "title": "Числа 21 · РБО",
+      "cueCount": 35,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_21.json"
+    },
+    {
+      "id": "gh_rbo_numbers_22",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 22,
+      "title": "Числа 22 · РБО",
+      "cueCount": 41,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_22.json"
+    },
+    {
+      "id": "gh_rbo_numbers_23",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 23,
+      "title": "Числа 23 · РБО",
+      "cueCount": 30,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_23.json"
+    },
+    {
+      "id": "gh_rbo_numbers_24",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 24,
+      "title": "Числа 24 · РБО",
+      "cueCount": 25,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_24.json"
+    },
+    {
+      "id": "gh_rbo_numbers_25",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 25,
+      "title": "Числа 25 · РБО",
+      "cueCount": 18,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_25.json"
+    },
+    {
+      "id": "gh_rbo_numbers_26",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 26,
+      "title": "Числа 26 · РБО",
+      "cueCount": 65,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_26.json"
+    },
+    {
+      "id": "gh_rbo_numbers_27",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 27,
+      "title": "Числа 27 · РБО",
+      "cueCount": 23,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_27.json"
+    },
+    {
+      "id": "gh_rbo_numbers_28",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 28,
+      "title": "Числа 28 · РБО",
+      "cueCount": 31,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_28.json"
+    },
+    {
+      "id": "gh_rbo_numbers_29",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 29,
+      "title": "Числа 29 · РБО",
+      "cueCount": 39,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_29.json"
+    },
+    {
+      "id": "gh_rbo_numbers_3",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 3,
+      "title": "Числа 3 · РБО",
+      "cueCount": 51,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_3.json"
+    },
+    {
+      "id": "gh_rbo_numbers_30",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 30,
+      "title": "Числа 30 · РБО",
+      "cueCount": 17,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_30.json"
+    },
+    {
+      "id": "gh_rbo_numbers_31",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 31,
+      "title": "Числа 31 · РБО",
+      "cueCount": 54,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_31.json"
+    },
+    {
+      "id": "gh_rbo_numbers_32",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 32,
+      "title": "Числа 32 · РБО",
+      "cueCount": 42,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_32.json"
+    },
+    {
+      "id": "gh_rbo_numbers_33",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 33,
+      "title": "Числа 33 · РБО",
+      "cueCount": 56,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_33.json"
+    },
+    {
+      "id": "gh_rbo_numbers_34",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 34,
+      "title": "Числа 34 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_34.json"
+    },
+    {
+      "id": "gh_rbo_numbers_35",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 35,
+      "title": "Числа 35 · РБО",
+      "cueCount": 34,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_35.json"
+    },
+    {
+      "id": "gh_rbo_numbers_36",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 36,
+      "title": "Числа 36 · РБО",
+      "cueCount": 13,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_36.json"
+    },
+    {
+      "id": "gh_rbo_numbers_4",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 4,
+      "title": "Числа 4 · РБО",
+      "cueCount": 49,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_4.json"
+    },
+    {
+      "id": "gh_rbo_numbers_5",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 5,
+      "title": "Числа 5 · РБО",
+      "cueCount": 31,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_5.json"
+    },
+    {
+      "id": "gh_rbo_numbers_6",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 6,
+      "title": "Числа 6 · РБО",
+      "cueCount": 27,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_6.json"
+    },
+    {
+      "id": "gh_rbo_numbers_7",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 7,
+      "title": "Числа 7 · РБО",
+      "cueCount": 89,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_7.json"
+    },
+    {
+      "id": "gh_rbo_numbers_8",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 8,
+      "title": "Числа 8 · РБО",
+      "cueCount": 26,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_8.json"
+    },
+    {
+      "id": "gh_rbo_numbers_9",
+      "translationCode": "RBO",
+      "bookId": "numbers",
+      "chapter": 9,
+      "title": "Числа 9 · РБО",
+      "cueCount": 23,
+      "narratorId": "rbo",
+      "file": "projects/rbo_numbers_9.json"
     },
     {
       "id": "gh_rbo_philemon_1",
@@ -23932,6 +25352,366 @@
       "cueCount": 50,
       "narratorId": "bondarenko",
       "file": "projects/syn_mark_9.json"
+    },
+    {
+      "id": "gh_syn_numbers_1",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 1,
+      "title": "Числа 1 · Синодальный · Бондаренко",
+      "cueCount": 54,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_1.json"
+    },
+    {
+      "id": "gh_syn_numbers_10",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 10,
+      "title": "Числа 10 · Синодальный · Бондаренко",
+      "cueCount": 36,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_10.json"
+    },
+    {
+      "id": "gh_syn_numbers_11",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 11,
+      "title": "Числа 11 · Синодальный · Бондаренко",
+      "cueCount": 35,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_11.json"
+    },
+    {
+      "id": "gh_syn_numbers_12",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 12,
+      "title": "Числа 12 · Синодальный · Бондаренко",
+      "cueCount": 15,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_12.json"
+    },
+    {
+      "id": "gh_syn_numbers_13",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 13,
+      "title": "Числа 13 · Синодальный · Бондаренко",
+      "cueCount": 34,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_13.json"
+    },
+    {
+      "id": "gh_syn_numbers_14",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 14,
+      "title": "Числа 14 · Синодальный · Бондаренко",
+      "cueCount": 45,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_14.json"
+    },
+    {
+      "id": "gh_syn_numbers_15",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 15,
+      "title": "Числа 15 · Синодальный · Бондаренко",
+      "cueCount": 41,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_15.json"
+    },
+    {
+      "id": "gh_syn_numbers_16",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 16,
+      "title": "Числа 16 · Синодальный · Бондаренко",
+      "cueCount": 50,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_16.json"
+    },
+    {
+      "id": "gh_syn_numbers_17",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 17,
+      "title": "Числа 17 · Синодальный · Бондаренко",
+      "cueCount": 13,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_17.json"
+    },
+    {
+      "id": "gh_syn_numbers_18",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 18,
+      "title": "Числа 18 · Синодальный · Бондаренко",
+      "cueCount": 32,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_18.json"
+    },
+    {
+      "id": "gh_syn_numbers_19",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 19,
+      "title": "Числа 19 · Синодальный · Бондаренко",
+      "cueCount": 22,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_19.json"
+    },
+    {
+      "id": "gh_syn_numbers_2",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 2,
+      "title": "Числа 2 · Синодальный · Бондаренко",
+      "cueCount": 34,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_2.json"
+    },
+    {
+      "id": "gh_syn_numbers_20",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 20,
+      "title": "Числа 20 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_20.json"
+    },
+    {
+      "id": "gh_syn_numbers_21",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 21,
+      "title": "Числа 21 · Синодальный · Бондаренко",
+      "cueCount": 35,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_21.json"
+    },
+    {
+      "id": "gh_syn_numbers_22",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 22,
+      "title": "Числа 22 · Синодальный · Бондаренко",
+      "cueCount": 41,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_22.json"
+    },
+    {
+      "id": "gh_syn_numbers_23",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 23,
+      "title": "Числа 23 · Синодальный · Бондаренко",
+      "cueCount": 30,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_23.json"
+    },
+    {
+      "id": "gh_syn_numbers_24",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 24,
+      "title": "Числа 24 · Синодальный · Бондаренко",
+      "cueCount": 25,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_24.json"
+    },
+    {
+      "id": "gh_syn_numbers_25",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 25,
+      "title": "Числа 25 · Синодальный · Бондаренко",
+      "cueCount": 18,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_25.json"
+    },
+    {
+      "id": "gh_syn_numbers_26",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 26,
+      "title": "Числа 26 · Синодальный · Бондаренко",
+      "cueCount": 65,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_26.json"
+    },
+    {
+      "id": "gh_syn_numbers_27",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 27,
+      "title": "Числа 27 · Синодальный · Бондаренко",
+      "cueCount": 23,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_27.json"
+    },
+    {
+      "id": "gh_syn_numbers_28",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 28,
+      "title": "Числа 28 · Синодальный · Бондаренко",
+      "cueCount": 31,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_28.json"
+    },
+    {
+      "id": "gh_syn_numbers_29",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 29,
+      "title": "Числа 29 · Синодальный · Бондаренко",
+      "cueCount": 39,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_29.json"
+    },
+    {
+      "id": "gh_syn_numbers_3",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 3,
+      "title": "Числа 3 · Синодальный · Бондаренко",
+      "cueCount": 51,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_3.json"
+    },
+    {
+      "id": "gh_syn_numbers_30",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 30,
+      "title": "Числа 30 · Синодальный · Бондаренко",
+      "cueCount": 17,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_30.json"
+    },
+    {
+      "id": "gh_syn_numbers_31",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 31,
+      "title": "Числа 31 · Синодальный · Бондаренко",
+      "cueCount": 54,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_31.json"
+    },
+    {
+      "id": "gh_syn_numbers_32",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 32,
+      "title": "Числа 32 · Синодальный · Бондаренко",
+      "cueCount": 42,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_32.json"
+    },
+    {
+      "id": "gh_syn_numbers_33",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 33,
+      "title": "Числа 33 · Синодальный · Бондаренко",
+      "cueCount": 56,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_33.json"
+    },
+    {
+      "id": "gh_syn_numbers_34",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 34,
+      "title": "Числа 34 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_34.json"
+    },
+    {
+      "id": "gh_syn_numbers_35",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 35,
+      "title": "Числа 35 · Синодальный · Бондаренко",
+      "cueCount": 34,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_35.json"
+    },
+    {
+      "id": "gh_syn_numbers_36",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 36,
+      "title": "Числа 36 · Синодальный · Бондаренко",
+      "cueCount": 13,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_36.json"
+    },
+    {
+      "id": "gh_syn_numbers_4",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 4,
+      "title": "Числа 4 · Синодальный · Бондаренко",
+      "cueCount": 49,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_4.json"
+    },
+    {
+      "id": "gh_syn_numbers_5",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 5,
+      "title": "Числа 5 · Синодальный · Бондаренко",
+      "cueCount": 31,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_5.json"
+    },
+    {
+      "id": "gh_syn_numbers_6",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 6,
+      "title": "Числа 6 · Синодальный · Бондаренко",
+      "cueCount": 27,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_6.json"
+    },
+    {
+      "id": "gh_syn_numbers_7",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 7,
+      "title": "Числа 7 · Синодальный · Бондаренко",
+      "cueCount": 89,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_7.json"
+    },
+    {
+      "id": "gh_syn_numbers_8",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 8,
+      "title": "Числа 8 · Синодальный · Бондаренко",
+      "cueCount": 26,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_8.json"
+    },
+    {
+      "id": "gh_syn_numbers_9",
+      "translationCode": "SYN",
+      "bookId": "numbers",
+      "chapter": 9,
+      "title": "Числа 9 · Синодальный · Бондаренко",
+      "cueCount": 23,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_numbers_9.json"
     },
     {
       "id": "gh_syn_philemon_1",
@@ -29862,6 +31642,366 @@
       "cueCount": 38,
       "narratorId": "web",
       "file": "projects/web_matthew_9.json"
+    },
+    {
+      "id": "gh_web_numbers_1",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 1,
+      "title": "Числа 1 · WEB (англ.)",
+      "cueCount": 54,
+      "narratorId": "web",
+      "file": "projects/web_numbers_1.json"
+    },
+    {
+      "id": "gh_web_numbers_10",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 10,
+      "title": "Числа 10 · WEB (англ.)",
+      "cueCount": 36,
+      "narratorId": "web",
+      "file": "projects/web_numbers_10.json"
+    },
+    {
+      "id": "gh_web_numbers_11",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 11,
+      "title": "Числа 11 · WEB (англ.)",
+      "cueCount": 35,
+      "narratorId": "web",
+      "file": "projects/web_numbers_11.json"
+    },
+    {
+      "id": "gh_web_numbers_12",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 12,
+      "title": "Числа 12 · WEB (англ.)",
+      "cueCount": 16,
+      "narratorId": "web",
+      "file": "projects/web_numbers_12.json"
+    },
+    {
+      "id": "gh_web_numbers_13",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 13,
+      "title": "Числа 13 · WEB (англ.)",
+      "cueCount": 33,
+      "narratorId": "web",
+      "file": "projects/web_numbers_13.json"
+    },
+    {
+      "id": "gh_web_numbers_14",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 14,
+      "title": "Числа 14 · WEB (англ.)",
+      "cueCount": 45,
+      "narratorId": "web",
+      "file": "projects/web_numbers_14.json"
+    },
+    {
+      "id": "gh_web_numbers_15",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 15,
+      "title": "Числа 15 · WEB (англ.)",
+      "cueCount": 41,
+      "narratorId": "web",
+      "file": "projects/web_numbers_15.json"
+    },
+    {
+      "id": "gh_web_numbers_16",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 16,
+      "title": "Числа 16 · WEB (англ.)",
+      "cueCount": 50,
+      "narratorId": "web",
+      "file": "projects/web_numbers_16.json"
+    },
+    {
+      "id": "gh_web_numbers_17",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 17,
+      "title": "Числа 17 · WEB (англ.)",
+      "cueCount": 13,
+      "narratorId": "web",
+      "file": "projects/web_numbers_17.json"
+    },
+    {
+      "id": "gh_web_numbers_18",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 18,
+      "title": "Числа 18 · WEB (англ.)",
+      "cueCount": 32,
+      "narratorId": "web",
+      "file": "projects/web_numbers_18.json"
+    },
+    {
+      "id": "gh_web_numbers_19",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 19,
+      "title": "Числа 19 · WEB (англ.)",
+      "cueCount": 22,
+      "narratorId": "web",
+      "file": "projects/web_numbers_19.json"
+    },
+    {
+      "id": "gh_web_numbers_2",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 2,
+      "title": "Числа 2 · WEB (англ.)",
+      "cueCount": 34,
+      "narratorId": "web",
+      "file": "projects/web_numbers_2.json"
+    },
+    {
+      "id": "gh_web_numbers_20",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 20,
+      "title": "Числа 20 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_numbers_20.json"
+    },
+    {
+      "id": "gh_web_numbers_21",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 21,
+      "title": "Числа 21 · WEB (англ.)",
+      "cueCount": 35,
+      "narratorId": "web",
+      "file": "projects/web_numbers_21.json"
+    },
+    {
+      "id": "gh_web_numbers_22",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 22,
+      "title": "Числа 22 · WEB (англ.)",
+      "cueCount": 41,
+      "narratorId": "web",
+      "file": "projects/web_numbers_22.json"
+    },
+    {
+      "id": "gh_web_numbers_23",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 23,
+      "title": "Числа 23 · WEB (англ.)",
+      "cueCount": 30,
+      "narratorId": "web",
+      "file": "projects/web_numbers_23.json"
+    },
+    {
+      "id": "gh_web_numbers_24",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 24,
+      "title": "Числа 24 · WEB (англ.)",
+      "cueCount": 25,
+      "narratorId": "web",
+      "file": "projects/web_numbers_24.json"
+    },
+    {
+      "id": "gh_web_numbers_25",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 25,
+      "title": "Числа 25 · WEB (англ.)",
+      "cueCount": 18,
+      "narratorId": "web",
+      "file": "projects/web_numbers_25.json"
+    },
+    {
+      "id": "gh_web_numbers_26",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 26,
+      "title": "Числа 26 · WEB (англ.)",
+      "cueCount": 65,
+      "narratorId": "web",
+      "file": "projects/web_numbers_26.json"
+    },
+    {
+      "id": "gh_web_numbers_27",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 27,
+      "title": "Числа 27 · WEB (англ.)",
+      "cueCount": 23,
+      "narratorId": "web",
+      "file": "projects/web_numbers_27.json"
+    },
+    {
+      "id": "gh_web_numbers_28",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 28,
+      "title": "Числа 28 · WEB (англ.)",
+      "cueCount": 31,
+      "narratorId": "web",
+      "file": "projects/web_numbers_28.json"
+    },
+    {
+      "id": "gh_web_numbers_29",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 29,
+      "title": "Числа 29 · WEB (англ.)",
+      "cueCount": 40,
+      "narratorId": "web",
+      "file": "projects/web_numbers_29.json"
+    },
+    {
+      "id": "gh_web_numbers_3",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 3,
+      "title": "Числа 3 · WEB (англ.)",
+      "cueCount": 51,
+      "narratorId": "web",
+      "file": "projects/web_numbers_3.json"
+    },
+    {
+      "id": "gh_web_numbers_30",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 30,
+      "title": "Числа 30 · WEB (англ.)",
+      "cueCount": 16,
+      "narratorId": "web",
+      "file": "projects/web_numbers_30.json"
+    },
+    {
+      "id": "gh_web_numbers_31",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 31,
+      "title": "Числа 31 · WEB (англ.)",
+      "cueCount": 54,
+      "narratorId": "web",
+      "file": "projects/web_numbers_31.json"
+    },
+    {
+      "id": "gh_web_numbers_32",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 32,
+      "title": "Числа 32 · WEB (англ.)",
+      "cueCount": 42,
+      "narratorId": "web",
+      "file": "projects/web_numbers_32.json"
+    },
+    {
+      "id": "gh_web_numbers_33",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 33,
+      "title": "Числа 33 · WEB (англ.)",
+      "cueCount": 56,
+      "narratorId": "web",
+      "file": "projects/web_numbers_33.json"
+    },
+    {
+      "id": "gh_web_numbers_34",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 34,
+      "title": "Числа 34 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_numbers_34.json"
+    },
+    {
+      "id": "gh_web_numbers_35",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 35,
+      "title": "Числа 35 · WEB (англ.)",
+      "cueCount": 34,
+      "narratorId": "web",
+      "file": "projects/web_numbers_35.json"
+    },
+    {
+      "id": "gh_web_numbers_36",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 36,
+      "title": "Числа 36 · WEB (англ.)",
+      "cueCount": 13,
+      "narratorId": "web",
+      "file": "projects/web_numbers_36.json"
+    },
+    {
+      "id": "gh_web_numbers_4",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 4,
+      "title": "Числа 4 · WEB (англ.)",
+      "cueCount": 49,
+      "narratorId": "web",
+      "file": "projects/web_numbers_4.json"
+    },
+    {
+      "id": "gh_web_numbers_5",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 5,
+      "title": "Числа 5 · WEB (англ.)",
+      "cueCount": 31,
+      "narratorId": "web",
+      "file": "projects/web_numbers_5.json"
+    },
+    {
+      "id": "gh_web_numbers_6",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 6,
+      "title": "Числа 6 · WEB (англ.)",
+      "cueCount": 27,
+      "narratorId": "web",
+      "file": "projects/web_numbers_6.json"
+    },
+    {
+      "id": "gh_web_numbers_7",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 7,
+      "title": "Числа 7 · WEB (англ.)",
+      "cueCount": 89,
+      "narratorId": "web",
+      "file": "projects/web_numbers_7.json"
+    },
+    {
+      "id": "gh_web_numbers_8",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 8,
+      "title": "Числа 8 · WEB (англ.)",
+      "cueCount": 26,
+      "narratorId": "web",
+      "file": "projects/web_numbers_8.json"
+    },
+    {
+      "id": "gh_web_numbers_9",
+      "translationCode": "WEB",
+      "bookId": "numbers",
+      "chapter": 9,
+      "title": "Числа 9 · WEB (англ.)",
+      "cueCount": 23,
+      "narratorId": "web",
+      "file": "projects/web_numbers_9.json"
     },
     {
       "id": "gh_web_philemon_1",

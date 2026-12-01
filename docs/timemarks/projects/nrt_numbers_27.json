@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_numbers_27",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 27,
+  "title": "Числа 27 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_27.mp3",
+  "cues": [
+    {
+      "timeMs": 5143,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23095,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31920,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42447,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51713,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53874,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56356,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66522,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74607,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78610,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83313,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100724,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 109750,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115934,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129502,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 131584,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137387,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 144872,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 153698,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 160982,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 165865,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 181775,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 189340,
+      "verseStart": 23
+    }
+  ]
+}

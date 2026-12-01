@@ -1,0 +1,151 @@
+{
+  "id": "gh_web_numbers_21",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 21,
+  "title": "Числа 21 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_21.mp3",
+  "cues": [
+    {
+      "timeMs": 2362,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11968,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21015,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31762,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41189,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54898,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62684,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75653,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87221,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99850,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103512,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110857,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114520,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126948,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 133313,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 141359,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 150045,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 155709,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 166996,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 171299,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 179385,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 183688,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 196337,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 208665,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 219113,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 228199,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 238606,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 247012,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 257620,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 270068,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 280956,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 284218,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 291263,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 299889,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 313158,
+      "verseStart": 35
+    }
+  ]
+}

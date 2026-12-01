@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_numbers_34",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 34,
+  "title": "Числа 34 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_34.mp3",
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5223,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18232,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30480,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46491,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54296,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62101,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69166,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77551,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86397,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91580,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103308,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115196,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127324,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 141373,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 151580,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154222,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 162767,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 168471,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 174075,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 178318,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 182260,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 187424,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 193948,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 199392,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 204595,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 209919,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 215162,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 221206,
+      "verseStart": 29
+    }
+  ]
+}

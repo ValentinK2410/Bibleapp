@@ -1,0 +1,111 @@
+{
+  "id": "gh_web_numbers_24",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 24,
+  "title": "Числа 24 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_24.mp3",
+  "cues": [
+    {
+      "timeMs": 3422,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13569,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23315,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31681,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40587,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47011,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59159,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69826,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82214,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96003,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108331,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116937,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123922,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 137551,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149338,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 157424,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 168251,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 188364,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 197110,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 205415,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 215402,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 224248,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 230992,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 238597,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 249424,
+      "verseStart": 25
+    }
+  ]
+}

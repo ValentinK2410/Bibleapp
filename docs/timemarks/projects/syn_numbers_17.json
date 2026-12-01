@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_numbers_17",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_17.mp3",
+  "cues": [
+    {
+      "timeMs": 3882,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7325,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21593,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32320,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39925,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51092,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67562,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73966,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88895,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101003,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119014,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 124817,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132842,
+      "verseStart": 13
+    }
+  ]
+}

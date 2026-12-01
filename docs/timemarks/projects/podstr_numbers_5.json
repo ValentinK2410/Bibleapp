@@ -1,0 +1,135 @@
+{
+  "id": "gh_podstr_numbers_5",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 5,
+  "title": "Числа 5 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_05.mp3",
+  "cues": [
+    {
+      "timeMs": 3823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6805,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14390,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24637,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34764,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37626,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48573,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58760,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70568,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77953,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84037,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86979,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94845,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 105552,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 116519,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134572,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138534,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150102,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 165312,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 179342,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 187588,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 203839,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 213825,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 220890,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 228515,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 238362,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 249510,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 266241,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 272525,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 277949,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 289517,
+      "verseStart": 31
+    }
+  ]
+}

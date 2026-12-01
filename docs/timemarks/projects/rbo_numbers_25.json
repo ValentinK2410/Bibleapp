@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_numbers_25",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_25.mp3",
+  "cues": [
+    {
+      "timeMs": 5063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12248,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21895,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30941,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46191,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58059,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72269,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82196,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 99127,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104351,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106912,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 124684,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132610,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 150822,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 162770,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 173317,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 175579,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 180242,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "align-numbers-RBO-21",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 21,
+  "title": "Числа 21 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/04_21.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5244,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15590,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29940,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46851,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57618,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74229,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 83355,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 99526,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 117378,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 131907,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 138111,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 147318,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 151680,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 168111,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 176337,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 184382,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 196270,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 204475,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 215963,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 221707,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 230433,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 236597,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 251567,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 266136,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 280606,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 289852,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 301520,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 310185,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 321693,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 334161,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 345989,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 351273,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 364561,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 379992,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 398324,
+      "verseStart": 35,
+      "attachments": []
+    }
+  ]
+}

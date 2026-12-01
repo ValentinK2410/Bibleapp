@@ -1,0 +1,96 @@
+{
+  "id": "align-numbers-RBO-30",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/04_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11829,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18373,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32804,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42611,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56241,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71592,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 78597,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 87143,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 99472,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 109600,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 118046,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 128473,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 144385,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 156173,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 168783,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 177309,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

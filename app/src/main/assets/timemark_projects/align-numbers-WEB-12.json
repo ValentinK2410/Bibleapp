@@ -1,0 +1,91 @@
+{
+  "id": "align-numbers-WEB-12",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/04_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10788,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20335,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26619,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36886,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44772,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56540,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62144,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 77155,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 81899,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94147,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 103174,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 109618,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 115323,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 130493,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 137719,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}
