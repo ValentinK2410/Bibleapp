@@ -1,0 +1,106 @@
+{
+  "id": "align-deuteronomy-WEB-26",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 26,
+  "title": "Второзаконие 26 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/05_26.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10668,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24419,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36268,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42352,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55543,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61427,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 69773,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 78720,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85726,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 96694,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 107422,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 120952,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 140267,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 155319,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 169410,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 179077,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 190586,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 198872,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "align-deuteronomy-WEB-15",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "title": "Второзаконие 15 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/05_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6985,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18393,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24657,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33843,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42429,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54537,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66185,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74151,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89441,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 102410,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 114918,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 125025,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 129588,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 139975,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 150262,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 157667,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 167995,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 182284,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 193752,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 201457,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 209923,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 217808,
+      "verseStart": 23,
+      "attachments": []
+    }
+  ]
+}

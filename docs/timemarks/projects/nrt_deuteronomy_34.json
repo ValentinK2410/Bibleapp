@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_deuteronomy_34",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_34.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14669,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21953,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27957,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43106,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48690,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57635,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63999,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71804,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84111,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91136,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103183,
+      "verseStart": 12
+    }
+  ]
+}

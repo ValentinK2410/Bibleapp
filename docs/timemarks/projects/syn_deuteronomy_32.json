@@ -1,0 +1,219 @@
+{
+  "id": "gh_syn_deuteronomy_32",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 32,
+  "title": "Второзаконие 32 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_32.mp3",
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12749,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23276,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30560,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44130,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55077,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70047,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85177,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97805,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106051,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118679,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131428,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 138132,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 150000,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164370,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 181582,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 188686,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 202976,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 211642,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 218486,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 234097,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 247366,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 260794,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 266538,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 278046,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 290514,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 298640,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 312889,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 318793,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 326098,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 338827,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 347573,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 360101,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 365745,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 372249,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 386979,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 402850,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 410034,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 422743,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 441575,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 449080,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 461469,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 471575,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 486365,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 498894,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 503877,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 521109,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 538080,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 543464,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 561275,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 575005,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 591055,
+      "verseStart": 52
+    }
+  ]
+}

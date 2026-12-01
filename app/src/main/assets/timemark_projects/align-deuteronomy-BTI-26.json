@@ -1,0 +1,106 @@
+{
+  "id": "align-deuteronomy-BTI-26",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 26,
+  "title": "Второзаконие 26 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_26.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17031,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40387,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 66324,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 78472,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 121040,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 131968,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 154743,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 176597,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 188945,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 218625,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 238478,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 261073,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 290373,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 329939,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 360999,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 376109,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 404828,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 424702,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

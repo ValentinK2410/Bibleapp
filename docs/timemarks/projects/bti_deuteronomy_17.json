@@ -1,0 +1,87 @@
+{
+  "id": "gh_bti_deuteronomy_17",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 17,
+  "title": "Второзаконие 17 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_17.mp3",
+  "cues": [
+    {
+      "timeMs": 6144,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 25517,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 63904,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 87560,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 103210,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 119742,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 139675,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 169956,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 186767,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 203279,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 221291,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 242465,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 252872,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 271385,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 293760,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 316456,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 336029,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 348758,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 372334,
+      "verseStart": 20
+    }
+  ]
+}

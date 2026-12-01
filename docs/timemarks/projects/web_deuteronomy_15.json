@@ -1,0 +1,103 @@
+{
+  "id": "gh_web_deuteronomy_15",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "title": "Второзаконие 15 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6985,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18393,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24657,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33843,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42429,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54537,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66185,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74151,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89441,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102410,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114918,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125025,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129588,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139975,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 150262,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 157667,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 167995,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 182284,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 193752,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 201457,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 209923,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 217808,
+      "verseStart": 23
+    }
+  ]
+}

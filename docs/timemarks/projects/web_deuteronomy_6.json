@@ -1,0 +1,111 @@
+{
+  "id": "gh_web_deuteronomy_6",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 6,
+  "title": "Второзаконие 6 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_06.mp3",
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11588,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25138,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38067,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42330,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48915,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53418,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65007,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71091,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76235,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89464,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103915,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 111700,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117785,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 122748,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 132675,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137559,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 144744,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 156392,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 161556,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 171163,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 179469,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 187835,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 194800,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 205528,
+      "verseStart": 25
+    }
+  ]
+}

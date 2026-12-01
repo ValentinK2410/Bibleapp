@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_deuteronomy_3",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 3,
+  "title": "Второзаконие 3 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_03.mp3",
+  "cues": [
+    {
+      "timeMs": 3282,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11188,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23537,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32603,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42631,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50096,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57621,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62545,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71231,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76795,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85281,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101112,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113041,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125690,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138139,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140360,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 151388,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 163997,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 176006,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 183531,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 198942,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 210971,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 215554,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 218917,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 231366,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 239331,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 248838,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 261907,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 273276,
+      "verseStart": 29
+    }
+  ]
+}

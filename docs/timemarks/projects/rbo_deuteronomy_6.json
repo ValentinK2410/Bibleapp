@@ -1,0 +1,111 @@
+{
+  "id": "gh_rbo_deuteronomy_6",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 6,
+  "title": "Второзаконие 6 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_06.mp3",
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19594,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 41910,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 61745,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 68810,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76976,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 83700,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 92287,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98551,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104495,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 122849,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139341,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 147587,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154612,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 160816,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 171584,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 178229,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 186174,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 201506,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 208751,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 220219,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 230326,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 240494,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 251081,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 266773,
+      "verseStart": 25
+    }
+  ]
+}

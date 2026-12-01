@@ -1,0 +1,91 @@
+{
+  "id": "gh_syn_deuteronomy_30",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "title": "Второзаконие 30 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_30.mp3",
+  "cues": [
+    {
+      "timeMs": 3182,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20794,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34663,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 50174,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59660,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76512,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91562,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101669,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111615,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 133890,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 153063,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 161889,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 174798,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 188167,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 199955,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 205579,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 234078,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 245045,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 259875,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 280269,
+      "verseStart": 20
+    }
+  ]
+}

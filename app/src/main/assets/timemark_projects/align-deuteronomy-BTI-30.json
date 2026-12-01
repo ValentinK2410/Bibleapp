@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-BTI-30",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "title": "Второзаконие 30 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 27459,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 50815,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 68887,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 83317,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 106493,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 139976,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 150983,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 161891,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 191050,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 218549,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 228616,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 242125,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 255655,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 272706,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 288657,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 321800,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 340813,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 359245,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 383522,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

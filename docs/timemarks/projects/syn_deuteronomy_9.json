@@ -1,0 +1,127 @@
+{
+  "id": "gh_syn_deuteronomy_9",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 9,
+  "title": "Второзаконие 9 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_09.mp3",
+  "cues": [
+    {
+      "timeMs": 3142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18753,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31081,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51015,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 71089,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 93944,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 106653,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 125666,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 135613,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 152505,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 167795,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 176981,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 197916,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 205941,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 221392,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 230658,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 244928,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 252753,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 273588,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 287377,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 297004,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 317438,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 325423,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 343716,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 350580,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 362088,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 380541,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 394010,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 412163,
+      "verseStart": 29
+    }
+  ]
+}

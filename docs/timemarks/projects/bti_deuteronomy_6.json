@@ -1,0 +1,111 @@
+{
+  "id": "gh_bti_deuteronomy_6",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 6,
+  "title": "Второзаконие 6 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_06.mp3",
+  "cues": [
+    {
+      "timeMs": 5564,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21254,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 48953,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 79154,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 91562,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 103630,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 112116,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 123804,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 132150,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 142617,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 165612,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 190109,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 202517,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 216166,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 223051,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 235039,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 243185,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 255833,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 282611,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 290397,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 305807,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 321758,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 336788,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 350157,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 375274,
+      "verseStart": 25
+    }
+  ]
+}

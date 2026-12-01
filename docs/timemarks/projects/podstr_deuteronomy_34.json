@@ -1,0 +1,59 @@
+{
+  "id": "gh_podstr_deuteronomy_34",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_34.mp3",
+  "cues": [
+    {
+      "timeMs": 6865,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18614,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25979,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32264,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47375,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53640,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63828,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71213,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80460,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94811,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102276,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112624,
+      "verseStart": 12
+    }
+  ]
+}

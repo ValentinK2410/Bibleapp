@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-SYN-08",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/05_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20694,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40688,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 61862,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 69287,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 78553,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 86739,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 98426,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 109794,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 124624,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 137473,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 151402,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 159248,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 169474,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 183904,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 201676,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 214665,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 225412,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 242804,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 259635,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

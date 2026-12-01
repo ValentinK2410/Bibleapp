@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_deuteronomy_9",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 9,
+  "title": "Второзаконие 9 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_09.mp3",
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15971,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25077,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41768,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57918,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78592,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90320,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 106631,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 113275,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129506,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 144856,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 153081,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 166991,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 173475,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 183081,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 191367,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 205096,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 212641,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 230192,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 242381,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 250366,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 266436,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 273521,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 288671,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 292314,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 302761,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 317510,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 327957,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 341446,
+      "verseStart": 29
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gh_syn_deuteronomy_8",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20694,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40688,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 61862,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 69287,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78553,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 86739,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 98426,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 109794,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 124624,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 137473,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 151402,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 159248,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 169474,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 183904,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 201676,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 214665,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 225412,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 242804,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 259635,
+      "verseStart": 20
+    }
+  ]
+}

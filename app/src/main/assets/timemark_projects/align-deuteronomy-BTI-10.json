@@ -1,0 +1,121 @@
+{
+  "id": "align-deuteronomy-BTI-10",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 10,
+  "title": "Второзаконие 10 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 26679,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40349,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 52737,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 73232,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 87222,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 103813,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 115041,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 139759,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 157491,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 176845,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 198500,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 229682,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 245533,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 261445,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 278417,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 287803,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 312100,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 329773,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 343963,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 359113,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 374544,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

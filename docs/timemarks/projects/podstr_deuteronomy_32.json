@@ -1,0 +1,219 @@
+{
+  "id": "gh_podstr_deuteronomy_32",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 32,
+  "title": "Второзаконие 32 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_32.mp3",
+  "cues": [
+    {
+      "timeMs": 8726,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14950,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23976,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28199,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38826,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44730,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54217,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62702,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 72689,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77312,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87379,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 97906,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103270,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116239,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 128107,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 139675,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 144358,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 155345,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 162550,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 167013,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 176640,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 187027,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 197654,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 202337,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 212344,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 221530,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 226293,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 236900,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 242264,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 247648,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 257114,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 261697,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 271524,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 276427,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 280830,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 289916,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 298942,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 306047,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 316654,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 329703,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 335467,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 345934,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 355120,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 366448,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 374594,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 380077,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 394067,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 407396,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 412279,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 426168,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 437616,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 448283,
+      "verseStart": 52
+    }
+  ]
+}

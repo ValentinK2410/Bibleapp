@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-WEB-30",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "title": "Второзаконие 30 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/05_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13610,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23377,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33544,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41990,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51777,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61784,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 68469,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75514,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 90645,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 104095,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 110099,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 117264,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 124489,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 131354,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 137819,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 152830,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 160435,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 169982,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 181691,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

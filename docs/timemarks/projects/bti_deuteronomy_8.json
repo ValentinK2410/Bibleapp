@@ -1,0 +1,91 @@
+{
+  "id": "gh_bti_deuteronomy_8",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 28439,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 51234,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 80394,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 92862,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 105090,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 118039,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 132609,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 147319,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 164130,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 182402,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 196892,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 206398,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 219187,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 239561,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 260875,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 276585,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 291075,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 315531,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 338647,
+      "verseStart": 20
+    }
+  ]
+}

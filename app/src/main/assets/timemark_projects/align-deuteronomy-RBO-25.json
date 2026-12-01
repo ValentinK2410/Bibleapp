@@ -1,0 +1,106 @@
+{
+  "id": "align-deuteronomy-RBO-25",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 25,
+  "title": "Второзаконие 25 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/05_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5244,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14910,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29580,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38166,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42429,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59601,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70168,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 86860,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 95606,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 110696,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 118141,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 128248,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 132711,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 138936,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 145000,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 161871,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 170137,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 177082,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 190111,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

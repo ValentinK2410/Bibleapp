@@ -1,0 +1,127 @@
+{
+  "id": "gh_rbo_deuteronomy_3",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 3,
+  "title": "Второзаконие 3 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_03.mp3",
+  "cues": [
+    {
+      "timeMs": 5124,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18973,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36725,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48893,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 64264,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76412,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90842,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 97726,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 110335,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 115518,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 127166,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 146319,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 161529,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 176960,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 194772,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 197994,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 212124,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 226333,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 243605,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 254532,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 273925,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 292078,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 299123,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 303085,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 320977,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 332785,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 344373,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 358102,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 374233,
+      "verseStart": 29
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gh_nrt_deuteronomy_8",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3643,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18733,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32783,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49535,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54678,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63605,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69549,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80857,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89403,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99530,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108136,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118343,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124747,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131572,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 141459,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 153948,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 165216,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 174502,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 188032,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 201982,
+      "verseStart": 20
+    }
+  ]
+}

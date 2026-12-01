@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-SYN-20",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 20,
+  "title": "Второзаконие 20 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/05_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4503,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22594,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30319,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 47030,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55615,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 73566,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 87475,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 100603,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 118294,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 127340,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 133884,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 146652,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 155318,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 164423,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 178192,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 188499,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 198365,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 213234,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 226382,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 247796,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

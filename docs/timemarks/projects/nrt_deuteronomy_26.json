@@ -1,0 +1,87 @@
+{
+  "id": "gh_nrt_deuteronomy_26",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 26,
+  "title": "Второзаконие 26 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_26.mp3",
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11728,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25237,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36605,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43110,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57179,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63984,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74811,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83297,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89001,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99508,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108875,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122124,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 137875,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 153745,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172118,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 182605,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 194914,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 207222,
+      "verseStart": 19
+    }
+  ]
+}

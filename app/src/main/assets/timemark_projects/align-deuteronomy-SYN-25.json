@@ -1,0 +1,106 @@
+{
+  "id": "align-deuteronomy-SYN-25",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 25,
+  "title": "Второзаконие 25 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/05_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16771,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28879,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39706,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44449,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 65222,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 76510,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 93601,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 105408,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 124681,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 129944,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 145194,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 150698,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 157882,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 164587,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 179736,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 186201,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 193265,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 204993,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

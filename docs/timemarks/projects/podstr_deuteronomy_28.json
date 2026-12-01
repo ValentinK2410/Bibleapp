@@ -1,0 +1,283 @@
+{
+  "id": "gh_podstr_deuteronomy_28",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 28,
+  "title": "Второзаконие 28 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_28.mp3",
+  "cues": [
+    {
+      "timeMs": 5484,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18813,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25538,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29160,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37326,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39587,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43430,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54118,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64925,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74131,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80436,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92984,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105593,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 118682,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129370,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 143800,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 146762,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 148603,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 154827,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 158250,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175161,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 184328,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 198758,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 205002,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 213408,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 226337,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 234703,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 244049,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 248792,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 263863,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 274810,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 289981,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 298547,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 307713,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 311916,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 322743,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 335352,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 343518,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 351043,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 358848,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 365413,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 370577,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 375620,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 383466,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 390871,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 405241,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 409644,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 416829,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 431659,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 440705,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 445829,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 460239,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 476170,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 488498,
+      "verseStart": 54
+    },
+    {
+      "timeMs": 497104,
+      "verseStart": 55
+    },
+    {
+      "timeMs": 510053,
+      "verseStart": 56
+    },
+    {
+      "timeMs": 522482,
+      "verseStart": 57
+    },
+    {
+      "timeMs": 535251,
+      "verseStart": 58
+    },
+    {
+      "timeMs": 547499,
+      "verseStart": 59
+    },
+    {
+      "timeMs": 556806,
+      "verseStart": 60
+    },
+    {
+      "timeMs": 563550,
+      "verseStart": 61
+    },
+    {
+      "timeMs": 572676,
+      "verseStart": 62
+    },
+    {
+      "timeMs": 581242,
+      "verseStart": 63
+    },
+    {
+      "timeMs": 599935,
+      "verseStart": 64
+    },
+    {
+      "timeMs": 611003,
+      "verseStart": 65
+    },
+    {
+      "timeMs": 622071,
+      "verseStart": 66
+    },
+    {
+      "timeMs": 630196,
+      "verseStart": 67
+    },
+    {
+      "timeMs": 641684,
+      "verseStart": 68
+    }
+  ]
+}

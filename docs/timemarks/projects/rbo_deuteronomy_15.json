@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_deuteronomy_15",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "title": "Второзаконие 15 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_15.mp3",
+  "cues": [
+    {
+      "timeMs": 5364,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10087,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24736,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31000,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44069,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55637,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75390,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 94642,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 102868,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 124942,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 135309,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 150980,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 165669,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 168991,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 180539,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 194208,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 203334,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 218184,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 236096,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 253447,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 264054,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 274161,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 286229,
+      "verseStart": 23
+    }
+  ]
+}

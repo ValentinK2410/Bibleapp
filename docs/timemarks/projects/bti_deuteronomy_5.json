@@ -1,0 +1,143 @@
+{
+  "id": "gh_bti_deuteronomy_5",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 5,
+  "title": "Второзаконие 5 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_05.mp3",
+  "cues": [
+    {
+      "timeMs": 4963,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 25837,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33742,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45610,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52635,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70787,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 81714,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89939,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 104089,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 133989,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 148258,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 162347,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 172174,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 177037,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 217504,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 240979,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 262293,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 265796,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 270098,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 273361,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 281666,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 307023,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 338944,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 352553,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 376429,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 398383,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 408590,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 425001,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 441191,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 459944,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 465908,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 491224,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 506174,
+      "verseStart": 33
+    }
+  ]
+}

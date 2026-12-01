@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_deuteronomy_13",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 13,
+  "title": "Второзаконие 13 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_13.mp3",
+  "cues": [
+    {
+      "timeMs": 5304,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17312,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35625,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 59181,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 80376,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 111337,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 135114,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 141778,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 156829,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 172720,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 190572,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 201840,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 211467,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 231020,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 253196,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 272669,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 300929,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 323224,
+      "verseStart": 18
+    }
+  ]
+}

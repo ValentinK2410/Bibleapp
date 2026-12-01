@@ -1,0 +1,115 @@
+{
+  "id": "gh_rbo_deuteronomy_7",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 7,
+  "title": "Второзаконие 7 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_07.mp3",
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26378,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 42029,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53838,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 67927,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 80536,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 94566,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 105053,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 121244,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 136415,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 144881,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152146,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 164735,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 189792,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 203141,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 217011,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 232922,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 240888,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 250014,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 276352,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 286660,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 295226,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 308115,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 318842,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 332972,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 349523,
+      "verseStart": 26
+    }
+  ]
+}

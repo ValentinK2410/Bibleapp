@@ -1,0 +1,103 @@
+{
+  "id": "gh_podstr_deuteronomy_21",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 21,
+  "title": "Второзаконие 21 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_21.mp3",
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13068,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18992,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29319,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40026,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50953,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60019,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65763,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76149,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94641,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102486,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110111,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116115,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130644,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 143733,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 157162,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167708,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 178736,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 187401,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 193825,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 202791,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 213558,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 221723,
+      "verseStart": 23
+    }
+  ]
+}

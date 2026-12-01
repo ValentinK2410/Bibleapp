@@ -1,0 +1,91 @@
+{
+  "id": "gh_bti_deuteronomy_20",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 20,
+  "title": "Второзаконие 20 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_20.mp3",
+  "cues": [
+    {
+      "timeMs": 5384,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 36164,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 45591,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 66745,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 85017,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 111315,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 129067,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 151121,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 175297,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 184424,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 194991,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 211222,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 223670,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 233076,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 255811,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 271242,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 284431,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 303223,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 320695,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 349534,
+      "verseStart": 20
+    }
+  ]
+}

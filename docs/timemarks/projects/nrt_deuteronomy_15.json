@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_deuteronomy_15",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "title": "Второзаконие 15 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6484,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20273,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26637,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37304,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47070,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62079,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73286,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78469,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95920,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107648,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120496,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 131763,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 135505,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 145212,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155738,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163823,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172469,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 188059,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 198025,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 205830,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 216957,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 227543,
+      "verseStart": 23
+    }
+  ]
+}

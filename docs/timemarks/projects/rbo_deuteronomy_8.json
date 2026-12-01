@@ -1,0 +1,91 @@
+{
+  "id": "gh_rbo_deuteronomy_8",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_08.mp3",
+  "cues": [
+    {
+      "timeMs": 4983,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24757,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 41128,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 61081,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 67305,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74430,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82996,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 95564,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 105851,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118019,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 127405,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 140634,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146618,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154804,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164090,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 177799,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 189707,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 195431,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 210221,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 227152,
+      "verseStart": 20
+    }
+  ]
+}

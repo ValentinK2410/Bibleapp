@@ -1,0 +1,87 @@
+{
+  "id": "gh_nrt_deuteronomy_25",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 25,
+  "title": "Второзаконие 25 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_25.mp3",
+  "cues": [
+    {
+      "timeMs": 520,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10707,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20214,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28940,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32282,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48513,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56279,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72129,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80155,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94445,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 100129,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110956,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114298,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122244,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 127707,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 136453,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 144899,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150903,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 161150,
+      "verseStart": 19
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-deuteronomy-WEB-13",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 13,
+  "title": "Второзаконие 13 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/05_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7765,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16331,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28039,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35944,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56198,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71389,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80195,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 89601,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97446,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 107793,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 115378,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 121122,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 132030,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 142297,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 153204,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 166453,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 179102,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "gh_podstr_deuteronomy_30",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "title": "Второзаконие 30 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_30.mp3",
+  "cues": [
+    {
+      "timeMs": 3142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18513,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30521,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41109,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51236,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62143,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74612,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85139,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92944,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109836,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 123265,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131751,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139917,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 149403,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 155027,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 162192,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 183347,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 190752,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 201480,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 216850,
+      "verseStart": 20
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_deuteronomy_16",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 16,
+  "title": "Второзаконие 16 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_16.mp3",
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14009,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22755,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38426,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49793,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56878,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69146,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80614,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91121,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99727,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110594,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 130187,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139413,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 146838,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 158606,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 175017,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192129,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 199153,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 218546,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 231155,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 238960,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 246725,
+      "verseStart": 22
+    }
+  ]
+}

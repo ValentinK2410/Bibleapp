@@ -1,0 +1,91 @@
+{
+  "id": "gh_podstr_deuteronomy_8",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_08.mp3",
+  "cues": [
+    {
+      "timeMs": 5944,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20253,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36984,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53976,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61340,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69866,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77771,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89959,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96744,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109432,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118118,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129405,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 134428,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142974,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150999,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 164448,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 176516,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 182960,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 196169,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 211279,
+      "verseStart": 20
+    }
+  ]
+}

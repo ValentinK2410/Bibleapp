@@ -1,0 +1,126 @@
+{
+  "id": "align-deuteronomy-GRK-21",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 21,
+  "title": "Второзаконие 21 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/05_21.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13068,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18992,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29319,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40026,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 50953,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60019,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65763,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76149,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94641,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 102486,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 110111,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 116115,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 130644,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 143733,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 157162,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 167708,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 178736,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 187401,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 193825,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 202791,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 213558,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 221723,
+      "verseStart": 23,
+      "attachments": []
+    }
+  ]
+}

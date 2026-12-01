@@ -1,0 +1,127 @@
+{
+  "id": "gh_syn_deuteronomy_33",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 33,
+  "title": "Второзаконие 33 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_33.mp3",
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14531,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30602,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43672,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49416,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57742,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63586,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80738,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95829,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 116885,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 130074,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 145786,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 161437,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 174586,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 181291,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 189477,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 207610,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 226004,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 235490,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 248780,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 260809,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 275579,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 283245,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 295614,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 308763,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 318070,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 328898,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 341607,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 354577,
+      "verseStart": 29
+    }
+  ]
+}
