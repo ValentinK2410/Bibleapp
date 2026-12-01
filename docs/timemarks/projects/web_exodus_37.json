@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_exodus_37",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 37,
+  "title": "Исход 37 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_37.mp3",
+  "cues": [
+    {
+      "timeMs": 3262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12229,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18353,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27399,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31222,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37266,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45492,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51936,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61122,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 75212,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83498,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 89122,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 98248,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 104733,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 109816,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 115140,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 124706,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 135514,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 145000,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 160051,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 165394,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 175161,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 182006,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 187390,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 192773,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 204762,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 214749,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 224756,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 229239,
+      "verseStart": 29
+    }
+  ]
+}

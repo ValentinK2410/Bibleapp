@@ -1,0 +1,83 @@
+{
+  "id": "gh_podstr_exodus_24",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_24.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14870,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23115,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38005,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51354,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60820,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71027,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81314,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94683,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101407,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 111794,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120180,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 134129,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142555,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 155063,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 160146,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 171494,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 178859,
+      "verseStart": 18
+    }
+  ]
+}

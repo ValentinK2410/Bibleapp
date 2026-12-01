@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-GRK-24",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/02_24.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14870,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23115,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38005,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51354,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 60820,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71027,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 81314,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 94683,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 101407,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 111794,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 120180,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 134129,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 142555,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 155063,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 160146,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 171494,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 178859,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

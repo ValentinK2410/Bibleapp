@@ -1,0 +1,266 @@
+{
+  "id": "align-exodus-BTI-12",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 12,
+  "title": "Исход 12 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/02_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3643,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10527,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23556,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42830,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 64785,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 79535,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 99869,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 113198,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 125567,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 137655,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 148702,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 165374,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 188770,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 211185,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 234061,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 262321,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 284136,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 313656,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 324463,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 344697,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 358827,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 374038,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 393271,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 408381,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 416707,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 426974,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 432058,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 454273,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 466561,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 490238,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 512433,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 538751,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 551720,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 566090,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 578438,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 587164,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 599933,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 615604,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 629934,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 652930,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 660815,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 675105,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 698381,
+      "verseStart": 43,
+      "attachments": []
+    },
+    {
+      "timeMs": 713571,
+      "verseStart": 44,
+      "attachments": []
+    },
+    {
+      "timeMs": 724799,
+      "verseStart": 45,
+      "attachments": []
+    },
+    {
+      "timeMs": 733545,
+      "verseStart": 46,
+      "attachments": []
+    },
+    {
+      "timeMs": 746994,
+      "verseStart": 47,
+      "attachments": []
+    },
+    {
+      "timeMs": 753579,
+      "verseStart": 48,
+      "attachments": []
+    },
+    {
+      "timeMs": 792766,
+      "verseStart": 49,
+      "attachments": []
+    },
+    {
+      "timeMs": 804554,
+      "verseStart": 50,
+      "attachments": []
+    },
+    {
+      "timeMs": 815241,
+      "verseStart": 51,
+      "attachments": []
+    }
+  ]
+}

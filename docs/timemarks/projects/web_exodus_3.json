@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_exodus_3",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 3,
+  "title": "Исход 3 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_03.mp3",
+  "cues": [
+    {
+      "timeMs": 3382,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14950,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27798,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34962,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48051,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58517,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72787,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84494,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 104327,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 115214,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125480,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 135086,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150796,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 166727,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 180515,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 199668,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 216218,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 232709,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 253862,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 261787,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 273975,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 283121,
+      "verseStart": 22
+    }
+  ]
+}

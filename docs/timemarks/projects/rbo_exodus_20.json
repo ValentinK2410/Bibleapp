@@ -1,0 +1,115 @@
+{
+  "id": "gh_rbo_exodus_20",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 20,
+  "title": "Исход 20 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_20.mp3",
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7986,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14310,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19274,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32123,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47895,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58302,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68950,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73353,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77356,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97291,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115484,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125131,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126712,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129014,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 130535,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 134398,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 146326,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 157855,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 169263,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 180611,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 188657,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 197684,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 204389,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 224643,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 235831,
+      "verseStart": 26
+    }
+  ]
+}

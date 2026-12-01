@@ -1,0 +1,75 @@
+{
+  "id": "gh_rbo_exodus_17",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 17,
+  "title": "Исход 17 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_17.mp3",
+  "cues": [
+    {
+      "timeMs": 5144,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20415,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36466,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47675,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55760,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71472,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 87003,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 102094,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 107578,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120407,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 132196,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139721,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 156654,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 162478,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 178049,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 183133,
+      "verseStart": 16
+    }
+  ]
+}

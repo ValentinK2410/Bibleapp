@@ -1,0 +1,135 @@
+{
+  "id": "gh_syn_exodus_14",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 14,
+  "title": "Исход 14 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "02_14.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8626,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25837,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34362,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52014,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73227,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78491,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87136,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101606,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 117296,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 132085,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 145934,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 161484,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 180597,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 187161,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 197227,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 208434,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 223904,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 236112,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 249481,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 267272,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 281201,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 290668,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 300614,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 312161,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 326691,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 339559,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 355429,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 369378,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 379105,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 391493,
+      "verseStart": 31
+    }
+  ]
+}

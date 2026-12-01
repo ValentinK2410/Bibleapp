@@ -1,0 +1,191 @@
+{
+  "id": "align-exodus-GRK-21",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 21,
+  "title": "Исход 21 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/02_21.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6864,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11167,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19072,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26737,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38125,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46170,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 59939,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66243,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76629,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 82113,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 88617,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 95121,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 98584,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 107429,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 115434,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 119257,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 124580,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 128403,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 137969,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 149957,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 158342,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 164226,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 181597,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 186740,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 194085,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 203331,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 211916,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 219321,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 231209,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 246239,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 253583,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 259587,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 269994,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 279400,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 287365,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 300293,
+      "verseStart": 36,
+      "attachments": []
+    }
+  ]
+}

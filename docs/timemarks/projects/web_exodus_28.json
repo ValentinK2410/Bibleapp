@@ -1,0 +1,183 @@
+{
+  "id": "gh_web_exodus_28",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 28,
+  "title": "Исход 28 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_28.mp3",
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18693,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23736,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35344,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51935,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57879,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66245,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73149,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84517,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90681,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97926,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110034,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122583,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125345,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 134971,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148160,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156366,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 167953,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 172496,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 176659,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 184645,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 197453,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 204038,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 211963,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 218267,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 227614,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 238041,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 252110,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 265479,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 277607,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 293878,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 298041,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 310069,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 321497,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 328542,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 340770,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 350116,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 357201,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 372291,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 382138,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 391924,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 402892,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 410237,
+      "verseStart": 43
+    }
+  ]
+}

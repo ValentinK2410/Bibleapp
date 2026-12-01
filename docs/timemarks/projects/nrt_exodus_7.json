@@ -1,0 +1,111 @@
+{
+  "id": "gh_nrt_exodus_7",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 7,
+  "title": "Исход 7 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_07.mp3",
+  "cues": [
+    {
+      "timeMs": 420,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10728,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19173,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25638,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36886,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44391,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47773,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59542,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62524,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72431,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84259,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92104,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 99229,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110837,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117182,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 126889,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138997,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 149164,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 155789,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 175222,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 186610,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 196077,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 208625,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 213689,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 221294,
+      "verseStart": 25
+    }
+  ]
+}

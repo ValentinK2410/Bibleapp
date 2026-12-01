@@ -1,0 +1,135 @@
+{
+  "id": "gh_podstr_exodus_38",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 38,
+  "title": "Исход 38 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_38.mp3",
+  "cues": [
+    {
+      "timeMs": 3082,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13229,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20474,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31922,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40508,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48294,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52937,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63604,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71570,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80056,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87841,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 97648,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107254,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110897,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 118062,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 128769,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 132512,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 145081,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 159130,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 169037,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 180445,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 190072,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 197277,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 209966,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 222234,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 231441,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 247812,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 259180,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 267145,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 273130,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 284097,
+      "verseStart": 31
+    }
+  ]
+}

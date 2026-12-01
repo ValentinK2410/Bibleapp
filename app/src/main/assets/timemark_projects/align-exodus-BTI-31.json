@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-BTI-31",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 31,
+  "title": "Исход 31 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/02_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2962,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8406,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19773,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32321,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39786,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53696,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 78852,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 93002,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 105010,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 114876,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 133869,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 152961,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 159086,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 182661,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 204796,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 226390,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 240880,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 267517,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

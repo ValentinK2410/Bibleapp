@@ -1,0 +1,136 @@
+{
+  "id": "align-exodus-SYN-19",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 19,
+  "title": "Исход 19 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/02_19.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15170,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28719,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42728,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 52594,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 66023,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 77110,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 87317,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 100886,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 119198,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 130285,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 141152,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 157583,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 176515,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 184160,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 192525,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 210317,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 219283,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 232511,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 244699,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 258248,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 271537,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 280703,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 295312,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 312043,
+      "verseStart": 25,
+      "attachments": []
+    }
+  ]
+}

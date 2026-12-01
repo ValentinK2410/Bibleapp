@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-BTI-24",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/02_24.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20535,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33144,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 48216,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 66149,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 80539,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 91668,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 110521,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 134899,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 144887,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 162259,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 177731,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 197986,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 205011,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 224565,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 233572,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 248963,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 261913,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-GRK-31",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 31,
+  "title": "Исход 31 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/02_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7265,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13430,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19554,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25399,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32344,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46534,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54520,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 64547,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 70071,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 77797,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 87784,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 90907,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 104917,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 118607,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 131216,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 138702,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 153412,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

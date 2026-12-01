@@ -1,0 +1,127 @@
+{
+  "id": "gh_syn_exodus_37",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 37,
+  "title": "Исход 37 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "02_37.mp3",
+  "cues": [
+    {
+      "timeMs": 5724,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19074,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27320,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39708,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45252,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52197,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61124,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69550,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82659,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98350,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108057,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114842,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122728,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131434,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137679,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 145104,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 157573,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172403,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 183011,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202305,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 210671,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 223260,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 232346,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 240332,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 247217,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 261847,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 272375,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 283943,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 289327,
+      "verseStart": 29
+    }
+  ]
+}

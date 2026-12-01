@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-NRT-31",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 31,
+  "title": "Исход 31 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/02_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 4583,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 9186,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 15870,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 19192,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 24495,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36102,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 41985,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 50110,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 55774,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64999,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 76926,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 78687,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 90335,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 102802,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 114189,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 121053,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 132100,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-SYN-31",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 31,
+  "title": "Исход 31 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/02_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5744,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10046,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21854,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32220,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37444,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43047,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61779,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70465,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 81472,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 89517,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 100143,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 112291,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 116794,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 136046,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 157520,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 174771,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 185317,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 204309,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

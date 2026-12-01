@@ -1,0 +1,75 @@
+{
+  "id": "gh_podstr_exodus_17",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 17,
+  "title": "Исход 17 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_17.mp3",
+  "cues": [
+    {
+      "timeMs": 3262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14970,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27878,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40687,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47952,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61961,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77111,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90079,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95043,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109052,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119939,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129886,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 147757,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 153801,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 166830,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 171713,
+      "verseStart": 16
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "gh_bti_exodus_14",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 14,
+  "title": "Исход 14 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "02_14.mp3",
+  "cues": [
+    {
+      "timeMs": 4263,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7185,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27619,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40147,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 74290,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 101609,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 108233,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 118020,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 134671,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 153844,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 167533,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 180922,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 199055,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 225513,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 234499,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 248748,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 265960,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 288795,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 306147,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 320997,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 336788,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 356941,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 368309,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 377175,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 392085,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 411118,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 427449,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 447202,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 460972,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 472760,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 487970,
+      "verseStart": 31
+    }
+  ]
+}

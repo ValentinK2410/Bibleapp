@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-WEB-24",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/02_24.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2462,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12890,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19995,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30523,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39890,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46655,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52519,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61666,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 70893,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 76437,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 86024,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92990,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 106460,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 111724,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 123873,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 128616,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 138504,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 145068,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

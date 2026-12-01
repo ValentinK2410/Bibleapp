@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_exodus_10",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 10,
+  "title": "Исход 10 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_10.mp3",
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14010,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25658,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37827,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42230,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53618,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69349,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81978,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91945,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100391,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110699,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120365,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 131473,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 140740,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149726,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 163876,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170901,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 179948,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 183310,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 193617,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 203464,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 210029,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 215533,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 224199,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 235187,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 242932,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 258483,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 263147,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 273734,
+      "verseStart": 29
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "align-exodus-SYN-28",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 28,
+  "title": "Исход 28 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/02_28.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6224,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 28999,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37225,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 53716,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 77772,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 85918,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 97685,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 108193,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 124143,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 132209,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 143336,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 157846,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 175518,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 178820,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 191348,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 210501,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 219227,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 230354,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 235498,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 240621,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 250748,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 269621,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 277306,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 286992,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 294918,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 306045,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 319134,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 334284,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 349934,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 368387,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 391482,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 397466,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 413157,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 431209,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 441636,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 459908,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 472416,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 482964,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 507720,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 517347,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 530015,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 547507,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 558154,
+      "verseStart": 43,
+      "attachments": []
+    }
+  ]
+}

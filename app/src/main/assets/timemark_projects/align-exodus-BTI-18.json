@@ -1,0 +1,146 @@
+{
+  "id": "align-exodus-BTI-18",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 18,
+  "title": "Исход 18 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/02_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20514,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30321,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43411,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59922,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 68929,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 78075,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 93386,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 115001,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 126029,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 126929,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 153128,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 174343,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 190894,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 216913,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 226399,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 244952,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 250937,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 263986,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 280958,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 294187,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 312960,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 336657,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 353809,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 362375,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 377365,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 393137,
+      "verseStart": 27,
+      "attachments": []
+    }
+  ]
+}

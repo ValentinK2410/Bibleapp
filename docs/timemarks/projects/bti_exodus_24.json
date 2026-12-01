@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_exodus_24",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "02_24.mp3",
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20535,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33144,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48216,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 66149,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 80539,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91668,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 110521,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 134899,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 144887,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 162259,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 177731,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 197986,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 205011,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 224565,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 233572,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 248963,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 261913,
+      "verseStart": 18
+    }
+  ]
+}

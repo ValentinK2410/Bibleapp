@@ -1,0 +1,119 @@
+{
+  "id": "gh_syn_exodus_15",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 15,
+  "title": "Исход 15 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "02_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11548,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24736,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29439,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39906,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45470,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54356,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65543,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75370,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87978,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97124,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107751,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113015,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 124542,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131367,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140873,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 158525,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 174595,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 179919,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 198311,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 211399,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 225569,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238858,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 251486,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 256569,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 274741,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 298517,
+      "verseStart": 27
+    }
+  ]
+}

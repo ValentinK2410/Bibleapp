@@ -1,0 +1,61 @@
+{
+  "id": "align-exodus-BTI-11",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/02_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2562,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 29620,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 45130,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 64403,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 75971,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 97545,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 110954,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 135431,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 163570,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 182743,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

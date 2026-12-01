@@ -1,0 +1,143 @@
+{
+  "id": "gh_podstr_exodus_23",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 23,
+  "title": "Исход 23 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_23.mp3",
+  "cues": [
+    {
+      "timeMs": 3382,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9907,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17692,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20934,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27298,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36244,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39606,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47291,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54536,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61961,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67205,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 80934,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93342,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 101888,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 104830,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 119319,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 132788,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 139913,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 146297,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 155023,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 164249,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 172915,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 182601,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 193188,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 204456,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 213482,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 220626,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 231253,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 239499,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 249245,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 256130,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 268158,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 272261,
+      "verseStart": 33
+    }
+  ]
+}

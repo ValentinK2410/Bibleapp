@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_exodus_37",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 37,
+  "title": "Исход 37 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_37.mp3",
+  "cues": [
+    {
+      "timeMs": 1881,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9266,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14570,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21094,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24256,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28158,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35363,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 40046,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 49532,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57958,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 65063,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69125,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74349,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 79252,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 84175,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 88118,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 98124,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 108491,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 113534,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 123220,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 129184,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 140432,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 146496,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 150738,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 160225,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 171572,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 177596,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 185741,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 189144,
+      "verseStart": 29
+    }
+  ]
+}

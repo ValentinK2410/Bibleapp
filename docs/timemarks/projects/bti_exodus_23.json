@@ -1,0 +1,143 @@
+{
+  "id": "gh_bti_exodus_23",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 23,
+  "title": "Исход 23 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "02_23.mp3",
+  "cues": [
+    {
+      "timeMs": 3322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16051,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28179,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35403,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44710,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58559,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63042,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75290,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87858,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 102307,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108792,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 134529,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 159265,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 173214,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 179558,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 202453,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 222627,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 234194,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 249905,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 270238,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 280825,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 299678,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 312686,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 328376,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 345568,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 360398,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 371685,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 391558,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 400944,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 414733,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 428863,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 448636,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 455800,
+      "verseStart": 33
+    }
+  ]
+}

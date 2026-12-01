@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_exodus_10",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 10,
+  "title": "Исход 10 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_10.mp3",
+  "cues": [
+    {
+      "timeMs": 3382,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12208,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24697,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36384,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42328,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55757,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71888,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82555,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90741,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101628,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109033,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117279,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 129507,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 140714,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 153583,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 169914,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 177199,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 186445,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 189747,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 200354,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 205738,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 215004,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 221688,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 230895,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 240681,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 248166,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 260314,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 264297,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 273643,
+      "verseStart": 29
+    }
+  ]
+}

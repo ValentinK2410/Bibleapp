@@ -1,0 +1,155 @@
+{
+  "id": "gh_rbo_exodus_21",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 21,
+  "title": "Исход 21 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_21.mp3",
+  "cues": [
+    {
+      "timeMs": 5203,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9706,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22155,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31861,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43269,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50954,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66144,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76551,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90700,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98025,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108252,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116397,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123222,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 134889,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144436,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 150620,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 160206,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 167131,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 176017,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 191407,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 201834,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 215363,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 232174,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 238818,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 246823,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 252447,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 262194,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 270719,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 283868,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 300319,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 308965,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 315469,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 330199,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 340385,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 348311,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 359938,
+      "verseStart": 36
+    }
+  ]
+}

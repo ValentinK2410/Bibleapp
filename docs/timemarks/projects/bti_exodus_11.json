@@ -1,0 +1,51 @@
+{
+  "id": "gh_bti_exodus_11",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "02_11.mp3",
+  "cues": [
+    {
+      "timeMs": 2562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 29620,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 45130,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 64403,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 75971,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 97545,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 110954,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 135431,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 163570,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 182743,
+      "verseStart": 10
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_exodus_5",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 5,
+  "title": "Исход 5 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_05.mp3",
+  "cues": [
+    {
+      "timeMs": 4283,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16592,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27080,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38608,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47674,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54960,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60163,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67228,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79237,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85722,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 93747,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100312,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 106377,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115083,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 127612,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135117,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 145885,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 156953,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 164678,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 172544,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 176847,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 195781,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 204707,
+      "verseStart": 23
+    }
+  ]
+}

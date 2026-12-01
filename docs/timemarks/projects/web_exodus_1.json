@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_exodus_1",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 1,
+  "title": "Исход 1 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_01.mp3",
+  "cues": [
+    {
+      "timeMs": 9266,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16411,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19252,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22014,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26157,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33302,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38505,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47771,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52234,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59679,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 72927,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83434,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 91259,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 95021,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 107249,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 114434,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 128343,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 135007,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 142532,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 153079,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 159483,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 165547,
+      "verseStart": 22
+    }
+  ]
+}

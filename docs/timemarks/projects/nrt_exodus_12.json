@@ -1,0 +1,215 @@
+{
+  "id": "gh_nrt_exodus_12",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 12,
+  "title": "Исход 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_12.mp3",
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5944,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 10987,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21034,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32702,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40828,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48353,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56278,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64323,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 70988,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76512,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 85518,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94043,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 103070,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 111115,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 123864,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 132930,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 144277,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 152183,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164211,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 170275,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 179541,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 190268,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 202196,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 207200,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 213184,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 216226,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 229315,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 236539,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 251229,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 266860,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 278948,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 284752,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 290176,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 296820,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 303565,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 311250,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 321016,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 326380,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 337728,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 341290,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 346674,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 357321,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 367588,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 373392,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 377394,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 385420,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 389082,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 405453,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 412398,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 417662,
+      "verseStart": 51
+    }
+  ]
+}

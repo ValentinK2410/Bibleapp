@@ -1,0 +1,61 @@
+{
+  "id": "align-exodus-WEB-11",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/02_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2882,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16511,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24936,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35563,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42147,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55036,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62520,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75089,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90058,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 99204,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}
