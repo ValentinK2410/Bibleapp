@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_exodus_33",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 33,
+  "title": "Исход 33 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_33.mp3",
+  "cues": [
+    {
+      "timeMs": 400,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14509,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22894,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31039,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36983,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50871,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58216,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68462,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77587,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84752,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91376,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108906,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121034,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131020,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 136523,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 142887,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154274,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 163420,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 167822,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 180650,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 187154,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 192297,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 199181,
+      "verseStart": 23
+    }
+  ]
+}

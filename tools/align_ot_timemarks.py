@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Таймкоды на начало каждого стиха: Бытие, Псалтирь, Исаия.
+"""Таймкоды на начало каждого стиха для книг Ветхого Завета.
 
 Тот же приём, что для Нового Завета в align_ru_fa_timemarks.py и
 align_greek_timemarks.py: принудительное выравнивание MMS_FA. Метка ставится
@@ -59,12 +59,48 @@ KJV_URL = "https://raw.githubusercontent.com/thiagobodruk/bible/master/json/en_k
 UPDATED_AT = 1796256000000
 UA = base.UA
 
-# bookId, номер в сетке канона (он же у WordProject для этих трёх книг),
-# индекс книги в KJV-json, заголовок
+# bookId -> (номер в сетке канона и у WordProject для ВЗ, индекс в KJV-json,
+# заголовок, префикс файла Mechon Mamre, число глав протестантского канона)
 BOOKS = {
-    "genesis": (1, 0, "Бытие"),
-    "psalms": (19, 18, "Псалтирь"),
-    "isaiah": (23, 22, "Исаия"),
+    "genesis": (1, 0, "Бытие", "01", 50),
+    "exodus": (2, 1, "Исход", "02", 40),
+    "leviticus": (3, 2, "Левит", "03", 27),
+    "numbers": (4, 3, "Числа", "04", 36),
+    "deuteronomy": (5, 4, "Второзаконие", "05", 34),
+    "joshua": (6, 5, "Иисус Навин", "06", 24),
+    "judges": (7, 6, "Судьи", "07", 21),
+    "ruth": (8, 7, "Руфь", "29", 4),
+    "1_samuel": (9, 8, "1-я Царств", "08a", 31),
+    "2_samuel": (10, 9, "2-я Царств", "08b", 24),
+    "1_kings": (11, 10, "3-я Царств", "09a", 22),
+    "2_kings": (12, 11, "4-я Царств", "09b", 25),
+    "1_chronicles": (13, 12, "1-я Паралипоменон", "25a", 29),
+    "2_chronicles": (14, 13, "2-я Паралипоменон", "25b", 36),
+    "ezra": (15, 14, "Ездра", "35a", 10),
+    "nehemiah": (16, 15, "Неемия", "35b", 13),
+    "esther": (17, 16, "Есфирь", "33", 10),
+    "job": (18, 17, "Иов", "27", 42),
+    "psalms": (19, 18, "Псалтирь", "26", 150),
+    "proverbs": (20, 19, "Притчи", "28", 31),
+    "ecclesiastes": (21, 20, "Екклесиаст", "31", 12),
+    "song_of_solomon": (22, 21, "Песнь Песней", "30", 8),
+    "isaiah": (23, 22, "Исаия", "10", 66),
+    "jeremiah": (24, 23, "Иеремия", "11", 52),
+    "lamentations": (25, 24, "Плач Иеремии", "32", 5),
+    "ezekiel": (26, 25, "Иезекииль", "12", 48),
+    "daniel": (27, 26, "Даниил", "34", 12),
+    "hosea": (28, 27, "Осия", "13", 14),
+    "joel": (29, 28, "Иоиль", "14", 3),
+    "amos": (30, 29, "Амос", "15", 9),
+    "obadiah": (31, 30, "Авдий", "16", 1),
+    "jonah": (32, 31, "Иона", "17", 4),
+    "micah": (33, 32, "Михей", "18", 7),
+    "nahum": (34, 33, "Наум", "19", 3),
+    "habakkuk": (35, 34, "Аввакум", "20", 3),
+    "zephaniah": (36, 35, "Софония", "21", 3),
+    "haggai": (37, 36, "Аггей", "22", 2),
+    "zechariah": (38, 37, "Захария", "23", 14),
+    "malachi": (39, 38, "Малахия", "24", 4),
 }
 
 # code, narratorId, папка bible.by или "" для особого URL, подпись
@@ -90,6 +126,12 @@ HEBREW_LETTER = {
     "ם": "m", "נ": "n", "ן": "n", "ס": "s", "ע": "a", "פ": "p", "ף": "p",
     "צ": "ts", "ץ": "ts", "ק": "q", "ר": "r", "ש": "sh", "ת": "t",
 }
+# Глава есть в тексте, но файл озвучки читает не её: короче и без части стихов.
+# Исход 6 РБО на bible.by — около 103 с и обрывается на стихе 9, родословия нет.
+SKIP_AUDIO = {
+    ("RBO", "exodus", 6),
+}
+
 CONTENT_STOP = set(
     """и в во на не ни что он она они его ее её их к ко с со а но то это как по
     из у о об же бы ли да за от до для при или я ты мы вы мне тебя господа
@@ -163,7 +205,7 @@ def audio_url(track: tuple, book_num: int, chapter: int) -> tuple[str, str]:
 
 
 def hebrew_url(book_id: str, chapter: int) -> str:
-    prefix = {"genesis": "01", "isaiah": "10", "psalms": "26"}[book_id]
+    prefix = BOOKS[book_id][3]
     if book_id == "psalms":
         if chapter <= 99:
             body = f"{chapter:02d}"
@@ -504,7 +546,7 @@ def main() -> None:
         print(f"NRT psalms matching audio: {len(nrt_ok)}", flush=True)
 
     for book_id in books:
-        book_num, _kjv_index, title = BOOKS[book_id]
+        book_num, _kjv_index, title, _prefix, chapter_count = BOOKS[book_id]
         for track in TRACKS:
             code, narrator, _folder, label = track
             if tracks_only and code not in tracks_only:
@@ -516,10 +558,24 @@ def main() -> None:
             chapters = texts.get((code, book_id))
             if chapters is None:
                 continue
+            missing = [n for n in range(1, chapter_count + 1) if n not in chapters]
+            if missing:
+                print(f"{code} {book_id}: нет текста для глав {missing}", flush=True)
+                for chapter in missing:
+                    log_stat({"book": book_id, "code": code, "chapter": chapter, "skip": "no-text"})
             numbers = sorted(chapters)
             jobs = []
             for chapter in numbers:
                 if chapters_only and chapter not in chapters_only:
+                    continue
+                if (code, book_id, chapter) in SKIP_AUDIO:
+                    target = OUT / f"align-{book_id}-{file_track(code)}-{chapter:02d}.json"
+                    target.unlink(missing_ok=True)
+                    doc = DOCS / f"{translation_code(code).lower()}_{book_id}_{chapter}.json"
+                    doc.unlink(missing_ok=True)
+                    row = {"book": book_id, "code": code, "chapter": chapter, "skip": "audio-not-this-chapter"}
+                    log_stat(row)
+                    print(f"{code} {book_id} {chapter}: skip, озвучка не эта глава", flush=True)
                     continue
                 if book_id == "psalms" and code == "NRT" and nrt_ok is not None and chapter not in nrt_ok:
                     row = {"book": book_id, "code": code, "chapter": chapter, "skip": "text-not-this-psalm"}

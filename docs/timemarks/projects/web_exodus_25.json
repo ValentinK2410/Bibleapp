@@ -1,0 +1,171 @@
+{
+  "id": "gh_web_exodus_25",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 25,
+  "title": "Исход 25 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_25.mp3",
+  "cues": [
+    {
+      "timeMs": 2722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5504,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14310,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19653,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25057,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30201,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35144,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 40427,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 44390,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 53256,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 63663,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 71929,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82676,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 86979,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 93283,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 98507,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 103090,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 112056,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 119941,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 130689,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 143137,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 151083,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 166233,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 176100,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 182244,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 191730,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 199135,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 204959,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 212024,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 222011,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 227374,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 239943,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 250450,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 265120,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 271324,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 284033,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 291658,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 299563,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 304567,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 309170,
+      "verseStart": 40
+    }
+  ]
+}

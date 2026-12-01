@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_exodus_37",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 37,
+  "title": "Исход 37 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_37.mp3",
+  "cues": [
+    {
+      "timeMs": 3643,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13110,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19154,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29782,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34145,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40950,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47655,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54340,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64647,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77757,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85422,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 90206,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96210,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 105677,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 112402,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 119927,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 131456,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 142003,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 151710,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 168122,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 173606,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 186275,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 193401,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 199645,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 204429,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 216237,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 224583,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 236172,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 241516,
+      "verseStart": 29
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "align-exodus-SYN-11",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/02_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22014,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33941,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 47490,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55255,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 69284,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 77189,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 92859,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 111190,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 121537,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

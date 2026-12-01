@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_exodus_5",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 5,
+  "title": "Исход 5 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_05.mp3",
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17392,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32062,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49074,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59301,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 67767,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71890,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80356,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93025,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99149,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108195,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116061,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122725,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 132052,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 148083,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156809,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 168077,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 177143,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 185789,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 196337,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 202181,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 218732,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 227558,
+      "verseStart": 23
+    }
+  ]
+}

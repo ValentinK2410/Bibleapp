@@ -1,0 +1,83 @@
+{
+  "id": "gh_nrt_exodus_24",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_24.mp3",
+  "cues": [
+    {
+      "timeMs": 3383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14311,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22637,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32064,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44053,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52439,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60105,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68732,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80160,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85584,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 93830,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100115,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113485,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119109,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129457,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 133480,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 142707,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 148111,
+      "verseStart": 18
+    }
+  ]
+}

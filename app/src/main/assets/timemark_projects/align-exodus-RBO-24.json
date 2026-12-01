@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-RBO-24",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/02_24.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19233,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33063,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 48373,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 61182,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 72770,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 80496,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 90362,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 106213,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 113859,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 125987,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 134233,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 148442,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 155407,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 170898,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 177262,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 192413,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 202760,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

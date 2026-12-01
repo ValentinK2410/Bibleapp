@@ -1,0 +1,75 @@
+{
+  "id": "gh_nrt_exodus_17",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 17,
+  "title": "Исход 17 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_17.mp3",
+  "cues": [
+    {
+      "timeMs": 2282,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14090,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24498,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36487,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43772,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54280,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68330,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80739,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84442,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94809,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103856,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112222,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127894,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131136,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 142004,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 145987,
+      "verseStart": 16
+    }
+  ]
+}

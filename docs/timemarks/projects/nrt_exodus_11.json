@@ -1,0 +1,51 @@
+{
+  "id": "gh_nrt_exodus_11",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_11.mp3",
+  "cues": [
+    {
+      "timeMs": 4244,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14292,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21098,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30186,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36672,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47641,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54067,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63455,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75325,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83933,
+      "verseStart": 10
+    }
+  ]
+}

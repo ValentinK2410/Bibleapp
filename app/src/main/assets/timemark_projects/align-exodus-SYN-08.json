@@ -1,0 +1,171 @@
+{
+  "id": "align-exodus-SYN-08",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 8,
+  "title": "Исход 8 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/02_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18752,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26898,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43068,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 49692,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 64622,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 74568,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 82414,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 99164,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 114474,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 126702,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 136949,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 146775,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 155021,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 160364,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 171812,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 187442,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 207815,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 219683,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 232971,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 250383,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 268414,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 280462,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 290248,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 305398,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 316385,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 336258,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 345224,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 357752,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 378766,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 383929,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 397278,
+      "verseStart": 32,
+      "attachments": []
+    }
+  ]
+}

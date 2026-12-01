@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_exodus_24",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_24.mp3",
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19233,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33063,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48373,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61182,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 72770,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80496,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90362,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 106213,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 113859,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125987,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 134233,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 148442,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 155407,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 170898,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 177262,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192413,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 202760,
+      "verseStart": 18
+    }
+  ]
+}

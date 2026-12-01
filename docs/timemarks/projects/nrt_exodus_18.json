@@ -1,0 +1,119 @@
+{
+  "id": "gh_nrt_exodus_18",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 18,
+  "title": "Исход 18 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_18.mp3",
+  "cues": [
+    {
+      "timeMs": 3883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15470,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24156,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31821,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39386,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49712,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57397,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65082,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76030,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83795,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90039,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100165,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114935,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122200,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 133427,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137269,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 146736,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 151018,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 157322,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 166068,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 173293,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 184740,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 194607,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 203032,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 206935,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 216721,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 223405,
+      "verseStart": 27
+    }
+  ]
+}

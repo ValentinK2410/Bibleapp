@@ -1,0 +1,163 @@
+{
+  "id": "gh_nrt_exodus_40",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 40,
+  "title": "Исход 40 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_40.mp3",
+  "cues": [
+    {
+      "timeMs": 3523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5524,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 10468,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 14310,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 20515,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28100,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33224,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 38367,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 42290,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 50116,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 56480,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 59703,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 64746,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 71951,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 74854,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 85101,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 88783,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 93807,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 101192,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 107617,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 115863,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 122588,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 127451,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 131374,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 136478,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 140921,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 145104,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 148566,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 151308,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 161135,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 167199,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 171663,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 179428,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 191117,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 196220,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 205207,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 211811,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 218036,
+      "verseStart": 38
+    }
+  ]
+}

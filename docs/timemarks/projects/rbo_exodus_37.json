@@ -1,0 +1,127 @@
+{
+  "id": "gh_rbo_exodus_37",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 37,
+  "title": "Исход 37 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_37.mp3",
+  "cues": [
+    {
+      "timeMs": 5664,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16251,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23497,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35065,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39668,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46933,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55959,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61663,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70269,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77294,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86181,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91284,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 99470,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106455,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 115962,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 122086,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 133314,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 147624,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 153248,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 161954,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 170120,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 184269,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 194517,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 202462,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 209387,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 226339,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 234345,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 244992,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 249655,
+      "verseStart": 29
+    }
+  ]
+}

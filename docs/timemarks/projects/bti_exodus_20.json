@@ -1,0 +1,115 @@
+{
+  "id": "gh_bti_exodus_20",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 20,
+  "title": "Исход 20 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "02_20.mp3",
+  "cues": [
+    {
+      "timeMs": 5184,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14870,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24397,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32983,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45071,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73711,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 86480,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 100389,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 108155,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112398,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 137535,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 159870,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 172419,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 175121,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 178743,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 181425,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 187790,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 213888,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 230299,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 245710,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 265183,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 279233,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 297325,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 312436,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 352083,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 368814,
+      "verseStart": 26
+    }
+  ]
+}

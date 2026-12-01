@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_exodus_27",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 27,
+  "title": "Исход 27 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_27.mp3",
+  "cues": [
+    {
+      "timeMs": 2802,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13789,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22756,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34404,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43490,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50174,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56659,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64024,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71569,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82316,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90762,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102931,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110696,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115319,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 121944,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 128848,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 141957,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150443,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 160710,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 169536,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 179763,
+      "verseStart": 21
+    }
+  ]
+}

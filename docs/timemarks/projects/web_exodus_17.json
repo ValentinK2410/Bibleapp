@@ -1,0 +1,75 @@
+{
+  "id": "gh_web_exodus_17",
+  "translationCode": "WEB",
+  "bookId": "exodus",
+  "chapter": 17,
+  "title": "Исход 17 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "02_17.mp3",
+  "cues": [
+    {
+      "timeMs": 2962,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15510,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27759,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38866,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47132,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60140,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74250,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88039,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92242,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 102769,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 112155,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120561,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 137872,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 143196,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 156305,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161908,
+      "verseStart": 16
+    }
+  ]
+}

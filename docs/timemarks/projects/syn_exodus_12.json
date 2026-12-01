@@ -1,0 +1,215 @@
+{
+  "id": "gh_syn_exodus_12",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 12,
+  "title": "Исход 12 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "02_12.mp3",
+  "cues": [
+    {
+      "timeMs": 6324,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12769,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22155,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35804,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50994,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60301,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71628,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82075,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92703,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 103950,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 111916,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128287,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 144998,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 163010,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 176759,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 193491,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 209361,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 223911,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 234818,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 251089,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 258975,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 272324,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 289535,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 306107,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 312931,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 321597,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 326760,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 346414,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 356060,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 373692,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 391084,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 411818,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 421424,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 432352,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 443719,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 455687,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 466094,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 477082,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 486488,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 506141,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 514627,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 526915,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 541906,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 552713,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 559898,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 564501,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 573807,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 579271,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 599625,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 608551,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 617757,
+      "verseStart": 51
+    }
+  ]
+}

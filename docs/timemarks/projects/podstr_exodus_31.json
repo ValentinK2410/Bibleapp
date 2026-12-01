@@ -1,0 +1,83 @@
+{
+  "id": "gh_podstr_exodus_31",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 31,
+  "title": "Исход 31 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_31.mp3",
+  "cues": [
+    {
+      "timeMs": 3763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7265,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13430,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19554,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25399,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32344,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46534,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54520,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64547,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 70071,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77797,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 87784,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 90907,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 104917,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 118607,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 131216,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138702,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 153412,
+      "verseStart": 18
+    }
+  ]
+}

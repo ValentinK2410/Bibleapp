@@ -1,0 +1,101 @@
+{
+  "id": "align-exodus-SYN-24",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 24,
+  "title": "Исход 24 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/02_24.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4303,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18953,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28239,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43429,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59100,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 70107,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 78693,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 92282,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 105531,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 114957,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 128587,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 140555,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 157766,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 165471,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 178820,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 184924,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 199574,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 210081,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

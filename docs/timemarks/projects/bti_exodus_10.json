@@ -1,0 +1,127 @@
+{
+  "id": "gh_bti_exodus_10",
+  "translationCode": "BTI",
+  "bookId": "exodus",
+  "chapter": 10,
+  "title": "Исход 10 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "02_10.mp3",
+  "cues": [
+    {
+      "timeMs": 3162,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 28980,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 54277,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 77412,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 87419,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 105571,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 134291,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 155605,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 172637,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 199335,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 214625,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 230296,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 255553,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 278028,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 293438,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 320436,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 332264,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 345053,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 349796,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 364586,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 380257,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 396448,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 405434,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 423226,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 445121,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 461152,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 489591,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 502559,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 516789,
+      "verseStart": 29
+    }
+  ]
+}

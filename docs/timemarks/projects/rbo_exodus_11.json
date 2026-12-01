@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_exodus_11",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_11.mp3",
+  "cues": [
+    {
+      "timeMs": 5184,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19233,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29320,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42229,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49474,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65545,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74852,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90282,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 108055,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 119382,
+      "verseStart": 10
+    }
+  ]
+}

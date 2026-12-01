@@ -1,0 +1,61 @@
+{
+  "id": "align-exodus-NRT-11",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 11,
+  "title": "Исход 11 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/02_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4244,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14292,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21098,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30186,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36672,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47641,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54067,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63455,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75325,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 83933,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

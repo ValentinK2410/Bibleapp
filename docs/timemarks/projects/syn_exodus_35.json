@@ -1,0 +1,151 @@
+{
+  "id": "gh_syn_exodus_35",
+  "translationCode": "SYN",
+  "bookId": "exodus",
+  "chapter": 35,
+  "title": "Исход 35 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "02_35.mp3",
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14671,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30542,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36126,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44692,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57041,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66067,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73233,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81419,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87723,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96069,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108678,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116163,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 123148,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131875,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 143003,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156092,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 164498,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 170102,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 184232,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 191397,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 209831,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 226623,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 241694,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 256824,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 270274,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 277679,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 285565,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 295913,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 311244,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 326034,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 334680,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 341926,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 350732,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 362180,
+      "verseStart": 35
+    }
+  ]
+}

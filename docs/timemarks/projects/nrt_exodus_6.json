@@ -1,0 +1,131 @@
+{
+  "id": "gh_nrt_exodus_6",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 6,
+  "title": "Исход 6 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_06.mp3",
+  "cues": [
+    {
+      "timeMs": 961,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16812,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20594,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30401,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37406,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46693,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60522,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73872,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85019,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92665,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95086,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102412,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116842,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127289,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137956,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148284,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156790,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 160312,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 168638,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 175042,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 184109,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 188572,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 193255,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 202401,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 208986,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 219173,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 226758,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 240688,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 243130,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 250075,
+      "verseStart": 30
+    }
+  ]
+}

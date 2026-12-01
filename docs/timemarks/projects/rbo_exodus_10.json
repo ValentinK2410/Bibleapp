@@ -1,0 +1,127 @@
+{
+  "id": "gh_rbo_exodus_10",
+  "translationCode": "RBO",
+  "bookId": "exodus",
+  "chapter": 10,
+  "title": "Исход 10 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "02_10.mp3",
+  "cues": [
+    {
+      "timeMs": 5384,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20574,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35224,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51095,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57739,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68427,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 85338,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 99908,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 112437,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 125005,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 137234,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 147300,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 159469,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 173839,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 186167,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 205100,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 214686,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 223292,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 227115,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 239263,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 247008,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 258836,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 267763,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 278470,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 292539,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 304668,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 322960,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 329985,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 339632,
+      "verseStart": 29
+    }
+  ]
+}

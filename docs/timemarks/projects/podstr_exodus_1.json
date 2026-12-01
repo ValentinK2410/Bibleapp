@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_exodus_1",
+  "translationCode": "PODSTR",
+  "bookId": "exodus",
+  "chapter": 1,
+  "title": "Исход 1 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "02_01.mp3",
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11628,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15130,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18092,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 20974,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28840,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33543,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46131,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51095,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 56859,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 69867,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 81435,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 88880,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 96546,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 108834,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 118040,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 129688,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 142577,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 154085,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 166793,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 172857,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 178401,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_exodus_13",
+  "translationCode": "NRT",
+  "bookId": "exodus",
+  "chapter": 13,
+  "title": "Исход 13 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "02_13.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5024,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16913,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30062,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33465,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48196,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55081,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64508,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74295,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85504,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92349,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99534,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107820,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 118788,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 128055,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 147670,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 159158,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172108,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 180054,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 194605,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 200009,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 212558,
+      "verseStart": 22
+    }
+  ]
+}
