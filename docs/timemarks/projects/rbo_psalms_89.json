@@ -1,0 +1,79 @@
+{
+  "id": "gh_rbo_psalms_89",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 89,
+  "title": "Псалтирь 89 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_89.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9367,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14750,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23857,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30101,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37526,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47413,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54117,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60722,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67347,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80716,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88761,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 92924,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 98848,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 105513,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 111277,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 118862,
+      "verseStart": 17
+    }
+  ]
+}

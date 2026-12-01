@@ -1,0 +1,103 @@
+{
+  "id": "gh_syn_psalms_73",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 73,
+  "title": "Псалтирь 73 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_73.mp3",
+  "cues": [
+    {
+      "timeMs": 10547,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20353,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35002,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42386,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51392,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59937,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67922,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75527,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85453,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96360,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104365,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113550,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 120414,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127039,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 133462,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138866,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 145150,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150953,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 158878,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 167624,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 176389,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 184934,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 194480,
+      "verseStart": 23
+    }
+  ]
+}

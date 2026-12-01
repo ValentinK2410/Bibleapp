@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-WEB-138",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 138,
+  "title": "Псалтирь 138 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_138.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8666,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19814,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27519,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32222,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38346,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46732,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 59080,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

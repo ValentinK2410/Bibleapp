@@ -1,0 +1,147 @@
+{
+  "id": "gh_bti_isaiah_10",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 10,
+  "title": "Исаия 10 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_10.mp3",
+  "cues": [
+    {
+      "timeMs": 220,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8666,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25417,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43029,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62882,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75050,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93783,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 113516,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 121621,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 132629,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 144216,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 160888,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 179920,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 205377,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 232295,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 258933,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 277746,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 292456,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 308466,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 318413,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 341729,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 350134,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 368587,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 376772,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 400028,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 413917,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 432109,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 449761,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 458807,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 468093,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 479661,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 487266,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 502916,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 521489,
+      "verseStart": 34
+    }
+  ]
+}

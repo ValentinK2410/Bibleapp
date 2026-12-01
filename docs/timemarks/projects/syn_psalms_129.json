@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_129",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 129,
+  "title": "Псалтирь 129 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_129.mp3",
+  "cues": [
+    {
+      "timeMs": 11347,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14929,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24275,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31479,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36523,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43987,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54554,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63379,
+      "verseStart": 8
+    }
+  ]
+}

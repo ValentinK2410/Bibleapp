@@ -1,0 +1,107 @@
+{
+  "id": "gh_web_genesis_22",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 22,
+  "title": "Бытие 22 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_22.mp3",
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13409,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26738,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40568,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46672,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56659,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67607,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81977,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91983,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 103511,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109536,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 119222,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132912,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147422,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 157989,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161832,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 171578,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 185608,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 193653,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202560,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 211246,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 216309,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 222093,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 228477,
+      "verseStart": 24
+    }
+  ]
+}

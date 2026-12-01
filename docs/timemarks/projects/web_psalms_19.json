@@ -1,0 +1,67 @@
+{
+  "id": "gh_web_psalms_19",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 19,
+  "title": "Псалтирь 19 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_19.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8345,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13328,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16950,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25255,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32339,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41545,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 49309,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57014,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66600,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75205,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83310,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 89934,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 101540,
+      "verseStart": 14
+    }
+  ]
+}

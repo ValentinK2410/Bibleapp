@@ -1,0 +1,115 @@
+{
+  "id": "gh_podstr_genesis_50",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 50,
+  "title": "Бытие 50 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_50.mp3",
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10307,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21935,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32662,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44270,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60761,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67746,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78773,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88280,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95745,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109634,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 127786,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132349,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 148700,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 161009,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 175358,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 181983,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 201116,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 210902,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 217467,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 228034,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 240642,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 249188,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 259475,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 274925,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 285433,
+      "verseStart": 26
+    }
+  ]
+}

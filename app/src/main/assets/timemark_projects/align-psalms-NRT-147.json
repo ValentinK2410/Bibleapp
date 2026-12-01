@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-NRT-147",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_147.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4643,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9386,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14969,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20513,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25536,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30079,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 35602,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 41566,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 47690,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

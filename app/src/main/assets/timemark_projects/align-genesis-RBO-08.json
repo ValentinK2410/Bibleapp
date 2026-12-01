@@ -1,0 +1,121 @@
+{
+  "id": "align-genesis-RBO-08",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 8,
+  "title": "Бытие 8 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/01_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4143,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16612,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23657,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32162,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38567,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49334,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54178,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62263,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68308,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 78275,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 82778,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 91324,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 97768,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 110977,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 116001,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 118182,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 123846,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 135895,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 141018,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 148884,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 157450,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 174762,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

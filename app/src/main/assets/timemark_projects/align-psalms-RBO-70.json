@@ -1,0 +1,131 @@
+{
+  "id": "align-psalms-RBO-70",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 70,
+  "title": "Псалтирь 70 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_70.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8846,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14089,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22395,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27638,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32761,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39846,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 44689,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 50133,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 56077,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 60720,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 67284,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 72127,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 80473,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 86076,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 93841,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 100186,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 105889,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 116196,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 124101,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 131726,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 134588,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 145435,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 151479,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}

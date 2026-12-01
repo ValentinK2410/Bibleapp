@@ -1,0 +1,43 @@
+{
+  "id": "gh_bti_psalms_120",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 120,
+  "title": "Псалтирь 120 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_120.mp3",
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15372,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23939,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32726,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37530,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46517,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55124,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64252,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-RBO-55",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 55,
+  "title": "Псалтирь 55 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_55.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4884,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15713,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21678,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28984,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32747,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 41013,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46238,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 52263,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59549,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 67335,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 74721,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 80165,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 86010,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 90634,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

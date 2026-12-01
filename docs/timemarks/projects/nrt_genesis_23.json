@@ -1,0 +1,91 @@
+{
+  "id": "gh_nrt_genesis_23",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 23,
+  "title": "Бытие 23 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_23.mp3",
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9147,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17753,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23677,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31783,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33764,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46453,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51697,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60643,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72351,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 79957,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 93687,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96228,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106756,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 108397,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 117984,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 128611,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 136977,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 143542,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 152208,
+      "verseStart": 20
+    }
+  ]
+}

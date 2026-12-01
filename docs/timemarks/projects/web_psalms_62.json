@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_62",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 62,
+  "title": "Псалтирь 62 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_62.mp3",
+  "cues": [
+    {
+      "timeMs": 2802,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7806,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15172,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25120,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35269,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40553,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47498,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54244,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63431,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 73760,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82807,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 90854,
+      "verseStart": 12
+    }
+  ]
+}

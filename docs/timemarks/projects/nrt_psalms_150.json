@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_psalms_150",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 150,
+  "title": "Псалтирь 150 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_150.mp3",
+  "cues": [
+    {
+      "timeMs": 4324,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11892,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19180,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24765,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32213,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38259,
+      "verseStart": 6
+    }
+  ]
+}

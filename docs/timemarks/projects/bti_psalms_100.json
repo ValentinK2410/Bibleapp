@@ -1,0 +1,43 @@
+{
+  "id": "gh_bti_psalms_100",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 100,
+  "title": "Псалтирь 100 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_100.mp3",
+  "cues": [
+    {
+      "timeMs": 3582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17512,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29079,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41327,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52735,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66064,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 83275,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 93382,
+      "verseStart": 8
+    }
+  ]
+}

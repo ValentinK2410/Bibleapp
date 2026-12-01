@@ -1,0 +1,59 @@
+{
+  "id": "gh_podstr_isaiah_56",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_56.mp3",
+  "cues": [
+    {
+      "timeMs": 7565,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17012,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26959,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38568,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48555,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59923,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71651,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85541,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96789,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101873,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 113321,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126191,
+      "verseStart": 12
+    }
+  ]
+}

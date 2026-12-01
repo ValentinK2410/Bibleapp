@@ -1,0 +1,171 @@
+{
+  "id": "gh_web_psalms_37",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 37,
+  "title": "Псалтирь 37 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_37.mp3",
+  "cues": [
+    {
+      "timeMs": 2762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9166,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15611,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23376,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29100,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35345,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43030,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55159,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62744,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 70129,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 79976,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 87001,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 92865,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 99069,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 107735,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 114420,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 120724,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 126208,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 131332,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 137456,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 148824,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 156229,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 163654,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 168938,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 175602,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 182587,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 187991,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 192834,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 202001,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 207164,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 211968,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 217452,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 222515,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 228780,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 238827,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 245811,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 254698,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 261963,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 268928,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 274912,
+      "verseStart": 40
+    }
+  ]
+}

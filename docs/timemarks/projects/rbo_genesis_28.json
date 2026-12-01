@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_genesis_28",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 28,
+  "title": "Бытие 28 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_28.mp3",
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15250,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24996,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36063,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51253,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65462,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80551,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 86795,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92479,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 103746,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108429,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116514,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125480,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 141851,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 156480,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 170869,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 179935,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 190222,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 201148,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 208153,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 217299,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 224543,
+      "verseStart": 22
+    }
+  ]
+}

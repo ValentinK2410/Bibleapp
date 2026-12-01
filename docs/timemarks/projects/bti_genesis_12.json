@@ -1,0 +1,91 @@
+{
+  "id": "gh_bti_genesis_12",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 12,
+  "title": "Бытие 12 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18532,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31521,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45450,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62241,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 81333,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 92581,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 109272,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 132347,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 140632,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 155102,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 166489,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 176856,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 188864,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 197770,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 207756,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 224727,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 234093,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 245621,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 256988,
+      "verseStart": 20
+    }
+  ]
+}

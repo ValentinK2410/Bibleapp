@@ -1,0 +1,31 @@
+{
+  "id": "gh_bti_psalms_126",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 126,
+  "title": "Псалтирь 126 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_126.mp3",
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 31580,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 52673,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 62419,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 69424,
+      "verseStart": 5
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "align-psalms-SYN-32",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 32,
+  "title": "Псалтирь 32 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_32.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5344,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11729,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17353,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23777,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29982,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36166,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43592,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50196,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 58502,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65467,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 71672,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 79558,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 89325,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 94749,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 102194,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 108759,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 116284,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 122389,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 130394,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 139201,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 147247,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 155693,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

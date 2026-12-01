@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_110",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 110,
+  "title": "Псалтирь 110 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_110.mp3",
+  "cues": [
+    {
+      "timeMs": 2841,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11246,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18849,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28774,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38419,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42981,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51145,
+      "verseStart": 7
+    }
+  ]
+}

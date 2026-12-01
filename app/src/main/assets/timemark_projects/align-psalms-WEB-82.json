@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-WEB-82",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 82,
+  "title": "Псалтирь 82 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_82.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7866,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13731,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18414,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 22958,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32005,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36949,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 42673,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

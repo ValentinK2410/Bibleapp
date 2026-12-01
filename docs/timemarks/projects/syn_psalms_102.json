@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_psalms_102",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 102,
+  "title": "Псалтирь 102 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_102.mp3",
+  "cues": [
+    {
+      "timeMs": 10048,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19675,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26321,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32245,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39070,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47637,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52701,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59266,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 65371,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69874,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77981,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86287,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93313,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 100118,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 106143,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 111427,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 118612,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 125037,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 136466,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 143632,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 156382,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 165709,
+      "verseStart": 22
+    }
+  ]
+}

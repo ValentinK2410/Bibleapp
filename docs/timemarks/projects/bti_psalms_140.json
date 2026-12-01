@@ -1,0 +1,51 @@
+{
+  "id": "gh_bti_psalms_140",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 140,
+  "title": "Псалтирь 140 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_140.mp3",
+  "cues": [
+    {
+      "timeMs": 3843,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17032,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28619,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38746,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59280,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 87999,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 98166,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 112856,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 127966,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 137152,
+      "verseStart": 10
+    }
+  ]
+}

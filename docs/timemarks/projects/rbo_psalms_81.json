@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_81",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 81,
+  "title": "Псалтирь 81 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_81.mp3",
+  "cues": [
+    {
+      "timeMs": 3703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11870,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17714,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23499,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29264,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36309,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42874,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48279,
+      "verseStart": 8
+    }
+  ]
+}

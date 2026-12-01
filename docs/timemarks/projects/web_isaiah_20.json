@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_isaiah_20",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_20.mp3",
+  "cues": [
+    {
+      "timeMs": 1802,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9369,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22162,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31451,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43563,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50050,
+      "verseStart": 6
+    }
+  ]
+}

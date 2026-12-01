@@ -1,0 +1,111 @@
+{
+  "id": "align-isaiah-NRT-32",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 32,
+  "title": "Исаия 32 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_32.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7585,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14170,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26399,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33063,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41389,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47153,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64646,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75133,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 84580,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94126,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 105554,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 116582,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 123307,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 134735,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 150766,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 161854,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 167838,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 175624,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 183489,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 189313,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

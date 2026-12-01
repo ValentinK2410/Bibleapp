@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-NRT-15",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7065,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20314,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35264,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45030,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 56238,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74670,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 83336,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 89640,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 98306,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

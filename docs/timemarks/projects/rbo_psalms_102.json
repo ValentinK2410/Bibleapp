@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_psalms_102",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 102,
+  "title": "Псалтирь 102 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_102.mp3",
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13610,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19494,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23797,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29721,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34644,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39588,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45151,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50075,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 54418,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 59281,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 66286,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 71670,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 77794,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 83298,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 88662,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 93245,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 98188,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 106474,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 112178,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 119643,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 125848,
+      "verseStart": 22
+    }
+  ]
+}

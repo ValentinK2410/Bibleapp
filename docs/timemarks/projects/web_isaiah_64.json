@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_isaiah_64",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 64,
+  "title": "Исаия 64 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_64.mp3",
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10547,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21895,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29961,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42029,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56939,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70368,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81616,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91923,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 103011,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110216,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120022,
+      "verseStart": 12
+    }
+  ]
+}

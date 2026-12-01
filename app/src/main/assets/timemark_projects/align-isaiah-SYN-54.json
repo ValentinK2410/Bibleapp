@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-SYN-54",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 54,
+  "title": "Исаия 54 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_54.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6144,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23917,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35204,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 44871,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59041,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 73911,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 85679,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 91764,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 103952,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 117441,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 132612,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 144000,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 151925,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 159550,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 168897,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 178003,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 190612,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-RBO-52",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 52,
+  "title": "Псалтирь 52 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_52.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4785,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11571,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20099,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26946,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33372,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43202,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52711,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

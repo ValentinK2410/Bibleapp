@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_114",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 114,
+  "title": "Псалтирь 114 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_114.mp3",
+  "cues": [
+    {
+      "timeMs": 5545,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16013,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26562,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40994,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50642,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59049,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69438,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78025,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89635,
+      "verseStart": 9
+    }
+  ]
+}

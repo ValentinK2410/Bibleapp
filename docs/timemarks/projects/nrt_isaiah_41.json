@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_isaiah_41",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 41,
+  "title": "Исаия 41 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_41.mp3",
+  "cues": [
+    {
+      "timeMs": 6284,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18112,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32441,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39946,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55476,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62940,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68224,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79451,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93440,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107589,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 122199,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 134026,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 142512,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 151998,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 165887,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 178955,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 191523,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 205952,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 217079,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 229107,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 243236,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 251702,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 267212,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 280040,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 289326,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 303455,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 319085,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 330272,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 341900,
+      "verseStart": 29
+    }
+  ]
+}

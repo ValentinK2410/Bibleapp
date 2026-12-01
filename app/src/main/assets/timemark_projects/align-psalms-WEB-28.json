@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-28",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_28.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2241,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12447,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19831,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28937,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41023,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 50189,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55712,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 68019,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74242,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

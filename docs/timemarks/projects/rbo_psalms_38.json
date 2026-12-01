@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_38",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 38,
+  "title": "Псалтирь 38 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_38.mp3",
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9526,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20192,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26435,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33539,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41924,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51630,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58374,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63317,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68780,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75203,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 80747,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93934,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106622,
+      "verseStart": 14
+    }
+  ]
+}

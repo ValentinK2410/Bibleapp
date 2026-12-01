@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-GRK-04",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_04.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5045,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17336,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26444,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35733,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45442,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58354,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

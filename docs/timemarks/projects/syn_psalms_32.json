@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_psalms_32",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 32,
+  "title": "Псалтирь 32 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_32.mp3",
+  "cues": [
+    {
+      "timeMs": 5344,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11729,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17353,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23777,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29982,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36166,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43592,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50196,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58502,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65467,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71672,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 79558,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 89325,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 94749,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 102194,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 108759,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 116284,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 122389,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 130394,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 139201,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 147247,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 155693,
+      "verseStart": 22
+    }
+  ]
+}

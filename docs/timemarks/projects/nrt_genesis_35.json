@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_genesis_35",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 35,
+  "title": "Бытие 35 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_35.mp3",
+  "cues": [
+    {
+      "timeMs": 4203,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15891,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26139,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37406,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46353,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54859,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60223,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69229,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78375,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84480,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97009,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 109798,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117523,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121646,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130192,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138278,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 146103,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 155090,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 163375,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 168259,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175724,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 180487,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 193857,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 201622,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 204604,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 208587,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 221737,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 230943,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 235706,
+      "verseStart": 29
+    }
+  ]
+}

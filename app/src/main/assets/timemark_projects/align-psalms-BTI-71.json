@@ -1,0 +1,111 @@
+{
+  "id": "align-psalms-BTI-71",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 71,
+  "title": "Псалтирь 71 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_71.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3603,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17352,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24197,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32343,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44411,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54679,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64205,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 76134,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 84920,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94407,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 103733,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 111879,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 120645,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 131113,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 141040,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 155650,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 179087,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 199221,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 208507,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 224479,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

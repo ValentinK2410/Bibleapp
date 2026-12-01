@@ -1,0 +1,275 @@
+{
+  "id": "gh_bti_genesis_24",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 24,
+  "title": "Бытие 24 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_24.mp3",
+  "cues": [
+    {
+      "timeMs": 4463,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20054,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37045,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53417,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 65025,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 82156,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90262,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 117741,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 136434,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 146240,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 171818,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 184006,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 201959,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 209684,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 242466,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 259458,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 273828,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 283615,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 292000,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 299405,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 311814,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 328345,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 339553,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 352302,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 357946,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 367392,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 372676,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 396752,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 403657,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 433517,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 452651,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 468481,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 488255,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 494619,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 518196,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 533286,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 544814,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 553480,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 562206,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 584101,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 603034,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 623728,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 635816,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 652288,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 675203,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 691755,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 712269,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 735024,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 755819,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 766926,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 778454,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 786560,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 797867,
+      "verseStart": 54
+    },
+    {
+      "timeMs": 815339,
+      "verseStart": 55
+    },
+    {
+      "timeMs": 827188,
+      "verseStart": 56
+    },
+    {
+      "timeMs": 844259,
+      "verseStart": 57
+    },
+    {
+      "timeMs": 851524,
+      "verseStart": 58
+    },
+    {
+      "timeMs": 862031,
+      "verseStart": 59
+    },
+    {
+      "timeMs": 876521,
+      "verseStart": 60
+    },
+    {
+      "timeMs": 899277,
+      "verseStart": 61
+    },
+    {
+      "timeMs": 924835,
+      "verseStart": 62
+    },
+    {
+      "timeMs": 934261,
+      "verseStart": 63
+    },
+    {
+      "timeMs": 945809,
+      "verseStart": 64
+    },
+    {
+      "timeMs": 951073,
+      "verseStart": 65
+    },
+    {
+      "timeMs": 967784,
+      "verseStart": 66
+    },
+    {
+      "timeMs": 973448,
+      "verseStart": 67
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "gh_nrt_genesis_25",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 25,
+  "title": "Бытие 25 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_25.mp3",
+  "cues": [
+    {
+      "timeMs": 4363,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8545,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15290,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23535,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31540,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34642,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42467,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45789,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53314,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61459,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 67863,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 78110,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 86235,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 96882,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 98983,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 102805,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 109109,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 116254,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 130603,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 135466,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 144452,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 152597,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 160802,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 173530,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 179214,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 187399,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 202188,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 210954,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 218339,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 223422,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 234349,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 238792,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 244775,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 251800,
+      "verseStart": 34
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_genesis_8",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 8,
+  "title": "Бытие 8 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_08.mp3",
+  "cues": [
+    {
+      "timeMs": 2902,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12808,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17931,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23254,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28998,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35622,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40345,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47710,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52332,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64540,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68583,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 76708,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 83472,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 95019,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 99362,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 101583,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 107066,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 118834,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 124797,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 137145,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 144810,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 162221,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_6",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_06.mp3",
+  "cues": [
+    {
+      "timeMs": 3762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11988,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19192,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25616,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30959,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36763,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44428,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52113,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56896,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 62379,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68043,
+      "verseStart": 11
+    }
+  ]
+}

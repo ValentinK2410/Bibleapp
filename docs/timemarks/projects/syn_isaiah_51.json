@@ -1,0 +1,103 @@
+{
+  "id": "gh_syn_isaiah_51",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 51,
+  "title": "Исаия 51 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_51.mp3",
+  "cues": [
+    {
+      "timeMs": 5043,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17712,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30861,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45550,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62582,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74430,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 96544,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 110034,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 126545,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 141755,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 149740,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 162368,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 176838,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 195711,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 202475,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 212702,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 229473,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 242342,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 252669,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 266438,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 280227,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 286832,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 305524,
+      "verseStart": 23
+    }
+  ]
+}

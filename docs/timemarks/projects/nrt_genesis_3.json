@@ -1,0 +1,107 @@
+{
+  "id": "gh_nrt_genesis_3",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 3,
+  "title": "Бытие 3 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_03.mp3",
+  "cues": [
+    {
+      "timeMs": 2322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14550,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19513,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27198,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30661,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38746,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56498,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63603,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73730,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78053,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84757,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92563,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102209,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111556,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126746,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138474,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 151082,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 167293,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 172737,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 184665,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 190669,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 196233,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 211363,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 218468,
+      "verseStart": 24
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gh_bti_psalms_109",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 109,
+  "title": "Псалтирь 109 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_109.mp3",
+  "cues": [
+    {
+      "timeMs": 3442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24637,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37205,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 58540,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 70568,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78613,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 89661,
+      "verseStart": 7
+    }
+  ]
+}

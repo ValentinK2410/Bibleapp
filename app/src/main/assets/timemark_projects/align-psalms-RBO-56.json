@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-RBO-56",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 56,
+  "title": "Псалтирь 56 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_56.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13711,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23359,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28183,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38351,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47698,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54144,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65493,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 71898,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 78703,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 84828,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 90193,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

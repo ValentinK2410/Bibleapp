@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-WEB-10",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 10,
+  "title": "Псалтирь 10 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_10.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1781,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7765,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14269,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20313,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26957,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35363,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40666,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46850,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 56076,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65762,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 71326,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 78631,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 85035,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 92079,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 104968,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 112372,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 118376,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 126341,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "gh_rbo_psalms_117",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 117,
+  "title": "Псалтирь 117 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_117.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9927,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13229,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16892,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 21715,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 26659,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 31982,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 36606,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 40128,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 44031,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 48694,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 53457,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 60783,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 65486,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 71710,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 78675,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 83498,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 89062,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 93586,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 98749,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 103052,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 108796,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 113860,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 119604,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 124567,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 128530,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 135615,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 143500,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 150605,
+      "verseStart": 29
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_genesis_28",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 28,
+  "title": "Бытие 28 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_28.mp3",
+  "cues": [
+    {
+      "timeMs": 360,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8106,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18334,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28241,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42071,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53460,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65389,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70533,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75556,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91228,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 94671,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 104678,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115186,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129937,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144448,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156617,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163422,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 174050,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 183517,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 189462,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 200670,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 207315,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "gh_web_psalms_44",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_44.mp3",
+  "cues": [
+    {
+      "timeMs": 2562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10988,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20615,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35066,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40370,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47776,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53080,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59745,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68772,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 75196,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 81561,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88166,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94431,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 100795,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 106420,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 112044,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 119970,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 127075,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 131879,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 138424,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 144468,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 150973,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 159039,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 165404,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 170568,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 177633,
+      "verseStart": 26
+    }
+  ]
+}

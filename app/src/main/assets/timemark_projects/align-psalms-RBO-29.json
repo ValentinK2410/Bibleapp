@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-RBO-29",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 29,
+  "title": "Псалтирь 29 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_29.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4904,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10489,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18075,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24220,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30185,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35670,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 45438,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50822,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 60831,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65715,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 76044,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 83570,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 90956,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

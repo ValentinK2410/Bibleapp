@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_isaiah_62",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_62.mp3",
+  "cues": [
+    {
+      "timeMs": 7906,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23317,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34325,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41170,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60464,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 72413,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 86783,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 95570,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111842,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 123490,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 138141,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152291,
+      "verseStart": 12
+    }
+  ]
+}

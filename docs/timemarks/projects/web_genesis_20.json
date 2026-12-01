@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_genesis_20",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11287,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18452,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28459,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34283,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44870,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57478,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71967,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82554,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97244,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103228,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111333,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 119779,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133328,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 141473,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 146917,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 162487,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 169852,
+      "verseStart": 18
+    }
+  ]
+}

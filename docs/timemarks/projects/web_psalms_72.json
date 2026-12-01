@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_psalms_72",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 72,
+  "title": "Псалтирь 72 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_72.mp3",
+  "cues": [
+    {
+      "timeMs": 3082,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8185,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12508,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18191,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25056,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30919,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36463,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43167,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 48931,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 55875,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 63180,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 68803,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74687,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 79750,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 86574,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 96801,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 107828,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 118654,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 124458,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 134064,
+      "verseStart": 20
+    }
+  ]
+}

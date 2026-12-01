@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_isaiah_23",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 23,
+  "title": "Исаия 23 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_23.mp3",
+  "cues": [
+    {
+      "timeMs": 2302,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13650,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20294,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28019,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41169,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47713,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52576,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61383,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70089,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 79015,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85059,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94626,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107014,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121164,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 125667,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137655,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147942,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 159510,
+      "verseStart": 18
+    }
+  ]
+}

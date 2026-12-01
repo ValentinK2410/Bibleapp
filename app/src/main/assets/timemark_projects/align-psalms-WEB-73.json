@@ -1,0 +1,151 @@
+{
+  "id": "align-psalms-WEB-73",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 73,
+  "title": "Псалтирь 73 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_73.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7306,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11929,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 16092,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 20475,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 24699,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 30003,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 34046,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 38849,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 43513,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 48817,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 54601,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 60405,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 64969,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 69252,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 75257,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 78439,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 84424,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 90268,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 96673,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 102837,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 106900,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 111804,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 116408,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 121031,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 126955,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 133921,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 141566,
+      "verseStart": 28,
+      "attachments": []
+    }
+  ]
+}

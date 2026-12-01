@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-WEB-13",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 13,
+  "title": "Псалтирь 13 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1881,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9606,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18352,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24876,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33641,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39985,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

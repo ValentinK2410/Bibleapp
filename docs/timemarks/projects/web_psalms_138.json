@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_138",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 138,
+  "title": "Псалтирь 138 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_138.mp3",
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8666,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19814,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27519,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32222,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38346,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46732,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59080,
+      "verseStart": 8
+    }
+  ]
+}

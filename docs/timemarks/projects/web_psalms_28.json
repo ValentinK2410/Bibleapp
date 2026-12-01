@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_28",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_28.mp3",
+  "cues": [
+    {
+      "timeMs": 2241,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12447,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19831,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28937,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41023,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50189,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55712,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68019,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74242,
+      "verseStart": 9
+    }
+  ]
+}

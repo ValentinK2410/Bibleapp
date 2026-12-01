@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-RBO-100",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 100,
+  "title": "Псалтирь 100 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_100.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4264,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11971,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20059,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26265,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30989,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38656,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48726,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54771,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

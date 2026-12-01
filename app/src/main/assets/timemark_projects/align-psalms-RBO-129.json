@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-RBO-129",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 129,
+  "title": "Псалтирь 129 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_129.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4684,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10888,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17173,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26360,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31283,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36867,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 44973,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 53079,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

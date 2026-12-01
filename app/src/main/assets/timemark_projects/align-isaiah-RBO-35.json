@@ -1,0 +1,61 @@
+{
+  "id": "align-isaiah-RBO-35",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_35.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12168,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25556,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31460,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43468,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47410,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 58317,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 68384,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 81632,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 88337,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

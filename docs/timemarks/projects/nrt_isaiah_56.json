@@ -1,0 +1,59 @@
+{
+  "id": "gh_nrt_isaiah_56",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 56,
+  "title": "Исаия 56 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_56.mp3",
+  "cues": [
+    {
+      "timeMs": 8606,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19794,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33845,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49416,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60624,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75635,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91947,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 109199,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 126171,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 133116,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 145846,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 158495,
+      "verseStart": 12
+    }
+  ]
+}

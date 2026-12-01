@@ -1,0 +1,23 @@
+{
+  "id": "gh_web_psalms_131",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 131,
+  "title": "Псалтирь 131 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_131.mp3",
+  "cues": [
+    {
+      "timeMs": 2822,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11648,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21355,
+      "verseStart": 3
+    }
+  ]
+}

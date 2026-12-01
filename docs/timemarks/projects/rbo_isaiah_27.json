@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_isaiah_27",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_27.mp3",
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18852,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22374,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31539,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40785,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48310,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57375,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66441,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74906,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90455,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101242,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115390,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127598,
+      "verseStart": 13
+    }
+  ]
+}

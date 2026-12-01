@@ -1,0 +1,46 @@
+{
+  "id": "align-isaiah-GRK-18",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10486,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26416,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35962,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45808,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58056,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68702,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gh_rbo_psalms_109",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 109,
+  "title": "Псалтирь 109 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_109.mp3",
+  "cues": [
+    {
+      "timeMs": 3984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16197,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23664,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33514,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41182,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46228,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54016,
+      "verseStart": 7
+    }
+  ]
+}

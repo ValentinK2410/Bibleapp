@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-NRT-25",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 10027,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 24937,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37666,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45552,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60402,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 75552,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 91303,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 101911,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 117381,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 133092,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 142339,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 152926,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

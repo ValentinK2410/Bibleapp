@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-GRK-20",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12049,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25539,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35206,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47276,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53100,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

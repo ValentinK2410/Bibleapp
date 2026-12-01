@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_psalms_37",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 37,
+  "title": "Псалтирь 37 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_37.mp3",
+  "cues": [
+    {
+      "timeMs": 3542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6944,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12168,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16850,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25176,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30499,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34842,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 39785,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 45808,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 51372,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 58236,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 65661,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 73806,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 83692,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 88495,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 94499,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 99422,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 106406,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 111309,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 115912,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 124597,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 130821,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 135464,
+      "verseStart": 23
+    }
+  ]
+}

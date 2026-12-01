@@ -1,0 +1,106 @@
+{
+  "id": "align-psalms-BTI-82",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 82,
+  "title": "Псалтирь 82 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_82.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9407,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19755,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27781,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37868,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 48196,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56162,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61846,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68311,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 74615,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 83302,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 88666,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 98433,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 104518,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 111663,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 116767,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 123512,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 134360,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 143607,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

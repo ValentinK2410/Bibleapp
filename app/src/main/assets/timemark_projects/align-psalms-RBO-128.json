@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-RBO-128",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 128,
+  "title": "Псалтирь 128 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_128.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15152,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20335,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24459,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29743,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34906,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39990,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 45154,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

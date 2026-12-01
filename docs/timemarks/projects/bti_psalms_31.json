@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_31",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 31,
+  "title": "Псалтирь 31 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_31.mp3",
+  "cues": [
+    {
+      "timeMs": 2982,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15612,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24278,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31024,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40311,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58584,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73556,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82462,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94552,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110243,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 121072,
+      "verseStart": 11
+    }
+  ]
+}

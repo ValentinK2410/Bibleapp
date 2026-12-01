@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-BTI-62",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 62,
+  "title": "Псалтирь 62 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_62.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3523,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13490,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32824,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41871,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50638,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 60145,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70312,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77117,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 85884,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 92929,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 98894,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 105419,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

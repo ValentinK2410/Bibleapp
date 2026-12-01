@@ -1,0 +1,111 @@
+{
+  "id": "align-genesis-BTI-12",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 12,
+  "title": "Бытие 12 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/01_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18532,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31521,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45450,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 62241,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 81333,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 92581,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 109272,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 132347,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 140632,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 155102,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 166489,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 176856,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 188864,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 197770,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 207756,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 224727,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 234093,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 245621,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 256988,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

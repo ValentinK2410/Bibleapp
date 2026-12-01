@@ -1,0 +1,123 @@
+{
+  "id": "gh_web_isaiah_44",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 44,
+  "title": "Исаия 44 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_44.mp3",
+  "cues": [
+    {
+      "timeMs": 2922,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6745,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15511,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25038,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30241,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40849,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49735,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61203,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74572,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85380,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90783,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103052,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115881,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129531,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 140738,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156950,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170359,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183208,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 192194,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 214250,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 225337,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 236165,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 246993,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 263544,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 275472,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 284439,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 299529,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 304733,
+      "verseStart": 28
+    }
+  ]
+}

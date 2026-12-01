@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_psalms_149",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_149.mp3",
+  "cues": [
+    {
+      "timeMs": 4264,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11150,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18216,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23621,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29846,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35051,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41016,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46501,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51986,
+      "verseStart": 9
+    }
+  ]
+}

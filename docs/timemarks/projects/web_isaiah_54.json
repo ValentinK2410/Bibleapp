@@ -1,0 +1,79 @@
+{
+  "id": "gh_web_isaiah_54",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 54,
+  "title": "Исаия 54 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_54.mp3",
+  "cues": [
+    {
+      "timeMs": 2482,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16172,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25899,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35166,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47616,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57863,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66330,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70733,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78679,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89067,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 100715,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110403,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116707,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122071,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131578,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 141346,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 151914,
+      "verseStart": 17
+    }
+  ]
+}

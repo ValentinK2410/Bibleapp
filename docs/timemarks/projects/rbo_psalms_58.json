@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_psalms_58",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 58,
+  "title": "Псалтирь 58 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_58.mp3",
+  "cues": [
+    {
+      "timeMs": 4743,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16730,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21753,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26115,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35101,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41505,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52711,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57954,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64078,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69861,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75405,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82169,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 92214,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 102461,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 116129,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 121612,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 127315,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 137601,
+      "verseStart": 18
+    }
+  ]
+}

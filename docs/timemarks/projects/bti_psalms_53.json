@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_53",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 53,
+  "title": "Псалтирь 53 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_53.mp3",
+  "cues": [
+    {
+      "timeMs": 3883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12528,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21334,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32482,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39006,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49133,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56798,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67205,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76471,
+      "verseStart": 9
+    }
+  ]
+}

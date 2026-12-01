@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-99",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 99,
+  "title": "Псалтирь 99 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_99.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1962,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9308,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14332,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18755,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28643,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34728,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43295,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50841,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 60689,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

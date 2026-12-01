@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-BTI-38",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 38,
+  "title": "Псалтирь 38 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_38.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11068,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31822,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42530,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57920,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71010,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 89402,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 103132,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 109977,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 118723,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 127649,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 135614,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 156349,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 173861,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

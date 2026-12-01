@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-BTI-148",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 148,
+  "title": "Псалтирь 148 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_148.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6004,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14631,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21916,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28941,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34265,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43591,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52898,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61444,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 71511,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 79177,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 87683,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 95769,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 100672,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 113882,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

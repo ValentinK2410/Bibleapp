@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-BTI-05",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 5,
+  "title": "Псалтирь 5 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_05.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11729,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18254,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27400,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40590,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 50097,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 59924,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70452,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88385,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 99834,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 117587,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 136321,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 155295,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

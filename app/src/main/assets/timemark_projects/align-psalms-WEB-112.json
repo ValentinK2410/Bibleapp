@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-WEB-112",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 112,
+  "title": "Псалтирь 112 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_112.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2382,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9768,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15552,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21897,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30684,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36288,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43274,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 49678,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 56764,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65991,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

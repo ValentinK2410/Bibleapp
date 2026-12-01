@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_isaiah_25",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_25.mp3",
+  "cues": [
+    {
+      "timeMs": 3043,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12571,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21238,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26843,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38593,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49622,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62153,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69559,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82670,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95001,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103548,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114177,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_isaiah_4",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_04.mp3",
+  "cues": [
+    {
+      "timeMs": 4564,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18395,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28924,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39993,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49881,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 67476,
+      "verseStart": 6
+    }
+  ]
+}

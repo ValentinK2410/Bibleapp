@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-NRT-12",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3462,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6984,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15808,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25893,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35198,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44302,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

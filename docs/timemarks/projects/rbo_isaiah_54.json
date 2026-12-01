@@ -1,0 +1,79 @@
+{
+  "id": "gh_rbo_isaiah_54",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 54,
+  "title": "Исаия 54 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_54.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16252,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24958,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35486,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47055,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60184,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70532,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76616,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86243,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100734,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115204,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125352,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 134058,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 140403,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150790,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 159277,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170505,
+      "verseStart": 17
+    }
+  ]
+}

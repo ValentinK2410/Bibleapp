@@ -1,0 +1,39 @@
+{
+  "id": "gh_nrt_psalms_10",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 10,
+  "title": "Псалтирь 10 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_10.mp3",
+  "cues": [
+    {
+      "timeMs": 3363,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13511,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22518,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27061,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37750,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45876,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54783,
+      "verseStart": 7
+    }
+  ]
+}

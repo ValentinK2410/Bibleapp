@@ -1,0 +1,141 @@
+{
+  "id": "align-psalms-RBO-113",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 113,
+  "title": "Псалтирь 113 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_113.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9586,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15010,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18893,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 22615,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 28459,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 33442,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 39366,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 43849,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 51294,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 57138,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 62722,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 67305,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 70527,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 74830,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 81835,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 87358,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 92962,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 98266,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 104850,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 111935,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 116458,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 122342,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 127385,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 133949,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 138993,
+      "verseStart": 26,
+      "attachments": []
+    }
+  ]
+}

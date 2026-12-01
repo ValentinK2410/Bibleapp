@@ -1,0 +1,239 @@
+{
+  "id": "gh_rbo_genesis_41",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 41,
+  "title": "Бытие 41 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_41.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11008,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19974,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27999,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37926,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48173,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54837,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67566,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79794,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86639,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96106,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103290,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117040,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125806,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137093,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 147140,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154165,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 160269,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 168295,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 179722,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 185767,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 197915,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 206981,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 214086,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 226374,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 237342,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 248449,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 263540,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 271445,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 276008,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 288617,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 295361,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 305148,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 313273,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 323060,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 327743,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 337670,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 343314,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 351199,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 361106,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 371833,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 380279,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 393128,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 410880,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 425730,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 442662,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 458813,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 465177,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 476605,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 485050,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 496058,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 507526,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 516352,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 520695,
+      "verseStart": 54
+    },
+    {
+      "timeMs": 534344,
+      "verseStart": 55
+    },
+    {
+      "timeMs": 546732,
+      "verseStart": 56
+    },
+    {
+      "timeMs": 560402,
+      "verseStart": 57
+    }
+  ]
+}

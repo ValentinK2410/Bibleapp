@@ -1,0 +1,71 @@
+{
+  "id": "gh_nrt_isaiah_52",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 52,
+  "title": "Исаия 52 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_52.mp3",
+  "cues": [
+    {
+      "timeMs": 4203,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19353,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29979,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37905,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49472,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65823,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79952,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 96623,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 110111,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 122599,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 134007,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 149737,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 166628,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 174633,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 187902,
+      "verseStart": 15
+    }
+  ]
+}

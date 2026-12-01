@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_121",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 121,
+  "title": "Псалтирь 121 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_121.mp3",
+  "cues": [
+    {
+      "timeMs": 10626,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18551,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24675,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31138,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40864,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46227,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53171,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59495,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66439,
+      "verseStart": 9
+    }
+  ]
+}

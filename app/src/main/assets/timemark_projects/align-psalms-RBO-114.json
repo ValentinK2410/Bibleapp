@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-114",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 114,
+  "title": "Псалтирь 114 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_114.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4644,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8827,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13910,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21376,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27100,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30983,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36247,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 42272,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 48676,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

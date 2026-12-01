@@ -1,0 +1,107 @@
+{
+  "id": "gh_web_genesis_7",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 7,
+  "title": "Бытие 7 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_07.mp3",
+  "cues": [
+    {
+      "timeMs": 2842,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11849,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21736,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29942,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42792,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46795,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52079,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58904,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 65348,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 73815,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80920,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 93769,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 98933,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 108801,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 121930,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 129636,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138523,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 147950,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 155595,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 162861,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 169205,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 181414,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 188139,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 206313,
+      "verseStart": 24
+    }
+  ]
+}

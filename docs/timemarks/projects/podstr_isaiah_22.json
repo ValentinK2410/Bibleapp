@@ -1,0 +1,111 @@
+{
+  "id": "gh_podstr_isaiah_22",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 22,
+  "title": "Исаия 22 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_22.mp3",
+  "cues": [
+    {
+      "timeMs": 5263,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12428,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22074,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32541,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41366,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51813,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58577,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66342,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73607,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 81472,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88216,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 98603,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107728,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 117815,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130203,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138128,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 148574,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 155058,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 167106,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 173530,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 178553,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 190081,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 198046,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 204610,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 216657,
+      "verseStart": 25
+    }
+  ]
+}

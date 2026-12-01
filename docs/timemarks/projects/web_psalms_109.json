@@ -1,0 +1,135 @@
+{
+  "id": "gh_web_psalms_109",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 109,
+  "title": "Псалтирь 109 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_109.mp3",
+  "cues": [
+    {
+      "timeMs": 3482,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6485,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13629,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19393,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27059,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32602,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37706,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42689,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 45952,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 49214,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 56379,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 62243,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 68627,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 75612,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 81676,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 87860,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 98187,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 106513,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 115279,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 123004,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 130930,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 139636,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 144139,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 150563,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 155727,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 162071,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 167035,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 173159,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 181785,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 189970,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 195534,
+      "verseStart": 31
+    }
+  ]
+}

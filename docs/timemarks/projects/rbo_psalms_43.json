@@ -1,0 +1,119 @@
+{
+  "id": "gh_rbo_psalms_43",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 43,
+  "title": "Псалтирь 43 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_43.mp3",
+  "cues": [
+    {
+      "timeMs": 4743,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10147,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18873,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29660,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42568,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48552,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54677,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59360,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64543,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72088,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76711,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82035,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 86838,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 92041,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 96644,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 101628,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 106451,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 111054,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 117939,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 122722,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 129747,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 135170,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 141054,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 146077,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 153022,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 157825,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 163089,
+      "verseStart": 27
+    }
+  ]
+}

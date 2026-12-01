@@ -1,0 +1,107 @@
+{
+  "id": "gh_web_isaiah_29",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 29,
+  "title": "Исаия 29 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_29.mp3",
+  "cues": [
+    {
+      "timeMs": 2902,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12429,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19754,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26859,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41610,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53799,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63245,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73953,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95829,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106837,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117124,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128332,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136858,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 148546,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 161756,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 170642,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 185173,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 193559,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 201304,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 208529,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 215294,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 224601,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 234928,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 245316,
+      "verseStart": 24
+    }
+  ]
+}

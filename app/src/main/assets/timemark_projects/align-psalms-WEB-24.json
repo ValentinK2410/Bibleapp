@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-WEB-24",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 24,
+  "title": "Псалтирь 24 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_24.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2242,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7406,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11789,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17614,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24599,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30544,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37730,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46417,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 52902,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 60888,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "align-isaiah-NRT-61",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_61.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8426,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 27358,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 36804,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 59419,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 72327,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 80552,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 93781,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 110011,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 123840,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 137229,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 158163,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

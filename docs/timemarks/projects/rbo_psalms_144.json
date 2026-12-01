@@ -1,0 +1,95 @@
+{
+  "id": "gh_rbo_psalms_144",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 144,
+  "title": "Псалтирь 144 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_144.mp3",
+  "cues": [
+    {
+      "timeMs": 4703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14629,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21174,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26497,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32561,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38845,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45790,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51313,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56316,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61780,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68564,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 73528,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 79171,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 85295,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 90038,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 95322,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 101726,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 108250,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 114474,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 120858,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 126822,
+      "verseStart": 21
+    }
+  ]
+}

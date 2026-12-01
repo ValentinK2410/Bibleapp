@@ -1,0 +1,55 @@
+{
+  "id": "gh_podstr_isaiah_61",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_61.mp3",
+  "cues": [
+    {
+      "timeMs": 5685,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19315,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25921,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42154,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50741,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57506,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68835,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79564,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90012,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101781,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 115072,
+      "verseStart": 11
+    }
+  ]
+}

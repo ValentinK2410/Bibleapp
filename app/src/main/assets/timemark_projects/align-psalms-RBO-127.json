@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-RBO-127",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 127,
+  "title": "Псалтирь 127 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_127.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12969,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19913,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28099,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33563,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42709,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

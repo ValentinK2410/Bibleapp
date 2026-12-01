@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_isaiah_53",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 53,
+  "title": "Исаия 53 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_53.mp3",
+  "cues": [
+    {
+      "timeMs": 2642,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7605,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20173,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32560,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41786,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53353,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62739,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75367,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86854,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95600,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110429,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 121776,
+      "verseStart": 12
+    }
+  ]
+}

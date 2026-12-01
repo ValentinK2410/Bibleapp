@@ -1,0 +1,51 @@
+{
+  "id": "gh_syn_psalms_140",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 140,
+  "title": "Псалтирь 140 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_140.mp3",
+  "cues": [
+    {
+      "timeMs": 8106,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20175,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29082,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36207,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51259,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66270,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73275,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81461,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90388,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97393,
+      "verseStart": 10
+    }
+  ]
+}

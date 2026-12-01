@@ -1,0 +1,91 @@
+{
+  "id": "gh_rbo_psalms_79",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 79,
+  "title": "Псалтирь 79 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_79.mp3",
+  "cues": [
+    {
+      "timeMs": 4844,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10388,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19155,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26200,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32625,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39710,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46175,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51760,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58465,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64189,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 70334,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 75177,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 80722,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 86946,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 92090,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 97615,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 105901,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 111986,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 119631,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 125656,
+      "verseStart": 20
+    }
+  ]
+}

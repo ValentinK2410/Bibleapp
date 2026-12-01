@@ -1,0 +1,39 @@
+{
+  "id": "gh_nrt_isaiah_18",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_18.mp3",
+  "cues": [
+    {
+      "timeMs": 7486,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12970,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37209,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53762,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 67092,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 79141,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 92231,
+      "verseStart": 7
+    }
+  ]
+}

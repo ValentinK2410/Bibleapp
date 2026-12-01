@@ -1,0 +1,27 @@
+{
+  "id": "gh_web_psalms_123",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 123,
+  "title": "Псалтирь 123 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_123.mp3",
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8526,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22796,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30081,
+      "verseStart": 4
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gh_nrt_isaiah_34",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_34.mp3",
+  "cues": [
+    {
+      "timeMs": 7325,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19872,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31680,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39765,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53153,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61798,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77548,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88175,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95339,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 103904,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118553,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132582,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139406,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 150253,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 163041,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 176569,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192699,
+      "verseStart": 17
+    }
+  ]
+}

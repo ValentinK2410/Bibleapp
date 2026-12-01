@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_isaiah_58",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 58,
+  "title": "Исаия 58 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_58.mp3",
+  "cues": [
+    {
+      "timeMs": 6525,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20195,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38549,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 55962,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 68891,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 88586,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 106019,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 119929,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 134680,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 151692,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 165463,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 185057,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 202970,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 227689,
+      "verseStart": 14
+    }
+  ]
+}

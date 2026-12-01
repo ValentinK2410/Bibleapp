@@ -1,0 +1,95 @@
+{
+  "id": "gh_bti_genesis_15",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 15,
+  "title": "Бытие 15 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3122,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22595,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40446,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53495,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 69545,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 87517,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 97824,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 114355,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 123841,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 140292,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 151379,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 156782,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 166829,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 182379,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 192986,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 201472,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 216561,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 229390,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 249303,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 254026,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 257468,
+      "verseStart": 21
+    }
+  ]
+}

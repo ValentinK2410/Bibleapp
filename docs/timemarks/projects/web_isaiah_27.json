@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_isaiah_27",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 27,
+  "title": "Исаия 27 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_27.mp3",
+  "cues": [
+    {
+      "timeMs": 3082,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15731,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21516,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28541,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37127,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43631,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52558,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61604,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69870,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85341,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97850,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113421,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124630,
+      "verseStart": 13
+    }
+  ]
+}

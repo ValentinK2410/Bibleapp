@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_genesis_39",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 39,
+  "title": "Бытие 39 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_39.mp3",
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16671,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28099,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35284,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51575,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75771,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 94944,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 107012,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 121361,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 135271,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 147199,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 154664,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 169894,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 178139,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 195731,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 203657,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 209420,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 218667,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 224230,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 235498,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 248847,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 260935,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 269181,
+      "verseStart": 23
+    }
+  ]
+}

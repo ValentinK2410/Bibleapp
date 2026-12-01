@@ -1,0 +1,35 @@
+{
+  "id": "gh_syn_psalms_22",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 22,
+  "title": "Псалтирь 22 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_22.mp3",
+  "cues": [
+    {
+      "timeMs": 10487,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16632,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22576,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30641,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44471,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55679,
+      "verseStart": 6
+    }
+  ]
+}

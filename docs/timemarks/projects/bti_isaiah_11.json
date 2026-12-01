@@ -1,0 +1,75 @@
+{
+  "id": "gh_bti_isaiah_11",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_11.mp3",
+  "cues": [
+    {
+      "timeMs": 5624,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24718,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40009,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56200,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 80277,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 88143,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 114562,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 130053,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 144143,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 164957,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 176566,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 199822,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 213152,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 231345,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 249197,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 267010,
+      "verseStart": 16
+    }
+  ]
+}

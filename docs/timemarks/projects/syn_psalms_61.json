@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_psalms_61",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 61,
+  "title": "Псалтирь 61 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_61.mp3",
+  "cues": [
+    {
+      "timeMs": 3843,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13230,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20735,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30462,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42491,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52178,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60243,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69210,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78657,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90545,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102874,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113242,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 121868,
+      "verseStart": 13
+    }
+  ]
+}

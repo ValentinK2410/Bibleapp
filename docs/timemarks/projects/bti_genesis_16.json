@@ -1,0 +1,75 @@
+{
+  "id": "gh_bti_genesis_16",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 16,
+  "title": "Бытие 16 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_16.mp3",
+  "cues": [
+    {
+      "timeMs": 3983,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18654,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 39310,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 55282,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 70954,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 90889,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 104219,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 112586,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 125836,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 132821,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 142949,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 158781,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 175293,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 190024,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 200072,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 206157,
+      "verseStart": 16
+    }
+  ]
+}

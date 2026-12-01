@@ -1,0 +1,116 @@
+{
+  "id": "align-psalms-BTI-48",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 48,
+  "title": "Псалтирь 48 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_48.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3422,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9446,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16491,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21775,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31521,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39206,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48092,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 56098,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 66945,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 75391,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 81975,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 93323,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 105691,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 117299,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 125464,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 145117,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 153863,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 160168,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 168333,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 176799,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 187586,
+      "verseStart": 21,
+      "attachments": []
+    }
+  ]
+}

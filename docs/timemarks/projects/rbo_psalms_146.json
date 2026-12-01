@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_146",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 146,
+  "title": "Псалтирь 146 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_146.mp3",
+  "cues": [
+    {
+      "timeMs": 3963,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13911,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18935,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23379,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28683,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34948,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39912,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45536,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51601,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 55744,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 60608,
+      "verseStart": 11
+    }
+  ]
+}

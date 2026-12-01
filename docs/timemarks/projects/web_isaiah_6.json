@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_isaiah_6",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 6,
+  "title": "Исаия 6 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_06.mp3",
+  "cues": [
+    {
+      "timeMs": 2282,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10868,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20394,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28580,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35385,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48554,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55619,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64225,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74572,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85019,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96967,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107314,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114279,
+      "verseStart": 13
+    }
+  ]
+}

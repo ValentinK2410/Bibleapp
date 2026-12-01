@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_psalms_10",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 10,
+  "title": "Псалтирь 10 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_10.mp3",
+  "cues": [
+    {
+      "timeMs": 1781,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7765,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14269,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20313,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26957,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35363,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40666,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46850,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56076,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65762,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71326,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 78631,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 85035,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 92079,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 104968,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 112372,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 118376,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 126341,
+      "verseStart": 18
+    }
+  ]
+}

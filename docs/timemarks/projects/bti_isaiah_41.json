@@ -1,0 +1,127 @@
+{
+  "id": "gh_bti_isaiah_41",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 41,
+  "title": "Исаия 41 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_41.mp3",
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22516,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 47974,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 58121,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 78755,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 91264,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 100350,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 118143,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 132673,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 149605,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 168598,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 184509,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 200360,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 217572,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 234844,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 253437,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 278935,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 299489,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 317202,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 333073,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 359952,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 369999,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 390153,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 408025,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 423316,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 443150,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 464425,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 480376,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 496948,
+      "verseStart": 29
+    }
+  ]
+}

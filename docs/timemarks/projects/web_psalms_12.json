@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_12",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_12.mp3",
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9907,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17152,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22797,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30983,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42971,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50797,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56281,
+      "verseStart": 8
+    }
+  ]
+}

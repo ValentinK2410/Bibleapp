@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_112",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 112,
+  "title": "Псалтирь 112 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_112.mp3",
+  "cues": [
+    {
+      "timeMs": 8947,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15151,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22036,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29242,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35446,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40891,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46435,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53300,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58424,
+      "verseStart": 9
+    }
+  ]
+}

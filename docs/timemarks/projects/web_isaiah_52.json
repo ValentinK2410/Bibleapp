@@ -1,0 +1,71 @@
+{
+  "id": "gh_web_isaiah_52",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 52,
+  "title": "Исаия 52 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_52.mp3",
+  "cues": [
+    {
+      "timeMs": 2522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14529,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24035,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30880,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40045,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52733,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62280,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74707,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83773,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92319,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101344,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113232,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122538,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 128822,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137267,
+      "verseStart": 15
+    }
+  ]
+}

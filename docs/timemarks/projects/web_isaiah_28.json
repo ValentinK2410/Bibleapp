@@ -1,0 +1,127 @@
+{
+  "id": "gh_web_isaiah_28",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 28,
+  "title": "Исаия 28 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_28.mp3",
+  "cues": [
+    {
+      "timeMs": 3182,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13009,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24358,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29141,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42191,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48715,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56281,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71512,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77636,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86663,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96170,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100153,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108619,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 124330,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129534,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 144385,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 159075,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 169122,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 180351,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 191759,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 199344,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 211853,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 222141,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 227205,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 233609,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 245218,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 249641,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 261089,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 268855,
+      "verseStart": 29
+    }
+  ]
+}

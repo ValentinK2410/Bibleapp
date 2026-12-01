@@ -1,0 +1,123 @@
+{
+  "id": "gh_nrt_psalms_34",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 34,
+  "title": "Псалтирь 34 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_34.mp3",
+  "cues": [
+    {
+      "timeMs": 3923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13329,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16372,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25018,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33964,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40249,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46413,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51777,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61323,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67128,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77755,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 84480,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 89603,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 98250,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 106796,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 117163,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 123427,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 132574,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 138758,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 150006,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 157972,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 166058,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 173463,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 179547,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 186632,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 195318,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 205906,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 218455,
+      "verseStart": 28
+    }
+  ]
+}

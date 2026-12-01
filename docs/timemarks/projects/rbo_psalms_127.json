@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_psalms_127",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 127,
+  "title": "Псалтирь 127 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_127.mp3",
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12969,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19913,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28099,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33563,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42709,
+      "verseStart": 6
+    }
+  ]
+}

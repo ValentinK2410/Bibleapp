@@ -1,0 +1,151 @@
+{
+  "id": "gh_bti_psalms_103",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 103,
+  "title": "Псалтирь 103 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_103.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22256,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30521,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44791,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56159,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63324,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72891,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82517,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93225,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 105373,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 114680,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 122565,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132572,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142199,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 154227,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 166356,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 176663,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 186570,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 195776,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 205283,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 214449,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 223375,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 232402,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 241428,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 255258,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 266025,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 280575,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 288981,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 302871,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 316440,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 327568,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 336114,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 344820,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 356808,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 370037,
+      "verseStart": 35
+    }
+  ]
+}

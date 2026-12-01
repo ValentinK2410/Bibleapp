@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_47",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 47,
+  "title": "Псалтирь 47 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_47.mp3",
+  "cues": [
+    {
+      "timeMs": 2301,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7624,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12626,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17088,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24311,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28913,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36277,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 41819,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 47162,
+      "verseStart": 9
+    }
+  ]
+}

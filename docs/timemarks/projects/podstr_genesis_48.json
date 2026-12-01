@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_genesis_48",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 48,
+  "title": "Бытие 48 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_48.mp3",
+  "cues": [
+    {
+      "timeMs": 3383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15051,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25359,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34546,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48176,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63107,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74095,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89947,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95971,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107780,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119108,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129796,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136901,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 149991,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164862,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 178632,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192983,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 208474,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 217641,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 236935,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 251826,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 263715,
+      "verseStart": 22
+    }
+  ]
+}

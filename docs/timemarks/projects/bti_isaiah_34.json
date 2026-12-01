@@ -1,0 +1,79 @@
+{
+  "id": "gh_bti_isaiah_34",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_34.mp3",
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23636,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 43170,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56099,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 83798,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 100189,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 129349,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 145600,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 155927,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 168556,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 188430,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 206422,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 216829,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 235042,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 252774,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 274009,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 299386,
+      "verseStart": 17
+    }
+  ]
+}

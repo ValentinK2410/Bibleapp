@@ -1,0 +1,131 @@
+{
+  "id": "align-genesis-BTI-03",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 3,
+  "title": "Бытие 3 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/01_03.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6024,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 31201,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 39026,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 50294,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60121,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 80034,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 113697,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 129388,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 143918,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 148701,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 161810,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 177260,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 188928,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 205940,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 232377,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 252431,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 279609,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 308669,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 318356,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 340651,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 351738,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 362906,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 388703,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 401372,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}

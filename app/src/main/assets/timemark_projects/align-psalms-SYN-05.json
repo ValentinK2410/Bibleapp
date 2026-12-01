@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-SYN-05",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 5,
+  "title": "Псалтирь 5 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_05.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12649,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19693,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28940,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38586,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 45751,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55098,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63303,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75432,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 87420,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 98687,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 117860,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 137054,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

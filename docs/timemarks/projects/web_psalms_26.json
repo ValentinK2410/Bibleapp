@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_26",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 26,
+  "title": "Псалтирь 26 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_26.mp3",
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11509,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17213,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23238,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28462,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34407,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40351,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46876,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53861,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57744,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 63129,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 71215,
+      "verseStart": 12
+    }
+  ]
+}

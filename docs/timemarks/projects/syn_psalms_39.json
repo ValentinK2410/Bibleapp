@@ -1,0 +1,83 @@
+{
+  "id": "gh_syn_psalms_39",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 39,
+  "title": "Псалтирь 39 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_39.mp3",
+  "cues": [
+    {
+      "timeMs": 3042,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8466,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16392,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26299,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38868,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48855,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65106,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74893,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81258,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89024,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98210,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111680,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122147,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 138279,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 145344,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156832,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163437,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 177387,
+      "verseStart": 18
+    }
+  ]
+}

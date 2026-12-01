@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-BTI-64",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 64,
+  "title": "Исаия 64 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_64.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 160,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10467,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28600,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41789,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60181,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 77373,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 96426,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 115619,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 131510,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 149843,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 161351,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 179383,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

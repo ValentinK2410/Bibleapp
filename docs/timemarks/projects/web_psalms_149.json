@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_149",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_149.mp3",
+  "cues": [
+    {
+      "timeMs": 3023,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9450,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15536,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22202,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29470,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35236,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40741,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46027,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51892,
+      "verseStart": 9
+    }
+  ]
+}

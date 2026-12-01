@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_isaiah_55",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_55.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18793,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35164,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45651,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51375,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64544,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70509,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84018,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90362,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99989,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110476,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 122905,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 133852,
+      "verseStart": 13
+    }
+  ]
+}

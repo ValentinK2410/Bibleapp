@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_107",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 107,
+  "title": "Псалтирь 107 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_107.mp3",
+  "cues": [
+    {
+      "timeMs": 3062,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10547,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22354,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29919,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38104,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48270,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57756,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70104,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85933,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96660,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 113290,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 121796,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 130501,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 138906,
+      "verseStart": 14
+    }
+  ]
+}

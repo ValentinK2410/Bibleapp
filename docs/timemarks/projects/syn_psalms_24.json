@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_psalms_24",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 24,
+  "title": "Псалтирь 24 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_24.mp3",
+  "cues": [
+    {
+      "timeMs": 8025,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12668,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21774,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31060,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36964,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48011,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54635,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65862,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71686,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78650,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87376,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 95681,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103406,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 109110,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 116514,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 123399,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 130403,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 136667,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 144492,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 152657,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 161983,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 169808,
+      "verseStart": 22
+    }
+  ]
+}

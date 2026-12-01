@@ -1,0 +1,86 @@
+{
+  "id": "align-psalms-BTI-143",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 143,
+  "title": "Псалтирь 143 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_143.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19494,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37746,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 52697,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 65165,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 77214,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 87321,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 99829,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 108095,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 117762,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 127549,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 145961,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 162993,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 181506,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 194275,
+      "verseStart": 15,
+      "attachments": []
+    }
+  ]
+}

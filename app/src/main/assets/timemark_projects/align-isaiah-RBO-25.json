@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-RBO-25",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17431,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 27618,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34783,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 49572,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63061,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 75309,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 83254,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 96463,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 110712,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 118717,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 128203,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

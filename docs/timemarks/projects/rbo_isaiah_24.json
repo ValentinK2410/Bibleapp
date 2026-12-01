@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_isaiah_24",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 24,
+  "title": "Исаия 24 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_24.mp3",
+  "cues": [
+    {
+      "timeMs": 5064,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12749,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27319,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33964,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41289,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50956,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61844,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67428,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74212,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 79516,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85240,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92946,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 96768,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 105314,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 111839,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 120505,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 134475,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 138838,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 151607,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 156751,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 169160,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 177826,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 185831,
+      "verseStart": 23
+    }
+  ]
+}

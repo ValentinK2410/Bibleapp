@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_isaiah_16",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 16,
+  "title": "Исаия 16 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_16.mp3",
+  "cues": [
+    {
+      "timeMs": 5484,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14129,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23455,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36543,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51293,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 67243,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80011,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 93100,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 110591,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 131945,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 147775,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 156080,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 168848,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 175873,
+      "verseStart": 14
+    }
+  ]
+}

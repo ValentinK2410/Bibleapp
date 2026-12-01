@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_114",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 114,
+  "title": "Псалтирь 114 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_114.mp3",
+  "cues": [
+    {
+      "timeMs": 4644,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8827,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13910,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21376,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27100,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30983,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36247,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42272,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 48676,
+      "verseStart": 9
+    }
+  ]
+}

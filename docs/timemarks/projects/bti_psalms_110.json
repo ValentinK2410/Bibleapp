@@ -1,0 +1,51 @@
+{
+  "id": "gh_bti_psalms_110",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 110,
+  "title": "Псалтирь 110 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_110.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17413,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25999,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35626,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46694,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55841,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65008,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74615,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85482,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100553,
+      "verseStart": 10
+    }
+  ]
+}

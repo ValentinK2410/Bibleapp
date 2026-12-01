@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_psalms_24",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 24,
+  "title": "Псалтирь 24 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_24.mp3",
+  "cues": [
+    {
+      "timeMs": 4243,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14431,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23638,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33746,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42412,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56703,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68572,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82522,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90488,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98214,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108922,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118530,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125535,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133301,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144829,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154096,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163924,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172630,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 181397,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 190224,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 199671,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 207397,
+      "verseStart": 22
+    }
+  ]
+}

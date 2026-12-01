@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_genesis_20",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "01_20.mp3",
+  "cues": [
+    {
+      "timeMs": 4563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15071,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24457,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35505,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45172,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55399,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68168,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83758,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93425,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108456,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 113479,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 121625,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 130471,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142799,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149324,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156069,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 168477,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 177724,
+      "verseStart": 18
+    }
+  ]
+}

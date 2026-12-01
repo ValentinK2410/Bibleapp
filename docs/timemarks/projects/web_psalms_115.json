@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_psalms_115",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 115,
+  "title": "Псалтирь 115 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_115.mp3",
+  "cues": [
+    {
+      "timeMs": 3022,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11927,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15970,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21012,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26015,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30778,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36061,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 44807,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52391,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59916,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64939,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 70942,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 78547,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 83029,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 87612,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 91294,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 98298,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 103041,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh_podstr_genesis_13",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 13,
+  "title": "Бытие 13 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10548,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15972,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29682,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38269,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43632,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53580,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64768,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77838,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89126,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106219,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116967,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125693,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133539,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 146609,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155556,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167104,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 174790,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_psalms_145",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 145,
+  "title": "Псалтирь 145 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_145.mp3",
+  "cues": [
+    {
+      "timeMs": 3443,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9487,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14871,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21676,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27601,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32745,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39169,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46035,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52680,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57523,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 61846,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 65789,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 72354,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 78659,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 84704,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 89968,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 95592,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 99835,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 105859,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 112805,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 119290,
+      "verseStart": 21
+    }
+  ]
+}

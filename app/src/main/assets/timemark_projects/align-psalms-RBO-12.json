@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-RBO-12",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8067,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16534,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25241,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34448,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 41934,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

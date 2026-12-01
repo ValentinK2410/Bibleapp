@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-WEB-27",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 27,
+  "title": "Псалтирь 27 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_27.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13329,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19974,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29921,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42109,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52376,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65445,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 72710,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 81296,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94345,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 100209,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 105713,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 114158,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 121283,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

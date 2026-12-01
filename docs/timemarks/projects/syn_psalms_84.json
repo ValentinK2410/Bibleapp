@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_psalms_84",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 84,
+  "title": "Псалтирь 84 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_84.mp3",
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16011,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24377,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31582,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37346,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46933,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55439,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62724,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71730,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86560,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96207,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103892,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110697,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 118502,
+      "verseStart": 14
+    }
+  ]
+}

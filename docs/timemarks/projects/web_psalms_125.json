@@ -1,0 +1,31 @@
+{
+  "id": "gh_web_psalms_125",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 125,
+  "title": "Псалтирь 125 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_125.mp3",
+  "cues": [
+    {
+      "timeMs": 3624,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9990,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17817,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26465,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32411,
+      "verseStart": 5
+    }
+  ]
+}

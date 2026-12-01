@@ -1,0 +1,171 @@
+{
+  "id": "gh_bti_psalms_36",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 36,
+  "title": "Псалтирь 36 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_36.mp3",
+  "cues": [
+    {
+      "timeMs": 3722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13729,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20213,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27398,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36364,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42928,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53195,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66543,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74689,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83254,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91340,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99905,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107270,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119298,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131546,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 139431,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147136,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 154461,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 163406,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 171452,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 187942,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 197709,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 207755,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 213999,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 224386,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 236494,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 245100,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 252444,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 267674,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 273278,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 279962,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 287187,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 293191,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 302357,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 318227,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 330035,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 342783,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 353030,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 362356,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 369080,
+      "verseStart": 40
+    }
+  ]
+}

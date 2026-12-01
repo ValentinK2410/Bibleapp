@@ -1,0 +1,123 @@
+{
+  "id": "gh_podstr_isaiah_44",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 44,
+  "title": "Исаия 44 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_44.mp3",
+  "cues": [
+    {
+      "timeMs": 4303,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8365,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17011,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26417,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30920,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42387,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53675,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63801,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76329,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89938,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92800,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102206,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115174,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129304,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138950,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 151098,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 162725,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172792,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 178956,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 196167,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 205393,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 215459,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 224085,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 242016,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 254024,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 261869,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 272716,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 278220,
+      "verseStart": 28
+    }
+  ]
+}

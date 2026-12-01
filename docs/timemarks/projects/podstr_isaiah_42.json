@@ -1,0 +1,111 @@
+{
+  "id": "gh_podstr_isaiah_42",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 42,
+  "title": "Исаия 42 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_42.mp3",
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12389,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16992,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24097,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33844,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47253,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56419,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64385,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71070,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 81777,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90743,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99369,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104493,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115401,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 123106,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 131792,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147163,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 157910,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 162213,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 171180,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 177304,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 181106,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 193495,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 197658,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 209046,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh_podstr_isaiah_23",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 23,
+  "title": "Исаия 23 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_23.mp3",
+  "cues": [
+    {
+      "timeMs": 5104,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13850,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18974,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26380,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37268,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42231,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45674,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54260,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63707,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 71133,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75997,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 84183,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 94811,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 107700,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 112624,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 123592,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 132619,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 144387,
+      "verseStart": 18
+    }
+  ]
+}

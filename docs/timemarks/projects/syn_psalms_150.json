@@ -1,0 +1,35 @@
+{
+  "id": "gh_syn_psalms_150",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 150,
+  "title": "Псалтирь 150 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_150.mp3",
+  "cues": [
+    {
+      "timeMs": 7486,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14891,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22557,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28941,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35846,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43032,
+      "verseStart": 6
+    }
+  ]
+}

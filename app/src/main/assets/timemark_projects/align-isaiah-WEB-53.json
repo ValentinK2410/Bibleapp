@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-WEB-53",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 53,
+  "title": "Исаия 53 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_53.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2642,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7605,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20173,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32560,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41786,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53353,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62739,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75367,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 86854,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95600,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 110429,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 121776,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

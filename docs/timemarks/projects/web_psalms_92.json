@@ -1,0 +1,71 @@
+{
+  "id": "gh_web_psalms_92",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_92.mp3",
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8526,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13790,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20675,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27040,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33064,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38608,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46274,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51018,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59224,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 66449,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 75636,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82521,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 88105,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 94049,
+      "verseStart": 15
+    }
+  ]
+}

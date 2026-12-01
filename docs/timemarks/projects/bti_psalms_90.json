@@ -1,0 +1,75 @@
+{
+  "id": "gh_bti_psalms_90",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 90,
+  "title": "Псалтирь 90 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_90.mp3",
+  "cues": [
+    {
+      "timeMs": 4904,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13410,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25398,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33765,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47935,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53399,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61004,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72713,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82100,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90926,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101353,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108479,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116885,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127612,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 142743,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 157134,
+      "verseStart": 16
+    }
+  ]
+}

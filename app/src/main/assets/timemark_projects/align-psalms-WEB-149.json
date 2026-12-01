@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-149",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_149.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3023,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9450,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15536,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22202,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29470,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35236,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40741,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46027,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 51892,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

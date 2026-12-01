@@ -1,0 +1,151 @@
+{
+  "id": "align-psalms-BTI-34",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 34,
+  "title": "Псалтирь 34 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16952,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22776,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36286,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 48955,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55760,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65246,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75253,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90804,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 98930,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 117964,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 125209,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 132294,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 146524,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 157111,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 171402,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 178967,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 193377,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 202604,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 211970,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 220496,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 230704,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 238229,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 247515,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 256042,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 267950,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 281279,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 297511,
+      "verseStart": 28,
+      "attachments": []
+    }
+  ]
+}

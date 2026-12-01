@@ -1,0 +1,111 @@
+{
+  "id": "align-psalms-SYN-65",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 65,
+  "title": "Псалтирь 65 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_65.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14909,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22333,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33520,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41845,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49710,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 59035,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 69001,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76526,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 83110,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 89654,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 94857,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 104643,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 111987,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 118131,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 128057,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 138803,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 146028,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 152792,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 159015,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

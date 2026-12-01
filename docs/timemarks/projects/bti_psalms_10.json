@@ -1,0 +1,39 @@
+{
+  "id": "gh_bti_psalms_10",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 10,
+  "title": "Псалтирь 10 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_10.mp3",
+  "cues": [
+    {
+      "timeMs": 3242,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19832,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31079,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37343,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56034,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65340,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78808,
+      "verseStart": 7
+    }
+  ]
+}

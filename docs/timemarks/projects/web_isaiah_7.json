@@ -1,0 +1,111 @@
+{
+  "id": "gh_web_isaiah_7",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 7,
+  "title": "Исаия 7 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_07.mp3",
+  "cues": [
+    {
+      "timeMs": 2862,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17591,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29059,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40326,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54295,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60239,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69885,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76630,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87777,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98924,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102006,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108050,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113313,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 123160,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 133286,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 138850,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147535,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 158222,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 167989,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 176694,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 190483,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 195546,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 204832,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 215699,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 222264,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_142",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 142,
+  "title": "Псалтирь 142 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_142.mp3",
+  "cues": [
+    {
+      "timeMs": 3062,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8744,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13346,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22311,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30995,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38278,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46963,
+      "verseStart": 7
+    }
+  ]
+}

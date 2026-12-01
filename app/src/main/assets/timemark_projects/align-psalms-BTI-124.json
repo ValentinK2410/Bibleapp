@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-BTI-124",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 124,
+  "title": "Псалтирь 124 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_124.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4283,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22477,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33585,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 49117,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60085,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "align-psalms-RBO-37",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 37,
+  "title": "Псалтирь 37 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_37.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8906,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15430,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20093,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29940,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35163,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39866,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 45070,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 49373,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 54996,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 60580,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 66504,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 72348,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 81174,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 85937,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 89639,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 97404,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 103849,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 108011,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 113115,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 119099,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 125243,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 130966,
+      "verseStart": 23,
+      "attachments": []
+    }
+  ]
+}

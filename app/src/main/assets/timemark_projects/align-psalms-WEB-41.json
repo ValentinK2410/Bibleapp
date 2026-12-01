@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-WEB-41",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 41,
+  "title": "Псалтирь 41 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_41.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2462,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8467,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17795,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25521,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32166,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 37711,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46038,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50781,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59509,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 69937,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 76763,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 82607,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 90033,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "align-psalms-BTI-89",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 89,
+  "title": "Псалтирь 89 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_89.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17331,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28838,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 37443,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 46869,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58176,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66901,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75786,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 87353,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97199,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 120333,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 134402,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 142247,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 151432,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 163180,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 175887,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 185953,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

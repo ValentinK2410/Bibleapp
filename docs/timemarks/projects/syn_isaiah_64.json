@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_isaiah_64",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 64,
+  "title": "Исаия 64 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_64.mp3",
+  "cues": [
+    {
+      "timeMs": 5904,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12749,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24857,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34144,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49574,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62783,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75612,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90142,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103151,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110116,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117942,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128609,
+      "verseStart": 12
+    }
+  ]
+}

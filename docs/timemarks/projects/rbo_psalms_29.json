@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_psalms_29",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 29,
+  "title": "Псалтирь 29 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_29.mp3",
+  "cues": [
+    {
+      "timeMs": 4904,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10489,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18075,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24220,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30185,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35670,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45438,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50822,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60831,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65715,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 76044,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83570,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 90956,
+      "verseStart": 13
+    }
+  ]
+}

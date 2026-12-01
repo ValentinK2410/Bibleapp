@@ -1,0 +1,51 @@
+{
+  "id": "gh_syn_psalms_46",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 46,
+  "title": "Псалтирь 46 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_46.mp3",
+  "cues": [
+    {
+      "timeMs": 3483,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17393,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24898,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31843,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36807,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43892,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49916,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57001,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62866,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69791,
+      "verseStart": 10
+    }
+  ]
+}

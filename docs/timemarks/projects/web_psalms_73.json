@@ -1,0 +1,123 @@
+{
+  "id": "gh_web_psalms_73",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 73,
+  "title": "Псалтирь 73 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_73.mp3",
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7306,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11929,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16092,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 20475,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 24699,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 30003,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 34046,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 38849,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 43513,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 48817,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 54601,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 60405,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 64969,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 69252,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 75257,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 78439,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 84424,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 90268,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 96673,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 102837,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 106900,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 111804,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 116408,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 121031,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 126955,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 133921,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 141566,
+      "verseStart": 28
+    }
+  ]
+}

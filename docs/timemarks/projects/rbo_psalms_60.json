@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_60",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 60,
+  "title": "Псалтирь 60 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_60.mp3",
+  "cues": [
+    {
+      "timeMs": 4884,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9788,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14272,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22279,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27083,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35450,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40995,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47400,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53665,
+      "verseStart": 9
+    }
+  ]
+}

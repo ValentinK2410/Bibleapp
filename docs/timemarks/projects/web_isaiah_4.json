@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_isaiah_4",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_04.mp3",
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14372,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25041,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37191,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49482,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65075,
+      "verseStart": 6
+    }
+  ]
+}

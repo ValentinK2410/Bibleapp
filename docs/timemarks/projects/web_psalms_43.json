@@ -1,0 +1,31 @@
+{
+  "id": "gh_web_psalms_43",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 43,
+  "title": "Псалтирь 43 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_43.mp3",
+  "cues": [
+    {
+      "timeMs": 2262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11648,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21375,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30061,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41109,
+      "verseStart": 5
+    }
+  ]
+}

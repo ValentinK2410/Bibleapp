@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-WEB-128",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 128,
+  "title": "Псалтирь 128 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_128.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6887,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12712,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21680,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27226,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34132,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

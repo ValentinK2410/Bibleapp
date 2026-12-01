@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_isaiah_62",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_62.mp3",
+  "cues": [
+    {
+      "timeMs": 6905,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20915,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31902,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41069,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 65346,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 79715,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93185,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101170,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 117081,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 130731,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 143680,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 158110,
+      "verseStart": 12
+    }
+  ]
+}

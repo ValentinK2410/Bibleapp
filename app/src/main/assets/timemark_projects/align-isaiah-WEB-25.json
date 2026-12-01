@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-WEB-25",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3043,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12571,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21238,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26843,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38593,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49622,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 62153,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 69559,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82670,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95001,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 103548,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 114177,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-BTI-46",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 46,
+  "title": "Псалтирь 46 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_46.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3603,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9889,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17516,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26304,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 32570,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 41618,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52187,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 59394,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 66380,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 73727,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

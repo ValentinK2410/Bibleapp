@@ -1,0 +1,79 @@
+{
+  "id": "gh_rbo_isaiah_21",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 21,
+  "title": "Исаия 21 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_21.mp3",
+  "cues": [
+    {
+      "timeMs": 4984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15111,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28780,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38687,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46593,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54558,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61904,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72511,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81297,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95507,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105614,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115301,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124588,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 132333,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138758,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 146003,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156210,
+      "verseStart": 17
+    }
+  ]
+}

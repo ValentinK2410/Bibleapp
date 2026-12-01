@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_isaiah_4",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_04.mp3",
+  "cues": [
+    {
+      "timeMs": 100,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 29505,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 44938,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 62132,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 81028,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 111433,
+      "verseStart": 6
+    }
+  ]
+}

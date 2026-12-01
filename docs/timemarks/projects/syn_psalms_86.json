@@ -1,0 +1,39 @@
+{
+  "id": "gh_syn_psalms_86",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 86,
+  "title": "Псалтирь 86 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_86.mp3",
+  "cues": [
+    {
+      "timeMs": 4383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10288,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19755,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23558,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35187,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44314,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50179,
+      "verseStart": 7
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "gh_syn_psalms_117",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 117,
+  "title": "Псалтирь 117 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_117.mp3",
+  "cues": [
+    {
+      "timeMs": 5724,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13170,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19294,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26399,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33664,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42991,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49116,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53919,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59143,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64187,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 70671,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 78037,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 87744,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 93408,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 101414,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 109960,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 116244,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 122229,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 128133,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 134477,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 139461,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 145866,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 151830,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 156854,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 164179,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 171264,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 181552,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 191199,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 211293,
+      "verseStart": 29
+    }
+  ]
+}

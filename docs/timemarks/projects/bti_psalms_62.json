@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_62",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 62,
+  "title": "Псалтирь 62 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_62.mp3",
+  "cues": [
+    {
+      "timeMs": 3523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13490,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32824,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41871,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50638,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60145,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70312,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77117,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85884,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92929,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98894,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105419,
+      "verseStart": 12
+    }
+  ]
+}

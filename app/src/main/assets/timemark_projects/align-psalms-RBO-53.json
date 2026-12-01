@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-53",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 53,
+  "title": "Псалтирь 53 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_53.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9967,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16732,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22396,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27419,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36385,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40508,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46952,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 51956,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

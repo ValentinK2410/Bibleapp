@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-NRT-53",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 53,
+  "title": "Исаия 53 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_53.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10668,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26639,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41189,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55179,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 72051,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 84640,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 103153,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 119605,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 132734,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 153829,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 168740,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "gh_syn_psalms_104",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 104,
+  "title": "Псалтирь 104 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_104.mp3",
+  "cues": [
+    {
+      "timeMs": 4963,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13249,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19874,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27439,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34204,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42910,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50415,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55959,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63144,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68948,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75052,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83098,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 90123,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 95526,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 101831,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 109396,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 115700,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 121805,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 127629,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 135154,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 142079,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 149704,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 159391,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 166916,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 174261,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 182407,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 187890,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 196476,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 202501,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 206904,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 212808,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 219592,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 225376,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 232541,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 237665,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 244350,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 251074,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 259180,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 266065,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 271829,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 278333,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 284838,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 292783,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 298587,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 305252,
+      "verseStart": 45
+    }
+  ]
+}

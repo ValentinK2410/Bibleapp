@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-WEB-64",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 64,
+  "title": "Исаия 64 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_64.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10547,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21895,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29961,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42029,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56939,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70368,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 81616,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 91923,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 103011,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 110216,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 120022,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

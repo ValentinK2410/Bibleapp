@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_28",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 28,
+  "title": "Псалтирь 28 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_28.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13308,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22094,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30038,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35462,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41625,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50451,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53553,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61077,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 70803,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 78508,
+      "verseStart": 11
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_147",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_147.mp3",
+  "cues": [
+    {
+      "timeMs": 5164,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10248,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15171,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19795,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25439,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30163,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36607,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42732,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 48997,
+      "verseStart": 9
+    }
+  ]
+}

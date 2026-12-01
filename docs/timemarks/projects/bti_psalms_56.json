@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_56",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 56,
+  "title": "Псалтирь 56 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_56.mp3",
+  "cues": [
+    {
+      "timeMs": 3662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16011,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30280,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36944,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51634,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63021,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73588,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 86317,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98425,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 105929,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 113394,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 123541,
+      "verseStart": 12
+    }
+  ]
+}

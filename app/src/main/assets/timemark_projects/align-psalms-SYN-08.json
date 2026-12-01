@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-SYN-08",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3803,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13811,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26142,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38652,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 48060,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58768,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66795,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 74701,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 80306,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 88212,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

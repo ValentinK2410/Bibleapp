@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_149",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_149.mp3",
+  "cues": [
+    {
+      "timeMs": 4482,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11806,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18989,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24112,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30095,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34997,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39459,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 42341,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 46683,
+      "verseStart": 9
+    }
+  ]
+}

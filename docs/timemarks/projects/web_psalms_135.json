@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_psalms_135",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 135,
+  "title": "Псалтирь 135 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_135.mp3",
+  "cues": [
+    {
+      "timeMs": 2842,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9066,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13029,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19934,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25838,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30881,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38486,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47472,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51895,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58300,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 61822,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 67586,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 73870,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80695,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 86899,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 92083,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 96766,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 102390,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 109094,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 113477,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 120722,
+      "verseStart": 21
+    }
+  ]
+}

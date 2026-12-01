@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-BTI-94",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 94,
+  "title": "Псалтирь 94 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_94.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4263,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17572,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25278,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34484,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41089,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47994,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 58461,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75393,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 86321,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 97629,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 117122,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

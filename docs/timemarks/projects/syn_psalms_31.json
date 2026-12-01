@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_psalms_31",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 31,
+  "title": "Псалтирь 31 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_31.mp3",
+  "cues": [
+    {
+      "timeMs": 10087,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16992,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25057,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31862,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41188,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56818,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67005,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75971,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87139,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98907,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106752,
+      "verseStart": 11
+    }
+  ]
+}

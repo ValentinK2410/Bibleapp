@@ -1,0 +1,79 @@
+{
+  "id": "gh_rbo_psalms_80",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 80,
+  "title": "Псалтирь 80 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_80.mp3",
+  "cues": [
+    {
+      "timeMs": 4603,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10687,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16450,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22154,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27957,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32060,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39725,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46189,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57136,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 62339,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68603,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 76648,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82111,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 87935,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 93738,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 100202,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 106566,
+      "verseStart": 17
+    }
+  ]
+}

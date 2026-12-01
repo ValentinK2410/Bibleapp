@@ -1,0 +1,95 @@
+{
+  "id": "gh_rbo_psalms_76",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 76,
+  "title": "Псалтирь 76 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_76.mp3",
+  "cues": [
+    {
+      "timeMs": 5104,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10087,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14270,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22116,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29241,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33564,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37507,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43892,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 49296,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 54920,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 62445,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 68970,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 74294,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 79198,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 85562,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 90686,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 98051,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 105256,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 111621,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 118646,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 125871,
+      "verseStart": 21
+    }
+  ]
+}

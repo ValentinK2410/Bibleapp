@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-08",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1822,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8887,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18235,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25080,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31045,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 37290,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43395,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47438,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 54184,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

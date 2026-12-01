@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_25",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 25,
+  "title": "Псалтирь 25 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_25.mp3",
+  "cues": [
+    {
+      "timeMs": 3683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17093,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23638,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31764,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36307,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42452,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52819,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60145,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69211,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76177,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83082,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91068,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_isaiah_50",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_50.mp3",
+  "cues": [
+    {
+      "timeMs": 6044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26659,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 52418,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 60264,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 76315,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 84201,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 94248,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 106757,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 120067,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 131055,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 145345,
+      "verseStart": 11
+    }
+  ]
+}

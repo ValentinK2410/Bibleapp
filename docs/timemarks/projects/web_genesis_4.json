@@ -1,0 +1,115 @@
+{
+  "id": "gh_web_genesis_4",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 4,
+  "title": "Бытие 4 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_04.mp3",
+  "cues": [
+    {
+      "timeMs": 3142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10707,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18793,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24477,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33323,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41008,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47792,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60741,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 72609,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 81495,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89841,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 97566,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 106292,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111095,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 125044,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140495,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147400,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 158167,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 168114,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 174438,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 181403,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 189068,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 199995,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 214745,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 223791,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 236179,
+      "verseStart": 26
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_psalms_120",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 120,
+  "title": "Псалтирь 120 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_120.mp3",
+  "cues": [
+    {
+      "timeMs": 9087,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14911,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21076,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27041,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31224,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39270,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43653,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51779,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_3",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 3,
+  "title": "Псалтирь 3 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_03.mp3",
+  "cues": [
+    {
+      "timeMs": 2401,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7665,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13588,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18991,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24935,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29838,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35581,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45367,
+      "verseStart": 8
+    }
+  ]
+}

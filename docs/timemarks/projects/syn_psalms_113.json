@@ -1,0 +1,115 @@
+{
+  "id": "gh_syn_psalms_113",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 113,
+  "title": "Псалтирь 113 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_113.mp3",
+  "cues": [
+    {
+      "timeMs": 7765,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14710,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22015,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27819,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33143,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40388,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46011,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53456,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60962,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74031,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 78434,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83497,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 90782,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 96586,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 102850,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 112677,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 126186,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 133111,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 139475,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 147180,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 157467,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 163311,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 169656,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 175300,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 182084,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 187248,
+      "verseStart": 26
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "align-isaiah-RBO-32",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 32,
+  "title": "Исаия 32 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_32.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4983,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9986,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21734,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27678,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34262,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 40846,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55356,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63501,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 69765,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 78311,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 87416,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 96142,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 101125,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 112533,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 127582,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 136248,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 142192,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 149136,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 156121,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 161064,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

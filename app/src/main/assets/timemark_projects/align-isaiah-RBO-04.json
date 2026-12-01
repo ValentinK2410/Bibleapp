@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-RBO-04",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_04.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4564,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18395,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28924,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39993,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 49881,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 67476,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

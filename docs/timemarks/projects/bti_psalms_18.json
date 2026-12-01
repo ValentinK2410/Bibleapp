@@ -1,0 +1,71 @@
+{
+  "id": "gh_bti_psalms_18",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 18,
+  "title": "Псалтирь 18 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_18.mp3",
+  "cues": [
+    {
+      "timeMs": 4363,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10607,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22615,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29240,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35064,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48273,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57399,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69247,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81596,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92963,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107133,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118221,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127427,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 136273,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150803,
+      "verseStart": 15
+    }
+  ]
+}

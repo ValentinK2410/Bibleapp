@@ -1,0 +1,75 @@
+{
+  "id": "gh_syn_psalms_91",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 91,
+  "title": "Псалтирь 91 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_91.mp3",
+  "cues": [
+    {
+      "timeMs": 3682,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12028,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19153,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25277,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30660,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39666,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46611,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52195,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61261,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65704,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 74810,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83055,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 91020,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 97785,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 104449,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 110273,
+      "verseStart": 16
+    }
+  ]
+}

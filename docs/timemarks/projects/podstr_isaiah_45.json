@@ -1,0 +1,111 @@
+{
+  "id": "gh_podstr_isaiah_45",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 45,
+  "title": "Исаия 45 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_45.mp3",
+  "cues": [
+    {
+      "timeMs": 5504,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19773,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27778,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38464,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46770,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53414,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61419,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68704,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83473,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94040,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98783,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108269,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 119936,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133885,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 155759,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 160462,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167866,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 177232,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 191741,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 203969,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 216417,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 232607,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238751,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 249238,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 256923,
+      "verseStart": 25
+    }
+  ]
+}

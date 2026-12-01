@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-RBO-139",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 139,
+  "title": "Псалтирь 139 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_139.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4584,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8707,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13952,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18255,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26442,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32687,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43096,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 49501,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 57007,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65554,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 72280,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 78785,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 85891,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 91536,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

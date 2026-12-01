@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_psalms_103",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 103,
+  "title": "Псалтирь 103 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_103.mp3",
+  "cues": [
+    {
+      "timeMs": 3223,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9567,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12890,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17233,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25179,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32805,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37929,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43734,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50539,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 56303,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 62488,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 69133,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 76279,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 82563,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 89929,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 96534,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 104080,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 113367,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 119552,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 125416,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 134183,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 141048,
+      "verseStart": 22
+    }
+  ]
+}

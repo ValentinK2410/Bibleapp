@@ -1,0 +1,47 @@
+{
+  "id": "gh_podstr_isaiah_31",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_31.mp3",
+  "cues": [
+    {
+      "timeMs": 5604,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 25456,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34922,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49212,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 67783,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76369,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80091,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88176,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98443,
+      "verseStart": 9
+    }
+  ]
+}

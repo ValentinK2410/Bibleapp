@@ -1,0 +1,39 @@
+{
+  "id": "gh_podstr_isaiah_18",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_18.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10486,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26416,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35962,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45808,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58056,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68702,
+      "verseStart": 7
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh_nrt_isaiah_11",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_11.mp3",
+  "cues": [
+    {
+      "timeMs": 8266,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14990,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25677,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37245,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51855,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58499,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69927,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78973,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86658,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99586,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109433,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 130967,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141314,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154062,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 167391,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 182561,
+      "verseStart": 16
+    }
+  ]
+}

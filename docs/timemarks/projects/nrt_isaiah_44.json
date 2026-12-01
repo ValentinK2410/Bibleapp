@@ -1,0 +1,123 @@
+{
+  "id": "gh_nrt_isaiah_44",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 44,
+  "title": "Исаия 44 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_44.mp3",
+  "cues": [
+    {
+      "timeMs": 7585,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13950,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28120,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42230,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47553,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60362,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73111,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 91765,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 114681,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129611,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 136796,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 150126,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 167358,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 183549,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 194156,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 210588,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 224378,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 238888,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 249075,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 270010,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 282318,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 295768,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 307236,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 333634,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 350206,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 363115,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 381588,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 387913,
+      "verseStart": 28
+    }
+  ]
+}

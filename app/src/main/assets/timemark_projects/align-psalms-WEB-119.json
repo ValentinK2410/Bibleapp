@@ -1,0 +1,891 @@
+{
+  "id": "align-psalms-WEB-119",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 119,
+  "title": "Псалтирь 119 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_119.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3562,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7785,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12769,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17072,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 21274,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 25377,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 30581,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 36525,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 43129,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 50074,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 54917,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 59460,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 63743,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 66885,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 72509,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 77272,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 83656,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 88700,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 94584,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 99447,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 105651,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 111855,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 118260,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 125004,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 130748,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 135891,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 140635,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 147059,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 153563,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 160468,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 165732,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 172056,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 178180,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 183163,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 189227,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 194151,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 199254,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 204758,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 209581,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 215125,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 222129,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 227873,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 233757,
+      "verseStart": 43,
+      "attachments": []
+    },
+    {
+      "timeMs": 239561,
+      "verseStart": 44,
+      "attachments": []
+    },
+    {
+      "timeMs": 242903,
+      "verseStart": 45,
+      "attachments": []
+    },
+    {
+      "timeMs": 247126,
+      "verseStart": 46,
+      "attachments": []
+    },
+    {
+      "timeMs": 251929,
+      "verseStart": 47,
+      "attachments": []
+    },
+    {
+      "timeMs": 255812,
+      "verseStart": 48,
+      "attachments": []
+    },
+    {
+      "timeMs": 263958,
+      "verseStart": 49,
+      "attachments": []
+    },
+    {
+      "timeMs": 268621,
+      "verseStart": 50,
+      "attachments": []
+    },
+    {
+      "timeMs": 273804,
+      "verseStart": 51,
+      "attachments": []
+    },
+    {
+      "timeMs": 279528,
+      "verseStart": 52,
+      "attachments": []
+    },
+    {
+      "timeMs": 284631,
+      "verseStart": 53,
+      "attachments": []
+    },
+    {
+      "timeMs": 289695,
+      "verseStart": 54,
+      "attachments": []
+    },
+    {
+      "timeMs": 294598,
+      "verseStart": 55,
+      "attachments": []
+    },
+    {
+      "timeMs": 299822,
+      "verseStart": 56,
+      "attachments": []
+    },
+    {
+      "timeMs": 304545,
+      "verseStart": 57,
+      "attachments": []
+    },
+    {
+      "timeMs": 310229,
+      "verseStart": 58,
+      "attachments": []
+    },
+    {
+      "timeMs": 316053,
+      "verseStart": 59,
+      "attachments": []
+    },
+    {
+      "timeMs": 319875,
+      "verseStart": 60,
+      "attachments": []
+    },
+    {
+      "timeMs": 323638,
+      "verseStart": 61,
+      "attachments": []
+    },
+    {
+      "timeMs": 328621,
+      "verseStart": 62,
+      "attachments": []
+    },
+    {
+      "timeMs": 333684,
+      "verseStart": 63,
+      "attachments": []
+    },
+    {
+      "timeMs": 339969,
+      "verseStart": 64,
+      "attachments": []
+    },
+    {
+      "timeMs": 346113,
+      "verseStart": 65,
+      "attachments": []
+    },
+    {
+      "timeMs": 350756,
+      "verseStart": 66,
+      "attachments": []
+    },
+    {
+      "timeMs": 355979,
+      "verseStart": 67,
+      "attachments": []
+    },
+    {
+      "timeMs": 361563,
+      "verseStart": 68,
+      "attachments": []
+    },
+    {
+      "timeMs": 366046,
+      "verseStart": 69,
+      "attachments": []
+    },
+    {
+      "timeMs": 372170,
+      "verseStart": 70,
+      "attachments": []
+    },
+    {
+      "timeMs": 378234,
+      "verseStart": 71,
+      "attachments": []
+    },
+    {
+      "timeMs": 383458,
+      "verseStart": 72,
+      "attachments": []
+    },
+    {
+      "timeMs": 390223,
+      "verseStart": 73,
+      "attachments": []
+    },
+    {
+      "timeMs": 397187,
+      "verseStart": 74,
+      "attachments": []
+    },
+    {
+      "timeMs": 403131,
+      "verseStart": 75,
+      "attachments": []
+    },
+    {
+      "timeMs": 409956,
+      "verseStart": 76,
+      "attachments": []
+    },
+    {
+      "timeMs": 415419,
+      "verseStart": 77,
+      "attachments": []
+    },
+    {
+      "timeMs": 421584,
+      "verseStart": 78,
+      "attachments": []
+    },
+    {
+      "timeMs": 430750,
+      "verseStart": 79,
+      "attachments": []
+    },
+    {
+      "timeMs": 436814,
+      "verseStart": 80,
+      "attachments": []
+    },
+    {
+      "timeMs": 442658,
+      "verseStart": 81,
+      "attachments": []
+    },
+    {
+      "timeMs": 446961,
+      "verseStart": 82,
+      "attachments": []
+    },
+    {
+      "timeMs": 451384,
+      "verseStart": 83,
+      "attachments": []
+    },
+    {
+      "timeMs": 458188,
+      "verseStart": 84,
+      "attachments": []
+    },
+    {
+      "timeMs": 464853,
+      "verseStart": 85,
+      "attachments": []
+    },
+    {
+      "timeMs": 469896,
+      "verseStart": 86,
+      "attachments": []
+    },
+    {
+      "timeMs": 476501,
+      "verseStart": 87,
+      "attachments": []
+    },
+    {
+      "timeMs": 482625,
+      "verseStart": 88,
+      "attachments": []
+    },
+    {
+      "timeMs": 489309,
+      "verseStart": 89,
+      "attachments": []
+    },
+    {
+      "timeMs": 492591,
+      "verseStart": 90,
+      "attachments": []
+    },
+    {
+      "timeMs": 499676,
+      "verseStart": 91,
+      "attachments": []
+    },
+    {
+      "timeMs": 505420,
+      "verseStart": 92,
+      "attachments": []
+    },
+    {
+      "timeMs": 511524,
+      "verseStart": 93,
+      "attachments": []
+    },
+    {
+      "timeMs": 517208,
+      "verseStart": 94,
+      "attachments": []
+    },
+    {
+      "timeMs": 521651,
+      "verseStart": 95,
+      "attachments": []
+    },
+    {
+      "timeMs": 527795,
+      "verseStart": 96,
+      "attachments": []
+    },
+    {
+      "timeMs": 536241,
+      "verseStart": 97,
+      "attachments": []
+    },
+    {
+      "timeMs": 541544,
+      "verseStart": 98,
+      "attachments": []
+    },
+    {
+      "timeMs": 547969,
+      "verseStart": 99,
+      "attachments": []
+    },
+    {
+      "timeMs": 554213,
+      "verseStart": 100,
+      "attachments": []
+    },
+    {
+      "timeMs": 560037,
+      "verseStart": 101,
+      "attachments": []
+    },
+    {
+      "timeMs": 564960,
+      "verseStart": 102,
+      "attachments": []
+    },
+    {
+      "timeMs": 569923,
+      "verseStart": 103,
+      "attachments": []
+    },
+    {
+      "timeMs": 575647,
+      "verseStart": 104,
+      "attachments": []
+    },
+    {
+      "timeMs": 583472,
+      "verseStart": 105,
+      "attachments": []
+    },
+    {
+      "timeMs": 589236,
+      "verseStart": 106,
+      "attachments": []
+    },
+    {
+      "timeMs": 595541,
+      "verseStart": 107,
+      "attachments": []
+    },
+    {
+      "timeMs": 600604,
+      "verseStart": 108,
+      "attachments": []
+    },
+    {
+      "timeMs": 606168,
+      "verseStart": 109,
+      "attachments": []
+    },
+    {
+      "timeMs": 611872,
+      "verseStart": 110,
+      "attachments": []
+    },
+    {
+      "timeMs": 616915,
+      "verseStart": 111,
+      "attachments": []
+    },
+    {
+      "timeMs": 623019,
+      "verseStart": 112,
+      "attachments": []
+    },
+    {
+      "timeMs": 630264,
+      "verseStart": 113,
+      "attachments": []
+    },
+    {
+      "timeMs": 634267,
+      "verseStart": 114,
+      "attachments": []
+    },
+    {
+      "timeMs": 639530,
+      "verseStart": 115,
+      "attachments": []
+    },
+    {
+      "timeMs": 645234,
+      "verseStart": 116,
+      "attachments": []
+    },
+    {
+      "timeMs": 651919,
+      "verseStart": 117,
+      "attachments": []
+    },
+    {
+      "timeMs": 658503,
+      "verseStart": 118,
+      "attachments": []
+    },
+    {
+      "timeMs": 665047,
+      "verseStart": 119,
+      "attachments": []
+    },
+    {
+      "timeMs": 672132,
+      "verseStart": 120,
+      "attachments": []
+    },
+    {
+      "timeMs": 679077,
+      "verseStart": 121,
+      "attachments": []
+    },
+    {
+      "timeMs": 683620,
+      "verseStart": 122,
+      "attachments": []
+    },
+    {
+      "timeMs": 688603,
+      "verseStart": 123,
+      "attachments": []
+    },
+    {
+      "timeMs": 692806,
+      "verseStart": 124,
+      "attachments": []
+    },
+    {
+      "timeMs": 698230,
+      "verseStart": 125,
+      "attachments": []
+    },
+    {
+      "timeMs": 703433,
+      "verseStart": 126,
+      "attachments": []
+    },
+    {
+      "timeMs": 708957,
+      "verseStart": 127,
+      "attachments": []
+    },
+    {
+      "timeMs": 714240,
+      "verseStart": 128,
+      "attachments": []
+    },
+    {
+      "timeMs": 722486,
+      "verseStart": 129,
+      "attachments": []
+    },
+    {
+      "timeMs": 726969,
+      "verseStart": 130,
+      "attachments": []
+    },
+    {
+      "timeMs": 732593,
+      "verseStart": 131,
+      "attachments": []
+    },
+    {
+      "timeMs": 737836,
+      "verseStart": 132,
+      "attachments": []
+    },
+    {
+      "timeMs": 745201,
+      "verseStart": 133,
+      "attachments": []
+    },
+    {
+      "timeMs": 750425,
+      "verseStart": 134,
+      "attachments": []
+    },
+    {
+      "timeMs": 755928,
+      "verseStart": 135,
+      "attachments": []
+    },
+    {
+      "timeMs": 761892,
+      "verseStart": 136,
+      "attachments": []
+    },
+    {
+      "timeMs": 768537,
+      "verseStart": 137,
+      "attachments": []
+    },
+    {
+      "timeMs": 772219,
+      "verseStart": 138,
+      "attachments": []
+    },
+    {
+      "timeMs": 777143,
+      "verseStart": 139,
+      "attachments": []
+    },
+    {
+      "timeMs": 782867,
+      "verseStart": 140,
+      "attachments": []
+    },
+    {
+      "timeMs": 787710,
+      "verseStart": 141,
+      "attachments": []
+    },
+    {
+      "timeMs": 792893,
+      "verseStart": 142,
+      "attachments": []
+    },
+    {
+      "timeMs": 798657,
+      "verseStart": 143,
+      "attachments": []
+    },
+    {
+      "timeMs": 804701,
+      "verseStart": 144,
+      "attachments": []
+    },
+    {
+      "timeMs": 813287,
+      "verseStart": 145,
+      "attachments": []
+    },
+    {
+      "timeMs": 818851,
+      "verseStart": 146,
+      "attachments": []
+    },
+    {
+      "timeMs": 824154,
+      "verseStart": 147,
+      "attachments": []
+    },
+    {
+      "timeMs": 830158,
+      "verseStart": 148,
+      "attachments": []
+    },
+    {
+      "timeMs": 835162,
+      "verseStart": 149,
+      "attachments": []
+    },
+    {
+      "timeMs": 841446,
+      "verseStart": 150,
+      "attachments": []
+    },
+    {
+      "timeMs": 846770,
+      "verseStart": 151,
+      "attachments": []
+    },
+    {
+      "timeMs": 851333,
+      "verseStart": 152,
+      "attachments": []
+    },
+    {
+      "timeMs": 857577,
+      "verseStart": 153,
+      "attachments": []
+    },
+    {
+      "timeMs": 862680,
+      "verseStart": 154,
+      "attachments": []
+    },
+    {
+      "timeMs": 867143,
+      "verseStart": 155,
+      "attachments": []
+    },
+    {
+      "timeMs": 872207,
+      "verseStart": 156,
+      "attachments": []
+    },
+    {
+      "timeMs": 877430,
+      "verseStart": 157,
+      "attachments": []
+    },
+    {
+      "timeMs": 883915,
+      "verseStart": 158,
+      "attachments": []
+    },
+    {
+      "timeMs": 889758,
+      "verseStart": 159,
+      "attachments": []
+    },
+    {
+      "timeMs": 896123,
+      "verseStart": 160,
+      "attachments": []
+    },
+    {
+      "timeMs": 904148,
+      "verseStart": 161,
+      "attachments": []
+    },
+    {
+      "timeMs": 910893,
+      "verseStart": 162,
+      "attachments": []
+    },
+    {
+      "timeMs": 915356,
+      "verseStart": 163,
+      "attachments": []
+    },
+    {
+      "timeMs": 919198,
+      "verseStart": 164,
+      "attachments": []
+    },
+    {
+      "timeMs": 923901,
+      "verseStart": 165,
+      "attachments": []
+    },
+    {
+      "timeMs": 929525,
+      "verseStart": 166,
+      "attachments": []
+    },
+    {
+      "timeMs": 933668,
+      "verseStart": 167,
+      "attachments": []
+    },
+    {
+      "timeMs": 938411,
+      "verseStart": 168,
+      "attachments": []
+    },
+    {
+      "timeMs": 944295,
+      "verseStart": 169,
+      "attachments": []
+    },
+    {
+      "timeMs": 950399,
+      "verseStart": 170,
+      "attachments": []
+    },
+    {
+      "timeMs": 955182,
+      "verseStart": 171,
+      "attachments": []
+    },
+    {
+      "timeMs": 960086,
+      "verseStart": 172,
+      "attachments": []
+    },
+    {
+      "timeMs": 966210,
+      "verseStart": 173,
+      "attachments": []
+    },
+    {
+      "timeMs": 970593,
+      "verseStart": 174,
+      "attachments": []
+    },
+    {
+      "timeMs": 975696,
+      "verseStart": 175,
+      "attachments": []
+    },
+    {
+      "timeMs": 982181,
+      "verseStart": 176,
+      "attachments": []
+    }
+  ]
+}

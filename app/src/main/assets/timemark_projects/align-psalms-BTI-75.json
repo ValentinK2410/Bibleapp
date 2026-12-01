@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-BTI-75",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 75,
+  "title": "Псалтирь 75 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_75.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4303,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15471,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24057,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29941,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37067,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46954,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61304,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71591,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 80858,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 88763,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 97990,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 110879,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 128852,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

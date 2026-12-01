@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_62",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 62,
+  "title": "Псалтирь 62 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_62.mp3",
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11027,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22914,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28058,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33581,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39705,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45568,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50051,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55054,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 60258,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64340,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 68923,
+      "verseStart": 12
+    }
+  ]
+}

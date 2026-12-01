@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_psalms_95",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 95,
+  "title": "Псалтирь 95 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_95.mp3",
+  "cues": [
+    {
+      "timeMs": 4123,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13129,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23576,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31502,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41529,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51616,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60422,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69188,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79375,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 89762,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107695,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117501,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125127,
+      "verseStart": 13
+    }
+  ]
+}

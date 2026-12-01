@@ -1,0 +1,715 @@
+{
+  "id": "gh_syn_psalms_118",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 118,
+  "title": "Псалтирь 118 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_118.mp3",
+  "cues": [
+    {
+      "timeMs": 6685,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12849,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19954,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24697,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29960,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35844,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41648,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48693,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53876,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61742,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68366,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 75231,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 81335,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 86959,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 92302,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 97286,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 103030,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 112036,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 117419,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 122983,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 128887,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 134711,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 142216,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 150882,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 156626,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 162850,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 170575,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 177620,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 184425,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 189548,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 195552,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 201696,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 207520,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 215626,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 223151,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 229795,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 235779,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 243444,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 250569,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 259855,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 266860,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 273905,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 281090,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 289956,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 295720,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 300063,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 305927,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 310730,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 319215,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 325700,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 333065,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 338909,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 344292,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 349816,
+      "verseStart": 54
+    },
+    {
+      "timeMs": 355380,
+      "verseStart": 55
+    },
+    {
+      "timeMs": 361084,
+      "verseStart": 56
+    },
+    {
+      "timeMs": 366147,
+      "verseStart": 57
+    },
+    {
+      "timeMs": 371631,
+      "verseStart": 58
+    },
+    {
+      "timeMs": 376674,
+      "verseStart": 59
+    },
+    {
+      "timeMs": 382999,
+      "verseStart": 60
+    },
+    {
+      "timeMs": 386841,
+      "verseStart": 61
+    },
+    {
+      "timeMs": 392125,
+      "verseStart": 62
+    },
+    {
+      "timeMs": 398409,
+      "verseStart": 63
+    },
+    {
+      "timeMs": 404313,
+      "verseStart": 64
+    },
+    {
+      "timeMs": 411158,
+      "verseStart": 65
+    },
+    {
+      "timeMs": 415941,
+      "verseStart": 66
+    },
+    {
+      "timeMs": 422665,
+      "verseStart": 67
+    },
+    {
+      "timeMs": 429150,
+      "verseStart": 68
+    },
+    {
+      "timeMs": 433873,
+      "verseStart": 69
+    },
+    {
+      "timeMs": 440818,
+      "verseStart": 70
+    },
+    {
+      "timeMs": 447602,
+      "verseStart": 71
+    },
+    {
+      "timeMs": 452465,
+      "verseStart": 72
+    },
+    {
+      "timeMs": 457969,
+      "verseStart": 73
+    },
+    {
+      "timeMs": 466215,
+      "verseStart": 74
+    },
+    {
+      "timeMs": 472999,
+      "verseStart": 75
+    },
+    {
+      "timeMs": 480604,
+      "verseStart": 76
+    },
+    {
+      "timeMs": 488670,
+      "verseStart": 77
+    },
+    {
+      "timeMs": 497416,
+      "verseStart": 78
+    },
+    {
+      "timeMs": 506062,
+      "verseStart": 79
+    },
+    {
+      "timeMs": 512146,
+      "verseStart": 80
+    },
+    {
+      "timeMs": 518730,
+      "verseStart": 81
+    },
+    {
+      "timeMs": 525735,
+      "verseStart": 82
+    },
+    {
+      "timeMs": 533700,
+      "verseStart": 83
+    },
+    {
+      "timeMs": 539164,
+      "verseStart": 84
+    },
+    {
+      "timeMs": 545688,
+      "verseStart": 85
+    },
+    {
+      "timeMs": 550071,
+      "verseStart": 86
+    },
+    {
+      "timeMs": 557396,
+      "verseStart": 87
+    },
+    {
+      "timeMs": 563440,
+      "verseStart": 88
+    },
+    {
+      "timeMs": 570105,
+      "verseStart": 89
+    },
+    {
+      "timeMs": 575448,
+      "verseStart": 90
+    },
+    {
+      "timeMs": 582033,
+      "verseStart": 91
+    },
+    {
+      "timeMs": 589418,
+      "verseStart": 92
+    },
+    {
+      "timeMs": 596162,
+      "verseStart": 93
+    },
+    {
+      "timeMs": 601806,
+      "verseStart": 94
+    },
+    {
+      "timeMs": 608271,
+      "verseStart": 95
+    },
+    {
+      "timeMs": 615856,
+      "verseStart": 96
+    },
+    {
+      "timeMs": 624582,
+      "verseStart": 97
+    },
+    {
+      "timeMs": 630105,
+      "verseStart": 98
+    },
+    {
+      "timeMs": 637951,
+      "verseStart": 99
+    },
+    {
+      "timeMs": 644955,
+      "verseStart": 100
+    },
+    {
+      "timeMs": 650259,
+      "verseStart": 101
+    },
+    {
+      "timeMs": 656663,
+      "verseStart": 102
+    },
+    {
+      "timeMs": 661747,
+      "verseStart": 103
+    },
+    {
+      "timeMs": 668091,
+      "verseStart": 104
+    },
+    {
+      "timeMs": 674635,
+      "verseStart": 105
+    },
+    {
+      "timeMs": 681520,
+      "verseStart": 106
+    },
+    {
+      "timeMs": 687504,
+      "verseStart": 107
+    },
+    {
+      "timeMs": 692888,
+      "verseStart": 108
+    },
+    {
+      "timeMs": 701634,
+      "verseStart": 109
+    },
+    {
+      "timeMs": 708538,
+      "verseStart": 110
+    },
+    {
+      "timeMs": 714422,
+      "verseStart": 111
+    },
+    {
+      "timeMs": 722808,
+      "verseStart": 112
+    },
+    {
+      "timeMs": 729252,
+      "verseStart": 113
+    },
+    {
+      "timeMs": 736697,
+      "verseStart": 114
+    },
+    {
+      "timeMs": 742681,
+      "verseStart": 115
+    },
+    {
+      "timeMs": 749546,
+      "verseStart": 116
+    },
+    {
+      "timeMs": 756931,
+      "verseStart": 117
+    },
+    {
+      "timeMs": 763876,
+      "verseStart": 118
+    },
+    {
+      "timeMs": 771861,
+      "verseStart": 119
+    },
+    {
+      "timeMs": 780006,
+      "verseStart": 120
+    },
+    {
+      "timeMs": 786211,
+      "verseStart": 121
+    },
+    {
+      "timeMs": 791294,
+      "verseStart": 122
+    },
+    {
+      "timeMs": 796838,
+      "verseStart": 123
+    },
+    {
+      "timeMs": 803723,
+      "verseStart": 124
+    },
+    {
+      "timeMs": 810327,
+      "verseStart": 125
+    },
+    {
+      "timeMs": 816731,
+      "verseStart": 126
+    },
+    {
+      "timeMs": 822395,
+      "verseStart": 127
+    },
+    {
+      "timeMs": 828539,
+      "verseStart": 128
+    },
+    {
+      "timeMs": 836244,
+      "verseStart": 129
+    },
+    {
+      "timeMs": 841488,
+      "verseStart": 130
+    },
+    {
+      "timeMs": 847352,
+      "verseStart": 131
+    },
+    {
+      "timeMs": 853556,
+      "verseStart": 132
+    },
+    {
+      "timeMs": 860341,
+      "verseStart": 133
+    },
+    {
+      "timeMs": 867766,
+      "verseStart": 134
+    },
+    {
+      "timeMs": 873910,
+      "verseStart": 135
+    },
+    {
+      "timeMs": 880714,
+      "verseStart": 136
+    },
+    {
+      "timeMs": 887479,
+      "verseStart": 137
+    },
+    {
+      "timeMs": 891862,
+      "verseStart": 138
+    },
+    {
+      "timeMs": 898707,
+      "verseStart": 139
+    },
+    {
+      "timeMs": 906112,
+      "verseStart": 140
+    },
+    {
+      "timeMs": 912836,
+      "verseStart": 141
+    },
+    {
+      "timeMs": 917860,
+      "verseStart": 142
+    },
+    {
+      "timeMs": 924324,
+      "verseStart": 143
+    },
+    {
+      "timeMs": 930388,
+      "verseStart": 144
+    },
+    {
+      "timeMs": 936632,
+      "verseStart": 145
+    },
+    {
+      "timeMs": 944017,
+      "verseStart": 146
+    },
+    {
+      "timeMs": 950502,
+      "verseStart": 147
+    },
+    {
+      "timeMs": 956926,
+      "verseStart": 148
+    },
+    {
+      "timeMs": 963650,
+      "verseStart": 149
+    },
+    {
+      "timeMs": 972697,
+      "verseStart": 150
+    },
+    {
+      "timeMs": 978661,
+      "verseStart": 151
+    },
+    {
+      "timeMs": 984565,
+      "verseStart": 152
+    },
+    {
+      "timeMs": 990328,
+      "verseStart": 153
+    },
+    {
+      "timeMs": 997393,
+      "verseStart": 154
+    },
+    {
+      "timeMs": 1003697,
+      "verseStart": 155
+    },
+    {
+      "timeMs": 1008941,
+      "verseStart": 156
+    },
+    {
+      "timeMs": 1015105,
+      "verseStart": 157
+    },
+    {
+      "timeMs": 1022010,
+      "verseStart": 158
+    },
+    {
+      "timeMs": 1027754,
+      "verseStart": 159
+    },
+    {
+      "timeMs": 1035619,
+      "verseStart": 160
+    },
+    {
+      "timeMs": 1041863,
+      "verseStart": 161
+    },
+    {
+      "timeMs": 1048668,
+      "verseStart": 162
+    },
+    {
+      "timeMs": 1054172,
+      "verseStart": 163
+    },
+    {
+      "timeMs": 1060136,
+      "verseStart": 164
+    },
+    {
+      "timeMs": 1065699,
+      "verseStart": 165
+    },
+    {
+      "timeMs": 1071303,
+      "verseStart": 166
+    },
+    {
+      "timeMs": 1077727,
+      "verseStart": 167
+    },
+    {
+      "timeMs": 1082891,
+      "verseStart": 168
+    },
+    {
+      "timeMs": 1090316,
+      "verseStart": 169
+    },
+    {
+      "timeMs": 1098862,
+      "verseStart": 170
+    },
+    {
+      "timeMs": 1106727,
+      "verseStart": 171
+    },
+    {
+      "timeMs": 1113371,
+      "verseStart": 172
+    },
+    {
+      "timeMs": 1119836,
+      "verseStart": 173
+    },
+    {
+      "timeMs": 1127801,
+      "verseStart": 174
+    },
+    {
+      "timeMs": 1135266,
+      "verseStart": 175
+    },
+    {
+      "timeMs": 1143272,
+      "verseStart": 176
+    }
+  ]
+}

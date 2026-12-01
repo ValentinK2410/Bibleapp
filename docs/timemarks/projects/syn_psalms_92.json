@@ -1,0 +1,31 @@
+{
+  "id": "gh_syn_psalms_92",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_92.mp3",
+  "cues": [
+    {
+      "timeMs": 6623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20829,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26712,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36216,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44940,
+      "verseStart": 5
+    }
+  ]
+}

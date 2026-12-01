@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_psalms_22",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 22,
+  "title": "Псалтирь 22 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_22.mp3",
+  "cues": [
+    {
+      "timeMs": 3722,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11047,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15950,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22814,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35942,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45988,
+      "verseStart": 6
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gh_bti_isaiah_35",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_35.mp3",
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15111,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38648,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45833,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 70470,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76895,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91986,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 113201,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 133775,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 147665,
+      "verseStart": 10
+    }
+  ]
+}

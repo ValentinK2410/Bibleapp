@@ -1,0 +1,83 @@
+{
+  "id": "gh_syn_psalms_44",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 44,
+  "title": "Псалтирь 44 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_44.mp3",
+  "cues": [
+    {
+      "timeMs": 3963,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20433,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33562,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45630,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55036,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70546,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78451,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 86076,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100065,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110752,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120338,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 130745,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141191,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 148276,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 155140,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 164166,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 170010,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 179136,
+      "verseStart": 18
+    }
+  ]
+}

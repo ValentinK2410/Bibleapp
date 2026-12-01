@@ -1,0 +1,83 @@
+{
+  "id": "gh_syn_psalms_131",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 131,
+  "title": "Псалтирь 131 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_131.mp3",
+  "cues": [
+    {
+      "timeMs": 8526,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15851,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21755,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26578,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31121,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37726,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44771,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50875,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58680,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65845,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71869,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82937,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 97187,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 104372,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 112917,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 119422,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 127788,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 134552,
+      "verseStart": 18
+    }
+  ]
+}

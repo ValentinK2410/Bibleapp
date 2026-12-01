@@ -1,0 +1,43 @@
+{
+  "id": "gh_bti_psalms_129",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 129,
+  "title": "Псалтирь 129 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_129.mp3",
+  "cues": [
+    {
+      "timeMs": 3703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16291,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23116,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32983,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41829,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53777,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69608,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84518,
+      "verseStart": 8
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_genesis_6",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 6,
+  "title": "Бытие 6 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_06.mp3",
+  "cues": [
+    {
+      "timeMs": 2962,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16492,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28901,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43972,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56221,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62265,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77456,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82240,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90146,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95089,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101314,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 108179,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 120828,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129694,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140762,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154873,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 170064,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 179911,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 190919,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 203168,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 213595,
+      "verseStart": 22
+    }
+  ]
+}

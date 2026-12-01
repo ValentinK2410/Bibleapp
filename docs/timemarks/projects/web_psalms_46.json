@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_46",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 46,
+  "title": "Псалтирь 46 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_46.mp3",
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7825,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13690,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21455,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29701,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37426,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44991,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51496,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56519,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68488,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77694,
+      "verseStart": 11
+    }
+  ]
+}

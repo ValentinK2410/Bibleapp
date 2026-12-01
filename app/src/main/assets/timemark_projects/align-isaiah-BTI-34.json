@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-BTI-34",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23636,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 43170,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 56099,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 83798,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 100189,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 129349,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 145600,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 155927,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 168556,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 188430,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 206422,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 216829,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 235042,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 252774,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 274009,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 299386,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

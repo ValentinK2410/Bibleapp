@@ -1,0 +1,103 @@
+{
+  "id": "gh_web_isaiah_51",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 51,
+  "title": "Исаия 51 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_51.mp3",
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13569,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21034,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36104,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45851,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56939,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74891,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84537,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96725,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109994,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119541,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132730,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141796,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 158427,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 165312,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172056,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 184405,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 195532,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 204298,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 216426,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 227754,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 231997,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 244045,
+      "verseStart": 23
+    }
+  ]
+}

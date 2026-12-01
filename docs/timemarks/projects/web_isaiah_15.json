@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_isaiah_15",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_15.mp3",
+  "cues": [
+    {
+      "timeMs": 2962,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15250,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28439,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37505,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50453,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66164,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74569,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80953,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89339,
+      "verseStart": 9
+    }
+  ]
+}

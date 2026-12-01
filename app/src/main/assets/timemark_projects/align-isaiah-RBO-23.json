@@ -1,0 +1,101 @@
+{
+  "id": "align-isaiah-RBO-23",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 23,
+  "title": "Исаия 23 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_23.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4784,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17593,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23358,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32024,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45134,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 50938,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54941,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65049,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75256,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85484,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 91088,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 101256,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 112264,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 126915,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 132239,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 145189,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 156157,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 168706,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

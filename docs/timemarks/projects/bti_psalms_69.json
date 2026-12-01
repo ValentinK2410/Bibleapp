@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_psalms_69",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 69,
+  "title": "Псалтирь 69 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_69.mp3",
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14970,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22475,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32762,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38526,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54837,
+      "verseStart": 6
+    }
+  ]
+}

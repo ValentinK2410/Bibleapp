@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_genesis_9",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 9,
+  "title": "Бытие 9 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_09.mp3",
+  "cues": [
+    {
+      "timeMs": 2902,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12268,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28059,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38125,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42568,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57418,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66064,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74289,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79393,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86617,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 100406,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115056,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127024,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 134529,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 142294,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156483,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 171333,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183962,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 194349,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 200493,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 206817,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 213201,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 221046,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 239919,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 245983,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 252987,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 261153,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 271840,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 277764,
+      "verseStart": 29
+    }
+  ]
+}

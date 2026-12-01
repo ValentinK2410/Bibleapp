@@ -1,0 +1,116 @@
+{
+  "id": "align-isaiah-GRK-57",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 57,
+  "title": "Исаия 57 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_57.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5003,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15190,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21774,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27138,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36964,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46951,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56397,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63462,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76590,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86337,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94362,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 105990,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 111553,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 126363,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 133067,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 147617,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 156823,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 165529,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 173394,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 180979,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 189124,
+      "verseStart": 21,
+      "attachments": []
+    }
+  ]
+}

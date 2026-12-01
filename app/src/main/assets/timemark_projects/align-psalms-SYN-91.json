@@ -1,0 +1,91 @@
+{
+  "id": "align-psalms-SYN-91",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 91,
+  "title": "Псалтирь 91 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_91.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3682,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12028,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19153,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25277,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30660,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39666,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46611,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 52195,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61261,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65704,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 74810,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 83055,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 91020,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 97785,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 104449,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 110273,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

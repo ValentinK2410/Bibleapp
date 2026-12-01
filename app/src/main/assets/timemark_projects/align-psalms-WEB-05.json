@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-05",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 5,
+  "title": "Псалтирь 5 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_05.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2182,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5545,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11030,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17656,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 23160,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 28785,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36092,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 44619,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 51485,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61274,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 71303,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 83053,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

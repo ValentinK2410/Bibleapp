@@ -1,0 +1,71 @@
+{
+  "id": "gh_rbo_psalms_18",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 18,
+  "title": "Псалтирь 18 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_18.mp3",
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7827,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14172,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20357,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25782,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35410,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43597,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52965,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 62794,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 71862,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 80309,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 87235,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93320,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 99645,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 110995,
+      "verseStart": 15
+    }
+  ]
+}

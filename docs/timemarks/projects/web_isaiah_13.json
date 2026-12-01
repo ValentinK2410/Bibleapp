@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_isaiah_13",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 13,
+  "title": "Исаия 13 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3122,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7925,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15910,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24036,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35884,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43729,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50353,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54336,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66063,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76170,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86317,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96884,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103768,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 112094,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 122460,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 129025,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 136850,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 145035,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 154381,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 164108,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 174875,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 185882,
+      "verseStart": 22
+    }
+  ]
+}

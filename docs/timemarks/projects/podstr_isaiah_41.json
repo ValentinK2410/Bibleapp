@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_isaiah_41",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 41,
+  "title": "Исаия 41 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_41.mp3",
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14050,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26059,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30582,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39188,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45633,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51137,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64106,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71431,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83580,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95088,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 104375,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113322,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122028,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130334,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140381,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 150048,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 161776,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 172744,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 183912,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 194980,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 202206,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 217356,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 226083,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 232267,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 242795,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 253743,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 259587,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 266052,
+      "verseStart": 29
+    }
+  ]
+}

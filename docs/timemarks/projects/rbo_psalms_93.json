@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_psalms_93",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 93,
+  "title": "Псалтирь 93 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_93.mp3",
+  "cues": [
+    {
+      "timeMs": 5084,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9827,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14550,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19814,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25178,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30381,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34384,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 39848,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 45772,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 54538,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 61423,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 66647,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 71870,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 78815,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 84299,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 90944,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 96788,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 102732,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 109917,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 115461,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 120805,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 126589,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 132473,
+      "verseStart": 23
+    }
+  ]
+}

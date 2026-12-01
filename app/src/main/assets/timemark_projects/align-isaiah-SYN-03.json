@@ -1,0 +1,136 @@
+{
+  "id": "align-isaiah-SYN-03",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 3,
+  "title": "Исаия 3 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_03.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20315,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28120,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35826,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42311,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56401,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71872,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 86182,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 99792,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 116924,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 124510,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 131915,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 149568,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 155632,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 167781,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 176407,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 192799,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 203446,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 210071,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 220439,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 223441,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 228324,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 233608,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 253262,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 258946,
+      "verseStart": 25,
+      "attachments": []
+    }
+  ]
+}

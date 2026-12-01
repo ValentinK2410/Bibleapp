@@ -1,0 +1,106 @@
+{
+  "id": "align-psalms-SYN-82",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 82,
+  "title": "Псалтирь 82 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_82.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 620,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10327,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19733,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26378,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34984,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44350,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49634,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55478,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61542,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 67626,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 75191,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 82356,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 92102,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 98467,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 104911,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 109274,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 116299,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 122643,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 129248,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

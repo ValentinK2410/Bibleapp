@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-RBO-107",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 107,
+  "title": "Псалтирь 107 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_107.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4464,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7706,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15052,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19116,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25441,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 31166,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 38031,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46358,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 55205,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 62331,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 71078,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 76983,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 82207,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 87172,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

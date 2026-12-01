@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_psalms_58",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 58,
+  "title": "Псалтирь 58 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_58.mp3",
+  "cues": [
+    {
+      "timeMs": 4503,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20055,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28060,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33765,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45873,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55480,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68710,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76255,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89065,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97631,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105277,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117565,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 133137,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 149248,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 166701,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 173446,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 181832,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 201446,
+      "verseStart": 18
+    }
+  ]
+}

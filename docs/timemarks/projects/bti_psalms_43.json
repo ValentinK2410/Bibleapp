@@ -1,0 +1,119 @@
+{
+  "id": "gh_bti_psalms_43",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 43,
+  "title": "Псалтирь 43 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_43.mp3",
+  "cues": [
+    {
+      "timeMs": 3322,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10787,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22735,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35904,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52355,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60481,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69346,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76972,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87759,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98326,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110954,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120040,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 129006,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 137552,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 148219,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 160648,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167772,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 178119,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 191468,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 199474,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 209660,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 219407,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 228873,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 240461,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 252069,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 261595,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 269921,
+      "verseStart": 27
+    }
+  ]
+}

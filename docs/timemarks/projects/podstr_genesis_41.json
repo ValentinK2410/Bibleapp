@@ -1,0 +1,239 @@
+{
+  "id": "gh_podstr_genesis_41",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 41,
+  "title": "Бытие 41 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_41.mp3",
+  "cues": [
+    {
+      "timeMs": 5824,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12769,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21755,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34764,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47232,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56919,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64604,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75211,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92983,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100368,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110575,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118480,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 133771,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142217,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 153724,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 167554,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 175799,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183104,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 192711,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 206981,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 216447,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 229075,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238442,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 246527,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 258315,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 268202,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 281411,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 296841,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 306348,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 313873,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 326942,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 336208,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 345935,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 353940,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 365048,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 379197,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 393627,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 401993,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 410198,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 420025,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 431473,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 438798,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 455549,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 467737,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 482027,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 496917,
+      "verseStart": 46
+    },
+    {
+      "timeMs": 510106,
+      "verseStart": 47
+    },
+    {
+      "timeMs": 515970,
+      "verseStart": 48
+    },
+    {
+      "timeMs": 532922,
+      "verseStart": 49
+    },
+    {
+      "timeMs": 543049,
+      "verseStart": 50
+    },
+    {
+      "timeMs": 554596,
+      "verseStart": 51
+    },
+    {
+      "timeMs": 565063,
+      "verseStart": 52
+    },
+    {
+      "timeMs": 573869,
+      "verseStart": 53
+    },
+    {
+      "timeMs": 580754,
+      "verseStart": 54
+    },
+    {
+      "timeMs": 595104,
+      "verseStart": 55
+    },
+    {
+      "timeMs": 611035,
+      "verseStart": 56
+    },
+    {
+      "timeMs": 624064,
+      "verseStart": 57
+    }
+  ]
+}

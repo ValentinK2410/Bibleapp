@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_isaiah_25",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_25.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17431,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27618,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34783,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49572,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 63061,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75309,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83254,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96463,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110712,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118717,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128203,
+      "verseStart": 12
+    }
+  ]
+}

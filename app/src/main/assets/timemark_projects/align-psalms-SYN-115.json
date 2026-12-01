@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-SYN-115",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 115,
+  "title": "Псалтирь 115 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_115.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6745,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12949,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18873,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24396,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29980,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35063,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40047,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 49333,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 55677,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 61181,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

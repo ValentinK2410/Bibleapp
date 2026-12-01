@@ -1,0 +1,95 @@
+{
+  "id": "gh_bti_psalms_50",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 50,
+  "title": "Псалтирь 50 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_50.mp3",
+  "cues": [
+    {
+      "timeMs": 3843,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8687,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18614,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31483,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38609,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45354,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62727,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69992,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84843,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97152,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 107420,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113244,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123211,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130577,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139904,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 148250,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163001,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 168045,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 175931,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 187099,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 196406,
+      "verseStart": 21
+    }
+  ]
+}

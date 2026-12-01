@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_120",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 120,
+  "title": "Псалтирь 120 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_120.mp3",
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11428,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16231,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21035,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24557,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 31402,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35865,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 41269,
+      "verseStart": 8
+    }
+  ]
+}

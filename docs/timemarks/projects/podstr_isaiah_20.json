@@ -1,0 +1,35 @@
+{
+  "id": "gh_podstr_isaiah_20",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12049,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25539,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35206,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47276,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53100,
+      "verseStart": 6
+    }
+  ]
+}

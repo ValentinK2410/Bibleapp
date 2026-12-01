@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-WEB-110",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 110,
+  "title": "Псалтирь 110 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_110.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2841,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11246,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18849,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28774,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38419,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42981,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 51145,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

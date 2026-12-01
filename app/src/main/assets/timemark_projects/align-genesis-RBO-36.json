@@ -1,0 +1,226 @@
+{
+  "id": "align-genesis-RBO-36",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 36,
+  "title": "Бытие 36 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/01_36.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8026,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20935,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26439,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34144,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44171,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 59402,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71170,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 77715,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 84880,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 93967,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 102112,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 111359,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 121326,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 132714,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 143942,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 155410,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 173563,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 187633,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 192937,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 201403,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 211630,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 220216,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 229262,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 242051,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 247835,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 254660,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 260825,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 264848,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 274534,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 285362,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 292927,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 300313,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 307978,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 315463,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 329153,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 334617,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 341061,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 347486,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 364398,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 374505,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 379969,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 384892,
+      "verseStart": 43,
+      "attachments": []
+    }
+  ]
+}

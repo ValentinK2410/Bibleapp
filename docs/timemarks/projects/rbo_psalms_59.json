@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_59",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 59,
+  "title": "Псалтирь 59 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_59.mp3",
+  "cues": [
+    {
+      "timeMs": 5024,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12030,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23039,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30205,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36810,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42595,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50821,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58107,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 67675,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74841,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 83708,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88652,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93816,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 98520,
+      "verseStart": 14
+    }
+  ]
+}

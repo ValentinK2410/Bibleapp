@@ -1,0 +1,43 @@
+{
+  "id": "gh_bti_isaiah_39",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_39.mp3",
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21355,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 55639,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 76353,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 98609,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 110037,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 129410,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 142019,
+      "verseStart": 8
+    }
+  ]
+}

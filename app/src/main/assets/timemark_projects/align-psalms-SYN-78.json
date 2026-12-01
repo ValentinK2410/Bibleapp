@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-SYN-78",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 78,
+  "title": "Псалтирь 78 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_78.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 10827,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22574,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31800,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 39965,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47870,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56276,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 66482,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 72526,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 82632,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94320,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 108249,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 118075,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 127761,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-WEB-83",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 83,
+  "title": "Псалтирь 83 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_83.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2922,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7885,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12488,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17432,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24196,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 28960,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 33763,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 38886,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 45311,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 51095,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 55377,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 61862,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 67025,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 72489,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 76692,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 81555,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 86599,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 92563,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gh_syn_psalms_85",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 85,
+  "title": "Псалтирь 85 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_85.mp3",
+  "cues": [
+    {
+      "timeMs": 10828,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20796,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32364,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38109,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45314,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53861,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59805,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68131,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75977,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85124,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 93711,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105500,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114927,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122212,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135923,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 145150,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 157799,
+      "verseStart": 17
+    }
+  ]
+}

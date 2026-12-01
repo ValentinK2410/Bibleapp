@@ -1,0 +1,107 @@
+{
+  "id": "gh_rbo_psalms_138",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 138,
+  "title": "Псалтирь 138 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_138.mp3",
+  "cues": [
+    {
+      "timeMs": 4684,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13471,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19796,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25520,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30464,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35548,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41873,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47297,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53122,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57125,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 62549,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 68294,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 75399,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80623,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 87829,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 95195,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 103822,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 108445,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 116592,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 122737,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 127260,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 134726,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 139790,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 146055,
+      "verseStart": 24
+    }
+  ]
+}

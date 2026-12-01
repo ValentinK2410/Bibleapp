@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_142",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 142,
+  "title": "Псалтирь 142 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_142.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14830,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21055,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27359,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31142,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38247,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44071,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54037,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64525,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69968,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 78454,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86100,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_psalms_33",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 33,
+  "title": "Псалтирь 33 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_33.mp3",
+  "cues": [
+    {
+      "timeMs": 500,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11228,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16992,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23037,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28000,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33784,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39348,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45373,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52338,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59643,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 65767,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 72912,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 78857,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 82399,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 87203,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 92427,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 97490,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 104055,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 110319,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 115123,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 120066,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 125170,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 130734,
+      "verseStart": 23
+    }
+  ]
+}

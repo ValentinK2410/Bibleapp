@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_psalms_61",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 61,
+  "title": "Псалтирь 61 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_61.mp3",
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16151,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22535,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32242,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43570,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48873,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55418,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61882,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72169,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 79854,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 89361,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 95065,
+      "verseStart": 13
+    }
+  ]
+}

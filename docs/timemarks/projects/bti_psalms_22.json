@@ -1,0 +1,35 @@
+{
+  "id": "gh_bti_psalms_22",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 22,
+  "title": "Псалтирь 22 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_22.mp3",
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12989,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19814,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29421,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43531,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56801,
+      "verseStart": 6
+    }
+  ]
+}

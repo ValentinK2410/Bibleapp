@@ -1,0 +1,123 @@
+{
+  "id": "gh_bti_genesis_35",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 35,
+  "title": "Бытие 35 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_35.mp3",
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21295,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34183,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49414,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60541,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73070,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80315,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 95405,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 108354,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 133090,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 153324,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 166833,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 169415,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 184826,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 192951,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 204459,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 215266,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 237061,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 246207,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 257855,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 264980,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 281551,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 291198,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 295921,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 301485,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 313193,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 328183,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 330985,
+      "verseStart": 29
+    }
+  ]
+}

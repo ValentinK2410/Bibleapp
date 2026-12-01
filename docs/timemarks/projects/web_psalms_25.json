@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_psalms_25",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 25,
+  "title": "Псалтирь 25 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_25.mp3",
+  "cues": [
+    {
+      "timeMs": 2142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5304,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11569,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18255,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 21838,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29924,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36429,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45697,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51161,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 55404,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 62250,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 66673,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 72318,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 77262,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 82526,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 88011,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 92574,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 98139,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 103543,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 109187,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 116113,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 121077,
+      "verseStart": 22
+    }
+  ]
+}

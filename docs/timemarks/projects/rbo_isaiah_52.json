@@ -1,0 +1,71 @@
+{
+  "id": "gh_rbo_isaiah_52",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 52,
+  "title": "Исаия 52 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_52.mp3",
+  "cues": [
+    {
+      "timeMs": 4603,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19353,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28419,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35364,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45351,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58399,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67866,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81795,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92983,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101969,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 112696,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 124124,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 134411,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 140675,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149100,
+      "verseStart": 15
+    }
+  ]
+}

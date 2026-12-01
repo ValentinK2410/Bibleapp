@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-WEB-142",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 142,
+  "title": "Псалтирь 142 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_142.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3062,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8744,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13346,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22311,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30995,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38278,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46963,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

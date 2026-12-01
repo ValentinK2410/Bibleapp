@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_15",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 15,
+  "title": "Псалтирь 15 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3302,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12328,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19733,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28219,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42548,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52775,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60760,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72328,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83775,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93581,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103408,
+      "verseStart": 11
+    }
+  ]
+}

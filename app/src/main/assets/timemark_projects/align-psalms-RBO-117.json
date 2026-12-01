@@ -1,0 +1,156 @@
+{
+  "id": "align-psalms-RBO-117",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 117,
+  "title": "Псалтирь 117 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_117.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9927,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13229,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 16892,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 21715,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 26659,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 31982,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 36606,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 40128,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 44031,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 48694,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 53457,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 60783,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 65486,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 71710,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 78675,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 83498,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 89062,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 93586,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 98749,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 103052,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 108796,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 113860,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 119604,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 124567,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 128530,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 135615,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 143500,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 150605,
+      "verseStart": 29,
+      "attachments": []
+    }
+  ]
+}

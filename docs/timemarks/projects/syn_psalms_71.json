@@ -1,0 +1,91 @@
+{
+  "id": "gh_syn_psalms_71",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 71,
+  "title": "Псалтирь 71 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_71.mp3",
+  "cues": [
+    {
+      "timeMs": 15010,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23396,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29761,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35204,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43690,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50915,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57420,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65225,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 72470,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78895,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87681,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94165,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102031,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 108876,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117141,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 129170,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 142019,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 156449,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 163654,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 176222,
+      "verseStart": 20
+    }
+  ]
+}

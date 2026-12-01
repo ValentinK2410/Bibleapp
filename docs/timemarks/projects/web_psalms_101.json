@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_101",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 101,
+  "title": "Псалтирь 101 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_101.mp3",
+  "cues": [
+    {
+      "timeMs": 2182,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7146,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16354,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24521,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30486,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39534,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49863,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57870,
+      "verseStart": 8
+    }
+  ]
+}

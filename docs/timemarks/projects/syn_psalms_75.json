@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_psalms_75",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 75,
+  "title": "Псалтирь 75 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_75.mp3",
+  "cues": [
+    {
+      "timeMs": 3742,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16570,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23054,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29418,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35061,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39284,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48389,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55193,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61457,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67280,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73644,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 82550,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93756,
+      "verseStart": 13
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "gh_rbo_isaiah_9",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 9,
+  "title": "Исаия 9 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_09.mp3",
+  "cues": [
+    {
+      "timeMs": 4443,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16491,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23736,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33883,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43389,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52095,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68146,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85217,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90340,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98005,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106331,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111755,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123422,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 128946,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 137332,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 143096,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 148539,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 165551,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 174977,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 183142,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 191868,
+      "verseStart": 21
+    }
+  ]
+}

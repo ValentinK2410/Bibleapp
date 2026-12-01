@@ -1,0 +1,43 @@
+{
+  "id": "gh_syn_isaiah_39",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_39.mp3",
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16490,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37642,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 54933,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 68881,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78027,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93496,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 104542,
+      "verseStart": 8
+    }
+  ]
+}

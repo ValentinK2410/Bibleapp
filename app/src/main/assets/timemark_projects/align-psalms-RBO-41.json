@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-RBO-41",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 41,
+  "title": "Псалтирь 41 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_41.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10307,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16511,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24056,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31261,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43649,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 55477,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63742,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 71267,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 80213,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 89039,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 96724,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

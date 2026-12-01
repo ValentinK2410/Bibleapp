@@ -1,0 +1,127 @@
+{
+  "id": "gh_podstr_genesis_35",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 35,
+  "title": "Бытие 35 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_35.mp3",
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18392,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32442,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44730,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58099,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69126,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77772,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88339,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 100127,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106912,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120521,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 133470,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 145598,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 149580,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164651,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 172696,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 182803,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 191729,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 200315,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 207479,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 216866,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 222810,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 237219,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 245485,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 247846,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 252189,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 261596,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 271542,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 275265,
+      "verseStart": 29
+    }
+  ]
+}

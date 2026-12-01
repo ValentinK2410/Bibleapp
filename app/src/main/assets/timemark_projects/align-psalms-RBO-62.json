@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-RBO-62",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 62,
+  "title": "Псалтирь 62 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_62.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11027,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22914,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28058,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33581,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39705,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 45568,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 50051,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 55054,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 60258,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64340,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 68923,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

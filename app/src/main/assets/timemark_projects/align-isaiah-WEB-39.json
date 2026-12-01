@@ -1,0 +1,51 @@
+{
+  "id": "align-isaiah-WEB-39",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 39,
+  "title": "Исаия 39 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2602,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13252,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31248,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43518,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 54288,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58852,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70562,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80511,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

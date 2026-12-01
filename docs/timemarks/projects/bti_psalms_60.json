@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_60",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 60,
+  "title": "Псалтирь 60 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_60.mp3",
+  "cues": [
+    {
+      "timeMs": 4204,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14032,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20618,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34130,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41757,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50104,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60853,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71162,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81451,
+      "verseStart": 9
+    }
+  ]
+}

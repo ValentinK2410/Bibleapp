@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_psalms_7",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_07.mp3",
+  "cues": [
+    {
+      "timeMs": 2982,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11268,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20594,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27999,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36045,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43970,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55918,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71149,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79194,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87920,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97727,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103551,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 109174,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116960,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 123985,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 134652,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 142357,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150823,
+      "verseStart": 18
+    }
+  ]
+}

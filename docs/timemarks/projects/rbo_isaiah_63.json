@@ -1,0 +1,87 @@
+{
+  "id": "gh_rbo_isaiah_63",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_63.mp3",
+  "cues": [
+    {
+      "timeMs": 4944,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22137,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30183,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44994,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50498,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64449,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72074,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88107,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96493,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108422,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 116708,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129918,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139305,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 144970,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 155558,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 169108,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 184439,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 199271,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 206116,
+      "verseStart": 19
+    }
+  ]
+}

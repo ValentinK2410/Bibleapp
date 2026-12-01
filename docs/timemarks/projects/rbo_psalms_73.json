@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_psalms_73",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 73,
+  "title": "Псалтирь 73 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_73.mp3",
+  "cues": [
+    {
+      "timeMs": 4783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14869,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25895,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32079,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38862,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41604,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45466,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52310,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59955,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66578,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73562,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 78365,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 83388,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 88191,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 93554,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 98657,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 104480,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 109783,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 117108,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 123171,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 129675,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 136259,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 142142,
+      "verseStart": 23
+    }
+  ]
+}

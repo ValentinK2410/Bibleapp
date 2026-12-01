@@ -303,9 +303,14 @@ def forced_align(fa, path: Path, verses: list[dict], romanize=None):
     audio = load_audio(path)
     wav = torch.from_numpy(audio.copy())[None]
     parts = []
+    # Хвост короче окна свёртки (глава почти ровно на 30 с) роняет модель.
+    min_samples = 16000
+    stops = list(range(0, wav.shape[1], FRAME_CHUNK)) + [wav.shape[1]]
+    if len(stops) >= 3 and stops[-1] - stops[-2] < min_samples:
+        stops.pop(-2)
     with torch.inference_mode():
-        for start in range(0, wav.shape[1], FRAME_CHUNK):
-            emission, _ = model(wav[:, start:start + FRAME_CHUNK])
+        for start, stop in zip(stops, stops[1:]):
+            emission, _ = model(wav[:, start:stop])
             parts.append(emission)
     emission = torch.cat(parts, 1)
     seconds_per_frame = wav.shape[1] / emission.shape[1] / 16000

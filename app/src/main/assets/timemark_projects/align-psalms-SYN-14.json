@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-SYN-14",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 14,
+  "title": "Псалтирь 14 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_14.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7706,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18553,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26839,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38087,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50496,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

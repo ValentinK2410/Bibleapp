@@ -1,0 +1,163 @@
+{
+  "id": "gh_podstr_genesis_19",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 19,
+  "title": "Бытие 19 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_19.mp3",
+  "cues": [
+    {
+      "timeMs": 2902,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16532,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34204,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44532,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55339,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64786,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70710,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74353,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 93747,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108877,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117944,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129432,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141781,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 151828,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 167299,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 182470,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 198161,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 212171,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 216274,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 234346,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 244994,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 257123,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 267730,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 276116,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 282901,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 291227,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 296851,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 304796,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 316965,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 332836,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 346986,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 357574,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 365439,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 378169,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 395861,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 408530,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 413093,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 420399,
+      "verseStart": 38
+    }
+  ]
+}

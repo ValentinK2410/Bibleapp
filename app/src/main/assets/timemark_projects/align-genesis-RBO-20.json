@@ -1,0 +1,101 @@
+{
+  "id": "align-genesis-RBO-20",
+  "translationCode": "RBO",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/01_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4563,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15071,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24457,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35505,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45172,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55399,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68168,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 83758,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 93425,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 108456,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 113479,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 121625,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 130471,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 142799,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 149324,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 156069,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 168477,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 177724,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

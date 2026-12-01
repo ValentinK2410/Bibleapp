@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-GRK-15",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 15,
+  "title": "Исаия 15 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4183,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13188,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24376,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32921,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42807,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56276,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64521,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70145,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 78730,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_psalms_57",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 57,
+  "title": "Псалтирь 57 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_57.mp3",
+  "cues": [
+    {
+      "timeMs": 3763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12490,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22858,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32885,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43393,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51599,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60246,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69713,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83524,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94752,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106702,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117550,
+      "verseStart": 12
+    }
+  ]
+}

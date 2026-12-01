@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_psalms_22",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 22,
+  "title": "Псалтирь 22 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_22.mp3",
+  "cues": [
+    {
+      "timeMs": 3522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10367,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15590,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22495,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34482,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43128,
+      "verseStart": 6
+    }
+  ]
+}

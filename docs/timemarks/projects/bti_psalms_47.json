@@ -1,0 +1,71 @@
+{
+  "id": "gh_bti_psalms_47",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 47,
+  "title": "Псалтирь 47 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_47.mp3",
+  "cues": [
+    {
+      "timeMs": 3262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10546,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19852,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34341,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40605,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47329,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57655,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64599,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70743,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87953,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96078,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106865,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 116090,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 123154,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 133221,
+      "verseStart": 15
+    }
+  ]
+}

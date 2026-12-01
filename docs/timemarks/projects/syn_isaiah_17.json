@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_isaiah_17",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 17,
+  "title": "Исаия 17 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_17.mp3",
+  "cues": [
+    {
+      "timeMs": 5824,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17213,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26380,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40870,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49617,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60445,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75916,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 86904,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 99874,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110402,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125933,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 145068,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 158417,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 171187,
+      "verseStart": 14
+    }
+  ]
+}

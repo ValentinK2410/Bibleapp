@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_64",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 64,
+  "title": "Псалтирь 64 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_64.mp3",
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12969,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25698,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31622,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39508,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55219,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70710,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79216,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86881,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100671,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 122366,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 134675,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 143381,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 151227,
+      "verseStart": 14
+    }
+  ]
+}

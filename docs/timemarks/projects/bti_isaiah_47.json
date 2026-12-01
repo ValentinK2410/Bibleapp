@@ -1,0 +1,71 @@
+{
+  "id": "gh_bti_isaiah_47",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 47,
+  "title": "Исаия 47 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_47.mp3",
+  "cues": [
+    {
+      "timeMs": 3923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 27739,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40888,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56319,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 65245,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76193,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 98068,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 113979,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 138416,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 161692,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 183127,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 199619,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 218552,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 238546,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 259580,
+      "verseStart": 15
+    }
+  ]
+}

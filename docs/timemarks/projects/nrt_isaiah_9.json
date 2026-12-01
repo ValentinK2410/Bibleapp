@@ -1,0 +1,95 @@
+{
+  "id": "gh_nrt_isaiah_9",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 9,
+  "title": "Исаия 9 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_09.mp3",
+  "cues": [
+    {
+      "timeMs": 8766,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21434,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31320,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42067,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53014,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64261,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82793,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 109931,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 115635,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 124500,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 133486,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 140170,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 154500,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161644,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 170250,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 177454,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 185760,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 205673,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 217660,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 226126,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 238534,
+      "verseStart": 21
+    }
+  ]
+}

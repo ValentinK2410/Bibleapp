@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-NRT-06",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 6,
+  "title": "Исаия 6 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7926,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21075,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34644,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46232,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 53377,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 70029,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 79375,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 91704,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 105654,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 118823,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 137596,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 155908,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 162613,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "align-isaiah-BTI-30",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 30,
+  "title": "Исаия 30 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4103,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23616,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 38105,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 50093,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57238,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 72688,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 109713,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 124322,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 141494,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 155703,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 174075,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 185123,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 203835,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 221387,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 245382,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 274782,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 298398,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 320252,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 346029,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 368744,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 386716,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 402587,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 423360,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 438971,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 452780,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 470752,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 493767,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 512239,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 532272,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 552586,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 569517,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 577642,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 594213,
+      "verseStart": 33,
+      "attachments": []
+    }
+  ]
+}

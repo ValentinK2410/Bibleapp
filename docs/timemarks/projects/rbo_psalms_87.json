@@ -1,0 +1,87 @@
+{
+  "id": "gh_rbo_psalms_87",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 87,
+  "title": "Псалтирь 87 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_87.mp3",
+  "cues": [
+    {
+      "timeMs": 4984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17172,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22456,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28240,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32683,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37166,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46492,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51556,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58261,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65245,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 72791,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 81777,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 87041,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 92665,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 98288,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 103712,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 110697,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 116501,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 122785,
+      "verseStart": 19
+    }
+  ]
+}

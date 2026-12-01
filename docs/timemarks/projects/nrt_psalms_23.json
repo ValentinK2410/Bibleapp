@@ -1,0 +1,51 @@
+{
+  "id": "gh_nrt_psalms_23",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 23,
+  "title": "Псалтирь 23 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_23.mp3",
+  "cues": [
+    {
+      "timeMs": 3383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12010,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15853,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21017,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29304,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35289,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42395,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 49660,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58428,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65633,
+      "verseStart": 10
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-WEB-124",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 124,
+  "title": "Псалтирь 124 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_124.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3323,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8967,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13711,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18595,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 23459,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 28643,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 33787,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 41734,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

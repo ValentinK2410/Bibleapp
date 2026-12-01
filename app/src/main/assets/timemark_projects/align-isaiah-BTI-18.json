@@ -1,0 +1,46 @@
+{
+  "id": "align-isaiah-BTI-18",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4964,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13290,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40370,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 57283,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 80060,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 95411,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 112804,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

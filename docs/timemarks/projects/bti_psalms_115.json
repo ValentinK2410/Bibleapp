@@ -1,0 +1,51 @@
+{
+  "id": "gh_bti_psalms_115",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 115,
+  "title": "Псалтирь 115 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_115.mp3",
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15453,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23279,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32186,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41694,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48860,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55005,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67776,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75762,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82928,
+      "verseStart": 10
+    }
+  ]
+}

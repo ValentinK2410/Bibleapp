@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_psalms_140",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 140,
+  "title": "Псалтирь 140 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_140.mp3",
+  "cues": [
+    {
+      "timeMs": 3923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13751,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21697,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26841,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33346,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47878,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54082,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61728,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68354,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 72137,
+      "verseStart": 10
+    }
+  ]
+}

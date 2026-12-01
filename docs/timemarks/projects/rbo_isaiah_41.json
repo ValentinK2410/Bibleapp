@@ -1,0 +1,127 @@
+{
+  "id": "gh_rbo_isaiah_41",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 41,
+  "title": "Исаия 41 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_41.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14190,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28900,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34484,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48153,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55338,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59721,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70128,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76813,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87100,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96887,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 104032,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 112277,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119062,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 129229,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137635,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 148422,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 159850,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 171378,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 180684,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 190371,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 198397,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 212626,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 222213,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 229938,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 241406,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 255656,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 261420,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 269786,
+      "verseStart": 29
+    }
+  ]
+}

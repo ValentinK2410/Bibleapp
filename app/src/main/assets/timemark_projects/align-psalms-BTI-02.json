@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-BTI-02",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_02.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11470,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20877,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27543,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37851,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46098,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54845,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65834,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75983,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85671,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 91956,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 101344,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

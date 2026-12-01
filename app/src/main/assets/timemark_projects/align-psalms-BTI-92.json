@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-BTI-92",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 92,
+  "title": "Псалтирь 92 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_92.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22656,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32002,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41108,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55538,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

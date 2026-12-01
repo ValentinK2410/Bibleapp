@@ -1,0 +1,131 @@
+{
+  "id": "align-isaiah-BTI-66",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 66,
+  "title": "Исаия 66 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_66.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5364,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 27259,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 52116,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 94085,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 122845,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 151524,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 169677,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 181485,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 204661,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 225295,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 237323,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 251873,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 277171,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 292621,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 314296,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 331528,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 347439,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 367573,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 382003,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 414025,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 446407,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 456754,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 476288,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 493300,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}

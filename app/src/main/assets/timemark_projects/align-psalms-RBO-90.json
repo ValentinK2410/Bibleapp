@@ -1,0 +1,91 @@
+{
+  "id": "align-psalms-RBO-90",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 90,
+  "title": "Псалтирь 90 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_90.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4483,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11449,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18414,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23758,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33885,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38149,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 43353,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51739,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59665,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 66990,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 71614,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 77318,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 82302,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 90768,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 98114,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 105979,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

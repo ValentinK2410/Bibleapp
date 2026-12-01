@@ -1,0 +1,79 @@
+{
+  "id": "gh_web_psalms_59",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 59,
+  "title": "Псалтирь 59 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_59.mp3",
+  "cues": [
+    {
+      "timeMs": 2342,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7385,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11268,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19414,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25918,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36326,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41169,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47814,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52997,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 58441,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 64906,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 72611,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 80597,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 90364,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 96408,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 102612,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 111799,
+      "verseStart": 17
+    }
+  ]
+}

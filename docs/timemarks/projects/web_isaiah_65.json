@@ -1,0 +1,111 @@
+{
+  "id": "gh_web_isaiah_65",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 65,
+  "title": "Исаия 65 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_65.mp3",
+  "cues": [
+    {
+      "timeMs": 2862,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16551,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23516,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32902,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42349,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55297,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63043,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77532,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90721,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 101949,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 111996,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125124,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 140095,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154284,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 163690,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 171916,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 187146,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 195552,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 205779,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 214585,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 229115,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 235259,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 247927,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 256393,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 263538,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_psalms_39",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 39,
+  "title": "Псалтирь 39 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_39.mp3",
+  "cues": [
+    {
+      "timeMs": 4904,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8506,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16312,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27219,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38287,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45753,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60783,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69069,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76054,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83079,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91826,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 102593,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110439,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121067,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 127431,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135977,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 142742,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 154070,
+      "verseStart": 18
+    }
+  ]
+}

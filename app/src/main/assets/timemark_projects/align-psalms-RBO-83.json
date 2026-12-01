@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-RBO-83",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 83,
+  "title": "Псалтирь 83 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_83.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5024,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11028,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14791,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23878,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34366,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42232,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46936,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54682,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 60366,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 69493,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 74277,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 83924,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 94172,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

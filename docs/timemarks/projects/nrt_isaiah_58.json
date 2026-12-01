@@ -1,0 +1,67 @@
+{
+  "id": "gh_nrt_isaiah_58",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 58,
+  "title": "Исаия 58 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_58.mp3",
+  "cues": [
+    {
+      "timeMs": 7466,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21216,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37428,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53621,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 67791,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 83944,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 96433,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 108382,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 120952,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 134902,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 147132,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 161723,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 173051,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 196169,
+      "verseStart": 14
+    }
+  ]
+}

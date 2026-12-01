@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-RBO-20",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4684,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13150,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25699,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35707,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 48997,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56863,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

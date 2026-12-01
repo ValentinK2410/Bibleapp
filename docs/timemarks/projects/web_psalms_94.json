@@ -1,0 +1,103 @@
+{
+  "id": "gh_web_psalms_94",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 94,
+  "title": "Псалтирь 94 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_94.mp3",
+  "cues": [
+    {
+      "timeMs": 2682,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10387,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16071,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20974,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29340,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34984,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39427,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45872,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53477,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 63183,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 72470,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 76993,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 81736,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 88021,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 93204,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 100449,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 109195,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 116160,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 122004,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 128088,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 134593,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 141277,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 147201,
+      "verseStart": 23
+    }
+  ]
+}

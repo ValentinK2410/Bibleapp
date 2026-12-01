@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_64",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 64,
+  "title": "Псалтирь 64 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_64.mp3",
+  "cues": [
+    {
+      "timeMs": 5104,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9567,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15952,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21436,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27040,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39049,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50157,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54500,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59784,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67510,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77857,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 84702,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 91007,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 96331,
+      "verseStart": 14
+    }
+  ]
+}

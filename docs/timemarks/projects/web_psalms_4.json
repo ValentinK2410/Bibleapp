@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_4",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 4,
+  "title": "Псалтирь 4 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_04.mp3",
+  "cues": [
+    {
+      "timeMs": 2142,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11609,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22658,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29984,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38891,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43474,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51801,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58206,
+      "verseStart": 8
+    }
+  ]
+}

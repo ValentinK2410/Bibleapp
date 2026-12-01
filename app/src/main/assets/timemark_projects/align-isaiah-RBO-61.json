@@ -1,0 +1,66 @@
+{
+  "id": "align-isaiah-RBO-61",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 61,
+  "title": "Исаия 61 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/23_61.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21695,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29921,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 51576,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 64004,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71430,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 86640,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 101711,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 113419,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 128249,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 143820,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

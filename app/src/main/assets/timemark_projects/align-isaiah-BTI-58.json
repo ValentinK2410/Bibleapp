@@ -1,0 +1,81 @@
+{
+  "id": "align-isaiah-BTI-58",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 58,
+  "title": "Исаия 58 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_58.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3823,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 25917,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 47951,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 67824,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 84395,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 108031,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 128584,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 147877,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 168170,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 194427,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 216602,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 239957,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 265814,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 292692,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

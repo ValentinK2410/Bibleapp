@@ -1,0 +1,35 @@
+{
+  "id": "gh_syn_isaiah_4",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_04.mp3",
+  "cues": [
+    {
+      "timeMs": 5744,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26579,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37746,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 51156,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 63244,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 85199,
+      "verseStart": 6
+    }
+  ]
+}

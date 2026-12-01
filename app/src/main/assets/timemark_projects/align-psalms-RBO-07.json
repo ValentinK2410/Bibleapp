@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-RBO-07",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_07.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3663,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13109,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21175,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 28981,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35926,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39869,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 51517,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61424,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68169,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 77415,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 87142,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92246,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 96849,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 101473,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 106956,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 112881,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 117584,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 123288,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

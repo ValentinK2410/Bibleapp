@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_isaiah_48",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 48,
+  "title": "Исаия 48 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_48.mp3",
+  "cues": [
+    {
+      "timeMs": 8246,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 27458,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37165,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 50473,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59920,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76471,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91361,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 102868,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 115517,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 124883,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 133408,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 153482,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 165930,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 177998,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 194129,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 204255,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 220826,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 238358,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 249265,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 263274,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 281867,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 294375,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gh_rbo_psalms_90",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 90,
+  "title": "Псалтирь 90 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_90.mp3",
+  "cues": [
+    {
+      "timeMs": 4483,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11449,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18414,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23758,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33885,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38149,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43353,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51739,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59665,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66990,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71614,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 77318,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82302,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 90768,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 98114,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 105979,
+      "verseStart": 16
+    }
+  ]
+}

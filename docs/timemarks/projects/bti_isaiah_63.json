@@ -1,0 +1,87 @@
+{
+  "id": "gh_bti_isaiah_63",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_63.mp3",
+  "cues": [
+    {
+      "timeMs": 5244,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 30961,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40948,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 64885,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 76033,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 99589,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 111577,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 133132,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 144820,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 168797,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 186569,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 210225,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 224175,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 236063,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 256677,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 276891,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 301549,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 323924,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 332830,
+      "verseStart": 19
+    }
+  ]
+}

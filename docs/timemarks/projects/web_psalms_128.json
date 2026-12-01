@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_128",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 128,
+  "title": "Псалтирь 128 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_128.mp3",
+  "cues": [
+    {
+      "timeMs": 2763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12712,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21680,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27226,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34132,
+      "verseStart": 6
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-112",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 112,
+  "title": "Псалтирь 112 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_112.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4743,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10366,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14789,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18691,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24534,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 29457,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 34340,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 39123,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 43546,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

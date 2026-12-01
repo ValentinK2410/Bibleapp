@@ -1,0 +1,91 @@
+{
+  "id": "gh_podstr_genesis_23",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 23,
+  "title": "Бытие 23 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "01_23.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13550,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25620,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32064,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40871,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45334,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60966,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66871,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79220,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92430,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105460,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 120392,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124675,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 138926,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 142849,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155358,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 168968,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183539,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 191586,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 203034,
+      "verseStart": 20
+    }
+  ]
+}

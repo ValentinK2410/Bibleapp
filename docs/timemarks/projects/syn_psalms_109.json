@@ -1,0 +1,39 @@
+{
+  "id": "gh_syn_psalms_109",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 109,
+  "title": "Псалтирь 109 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_109.mp3",
+  "cues": [
+    {
+      "timeMs": 7164,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19012,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26196,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38484,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46789,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53853,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62558,
+      "verseStart": 7
+    }
+  ]
+}

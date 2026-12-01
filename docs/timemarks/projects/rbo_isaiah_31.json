@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_isaiah_31",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_31.mp3",
+  "cues": [
+    {
+      "timeMs": 5043,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20934,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33303,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 49914,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 68346,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 77473,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 82876,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90541,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 102369,
+      "verseStart": 9
+    }
+  ]
+}

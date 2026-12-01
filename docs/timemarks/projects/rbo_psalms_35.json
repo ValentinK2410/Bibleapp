@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_psalms_35",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 35,
+  "title": "Псалтирь 35 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_35.mp3",
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9826,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16090,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22014,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27977,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35342,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41085,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50051,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56715,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 62579,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68822,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 75567,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 81230,
+      "verseStart": 13
+    }
+  ]
+}

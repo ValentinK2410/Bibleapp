@@ -1,0 +1,35 @@
+{
+  "id": "gh_podstr_isaiah_4",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_04.mp3",
+  "cues": [
+    {
+      "timeMs": 5045,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17336,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26444,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35733,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45442,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58354,
+      "verseStart": 6
+    }
+  ]
+}

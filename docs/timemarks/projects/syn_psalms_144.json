@@ -1,0 +1,95 @@
+{
+  "id": "gh_syn_psalms_144",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 144,
+  "title": "Псалтирь 144 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_144.mp3",
+  "cues": [
+    {
+      "timeMs": 11148,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20915,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28881,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36086,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42951,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51958,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60484,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67409,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73653,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80298,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88704,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 95669,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 105897,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 113923,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 120948,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 128853,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 135018,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 141763,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 150809,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 158935,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 166421,
+      "verseStart": 21
+    }
+  ]
+}

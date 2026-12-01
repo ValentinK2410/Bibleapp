@@ -1,0 +1,35 @@
+{
+  "id": "gh_syn_psalms_125",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 125,
+  "title": "Псалтирь 125 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_125.mp3",
+  "cues": [
+    {
+      "timeMs": 9364,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17088,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29513,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34976,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41399,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45921,
+      "verseStart": 6
+    }
+  ]
+}

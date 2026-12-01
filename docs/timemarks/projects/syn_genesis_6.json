@@ -1,0 +1,99 @@
+{
+  "id": "gh_syn_genesis_6",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 6,
+  "title": "Бытие 6 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "01_06.mp3",
+  "cues": [
+    {
+      "timeMs": 7645,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13729,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24856,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39786,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56756,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68204,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76189,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 96562,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101565,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 113153,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119517,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126821,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136708,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 152418,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164405,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 176033,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192003,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 207633,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 222723,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 238173,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 254523,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 265310,
+      "verseStart": 22
+    }
+  ]
+}

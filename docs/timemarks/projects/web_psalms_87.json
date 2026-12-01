@@ -1,0 +1,39 @@
+{
+  "id": "gh_web_psalms_87",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 87,
+  "title": "Псалтирь 87 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_87.mp3",
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5383,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 9866,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 15349,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25976,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33600,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40445,
+      "verseStart": 7
+    }
+  ]
+}

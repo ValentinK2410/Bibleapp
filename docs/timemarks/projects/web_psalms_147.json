@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_psalms_147",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 147,
+  "title": "Псалтирь 147 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_147.mp3",
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10808,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16713,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21256,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26901,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32825,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38350,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43674,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 51099,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 57464,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 63929,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 71515,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 76139,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 82444,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 87568,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 93352,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 98836,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 105762,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 114328,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 120253,
+      "verseStart": 20
+    }
+  ]
+}

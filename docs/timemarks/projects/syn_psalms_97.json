@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_97",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 97,
+  "title": "Псалтирь 97 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_97.mp3",
+  "cues": [
+    {
+      "timeMs": 7087,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21780,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29327,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42459,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50987,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57813,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64239,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71566,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76971,
+      "verseStart": 9
+    }
+  ]
+}

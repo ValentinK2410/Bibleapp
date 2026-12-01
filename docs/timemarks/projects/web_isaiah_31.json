@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_isaiah_31",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_31.mp3",
+  "cues": [
+    {
+      "timeMs": 2362,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16291,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28478,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42527,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61319,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71206,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76009,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85155,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 97102,
+      "verseStart": 9
+    }
+  ]
+}

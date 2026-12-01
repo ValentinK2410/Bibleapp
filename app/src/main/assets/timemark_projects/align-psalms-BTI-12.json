@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-BTI-12",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3243,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9908,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20377,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33988,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45177,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54965,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

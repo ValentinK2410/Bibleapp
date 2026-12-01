@@ -1,0 +1,71 @@
+{
+  "id": "align-isaiah-GRK-62",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 62,
+  "title": "Исаия 62 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_62.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5424,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15752,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24859,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31363,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44613,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53220,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65869,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 72834,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 84783,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 94350,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 104938,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 115386,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

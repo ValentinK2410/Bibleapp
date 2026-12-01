@@ -1,0 +1,131 @@
+{
+  "id": "gh_podstr_isaiah_5",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 5,
+  "title": "Исаия 5 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_05.mp3",
+  "cues": [
+    {
+      "timeMs": 4003,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11769,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24958,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30763,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39209,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48736,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59243,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71913,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82480,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91247,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99873,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106658,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117046,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125232,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135599,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 141423,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147648,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 153292,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 159256,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 168523,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 178470,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 183054,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 188458,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 194002,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 212535,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 228227,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 236153,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 244959,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 255407,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 264794,
+      "verseStart": 30
+    }
+  ]
+}

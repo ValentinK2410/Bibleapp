@@ -1,0 +1,76 @@
+{
+  "id": "align-psalms-SYN-29",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 29,
+  "title": "Псалтирь 29 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_29.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3743,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13571,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22819,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29465,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37551,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44137,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56307,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62252,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 73201,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 78405,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 87253,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 93198,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 104127,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

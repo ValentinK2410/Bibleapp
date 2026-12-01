@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-WEB-58",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 58,
+  "title": "Псалтирь 58 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_58.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2281,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8705,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13969,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21113,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27077,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 31900,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37743,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46488,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 55294,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 62638,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 69342,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

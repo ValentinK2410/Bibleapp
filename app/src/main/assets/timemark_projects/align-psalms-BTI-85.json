@@ -1,0 +1,96 @@
+{
+  "id": "align-psalms-BTI-85",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 85,
+  "title": "Псалтирь 85 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_85.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4823,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20453,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35643,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43408,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51934,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 65202,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 73207,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 81012,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88837,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 100725,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 112613,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 131725,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 141932,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 152598,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 167388,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 184419,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 199369,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

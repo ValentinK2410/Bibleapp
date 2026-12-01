@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_59",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 59,
+  "title": "Псалтирь 59 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_59.mp3",
+  "cues": [
+    {
+      "timeMs": 4583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14871,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27820,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38047,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48635,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58942,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71091,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83940,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98550,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108757,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 124809,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131333,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139559,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 146644,
+      "verseStart": 14
+    }
+  ]
+}

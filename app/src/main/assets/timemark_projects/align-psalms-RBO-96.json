@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-RBO-96",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 96,
+  "title": "Псалтирь 96 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_96.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11627,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19692,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24515,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30358,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 35801,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41905,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 51551,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59135,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 65479,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 75105,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 81089,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-SYN-27",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 27,
+  "title": "Псалтирь 27 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_27.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7826,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21315,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 31122,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 41649,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 53157,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 64265,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 69729,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 84919,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 92365,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-genesis-GRK-20",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/01_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1881,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11548,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22036,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34304,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43050,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54038,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71070,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 88382,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 98329,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 116182,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 122166,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 133494,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 141720,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 156730,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 165436,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 172201,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 185951,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 195717,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

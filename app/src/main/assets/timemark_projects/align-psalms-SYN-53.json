@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-SYN-53",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 53,
+  "title": "Псалтирь 53 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_53.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3083,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7927,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17255,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24581,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30466,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38853,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 44658,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 52004,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 59611,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

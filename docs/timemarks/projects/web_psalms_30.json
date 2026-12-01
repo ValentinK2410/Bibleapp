@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_30",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 30,
+  "title": "Псалтирь 30 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_30.mp3",
+  "cues": [
+    {
+      "timeMs": 2122,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9787,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14030,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24397,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30141,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44091,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50415,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61563,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 67727,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78054,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85719,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94205,
+      "verseStart": 12
+    }
+  ]
+}

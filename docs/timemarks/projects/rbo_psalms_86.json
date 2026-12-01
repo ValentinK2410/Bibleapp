@@ -1,0 +1,39 @@
+{
+  "id": "gh_rbo_psalms_86",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 86,
+  "title": "Псалтирь 86 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_86.mp3",
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9226,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17131,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22214,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32580,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40485,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47430,
+      "verseStart": 7
+    }
+  ]
+}

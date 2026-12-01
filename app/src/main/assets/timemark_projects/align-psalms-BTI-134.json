@@ -1,0 +1,116 @@
+{
+  "id": "align-psalms-BTI-134",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 134,
+  "title": "Псалтирь 134 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_134.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5403,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16310,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25196,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36763,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45809,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54494,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65981,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 81571,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88896,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 101544,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 109268,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 120235,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 131923,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 142970,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 152636,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 162202,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 172808,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 184295,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 196563,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 205809,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 220418,
+      "verseStart": 21,
+      "attachments": []
+    }
+  ]
+}

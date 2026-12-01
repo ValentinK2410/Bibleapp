@@ -1,0 +1,96 @@
+{
+  "id": "align-isaiah-WEB-34",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12389,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21775,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29981,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43911,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 53077,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68888,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 78515,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 85319,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 93385,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 104993,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 116961,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 124006,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 134353,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 147022,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 158690,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 170939,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_isaiah_51",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 51,
+  "title": "Исаия 51 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_51.mp3",
+  "cues": [
+    {
+      "timeMs": 4703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15770,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28239,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45110,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55076,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68265,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 92461,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 105149,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 118398,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 131726,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 142353,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 157563,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 166029,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 182860,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 191085,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 201652,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 214521,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 230071,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 240297,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 251625,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 264813,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 268856,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 285807,
+      "verseStart": 23
+    }
+  ]
+}

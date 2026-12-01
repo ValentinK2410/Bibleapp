@@ -1,0 +1,123 @@
+{
+  "id": "gh_bti_psalms_34",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 34,
+  "title": "Псалтирь 34 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_34.mp3",
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16952,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22776,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36286,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48955,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55760,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65246,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75253,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90804,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98930,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117964,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125209,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132294,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 146524,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 157111,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 171402,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 178967,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 193377,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 202604,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 211970,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 220496,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 230704,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238229,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 247515,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 256042,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 267950,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 281279,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 297511,
+      "verseStart": 28
+    }
+  ]
+}

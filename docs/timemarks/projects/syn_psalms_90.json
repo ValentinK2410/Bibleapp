@@ -1,0 +1,75 @@
+{
+  "id": "gh_syn_psalms_90",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 90,
+  "title": "Псалтирь 90 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_90.mp3",
+  "cues": [
+    {
+      "timeMs": 5203,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13388,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25036,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30939,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43307,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48410,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53974,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62179,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68843,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 79510,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85754,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94860,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 101144,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 108728,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 121656,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 132063,
+      "verseStart": 16
+    }
+  ]
+}

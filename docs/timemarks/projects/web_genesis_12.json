@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_genesis_12",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 12,
+  "title": "Бытие 12 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_12.mp3",
+  "cues": [
+    {
+      "timeMs": 2662,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11427,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19332,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28778,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38905,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55475,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62419,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71685,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84694,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88436,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95781,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 104766,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113972,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122117,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 128261,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135606,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 146152,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 152496,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 160201,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 169907,
+      "verseStart": 20
+    }
+  ]
+}

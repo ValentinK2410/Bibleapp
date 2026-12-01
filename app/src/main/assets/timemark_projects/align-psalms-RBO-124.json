@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-RBO-124",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 124,
+  "title": "Псалтирь 124 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_124.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13930,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22076,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31002,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36026,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

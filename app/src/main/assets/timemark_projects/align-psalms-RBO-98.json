@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-98",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 98,
+  "title": "Псалтирь 98 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_98.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12788,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17511,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24015,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 33100,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 40825,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 51651,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 58355,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 66721,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

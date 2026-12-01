@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-WEB-52",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 52,
+  "title": "Псалтирь 52 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_52.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2822,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9887,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16311,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23536,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28759,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39266,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 44069,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 55016,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 62381,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

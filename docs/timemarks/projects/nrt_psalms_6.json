@@ -1,0 +1,55 @@
+{
+  "id": "gh_nrt_psalms_6",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_06.mp3",
+  "cues": [
+    {
+      "timeMs": 3183,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11609,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17353,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26461,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34507,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40952,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 47137,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55523,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61408,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68033,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73237,
+      "verseStart": 11
+    }
+  ]
+}

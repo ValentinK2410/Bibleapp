@@ -1,0 +1,95 @@
+{
+  "id": "gh_podstr_isaiah_26",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 26,
+  "title": "Исаия 26 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_26.mp3",
+  "cues": [
+    {
+      "timeMs": 5383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13989,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18391,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23094,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28618,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38604,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43167,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 49811,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57015,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68142,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 77048,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 86153,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 91277,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 98461,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 107026,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 114071,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 122656,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 130141,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 138546,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 150593,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 160460,
+      "verseStart": 21
+    }
+  ]
+}

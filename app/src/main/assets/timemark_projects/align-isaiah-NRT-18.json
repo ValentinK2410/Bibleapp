@@ -1,0 +1,46 @@
+{
+  "id": "align-isaiah-NRT-18",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7486,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12970,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 37209,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 53762,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 67092,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 79141,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 92231,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

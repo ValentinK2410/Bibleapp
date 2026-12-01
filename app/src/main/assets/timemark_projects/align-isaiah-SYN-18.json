@@ -1,0 +1,46 @@
+{
+  "id": "align-isaiah-SYN-18",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 18,
+  "title": "Исаия 18 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/23_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5403,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11647,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33180,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46448,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 60456,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74284,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 86512,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

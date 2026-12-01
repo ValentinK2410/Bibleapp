@@ -1,0 +1,91 @@
+{
+  "id": "gh_syn_psalms_65",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 65,
+  "title": "Псалтирь 65 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_65.mp3",
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14909,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22333,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33520,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41845,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49710,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59035,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69001,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76526,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83110,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89654,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94857,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104643,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 111987,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 118131,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 128057,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 138803,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 146028,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 152792,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 159015,
+      "verseStart": 20
+    }
+  ]
+}

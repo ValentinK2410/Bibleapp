@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-SYN-19",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 19,
+  "title": "Псалтирь 19 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_19.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3983,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10848,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20556,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27682,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36849,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43734,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56764,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70795,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 80022,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86007,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

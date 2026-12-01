@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_124",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 124,
+  "title": "Псалтирь 124 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_124.mp3",
+  "cues": [
+    {
+      "timeMs": 3323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8967,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13711,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 18595,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23459,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28643,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33787,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 41734,
+      "verseStart": 8
+    }
+  ]
+}

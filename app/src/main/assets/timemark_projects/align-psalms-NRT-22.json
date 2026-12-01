@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-NRT-22",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 22,
+  "title": "Псалтирь 22 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_22.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3522,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10367,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15590,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 22495,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34482,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 43128,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

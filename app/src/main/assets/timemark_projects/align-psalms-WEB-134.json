@@ -1,0 +1,26 @@
+{
+  "id": "align-psalms-WEB-134",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 134,
+  "title": "Псалтирь 134 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_134.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2862,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9247,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14030,
+      "verseStart": 3,
+      "attachments": []
+    }
+  ]
+}

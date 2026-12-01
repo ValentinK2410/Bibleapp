@@ -1,0 +1,31 @@
+{
+  "id": "gh_bti_psalms_99",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 99,
+  "title": "Псалтирь 99 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_99.mp3",
+  "cues": [
+    {
+      "timeMs": 3563,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14712,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22999,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38752,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51462,
+      "verseStart": 5
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_129",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 129,
+  "title": "Псалтирь 129 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_129.mp3",
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8104,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14087,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20631,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25113,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29575,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 34578,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 40821,
+      "verseStart": 8
+    }
+  ]
+}

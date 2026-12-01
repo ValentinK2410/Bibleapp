@@ -1,0 +1,171 @@
+{
+  "id": "gh_nrt_psalms_36",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 36,
+  "title": "Псалтирь 36 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_36.mp3",
+  "cues": [
+    {
+      "timeMs": 3782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12508,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17691,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23355,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27878,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34002,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40106,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51273,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58258,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 63961,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 69645,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 74568,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 80232,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 85535,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 95562,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 101265,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 106268,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 112492,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 118276,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 123099,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 130984,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 137068,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 142852,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 148696,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 154179,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 162345,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 168088,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 173752,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 184239,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 189002,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 194445,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 199589,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 204172,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 209555,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 218701,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 223364,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 228287,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 235712,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 240695,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 246179,
+      "verseStart": 40
+    }
+  ]
+}

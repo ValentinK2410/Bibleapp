@@ -1,0 +1,91 @@
+{
+  "id": "align-isaiah-WEB-11",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2882,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9246,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19293,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 29099,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42368,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49072,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60600,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 68785,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76090,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85016,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 94742,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 113094,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 122920,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 131926,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 144274,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 155562,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

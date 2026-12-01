@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_24",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 24,
+  "title": "Псалтирь 24 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_24.mp3",
+  "cues": [
+    {
+      "timeMs": 2242,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7406,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11789,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17614,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 24599,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 30544,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37730,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 46417,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 52902,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 60888,
+      "verseStart": 10
+    }
+  ]
+}

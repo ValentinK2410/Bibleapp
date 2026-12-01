@@ -1,0 +1,79 @@
+{
+  "id": "gh_web_psalms_45",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 45,
+  "title": "Псалтирь 45 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_45.mp3",
+  "cues": [
+    {
+      "timeMs": 2061,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12208,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20414,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25858,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35424,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42709,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50715,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60201,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68807,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77313,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85759,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92924,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 100449,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106313,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 113938,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 119742,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 126807,
+      "verseStart": 17
+    }
+  ]
+}

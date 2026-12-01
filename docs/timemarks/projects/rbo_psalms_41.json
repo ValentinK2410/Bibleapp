@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_41",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 41,
+  "title": "Псалтирь 41 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_41.mp3",
+  "cues": [
+    {
+      "timeMs": 4683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10307,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16511,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24056,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31261,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43649,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55477,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63742,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71267,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 80213,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89039,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96724,
+      "verseStart": 12
+    }
+  ]
+}

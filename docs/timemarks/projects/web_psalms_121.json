@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_121",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 121,
+  "title": "Псалтирь 121 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_121.mp3",
+  "cues": [
+    {
+      "timeMs": 2281,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6824,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11287,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16470,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 21112,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 25955,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 30438,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 36121,
+      "verseStart": 8
+    }
+  ]
+}

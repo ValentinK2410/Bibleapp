@@ -1,0 +1,95 @@
+{
+  "id": "gh_syn_psalms_76",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 76,
+  "title": "Псалтирь 76 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_76.mp3",
+  "cues": [
+    {
+      "timeMs": 3583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15931,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25257,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37926,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44851,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50975,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55999,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63984,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 70749,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78974,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 86480,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94845,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 101530,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 108275,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 116320,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 123605,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 130030,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 138115,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 145460,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 155807,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 164233,
+      "verseStart": 21
+    }
+  ]
+}

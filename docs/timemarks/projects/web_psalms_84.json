@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_psalms_84",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 84,
+  "title": "Псалтирь 84 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_84.mp3",
+  "cues": [
+    {
+      "timeMs": 2942,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6605,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14171,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24418,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30083,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34906,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41191,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 47676,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 54681,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 59925,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 68691,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 77958,
+      "verseStart": 12
+    }
+  ]
+}

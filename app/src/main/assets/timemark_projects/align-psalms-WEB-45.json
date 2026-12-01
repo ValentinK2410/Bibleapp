@@ -1,0 +1,96 @@
+{
+  "id": "align-psalms-WEB-45",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 45,
+  "title": "Псалтирь 45 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_45.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2061,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12208,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20414,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25858,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35424,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42709,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 50715,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 60201,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68807,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 77313,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 85759,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92924,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 100449,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 106313,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 113938,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 119742,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 126807,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

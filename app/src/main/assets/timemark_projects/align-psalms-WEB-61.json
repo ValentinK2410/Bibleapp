@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-WEB-61",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 61,
+  "title": "Псалтирь 61 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_61.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1821,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5323,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12828,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17511,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24535,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30939,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 36083,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 42587,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

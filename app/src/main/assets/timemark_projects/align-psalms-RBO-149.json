@@ -1,0 +1,56 @@
+{
+  "id": "align-psalms-RBO-149",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 149,
+  "title": "Псалтирь 149 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_149.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4482,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11806,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18989,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24112,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30095,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34997,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 39459,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 42341,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 46683,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

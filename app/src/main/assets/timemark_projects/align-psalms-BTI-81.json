@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-BTI-81",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 81,
+  "title": "Псалтирь 81 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_81.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17151,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25457,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36264,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44709,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58118,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 67044,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 74849,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

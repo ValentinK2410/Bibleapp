@@ -1,0 +1,41 @@
+{
+  "id": "align-psalms-WEB-23",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 23,
+  "title": "Псалтирь 23 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_23.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1921,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5384,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 10888,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 17592,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28640,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 37246,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

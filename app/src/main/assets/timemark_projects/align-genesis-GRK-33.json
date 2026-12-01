@@ -1,0 +1,111 @@
+{
+  "id": "align-genesis-GRK-33",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 33,
+  "title": "Бытие 33 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/01_33.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4163,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16371,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26658,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 34543,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43369,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 56158,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 63143,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71008,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79033,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85097,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 99447,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 111915,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 116799,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 128987,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 144157,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 154544,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 159327,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 169094,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 178961,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 189207,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

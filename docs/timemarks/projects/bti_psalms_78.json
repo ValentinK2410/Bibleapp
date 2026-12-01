@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_psalms_78",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 78,
+  "title": "Псалтирь 78 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_78.mp3",
+  "cues": [
+    {
+      "timeMs": 3522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20714,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30800,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 39666,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49252,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61740,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72848,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 81153,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94762,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109472,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 129064,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139071,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150819,
+      "verseStart": 13
+    }
+  ]
+}

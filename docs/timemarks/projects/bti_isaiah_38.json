@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_isaiah_38",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 38,
+  "title": "Исаия 38 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_38.mp3",
+  "cues": [
+    {
+      "timeMs": 3903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 30100,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38986,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 58339,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62202,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 87198,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 119360,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 125884,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 152021,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 164510,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 178719,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 196131,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 226391,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 243202,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 260194,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 277405,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 291114,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 308025,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 322135,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 343029,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 353896,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 356258,
+      "verseStart": 22
+    }
+  ]
+}

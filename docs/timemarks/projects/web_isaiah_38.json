@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_isaiah_38",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 38,
+  "title": "Исаия 38 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_38.mp3",
+  "cues": [
+    {
+      "timeMs": 3042,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15471,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19294,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32883,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35945,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48154,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54398,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60362,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77154,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82958,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90723,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 98869,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114180,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122966,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135054,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 146282,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156910,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 168918,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 177964,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 187371,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 197618,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 205504,
+      "verseStart": 22
+    }
+  ]
+}

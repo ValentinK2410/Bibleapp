@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-SYN-62",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 62,
+  "title": "Псалтирь 62 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_62.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3082,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18114,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35188,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43414,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51340,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58686,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 67012,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75359,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 81744,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 88429,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 96115,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 101840,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

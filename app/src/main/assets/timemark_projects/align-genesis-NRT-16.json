@@ -1,0 +1,91 @@
+{
+  "id": "align-genesis-NRT-16",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 16,
+  "title": "Бытие 16 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/01_16.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2421,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9606,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20813,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31159,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38783,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52552,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 63318,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 70882,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79848,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86072,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 93996,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 105843,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 117190,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 127436,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 135701,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 142205,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

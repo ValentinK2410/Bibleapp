@@ -1,0 +1,59 @@
+{
+  "id": "gh_podstr_isaiah_25",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_25.mp3",
+  "cues": [
+    {
+      "timeMs": 6104,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14631,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22336,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28281,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38488,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48675,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59944,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68710,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82460,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93348,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 100933,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 108739,
+      "verseStart": 12
+    }
+  ]
+}

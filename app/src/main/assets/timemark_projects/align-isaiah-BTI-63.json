@@ -1,0 +1,106 @@
+{
+  "id": "align-isaiah-BTI-63",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 63,
+  "title": "Исаия 63 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_63.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5244,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 30961,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40948,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 64885,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 76033,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 99589,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 111577,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 133132,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 144820,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 168797,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 186569,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 210225,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 224175,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 236063,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 256677,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 276891,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 301549,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 323924,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 332830,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

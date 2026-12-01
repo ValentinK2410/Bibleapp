@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_63",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 63,
+  "title": "Псалтирь 63 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_63.mp3",
+  "cues": [
+    {
+      "timeMs": 4403,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10947,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21693,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28077,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35622,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45088,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56455,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71664,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77248,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91116,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103964,
+      "verseStart": 11
+    }
+  ]
+}

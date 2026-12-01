@@ -1,0 +1,43 @@
+{
+  "id": "gh_web_psalms_114",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 114,
+  "title": "Псалтирь 114 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_114.mp3",
+  "cues": [
+    {
+      "timeMs": 2262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8468,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12791,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 16815,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 22260,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 29086,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35992,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 41196,
+      "verseStart": 8
+    }
+  ]
+}

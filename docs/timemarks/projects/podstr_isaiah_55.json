@@ -1,0 +1,63 @@
+{
+  "id": "gh_podstr_isaiah_55",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_55.mp3",
+  "cues": [
+    {
+      "timeMs": 3562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16471,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27778,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37844,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42748,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56777,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61800,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72687,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 79291,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88377,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104427,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115334,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127002,
+      "verseStart": 13
+    }
+  ]
+}

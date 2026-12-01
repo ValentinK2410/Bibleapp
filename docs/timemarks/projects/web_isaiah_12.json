@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_isaiah_12",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 12,
+  "title": "Исаия 12 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_12.mp3",
+  "cues": [
+    {
+      "timeMs": 2141,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10786,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22393,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26956,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36141,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41784,
+      "verseStart": 6
+    }
+  ]
+}

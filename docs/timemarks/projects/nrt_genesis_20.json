@@ -1,0 +1,83 @@
+{
+  "id": "gh_nrt_genesis_20",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 20,
+  "title": "Бытие 20 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3843,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12188,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21235,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30941,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38006,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46011,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57880,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71229,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78994,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93024,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99328,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 107293,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115459,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 125526,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135212,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 140436,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 151544,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 159929,
+      "verseStart": 18
+    }
+  ]
+}

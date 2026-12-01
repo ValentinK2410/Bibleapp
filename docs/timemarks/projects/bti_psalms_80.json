@@ -1,0 +1,79 @@
+{
+  "id": "gh_bti_psalms_80",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 80,
+  "title": "Псалтирь 80 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_80.mp3",
+  "cues": [
+    {
+      "timeMs": 3782,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12468,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23375,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32321,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39285,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47690,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60018,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 67683,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83113,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94040,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102365,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116714,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124239,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130843,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 138829,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 147134,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 155439,
+      "verseStart": 17
+    }
+  ]
+}

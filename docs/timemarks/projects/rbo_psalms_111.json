@@ -1,0 +1,51 @@
+{
+  "id": "gh_rbo_psalms_111",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 111,
+  "title": "Псалтирь 111 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_111.mp3",
+  "cues": [
+    {
+      "timeMs": 4804,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12451,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18136,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23660,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31427,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37092,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42216,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48462,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53986,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 61573,
+      "verseStart": 10
+    }
+  ]
+}

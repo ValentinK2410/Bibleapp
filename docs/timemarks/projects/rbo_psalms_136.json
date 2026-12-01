@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_136",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 136,
+  "title": "Псалтирь 136 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_136.mp3",
+  "cues": [
+    {
+      "timeMs": 4944,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10267,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14070,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23837,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28180,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 33684,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42931,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51737,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58942,
+      "verseStart": 9
+    }
+  ]
+}

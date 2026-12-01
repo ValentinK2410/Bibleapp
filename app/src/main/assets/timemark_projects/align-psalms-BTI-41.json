@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-BTI-41",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 41,
+  "title": "Псалтирь 41 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_41.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3463,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10067,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21736,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30242,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40589,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58722,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 72972,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 83520,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 91385,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 105415,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 115563,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 127351,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

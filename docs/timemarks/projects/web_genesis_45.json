@@ -1,0 +1,123 @@
+{
+  "id": "gh_web_genesis_45",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 45,
+  "title": "Бытие 45 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_45.mp3",
+  "cues": [
+    {
+      "timeMs": 2982,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18812,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24196,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37685,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50993,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60460,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68965,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77150,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91440,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104268,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 116356,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 127363,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136389,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 146636,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 153220,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161345,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 172693,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 182119,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 191525,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 202032,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 208796,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 216682,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 225327,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 237975,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 246861,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 251384,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 263052,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 273499,
+      "verseStart": 28
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_genesis_15",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 15,
+  "title": "Бытие 15 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_15.mp3",
+  "cues": [
+    {
+      "timeMs": 2002,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11669,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22837,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32324,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42932,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56082,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61245,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69111,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74815,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86764,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95551,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 100714,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 111562,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 124852,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 132718,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 139423,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 147669,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 160799,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 170506,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 173869,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 177531,
+      "verseStart": 21
+    }
+  ]
+}

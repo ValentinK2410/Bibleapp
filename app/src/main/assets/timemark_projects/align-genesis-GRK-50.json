@@ -1,0 +1,141 @@
+{
+  "id": "align-genesis-GRK-50",
+  "translationCode": "PODSTR",
+  "bookId": "genesis",
+  "chapter": 50,
+  "title": "Бытие 50 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/01_50.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10307,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21935,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32662,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44270,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 60761,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 67746,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 78773,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88280,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95745,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 109634,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 127786,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 132349,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 148700,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 161009,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 175358,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 181983,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 201116,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 210902,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 217467,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 228034,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 240642,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 249188,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 259475,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 274925,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 285433,
+      "verseStart": 26,
+      "attachments": []
+    }
+  ]
+}

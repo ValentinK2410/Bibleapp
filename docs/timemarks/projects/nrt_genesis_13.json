@@ -1,0 +1,83 @@
+{
+  "id": "gh_nrt_genesis_13",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 13,
+  "title": "Бытие 13 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3242,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9366,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13428,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21993,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27937,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34201,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40765,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 48369,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58495,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68241,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 82130,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88414,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 95898,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 100581,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 112308,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 117591,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 127697,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 133481,
+      "verseStart": 18
+    }
+  ]
+}

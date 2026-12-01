@@ -1,0 +1,79 @@
+{
+  "id": "gh_syn_psalms_89",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 89,
+  "title": "Псалтирь 89 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_89.mp3",
+  "cues": [
+    {
+      "timeMs": 4383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15010,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20194,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30341,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38547,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49414,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64004,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72030,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 80336,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87501,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103031,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110376,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122905,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 132331,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 140697,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 150724,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 159070,
+      "verseStart": 17
+    }
+  ]
+}

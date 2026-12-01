@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_146",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 146,
+  "title": "Псалтирь 146 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_146.mp3",
+  "cues": [
+    {
+      "timeMs": 2422,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6765,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12689,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17952,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25858,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 31361,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 37806,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45651,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 53937,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65264,
+      "verseStart": 10
+    }
+  ]
+}

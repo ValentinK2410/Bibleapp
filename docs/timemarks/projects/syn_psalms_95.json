@@ -1,0 +1,63 @@
+{
+  "id": "gh_syn_psalms_95",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 95,
+  "title": "Псалтирь 95 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_95.mp3",
+  "cues": [
+    {
+      "timeMs": 7145,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16131,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26739,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34344,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42630,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49415,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58021,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66267,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75093,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84500,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97689,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106676,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114681,
+      "verseStart": 13
+    }
+  ]
+}

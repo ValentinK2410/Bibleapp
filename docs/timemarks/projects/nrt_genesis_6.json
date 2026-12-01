@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_genesis_6",
+  "translationCode": "NRT",
+  "bookId": "genesis",
+  "chapter": 6,
+  "title": "Бытие 6 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "01_06.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8706,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16871,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28019,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39987,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46751,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52875,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73729,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77191,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85397,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89920,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94383,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 101388,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115257,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 123842,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 133749,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 144937,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 156744,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 166631,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 175777,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 185103,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 190567,
+      "verseStart": 22
+    }
+  ]
+}

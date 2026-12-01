@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-02",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 2,
+  "title": "Псалтирь 2 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_02.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2142,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6485,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 13410,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19015,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24779,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 30243,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 34927,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 43694,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 50559,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 57704,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 63949,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 69033,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

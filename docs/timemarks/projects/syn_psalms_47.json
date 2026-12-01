@@ -1,0 +1,71 @@
+{
+  "id": "gh_syn_psalms_47",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 47,
+  "title": "Псалтирь 47 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_47.mp3",
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12269,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19715,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30223,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34566,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38689,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44853,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50458,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55381,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67770,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 74195,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 83842,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 92629,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 99394,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 109441,
+      "verseStart": 15
+    }
+  ]
+}

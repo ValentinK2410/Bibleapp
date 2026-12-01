@@ -1,0 +1,126 @@
+{
+  "id": "align-genesis-SYN-39",
+  "translationCode": "SYN",
+  "bookId": "genesis",
+  "chapter": 39,
+  "title": "Бытие 39 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/01_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 9647,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23616,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32742,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42929,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 55577,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 73369,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 91001,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 97966,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 109073,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 127065,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 135131,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 144117,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 156265,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 162129,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 176419,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 185685,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 192730,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 202556,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 210962,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 223290,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 235178,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 248347,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 260835,
+      "verseStart": 23,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gh_nrt_psalms_8",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 8,
+  "title": "Псалтирь 8 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3182,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7485,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16772,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27640,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36106,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44752,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50316,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 57000,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 60903,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67448,
+      "verseStart": 10
+    }
+  ]
+}

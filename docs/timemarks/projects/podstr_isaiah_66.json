@@ -1,0 +1,107 @@
+{
+  "id": "gh_podstr_isaiah_66",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 66,
+  "title": "Исаия 66 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_66.mp3",
+  "cues": [
+    {
+      "timeMs": 5624,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16051,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29921,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46112,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 63323,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 77253,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84498,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 91182,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 104712,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 112217,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 121083,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131330,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 145880,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 153785,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164493,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 174700,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 183366,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 198876,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 208503,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 228777,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 250051,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 257296,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 269465,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 280472,
+      "verseStart": 24
+    }
+  ]
+}

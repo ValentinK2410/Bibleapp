@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-GRK-31",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5604,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 25456,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34922,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 49212,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 67783,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 76369,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 80091,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 88176,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 98443,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

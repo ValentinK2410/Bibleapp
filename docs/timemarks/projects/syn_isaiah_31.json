@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_isaiah_31",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_31.mp3",
+  "cues": [
+    {
+      "timeMs": 7085,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23796,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36884,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56877,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 82354,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 91299,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 97003,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 106349,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 118917,
+      "verseStart": 9
+    }
+  ]
+}

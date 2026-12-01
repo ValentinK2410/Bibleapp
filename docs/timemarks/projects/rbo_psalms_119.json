@@ -1,0 +1,39 @@
+{
+  "id": "gh_rbo_psalms_119",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 119,
+  "title": "Псалтирь 119 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_119.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12568,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17611,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23995,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28999,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34022,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38225,
+      "verseStart": 7
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "gh_rbo_psalms_70",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 70,
+  "title": "Псалтирь 70 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_70.mp3",
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8846,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14089,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22395,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27638,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32761,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39846,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 44689,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 50133,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 56077,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 60720,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 67284,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 72127,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 80473,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 86076,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 93841,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 100186,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 105889,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 116196,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 124101,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 131726,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 134588,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 145435,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 151479,
+      "verseStart": 24
+    }
+  ]
+}

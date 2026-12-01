@@ -1,0 +1,71 @@
+{
+  "id": "gh_web_psalms_17",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 17,
+  "title": "Псалтирь 17 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_17.mp3",
+  "cues": [
+    {
+      "timeMs": 2122,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10548,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17593,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30843,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37948,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43872,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51398,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 60545,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66869,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 73054,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 78838,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 84863,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 93089,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 101995,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 118347,
+      "verseStart": 15
+    }
+  ]
+}

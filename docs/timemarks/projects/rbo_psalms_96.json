@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_psalms_96",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 96,
+  "title": "Псалтирь 96 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_96.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11627,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19692,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24515,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30358,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35801,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 41905,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51551,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59135,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65479,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 75105,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 81089,
+      "verseStart": 12
+    }
+  ]
+}

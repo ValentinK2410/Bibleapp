@@ -1,0 +1,31 @@
+{
+  "id": "gh_syn_psalms_126",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 126,
+  "title": "Псалтирь 126 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_126.mp3",
+  "cues": [
+    {
+      "timeMs": 10911,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24924,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 36936,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45124,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50049,
+      "verseStart": 5
+    }
+  ]
+}

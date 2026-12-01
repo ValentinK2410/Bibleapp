@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_isaiah_6",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 6,
+  "title": "Исаия 6 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_06.mp3",
+  "cues": [
+    {
+      "timeMs": 4483,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15210,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26338,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35985,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41588,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55118,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61842,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71309,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83317,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 95525,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 112017,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125826,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 131049,
+      "verseStart": 13
+    }
+  ]
+}

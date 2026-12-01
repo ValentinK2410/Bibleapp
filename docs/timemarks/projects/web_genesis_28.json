@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_genesis_28",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 28,
+  "title": "Бытие 28 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_28.mp3",
+  "cues": [
+    {
+      "timeMs": 2942,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11508,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22036,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31042,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42471,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53479,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65287,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69670,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74174,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85902,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 91106,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103775,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114143,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126732,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 140822,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 154872,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 161877,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 170984,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 180370,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 187636,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 196722,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 202146,
+      "verseStart": 22
+    }
+  ]
+}

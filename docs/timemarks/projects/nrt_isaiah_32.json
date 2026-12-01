@@ -1,0 +1,91 @@
+{
+  "id": "gh_nrt_isaiah_32",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 32,
+  "title": "Исаия 32 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_32.mp3",
+  "cues": [
+    {
+      "timeMs": 7585,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14170,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26399,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33063,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41389,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47153,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64646,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75133,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84580,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94126,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 105554,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116582,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123307,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 134735,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150766,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161854,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 167838,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 175624,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 183489,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 189313,
+      "verseStart": 20
+    }
+  ]
+}

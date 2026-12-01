@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_141",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 141,
+  "title": "Псалтирь 141 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_141.mp3",
+  "cues": [
+    {
+      "timeMs": 3303,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9568,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16274,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20637,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29425,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 42756,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49281,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55687,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63293,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 69258,
+      "verseStart": 10
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_rbo_psalms_12",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 12,
+  "title": "Псалтирь 12 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8067,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16534,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25241,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34448,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41934,
+      "verseStart": 6
+    }
+  ]
+}

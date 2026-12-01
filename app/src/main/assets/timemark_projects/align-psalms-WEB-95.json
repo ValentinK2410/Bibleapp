@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-WEB-95",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 95,
+  "title": "Псалтирь 95 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_95.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3222,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9046,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15330,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19793,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 25577,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32162,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37485,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46912,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 53056,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 58339,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 67525,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

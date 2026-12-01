@@ -1,0 +1,163 @@
+{
+  "id": "gh_web_genesis_42",
+  "translationCode": "WEB",
+  "bookId": "genesis",
+  "chapter": 42,
+  "title": "Бытие 42 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "01_42.mp3",
+  "cues": [
+    {
+      "timeMs": 2982,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10367,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20754,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24537,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33063,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39207,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 50995,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65745,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69828,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 79955,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84038,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 90202,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 95966,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 106753,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 114038,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 121263,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 134532,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 138595,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 145320,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 153966,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 163632,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 176941,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 189550,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 195714,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 207863,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 218590,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 222633,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 231139,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 247230,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 253714,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 259278,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 262480,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 270326,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 282234,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 294582,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 307151,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 322762,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 332989,
+      "verseStart": 38
+    }
+  ]
+}

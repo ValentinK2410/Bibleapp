@@ -1,0 +1,56 @@
+{
+  "id": "align-isaiah-WEB-31",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 31,
+  "title": "Исаия 31 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2362,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16291,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28478,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42527,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 61319,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71206,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 76009,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 85155,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 97102,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

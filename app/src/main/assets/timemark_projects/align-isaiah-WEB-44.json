@@ -1,0 +1,151 @@
+{
+  "id": "align-isaiah-WEB-44",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 44,
+  "title": "Исаия 44 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/23_44.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2922,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6745,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15511,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25038,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30241,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 40849,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 49735,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 61203,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74572,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85380,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 90783,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 103052,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 115881,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 129531,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 140738,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 156950,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 170359,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 183208,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 192194,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 214250,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 225337,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 236165,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 246993,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 263544,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 275472,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 284439,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 299529,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 304733,
+      "verseStart": 28,
+      "attachments": []
+    }
+  ]
+}

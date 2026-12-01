@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_11",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 11,
+  "title": "Псалтирь 11 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_11.mp3",
+  "cues": [
+    {
+      "timeMs": 4124,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10750,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16816,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23022,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28808,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36776,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46305,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 53992,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59938,
+      "verseStart": 9
+    }
+  ]
+}

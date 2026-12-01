@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_psalms_32",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 32,
+  "title": "Псалтирь 32 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_32.mp3",
+  "cues": [
+    {
+      "timeMs": 4023,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9748,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15433,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21298,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25381,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 31266,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38111,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43516,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 49020,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 53464,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 58628,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 65734,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 71759,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 76443,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 80787,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 86451,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 91936,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 96860,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 103565,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 108389,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 113414,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 119218,
+      "verseStart": 22
+    }
+  ]
+}

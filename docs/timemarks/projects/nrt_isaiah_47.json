@@ -1,0 +1,71 @@
+{
+  "id": "gh_nrt_isaiah_47",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 47,
+  "title": "Исаия 47 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_47.mp3",
+  "cues": [
+    {
+      "timeMs": 7105,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20275,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31202,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 41810,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48395,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57762,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74193,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 85501,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101593,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121327,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 137079,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 154371,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 169702,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 184933,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 199163,
+      "verseStart": 15
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "align-psalms-RBO-134",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 134,
+  "title": "Псалтирь 134 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_134.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4864,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10428,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15631,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21556,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26799,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32844,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 38588,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 45713,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 50136,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 57421,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 61785,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 68629,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 74374,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 81058,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 86642,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 91366,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 94928,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 99191,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 104916,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 111400,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 118826,
+      "verseStart": 21,
+      "attachments": []
+    }
+  ]
+}

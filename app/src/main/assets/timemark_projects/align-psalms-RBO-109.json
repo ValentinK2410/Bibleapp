@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-RBO-109",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 109,
+  "title": "Псалтирь 109 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_109.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3984,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16197,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 23664,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33514,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41182,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 46228,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54016,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

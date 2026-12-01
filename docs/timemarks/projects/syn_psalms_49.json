@@ -1,0 +1,103 @@
+{
+  "id": "gh_syn_psalms_49",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 49,
+  "title": "Псалтирь 49 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_49.mp3",
+  "cues": [
+    {
+      "timeMs": 10247,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19393,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24637,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34363,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40087,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47232,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56979,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70688,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78534,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84217,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90222,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96026,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104952,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110015,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117400,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 125165,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 134131,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 140396,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 146560,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 153325,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 160209,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 174179,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 182825,
+      "verseStart": 23
+    }
+  ]
+}

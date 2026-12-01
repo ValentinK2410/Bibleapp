@@ -1,0 +1,71 @@
+{
+  "id": "gh_syn_psalms_18",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 18,
+  "title": "Псалтирь 18 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_18.mp3",
+  "cues": [
+    {
+      "timeMs": 3903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11428,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19553,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26117,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32361,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43589,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53235,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64102,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74049,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83355,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92101,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 101307,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107791,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 114876,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126683,
+      "verseStart": 15
+    }
+  ]
+}

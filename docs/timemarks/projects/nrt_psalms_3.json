@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_psalms_3",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 3,
+  "title": "Псалтирь 3 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_03.mp3",
+  "cues": [
+    {
+      "timeMs": 3002,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8467,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15232,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20756,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27902,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34146,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 40331,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45775,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55683,
+      "verseStart": 9
+    }
+  ]
+}

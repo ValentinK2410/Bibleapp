@@ -1,0 +1,35 @@
+{
+  "id": "gh_nrt_isaiah_20",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_20.mp3",
+  "cues": [
+    {
+      "timeMs": 8605,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18551,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32720,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44827,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 59196,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66280,
+      "verseStart": 6
+    }
+  ]
+}

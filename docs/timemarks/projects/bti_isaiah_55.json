@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_isaiah_55",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 55,
+  "title": "Исаия 55 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_55.mp3",
+  "cues": [
+    {
+      "timeMs": 5584,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26237,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 51394,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 70827,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 79753,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 102668,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 115296,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 135549,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 147117,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 159565,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 178117,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 197950,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 215882,
+      "verseStart": 13
+    }
+  ]
+}

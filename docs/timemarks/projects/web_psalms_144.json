@@ -1,0 +1,71 @@
+{
+  "id": "gh_web_psalms_144",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 144,
+  "title": "Псалтирь 144 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_144.mp3",
+  "cues": [
+    {
+      "timeMs": 3383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8887,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19355,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27241,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33766,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38610,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43753,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51199,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 57784,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66311,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73216,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 81382,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 92231,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 102138,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 111926,
+      "verseStart": 15
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "gh_bti_psalms_119",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 119,
+  "title": "Псалтирь 119 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_119.mp3",
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15692,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24398,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35946,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43552,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51338,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58203,
+      "verseStart": 7
+    }
+  ]
+}

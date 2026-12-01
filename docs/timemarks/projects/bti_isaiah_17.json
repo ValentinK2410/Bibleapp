@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_isaiah_17",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 17,
+  "title": "Исаия 17 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_17.mp3",
+  "cues": [
+    {
+      "timeMs": 3682,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16951,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27558,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47891,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60959,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73528,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 97783,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 109491,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 125361,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 140851,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 163285,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 183378,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 198888,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 220342,
+      "verseStart": 14
+    }
+  ]
+}

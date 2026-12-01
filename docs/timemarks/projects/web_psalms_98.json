@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_98",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 98,
+  "title": "Псалтирь 98 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_98.mp3",
+  "cues": [
+    {
+      "timeMs": 3263,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12610,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19436,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27903,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35870,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40233,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 45638,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 51182,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 55846,
+      "verseStart": 9
+    }
+  ]
+}

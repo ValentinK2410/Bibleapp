@@ -1,0 +1,55 @@
+{
+  "id": "gh_nrt_isaiah_50",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 50,
+  "title": "Исаия 50 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_50.mp3",
+  "cues": [
+    {
+      "timeMs": 8306,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 28539,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 55657,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 66264,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 83616,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 91001,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 101327,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 112855,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 125524,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 137291,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 152562,
+      "verseStart": 11
+    }
+  ]
+}

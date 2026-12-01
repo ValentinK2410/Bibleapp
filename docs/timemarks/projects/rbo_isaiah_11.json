@@ -1,0 +1,75 @@
+{
+  "id": "gh_rbo_isaiah_11",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_11.mp3",
+  "cues": [
+    {
+      "timeMs": 4803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13149,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23596,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31421,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44449,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49433,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 60420,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70386,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76931,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87498,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98865,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117498,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 127324,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 138471,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149999,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 163848,
+      "verseStart": 16
+    }
+  ]
+}

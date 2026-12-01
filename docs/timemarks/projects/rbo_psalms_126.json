@@ -1,0 +1,31 @@
+{
+  "id": "gh_rbo_psalms_126",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 126,
+  "title": "Псалтирь 126 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_126.mp3",
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19633,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33162,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37985,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41508,
+      "verseStart": 5
+    }
+  ]
+}

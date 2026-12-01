@@ -1,0 +1,35 @@
+{
+  "id": "gh_syn_isaiah_20",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 20,
+  "title": "Исаия 20 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_20.mp3",
+  "cues": [
+    {
+      "timeMs": 5363,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16210,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34460,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46588,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61596,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69961,
+      "verseStart": 6
+    }
+  ]
+}

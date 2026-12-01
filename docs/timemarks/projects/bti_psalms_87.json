@@ -1,0 +1,87 @@
+{
+  "id": "gh_bti_psalms_87",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 87,
+  "title": "Псалтирь 87 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_87.mp3",
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18813,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29861,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36606,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46112,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55479,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 74532,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82878,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92324,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107155,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120904,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 130811,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141619,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 153287,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164214,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 173141,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 186730,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 199099,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 209706,
+      "verseStart": 19
+    }
+  ]
+}

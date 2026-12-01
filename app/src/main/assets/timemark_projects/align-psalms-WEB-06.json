@@ -1,0 +1,61 @@
+{
+  "id": "align-psalms-WEB-06",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 6,
+  "title": "Псалтирь 6 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 1981,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7786,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14390,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20634,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 26238,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32583,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 40428,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 47313,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 53197,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 58701,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

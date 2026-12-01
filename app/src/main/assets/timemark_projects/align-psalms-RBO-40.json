@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-RBO-40",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 40,
+  "title": "Псалтирь 40 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/19_40.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4483,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7805,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12688,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 19432,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 24875,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 31319,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 37983,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 44587,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 49470,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 54333,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 61537,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 66580,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 73244,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 79428,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

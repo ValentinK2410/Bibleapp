@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_4",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 4,
+  "title": "Псалтирь 4 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_04.mp3",
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15209,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34521,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45167,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54693,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65039,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72144,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84892,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96679,
+      "verseStart": 9
+    }
+  ]
+}

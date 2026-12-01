@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_55",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 55,
+  "title": "Псалтирь 55 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_55.mp3",
+  "cues": [
+    {
+      "timeMs": 4884,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15713,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21678,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28984,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32747,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41013,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 46238,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 52263,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 59549,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67335,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 74721,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 80165,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 86010,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 90634,
+      "verseStart": 14
+    }
+  ]
+}

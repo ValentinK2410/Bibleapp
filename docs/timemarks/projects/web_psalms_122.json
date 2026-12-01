@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_122",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 122,
+  "title": "Псалтирь 122 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_122.mp3",
+  "cues": [
+    {
+      "timeMs": 3383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7646,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 11389,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 15092,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23058,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28623,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33807,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 38851,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 44656,
+      "verseStart": 9
+    }
+  ]
+}

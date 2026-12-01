@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_genesis_28",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 28,
+  "title": "Бытие 28 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_28.mp3",
+  "cues": [
+    {
+      "timeMs": 5084,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18133,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30402,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43872,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 63106,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 80339,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 97511,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 105097,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111942,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129515,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 136580,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152411,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 172226,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 190619,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 215457,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 239935,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 251243,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 267095,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 280625,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 291773,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 303521,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 313188,
+      "verseStart": 22
+    }
+  ]
+}

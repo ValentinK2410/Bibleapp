@@ -1,0 +1,51 @@
+{
+  "id": "gh_syn_psalms_110",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 110,
+  "title": "Псалтирь 110 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_110.mp3",
+  "cues": [
+    {
+      "timeMs": 10728,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19014,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26060,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32525,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38829,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45134,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 52880,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59665,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 66330,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77078,
+      "verseStart": 10
+    }
+  ]
+}

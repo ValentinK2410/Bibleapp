@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-WEB-67",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 67,
+  "title": "Псалтирь 67 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_67.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2482,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8628,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14012,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 18316,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 28145,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 32428,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 38594,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

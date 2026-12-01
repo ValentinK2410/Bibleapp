@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-BTI-42",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 42,
+  "title": "Псалтирь 42 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_42.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3722,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16251,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28879,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43729,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59419,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

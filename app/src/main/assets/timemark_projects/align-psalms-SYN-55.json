@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-SYN-55",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 55,
+  "title": "Псалтирь 55 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_55.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4223,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19253,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 29940,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38446,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42829,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51055,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 58280,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65464,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 74431,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 83857,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 92803,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 99247,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 105672,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 111255,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

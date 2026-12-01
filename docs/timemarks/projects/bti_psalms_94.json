@@ -1,0 +1,55 @@
+{
+  "id": "gh_bti_psalms_94",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 94,
+  "title": "Псалтирь 94 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_94.mp3",
+  "cues": [
+    {
+      "timeMs": 4263,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17572,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25278,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34484,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41089,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47994,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58461,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 75393,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86321,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97629,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117122,
+      "verseStart": 11
+    }
+  ]
+}

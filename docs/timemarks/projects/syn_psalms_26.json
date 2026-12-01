@@ -1,0 +1,67 @@
+{
+  "id": "gh_syn_psalms_26",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 26,
+  "title": "Псалтирь 26 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_26.mp3",
+  "cues": [
+    {
+      "timeMs": 12230,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26340,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37949,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48938,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 65611,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 79201,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93893,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 103580,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 115329,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129660,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 136686,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 145032,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 154379,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161685,
+      "verseStart": 14
+    }
+  ]
+}

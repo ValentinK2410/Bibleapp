@@ -1,0 +1,101 @@
+{
+  "id": "align-psalms-NRT-39",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 39,
+  "title": "Псалтирь 39 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_39.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 6845,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 12610,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21356,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30904,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39410,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54462,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62688,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 68052,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 74457,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 82904,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 94392,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 102799,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 117010,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 123354,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 133782,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 139767,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 150455,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

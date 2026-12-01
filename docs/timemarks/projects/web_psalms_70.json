@@ -1,0 +1,31 @@
+{
+  "id": "gh_web_psalms_70",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 70,
+  "title": "Псалтирь 70 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_70.mp3",
+  "cues": [
+    {
+      "timeMs": 2622,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6865,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14711,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20936,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31604,
+      "verseStart": 5
+    }
+  ]
+}

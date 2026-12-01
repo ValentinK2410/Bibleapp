@@ -1,0 +1,67 @@
+{
+  "id": "gh_rbo_psalms_148",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 148,
+  "title": "Псалтирь 148 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_148.mp3",
+  "cues": [
+    {
+      "timeMs": 4282,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10866,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16009,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21551,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25894,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 31937,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38741,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 43923,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 49286,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 51708,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 56630,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 61713,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 64494,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 74960,
+      "verseStart": 14
+    }
+  ]
+}

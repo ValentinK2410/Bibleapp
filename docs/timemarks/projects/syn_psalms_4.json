@@ -1,0 +1,47 @@
+{
+  "id": "gh_syn_psalms_4",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 4,
+  "title": "Псалтирь 4 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_04.mp3",
+  "cues": [
+    {
+      "timeMs": 3683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13511,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27803,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38932,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49240,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58708,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64032,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73500,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82528,
+      "verseStart": 9
+    }
+  ]
+}

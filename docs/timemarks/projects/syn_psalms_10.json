@@ -1,0 +1,39 @@
+{
+  "id": "gh_syn_psalms_10",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 10,
+  "title": "Псалтирь 10 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_10.mp3",
+  "cues": [
+    {
+      "timeMs": 13049,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22035,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32643,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38246,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52056,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61542,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72930,
+      "verseStart": 7
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_23",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 23,
+  "title": "Псалтирь 23 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_23.mp3",
+  "cues": [
+    {
+      "timeMs": 1921,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5384,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 10888,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17592,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 28640,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37246,
+      "verseStart": 6
+    }
+  ]
+}

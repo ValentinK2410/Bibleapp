@@ -1,0 +1,51 @@
+{
+  "id": "gh_nrt_psalms_19",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 19,
+  "title": "Псалтирь 19 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_19.mp3",
+  "cues": [
+    {
+      "timeMs": 3522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6824,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13629,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19413,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25917,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32061,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 44009,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55576,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 63281,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 68524,
+      "verseStart": 10
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "align-psalms-SYN-139",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 139,
+  "title": "Псалтирь 139 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/19_139.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5684,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11889,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18494,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23477,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29402,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 38989,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 46835,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 54200,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 61365,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 69812,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 75296,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 82881,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 90167,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 96591,
+      "verseStart": 14,
+      "attachments": []
+    }
+  ]
+}

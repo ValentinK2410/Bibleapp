@@ -1,0 +1,67 @@
+{
+  "id": "gh_bti_psalms_38",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 38,
+  "title": "Псалтирь 38 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_38.mp3",
+  "cues": [
+    {
+      "timeMs": 3623,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11068,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31822,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42530,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57920,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71010,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 89402,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 103132,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 109977,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118723,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 127649,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 135614,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 156349,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 173861,
+      "verseStart": 14
+    }
+  ]
+}

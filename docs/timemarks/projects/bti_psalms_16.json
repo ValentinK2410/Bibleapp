@@ -1,0 +1,71 @@
+{
+  "id": "gh_bti_psalms_16",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_16.mp3",
+  "cues": [
+    {
+      "timeMs": 3362,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19734,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29381,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43891,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53417,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59462,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69028,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83738,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89683,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 97768,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106654,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113499,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122626,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133753,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 159291,
+      "verseStart": 15
+    }
+  ]
+}

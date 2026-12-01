@@ -1,0 +1,76 @@
+{
+  "id": "align-isaiah-GRK-46",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 46,
+  "title": "Исаия 46 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_46.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5063,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14388,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21973,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30758,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43125,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 48328,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 58274,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71602,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76985,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 84049,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 92474,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 102780,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 107203,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

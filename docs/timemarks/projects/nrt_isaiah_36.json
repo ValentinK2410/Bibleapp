@@ -1,0 +1,99 @@
+{
+  "id": "gh_nrt_isaiah_36",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 36,
+  "title": "Исаия 36 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "23_36.mp3",
+  "cues": [
+    {
+      "timeMs": 8826,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19414,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34464,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43791,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 54718,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 64165,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79056,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 96988,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 107816,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118984,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 129851,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 144682,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 161053,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 169399,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 176364,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 188973,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 205264,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 214471,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 227820,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 237487,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 248895,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 256820,
+      "verseStart": 22
+    }
+  ]
+}

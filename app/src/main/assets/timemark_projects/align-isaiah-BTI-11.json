@@ -1,0 +1,91 @@
+{
+  "id": "align-isaiah-BTI-11",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 11,
+  "title": "Исаия 11 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/23_11.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5624,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 24718,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40009,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 56200,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 80277,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 88143,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 114562,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 130053,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 144143,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 164957,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 176566,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 199822,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 213152,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 231345,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 249197,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 267010,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

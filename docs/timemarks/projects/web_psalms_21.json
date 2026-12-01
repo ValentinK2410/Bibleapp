@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_psalms_21",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 21,
+  "title": "Псалтирь 21 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_21.mp3",
+  "cues": [
+    {
+      "timeMs": 2522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8767,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16113,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23278,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30124,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36349,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43695,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 50680,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58006,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 67113,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 73018,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 80804,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 88790,
+      "verseStart": 13
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh_nrt_psalms_7",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 7,
+  "title": "Псалтирь 7 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "19_07.mp3",
+  "cues": [
+    {
+      "timeMs": 3122,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10226,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18792,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24996,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32741,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39745,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49671,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62399,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69343,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 79550,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92818,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96781,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103205,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 112330,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 117934,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 125839,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 130382,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 136405,
+      "verseStart": 18
+    }
+  ]
+}

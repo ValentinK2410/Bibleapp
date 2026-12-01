@@ -1,0 +1,59 @@
+{
+  "id": "gh_bti_isaiah_25",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 25,
+  "title": "Исаия 25 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_25.mp3",
+  "cues": [
+    {
+      "timeMs": 5204,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26238,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 39727,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48813,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 69046,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 86638,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 106792,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 120981,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 144617,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 171415,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 188687,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 206359,
+      "verseStart": 12
+    }
+  ]
+}

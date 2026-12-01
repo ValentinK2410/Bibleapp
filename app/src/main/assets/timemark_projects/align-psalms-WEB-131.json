@@ -1,0 +1,26 @@
+{
+  "id": "align-psalms-WEB-131",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 131,
+  "title": "Псалтирь 131 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_131.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2822,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11648,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21355,
+      "verseStart": 3,
+      "attachments": []
+    }
+  ]
+}

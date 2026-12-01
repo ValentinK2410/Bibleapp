@@ -1,0 +1,87 @@
+{
+  "id": "gh_rbo_psalms_82",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 82,
+  "title": "Псалтирь 82 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_82.mp3",
+  "cues": [
+    {
+      "timeMs": 4963,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8025,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13328,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 17571,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23034,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32220,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 36843,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 41505,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 46949,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 53052,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 58516,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 63639,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 70163,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 75246,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 79408,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 83391,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 88754,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 94778,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 100781,
+      "verseStart": 19
+    }
+  ]
+}

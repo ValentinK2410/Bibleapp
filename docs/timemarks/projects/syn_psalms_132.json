@@ -1,0 +1,23 @@
+{
+  "id": "gh_syn_psalms_132",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 132,
+  "title": "Псалтирь 132 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_132.mp3",
+  "cues": [
+    {
+      "timeMs": 9046,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15230,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26978,
+      "verseStart": 3
+    }
+  ]
+}

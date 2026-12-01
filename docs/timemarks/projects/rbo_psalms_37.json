@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_psalms_37",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 37,
+  "title": "Псалтирь 37 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_37.mp3",
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8906,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15430,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 20093,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29940,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35163,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 39866,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 45070,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 49373,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 54996,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 60580,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 66504,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 72348,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 81174,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 85937,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 89639,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 97404,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 103849,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 108011,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 113115,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 119099,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 125243,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 130966,
+      "verseStart": 23
+    }
+  ]
+}

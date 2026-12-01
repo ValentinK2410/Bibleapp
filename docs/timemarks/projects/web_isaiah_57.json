@@ -1,0 +1,95 @@
+{
+  "id": "gh_web_isaiah_57",
+  "translationCode": "WEB",
+  "bookId": "isaiah",
+  "chapter": 57,
+  "title": "Исаия 57 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "23_57.mp3",
+  "cues": [
+    {
+      "timeMs": 2242,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12088,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18972,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24656,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33802,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 41507,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54555,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61560,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77090,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 87337,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98484,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 109251,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115135,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 127282,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 135688,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 151358,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 159703,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 169110,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 176414,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 186201,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 192805,
+      "verseStart": 21
+    }
+  ]
+}

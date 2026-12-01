@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_isaiah_6",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 6,
+  "title": "Исаия 6 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_06.mp3",
+  "cues": [
+    {
+      "timeMs": 3683,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20695,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35066,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 48416,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55842,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78538,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 87265,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 104137,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 131218,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 150352,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 177612,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 204152,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 214940,
+      "verseStart": 13
+    }
+  ]
+}

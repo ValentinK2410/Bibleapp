@@ -1,0 +1,27 @@
+{
+  "id": "gh_rbo_psalms_122",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 122,
+  "title": "Псалтирь 122 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_122.mp3",
+  "cues": [
+    {
+      "timeMs": 4105,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10833,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23247,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29555,
+      "verseStart": 4
+    }
+  ]
+}

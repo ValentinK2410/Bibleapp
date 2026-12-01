@@ -1,0 +1,135 @@
+{
+  "id": "gh_bti_isaiah_1",
+  "translationCode": "BTI",
+  "bookId": "isaiah",
+  "chapter": 1,
+  "title": "Исаия 1 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "23_01.mp3",
+  "cues": [
+    {
+      "timeMs": 10447,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 33342,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 52775,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 71908,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 95824,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 108273,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 126925,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 142335,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 158546,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 175918,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 190488,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 212743,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 226372,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 250588,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 263857,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 283710,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 297740,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 318534,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 343971,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 352857,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 366085,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 388921,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 398007,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 422383,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 440515,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 450142,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 467433,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 478221,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 489928,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 505479,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 514885,
+      "verseStart": 31
+    }
+  ]
+}

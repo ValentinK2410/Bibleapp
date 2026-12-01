@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-WEB-57",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 57,
+  "title": "Псалтирь 57 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_57.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3303,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15712,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21116,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32766,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45055,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51380,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64010,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 69794,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 76519,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 81263,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 86547,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

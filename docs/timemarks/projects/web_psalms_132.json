@@ -1,0 +1,83 @@
+{
+  "id": "gh_web_psalms_132",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 132,
+  "title": "Псалтирь 132 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_132.mp3",
+  "cues": [
+    {
+      "timeMs": 3262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6204,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 10127,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 15090,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 18873,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 25337,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 30501,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 35304,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 40308,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 46372,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 51875,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 61242,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 70408,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 75812,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 81896,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 87620,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 94124,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 100368,
+      "verseStart": 18
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "gh_rbo_isaiah_49",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 49,
+  "title": "Исаия 49 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_49.mp3",
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15590,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25877,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32061,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44109,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60260,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77391,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 99565,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 114675,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 127144,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 139412,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 144935,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 151119,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161906,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 167590,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 181099,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 187023,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 193527,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 207897,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 219684,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 228830,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 242519,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 256849,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 276542,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 284627,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 300938,
+      "verseStart": 26
+    }
+  ]
+}

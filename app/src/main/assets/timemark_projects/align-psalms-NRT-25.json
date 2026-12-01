@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-NRT-25",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 25,
+  "title": "Псалтирь 25 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3443,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14131,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20236,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 26041,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 30184,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 34928,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 41153,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 46677,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 54483,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 59547,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 64691,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 69615,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

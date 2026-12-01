@@ -1,0 +1,43 @@
+{
+  "id": "gh_rbo_psalms_123",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 123,
+  "title": "Псалтирь 123 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_123.mp3",
+  "cues": [
+    {
+      "timeMs": 4383,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12969,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16451,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22135,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 25898,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 28760,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 33583,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 39847,
+      "verseStart": 8
+    }
+  ]
+}

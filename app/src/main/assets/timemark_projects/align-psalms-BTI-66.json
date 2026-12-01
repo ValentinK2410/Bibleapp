@@ -1,0 +1,51 @@
+{
+  "id": "align-psalms-BTI-66",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 66,
+  "title": "Псалтирь 66 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_66.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3783,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14430,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22736,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 30261,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 36525,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44851,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52036,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 58780,
+      "verseStart": 8,
+      "attachments": []
+    }
+  ]
+}

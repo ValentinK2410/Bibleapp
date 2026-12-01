@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_genesis_8",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 8,
+  "title": "Бытие 8 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "01_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3062,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19253,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27478,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35123,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43829,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56718,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61761,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70547,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77231,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91161,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97625,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113155,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 123042,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 141914,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 148419,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 152161,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 160687,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 179339,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 185763,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 198652,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 211100,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 238759,
+      "verseStart": 22
+    }
+  ]
+}

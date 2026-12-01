@@ -1,0 +1,101 @@
+{
+  "id": "align-genesis-BTI-13",
+  "translationCode": "BTI",
+  "bookId": "genesis",
+  "chapter": 13,
+  "title": "Бытие 13 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/01_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2882,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13970,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18774,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31563,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43632,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 54660,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68310,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 79579,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 92468,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 110622,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 131477,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 142265,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 151071,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 160839,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 175469,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 183856,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 195124,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 206112,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

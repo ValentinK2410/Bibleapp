@@ -1,0 +1,111 @@
+{
+  "id": "gh_syn_isaiah_22",
+  "translationCode": "SYN",
+  "bookId": "isaiah",
+  "chapter": 22,
+  "title": "Исаия 22 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "23_22.mp3",
+  "cues": [
+    {
+      "timeMs": 6905,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20615,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33784,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44732,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58162,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74854,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 81999,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89945,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98231,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107858,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 114863,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132976,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 145165,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 157934,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 175506,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 185193,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 200424,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 208770,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 221720,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 229225,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 236871,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 253122,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 264791,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 273937,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 285125,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "align-isaiah-NRT-04",
+  "translationCode": "NRT",
+  "bookId": "isaiah",
+  "chapter": 4,
+  "title": "Исаия 4 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/23_04.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4103,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 24577,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35104,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46652,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 59421,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 76572,
+      "verseStart": 6,
+      "attachments": []
+    }
+  ]
+}

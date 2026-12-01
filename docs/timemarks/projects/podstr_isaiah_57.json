@@ -1,0 +1,95 @@
+{
+  "id": "gh_podstr_isaiah_57",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 57,
+  "title": "Исаия 57 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "23_57.mp3",
+  "cues": [
+    {
+      "timeMs": 5003,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15190,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21774,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27138,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36964,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46951,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56397,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63462,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76590,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86337,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 94362,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105990,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 111553,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 126363,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 133067,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 147617,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 156823,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 165529,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 173394,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 180979,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 189124,
+      "verseStart": 21
+    }
+  ]
+}

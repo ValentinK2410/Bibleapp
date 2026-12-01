@@ -1,0 +1,55 @@
+{
+  "id": "gh_syn_psalms_94",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 94,
+  "title": "Псалтирь 94 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_94.mp3",
+  "cues": [
+    {
+      "timeMs": 4644,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11969,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18815,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25560,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31364,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 38650,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48138,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 61448,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68533,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76239,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 89770,
+      "verseStart": 11
+    }
+  ]
+}

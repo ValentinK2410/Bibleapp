@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_psalms_102",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 102,
+  "title": "Псалтирь 102 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_102.mp3",
+  "cues": [
+    {
+      "timeMs": 3342,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18773,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28640,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35245,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45952,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 57040,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66907,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76113,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86720,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94386,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108415,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116321,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125327,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 133873,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144981,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 153527,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 164414,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 176983,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 185489,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 195136,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 211887,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 223516,
+      "verseStart": 22
+    }
+  ]
+}

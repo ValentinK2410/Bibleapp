@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-WEB-15",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 15,
+  "title": "Псалтирь 15 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_15.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2782,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9406,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16051,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 24217,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 38166,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh_syn_psalms_16",
+  "translationCode": "SYN",
+  "bookId": "psalms",
+  "chapter": 16,
+  "title": "Псалтирь 16 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "19_16.mp3",
+  "cues": [
+    {
+      "timeMs": 14310,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24157,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32263,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44952,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 53638,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 60663,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 72532,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82038,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88023,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96068,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102373,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111919,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 120546,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131914,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 151968,
+      "verseStart": 15
+    }
+  ]
+}

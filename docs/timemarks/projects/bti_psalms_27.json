@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_psalms_27",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 27,
+  "title": "Псалтирь 27 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "19_27.mp3",
+  "cues": [
+    {
+      "timeMs": 3522,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22855,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34123,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45891,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58739,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73970,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80614,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 98126,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 107232,
+      "verseStart": 9
+    }
+  ]
+}

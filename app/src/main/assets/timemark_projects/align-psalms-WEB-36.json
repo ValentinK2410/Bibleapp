@@ -1,0 +1,71 @@
+{
+  "id": "align-psalms-WEB-36",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 36,
+  "title": "Псалтирь 36 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_36.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2522,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9947,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 15391,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 21175,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 29922,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 36126,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 48295,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 57241,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 64827,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 72712,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 80198,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 87062,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

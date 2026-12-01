@@ -1,0 +1,36 @@
+{
+  "id": "align-psalms-WEB-93",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 93,
+  "title": "Псалтирь 93 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/19_93.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2341,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15349,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20272,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27657,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35762,
+      "verseStart": 5,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gh_rbo_psalms_51",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 51,
+  "title": "Псалтирь 51 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_51.mp3",
+  "cues": [
+    {
+      "timeMs": 4763,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8926,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15451,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 22336,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 27520,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 34145,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 38488,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 49236,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56161,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 64146,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 71191,
+      "verseStart": 11
+    }
+  ]
+}

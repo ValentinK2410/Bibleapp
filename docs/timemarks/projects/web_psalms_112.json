@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_psalms_112",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 112,
+  "title": "Псалтирь 112 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_112.mp3",
+  "cues": [
+    {
+      "timeMs": 2382,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9768,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15552,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21897,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 30684,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 36288,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 43274,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 49678,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 56764,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65991,
+      "verseStart": 10
+    }
+  ]
+}

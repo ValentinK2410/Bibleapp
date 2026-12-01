@@ -1,0 +1,46 @@
+{
+  "id": "align-psalms-BTI-86",
+  "translationCode": "BTI",
+  "bookId": "psalms",
+  "chapter": 86,
+  "title": "Псалтирь 86 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/19_86.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3722,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18290,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24614,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31058,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 46086,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63376,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 74482,
+      "verseStart": 7,
+      "attachments": []
+    }
+  ]
+}

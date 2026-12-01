@@ -1,0 +1,35 @@
+{
+  "id": "gh_web_psalms_53",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 53,
+  "title": "Псалтирь 53 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_53.mp3",
+  "cues": [
+    {
+      "timeMs": 2222,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12531,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20057,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29966,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38854,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50924,
+      "verseStart": 6
+    }
+  ]
+}

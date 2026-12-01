@@ -1,0 +1,79 @@
+{
+  "id": "gh_rbo_isaiah_34",
+  "translationCode": "RBO",
+  "bookId": "isaiah",
+  "chapter": 34,
+  "title": "Исаия 34 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "23_34.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15752,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26020,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32825,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45755,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55943,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70094,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80522,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86187,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92512,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 106182,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 117491,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124917,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 135805,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 144652,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 155681,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 168571,
+      "verseStart": 17
+    }
+  ]
+}

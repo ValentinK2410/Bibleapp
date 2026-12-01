@@ -1,0 +1,66 @@
+{
+  "id": "align-psalms-NRT-31",
+  "translationCode": "NRT",
+  "bookId": "psalms",
+  "chapter": 31,
+  "title": "Псалтирь 31 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/19_31.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3503,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11790,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17355,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23620,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 31546,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44457,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54846,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 63973,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 73882,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 83610,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 90095,
+      "verseStart": 11,
+      "attachments": []
+    }
+  ]
+}

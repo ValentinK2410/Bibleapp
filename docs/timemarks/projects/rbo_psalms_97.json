@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_psalms_97",
+  "translationCode": "RBO",
+  "bookId": "psalms",
+  "chapter": 97,
+  "title": "Псалтирь 97 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "19_97.mp3",
+  "cues": [
+    {
+      "timeMs": 4663,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17092,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22475,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32022,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38126,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43270,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48613,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55778,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 58700,
+      "verseStart": 9
+    }
+  ]
+}

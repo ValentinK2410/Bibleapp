@@ -1,0 +1,55 @@
+{
+  "id": "gh_web_psalms_32",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 32,
+  "title": "Псалтирь 32 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_32.mp3",
+  "cues": [
+    {
+      "timeMs": 3122,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9046,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16171,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21694,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31761,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46671,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58279,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68705,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76871,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 88599,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 96784,
+      "verseStart": 11
+    }
+  ]
+}

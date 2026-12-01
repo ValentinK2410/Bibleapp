@@ -1,0 +1,61 @@
+{
+  "id": "align-isaiah-GRK-35",
+  "translationCode": "PODSTR",
+  "bookId": "isaiah",
+  "chapter": 35,
+  "title": "Исаия 35 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/23_35.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12650,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26380,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31364,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42072,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 47356,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 56643,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 66330,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 78759,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 87226,
+      "verseStart": 10,
+      "attachments": []
+    }
+  ]
+}

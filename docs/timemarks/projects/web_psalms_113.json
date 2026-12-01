@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_psalms_113",
+  "translationCode": "WEB",
+  "bookId": "psalms",
+  "chapter": 113,
+  "title": "Псалтирь 113 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "19_113.mp3",
+  "cues": [
+    {
+      "timeMs": 2582,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9227,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 13310,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 19375,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 23578,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 26961,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 31784,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 37049,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 42012,
+      "verseStart": 9
+    }
+  ]
+}
