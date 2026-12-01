@@ -1,0 +1,91 @@
+{
+  "id": "align-numbers-NRT-30",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/04_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6625,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 11729,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 20915,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 27800,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 39008,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 52658,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 58843,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 69030,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 80359,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 86423,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 92127,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 103375,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 116105,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 122149,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 136059,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 143184,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

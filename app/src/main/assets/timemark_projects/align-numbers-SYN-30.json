@@ -1,0 +1,96 @@
+{
+  "id": "align-numbers-SYN-30",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/04_30.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10647,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18773,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 35105,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 43931,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 62964,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 81897,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 91024,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 103352,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 119944,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 128310,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 136455,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 151426,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 168337,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 180426,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 196697,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 204623,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

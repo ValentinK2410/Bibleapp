@@ -1,0 +1,115 @@
+{
+  "id": "gh_rbo_numbers_8",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 8,
+  "title": "Числа 8 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_08.mp3",
+  "cues": [
+    {
+      "timeMs": 5244,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7545,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15391,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 21915,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34004,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 35965,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 42089,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 55239,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 67927,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74372,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 81657,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 94526,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 110637,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 119603,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126788,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137316,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 149364,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 163054,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 169078,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 195877,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 205503,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 220394,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 232922,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 235064,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 242529,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 249474,
+      "verseStart": 26
+    }
+  ]
+}

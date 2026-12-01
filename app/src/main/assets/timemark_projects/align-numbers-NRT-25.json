@@ -1,0 +1,101 @@
+{
+  "id": "align-numbers-NRT-25",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/04_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4423,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10087,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 16812,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23036,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34845,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44151,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 57001,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 65427,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 78296,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 82359,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 84740,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 99291,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 103213,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 116243,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 126590,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 135236,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 137118,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 140440,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

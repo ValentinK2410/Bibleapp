@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_numbers_20",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 20,
+  "title": "Числа 20 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_20.mp3",
+  "cues": [
+    {
+      "timeMs": 2342,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12329,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17272,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26199,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32583,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46813,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54218,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56580,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 72071,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 76874,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88402,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 98850,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 112319,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 123968,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 134435,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 142461,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 153528,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 168479,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 177405,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 190274,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 197439,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 203484,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 211689,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 217433,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 229982,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 236147,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 248996,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 255460,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 267329,
+      "verseStart": 29
+    }
+  ]
+}

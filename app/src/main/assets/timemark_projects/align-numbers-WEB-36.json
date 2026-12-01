@@ -1,0 +1,76 @@
+{
+  "id": "align-numbers-WEB-36",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/04_36.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2642,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16232,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30523,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 47796,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 62407,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71133,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 84443,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 96232,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 110202,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 121971,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 126835,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 136142,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 146349,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

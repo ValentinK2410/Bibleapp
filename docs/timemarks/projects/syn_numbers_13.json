@@ -1,0 +1,147 @@
+{
+  "id": "gh_syn_numbers_13",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 13,
+  "title": "Числа 13 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_13.mp3",
+  "cues": [
+    {
+      "timeMs": 3042,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9506,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 12729,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27378,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38546,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46011,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51195,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 56278,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 61221,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 65784,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 70968,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 76271,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 82255,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 87239,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 92202,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 97646,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 102569,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 113917,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 124844,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 136492,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 149241,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 166412,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 174778,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 192169,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 208420,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 219228,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 224431,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 240722,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 253511,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 265098,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 279268,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 290155,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 299942,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 322357,
+      "verseStart": 34
+    }
+  ]
+}

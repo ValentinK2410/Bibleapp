@@ -1,0 +1,103 @@
+{
+  "id": "gh_nrt_numbers_9",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 9,
+  "title": "Числа 9 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_09.mp3",
+  "cues": [
+    {
+      "timeMs": 2922,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11448,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15150,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23856,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 26658,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 37546,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48574,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59461,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 64825,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 66946,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 78994,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 88801,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 98308,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 112718,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130430,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 142178,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 148542,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 157108,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 167636,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 175161,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 184887,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 197196,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 210245,
+      "verseStart": 23
+    }
+  ]
+}

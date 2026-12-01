@@ -1,0 +1,83 @@
+{
+  "id": "gh_bti_numbers_25",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_25.mp3",
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13069,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26419,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33964,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 55699,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76094,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 98970,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 112239,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 132073,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 141179,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 145362,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 167538,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 176204,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 202402,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 215411,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 223977,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 230222,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 235886,
+      "verseStart": 18
+    }
+  ]
+}

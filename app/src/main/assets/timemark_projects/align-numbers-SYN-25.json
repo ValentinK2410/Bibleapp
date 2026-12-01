@@ -1,0 +1,101 @@
+{
+  "id": "align-numbers-SYN-25",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/04_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3583,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10528,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19594,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 27660,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 41449,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49835,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65847,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 77335,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90884,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 96248,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 99571,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 116783,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 122687,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 136036,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 148525,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 158052,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 161034,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 165698,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gh_syn_numbers_30",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_30.mp3",
+  "cues": [
+    {
+      "timeMs": 3723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10647,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18773,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35105,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43931,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62964,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 81897,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 91024,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103352,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 119944,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 128310,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136455,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 151426,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 168337,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 180426,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 196697,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 204623,
+      "verseStart": 17
+    }
+  ]
+}

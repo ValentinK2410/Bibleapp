@@ -1,0 +1,79 @@
+{
+  "id": "gh_rbo_numbers_30",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 30,
+  "title": "Числа 30 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_30.mp3",
+  "cues": [
+    {
+      "timeMs": 5044,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11829,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 18373,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32804,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42611,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56241,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71592,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78597,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87143,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 99472,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109600,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 118046,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 128473,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 144385,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 156173,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 168783,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 177309,
+      "verseStart": 17
+    }
+  ]
+}

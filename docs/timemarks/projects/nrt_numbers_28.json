@@ -1,0 +1,135 @@
+{
+  "id": "gh_nrt_numbers_28",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 28,
+  "title": "Числа 28 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_28.mp3",
+  "cues": [
+    {
+      "timeMs": 3402,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5304,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16751,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27398,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31101,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 40187,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 48372,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 58259,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 73149,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85116,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 95904,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106431,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 118679,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130947,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 147678,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 158525,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163648,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 169793,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 175756,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 185243,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 194829,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 198051,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 202334,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 206877,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 220726,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 229692,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 241960,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 250806,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 261153,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 264876,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 268078,
+      "verseStart": 31
+    }
+  ]
+}

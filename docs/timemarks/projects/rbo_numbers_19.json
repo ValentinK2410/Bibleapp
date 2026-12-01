@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_numbers_19",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 19,
+  "title": "Числа 19 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_19.mp3",
+  "cues": [
+    {
+      "timeMs": 5304,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9066,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21875,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30221,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40168,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48734,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59682,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72611,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 83398,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104873,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 121725,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 127789,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 142399,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 161733,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 174422,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 182467,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 192915,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 202541,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 220394,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 240788,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 255398,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 272030,
+      "verseStart": 22
+    }
+  ]
+}

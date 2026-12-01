@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_numbers_27",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 27,
+  "title": "Числа 27 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_27.mp3",
+  "cues": [
+    {
+      "timeMs": 4984,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 28821,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40369,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 57682,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 73593,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 78076,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80578,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 99992,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 113442,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121648,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 129514,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 153131,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 168542,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 181511,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 203787,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 208751,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 222341,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 237612,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 255545,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 267433,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 279482,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 306561,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 319791,
+      "verseStart": 23
+    }
+  ]
+}

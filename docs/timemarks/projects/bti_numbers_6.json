@@ -1,0 +1,119 @@
+{
+  "id": "gh_bti_numbers_6",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 6,
+  "title": "Числа 6 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_06.mp3",
+  "cues": [
+    {
+      "timeMs": 2962,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5584,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17792,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38246,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50875,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 70848,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79674,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 97726,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 105712,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121363,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 131149,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 152644,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 175459,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 187147,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 207521,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 224252,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 233859,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 246107,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 264460,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 278789,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 307709,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 329444,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 333367,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 347876,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 353360,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 361946,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 369991,
+      "verseStart": 27
+    }
+  ]
+}

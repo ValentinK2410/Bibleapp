@@ -1,0 +1,143 @@
+{
+  "id": "gh_web_numbers_13",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 13,
+  "title": "Числа 13 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_13.mp3",
+  "cues": [
+    {
+      "timeMs": 2562,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 4923,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16391,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23756,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 29040,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 32202,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 35084,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 38286,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 41509,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 45011,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 48153,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 53557,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 56739,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 59881,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 63884,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 68027,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 77453,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 84958,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 92163,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 100769,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 116040,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 122804,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 135313,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 147101,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 154346,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 158589,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 172779,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 182145,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 191531,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 203620,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 211945,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 219130,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 235221,
+      "verseStart": 33
+    }
+  ]
+}

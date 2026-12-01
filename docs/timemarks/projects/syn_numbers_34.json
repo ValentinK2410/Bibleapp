@@ -1,0 +1,127 @@
+{
+  "id": "gh_syn_numbers_34",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 34,
+  "title": "Числа 34 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_34.mp3",
+  "cues": [
+    {
+      "timeMs": 3703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7625,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23056,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34603,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51935,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59900,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67426,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 74810,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82516,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 92522,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99127,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 112276,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124064,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 139554,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 152183,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 160088,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 163190,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 172196,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 177420,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 184565,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 189888,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 194591,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 200275,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 208020,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 214545,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 220909,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 227393,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 233778,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 239782,
+      "verseStart": 29
+    }
+  ]
+}

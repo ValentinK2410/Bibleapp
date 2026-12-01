@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_numbers_19",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 19,
+  "title": "Числа 19 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_19.mp3",
+  "cues": [
+    {
+      "timeMs": 7145,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10788,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24517,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33463,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41749,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49134,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56379,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66246,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74171,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86540,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97948,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103312,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 114199,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130590,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139196,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 143960,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154107,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 160931,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 175902,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 188350,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 200819,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 210185,
+      "verseStart": 22
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "align-numbers-SYN-17",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/04_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3882,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7325,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 21593,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32320,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39925,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51092,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 67562,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 73966,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 88895,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 101003,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 119014,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 124817,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 132842,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "align-numbers-RBO-36",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/04_36.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5324,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22037,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 45194,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 66291,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 79941,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 89848,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 106781,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 123234,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 144970,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 156799,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 162264,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 172311,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 184821,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

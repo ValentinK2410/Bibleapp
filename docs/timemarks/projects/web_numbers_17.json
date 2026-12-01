@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_numbers_17",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_17.mp3",
+  "cues": [
+    {
+      "timeMs": 3342,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6084,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19995,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27180,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 33804,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45333,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58342,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62645,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 76836,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 85502,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 98651,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103035,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 109439,
+      "verseStart": 13
+    }
+  ]
+}

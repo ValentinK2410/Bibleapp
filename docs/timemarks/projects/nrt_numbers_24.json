@@ -1,0 +1,111 @@
+{
+  "id": "gh_nrt_numbers_24",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 24,
+  "title": "Числа 24 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_24.mp3",
+  "cues": [
+    {
+      "timeMs": 320,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11848,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19434,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 29340,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41409,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47653,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58681,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73091,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 85799,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100650,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 112258,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125687,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 131111,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147802,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 157409,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 166475,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 179224,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 197657,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 206343,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 213668,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 223635,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 231320,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 238245,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 243649,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 251374,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gh_syn_numbers_25",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_25.mp3",
+  "cues": [
+    {
+      "timeMs": 3583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10528,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19594,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27660,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41449,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49835,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65847,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 77335,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90884,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96248,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99571,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 116783,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122687,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 136036,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 148525,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 158052,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 161034,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 165698,
+      "verseStart": 18
+    }
+  ]
+}

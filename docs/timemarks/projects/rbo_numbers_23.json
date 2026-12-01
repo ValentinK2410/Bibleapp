@@ -1,0 +1,131 @@
+{
+  "id": "gh_rbo_numbers_23",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 23,
+  "title": "Числа 23 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_23.mp3",
+  "cues": [
+    {
+      "timeMs": 5684,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17332,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26999,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46553,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58701,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69489,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79556,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 99370,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 110258,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 125168,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 144762,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 155770,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 165136,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 179947,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 192315,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 204264,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 217693,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 232203,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 242551,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 256801,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 264406,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 278416,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 285821,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 298290,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 311899,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 319044,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 327771,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 340079,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 346344,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 357371,
+      "verseStart": 30
+    }
+  ]
+}

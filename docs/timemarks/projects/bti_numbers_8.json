@@ -1,0 +1,115 @@
+{
+  "id": "gh_bti_numbers_8",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 8,
+  "title": "Числа 8 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_08.mp3",
+  "cues": [
+    {
+      "timeMs": 4283,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6405,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21075,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30321,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45632,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49835,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 58961,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78094,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96968,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107375,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118162,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 139037,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 160392,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 170679,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 181787,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 198639,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 215971,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 236265,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 244591,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 279715,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 291743,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 307915,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 324907,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 328869,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 344540,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 353647,
+      "verseStart": 26
+    }
+  ]
+}

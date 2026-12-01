@@ -1,0 +1,75 @@
+{
+  "id": "gh_web_numbers_12",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_12.mp3",
+  "cues": [
+    {
+      "timeMs": 2442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10788,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20335,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26619,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36886,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44772,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56540,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 62144,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77155,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 81899,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 94147,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 103174,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 109618,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115323,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 130493,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137719,
+      "verseStart": 16
+    }
+  ]
+}

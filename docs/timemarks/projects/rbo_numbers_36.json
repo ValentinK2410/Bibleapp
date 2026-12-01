@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_numbers_36",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_36.mp3",
+  "cues": [
+    {
+      "timeMs": 5324,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 22037,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 45194,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 66291,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 79941,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 89848,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 106781,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 123234,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 144970,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 156799,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 162264,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 172311,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 184821,
+      "verseStart": 13
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh_rbo_numbers_17",
+  "translationCode": "RBO",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "04_17.mp3",
+  "cues": [
+    {
+      "timeMs": 5324,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8226,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23316,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32602,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39686,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52555,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66564,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71588,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88699,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 100487,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 118999,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125063,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 133128,
+      "verseStart": 13
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "align-numbers-GRK-36",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/04_36.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4903,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18091,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32739,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 48068,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 61156,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 70781,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 83689,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 93575,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 107022,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 115768,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 121011,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 129796,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 138401,
+      "verseStart": 13,
+      "attachments": []
+    }
+  ]
+}

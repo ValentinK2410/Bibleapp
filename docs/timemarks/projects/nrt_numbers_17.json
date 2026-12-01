@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_numbers_17",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_17.mp3",
+  "cues": [
+    {
+      "timeMs": 3762,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 6164,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17390,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24915,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 31799,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 39143,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 49650,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 54293,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 69522,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77967,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 94256,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 97899,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 104182,
+      "verseStart": 13
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "gh_web_numbers_36",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_36.mp3",
+  "cues": [
+    {
+      "timeMs": 2642,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16232,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30523,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47796,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62407,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 71133,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84443,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 96232,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 110202,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 121971,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 126835,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136142,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146349,
+      "verseStart": 13
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "align-numbers-GRK-25",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/04_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 10908,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 17974,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23218,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 34866,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 42352,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54041,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 62387,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 75237,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 91369,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 95192,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 105840,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 109923,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 119371,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 128157,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 137965,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 140567,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 144089,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

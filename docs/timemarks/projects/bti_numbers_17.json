@@ -1,0 +1,63 @@
+{
+  "id": "gh_bti_numbers_17",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 17,
+  "title": "Числа 17 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "04_17.mp3",
+  "cues": [
+    {
+      "timeMs": 4723,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9407,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25318,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 35205,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43971,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59121,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73772,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80717,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 99610,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 113319,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 138617,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 144101,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 155709,
+      "verseStart": 13
+    }
+  ]
+}

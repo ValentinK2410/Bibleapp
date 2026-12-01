@@ -1,0 +1,71 @@
+{
+  "id": "gh_nrt_numbers_12",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4583,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11308,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21674,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26878,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 35283,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43649,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 54556,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59720,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71227,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 74529,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84136,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 92221,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102788,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 107872,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 121841,
+      "verseStart": 15
+    }
+  ]
+}

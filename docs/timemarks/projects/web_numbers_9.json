@@ -1,0 +1,103 @@
+{
+  "id": "gh_web_numbers_9",
+  "translationCode": "WEB",
+  "bookId": "numbers",
+  "chapter": 9,
+  "title": "Числа 9 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "04_09.mp3",
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10587,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15751,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 27959,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 32762,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46831,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 56298,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68246,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74750,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77352,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 90681,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 98046,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 106031,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 122362,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139854,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 152282,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 159387,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 170475,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 180741,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 189047,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 199454,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 211882,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 225151,
+      "verseStart": 23
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "gh_podstr_numbers_24",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 24,
+  "title": "Числа 24 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "04_24.mp3",
+  "cues": [
+    {
+      "timeMs": 4343,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15630,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22995,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31720,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39765,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 45329,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 53714,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 63460,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 74887,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 83853,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 97001,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 106127,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 113672,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 129442,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139588,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 149895,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 158320,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 173390,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 180915,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 185457,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 195424,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 204049,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 210253,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 216917,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 224322,
+      "verseStart": 25
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "gh_syn_numbers_28",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 28,
+  "title": "Числа 28 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_28.mp3",
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8126,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24056,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36665,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42569,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52676,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63003,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 73430,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87259,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 102609,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 111475,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 124464,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141216,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 155645,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 171436,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 182123,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 187367,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 194672,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 201857,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 215005,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 229395,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 235419,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 240723,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 248428,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 263899,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 271564,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 286094,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 297781,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 311831,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 316894,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 322038,
+      "verseStart": 31
+    }
+  ]
+}

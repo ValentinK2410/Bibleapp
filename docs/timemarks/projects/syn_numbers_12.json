@@ -1,0 +1,71 @@
+{
+  "id": "gh_syn_numbers_12",
+  "translationCode": "SYN",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "04_12.mp3",
+  "cues": [
+    {
+      "timeMs": 3442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15070,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25197,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30841,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42789,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 53636,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66245,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72549,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86098,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91182,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 103350,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 113257,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 124665,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 130909,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 151643,
+      "verseStart": 15
+    }
+  ]
+}

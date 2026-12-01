@@ -1,0 +1,91 @@
+{
+  "id": "align-numbers-BTI-12",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/04_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4743,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20633,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 36884,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46410,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 61300,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 72447,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 91439,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 101486,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 122900,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 128383,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 147596,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 162526,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 175454,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 185621,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 213619,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 221724,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}

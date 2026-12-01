@@ -1,0 +1,83 @@
+{
+  "id": "gh_nrt_numbers_25",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 25,
+  "title": "Числа 25 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_25.mp3",
+  "cues": [
+    {
+      "timeMs": 4423,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10087,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16812,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23036,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 34845,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 44151,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 57001,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 65427,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78296,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 82359,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 84740,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99291,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 103213,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 116243,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 126590,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 135236,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 137118,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 140440,
+      "verseStart": 18
+    }
+  ]
+}

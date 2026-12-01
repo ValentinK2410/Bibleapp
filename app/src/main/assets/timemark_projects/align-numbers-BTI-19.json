@@ -1,0 +1,121 @@
+{
+  "id": "align-numbers-BTI-19",
+  "translationCode": "BTI",
+  "bookId": "numbers",
+  "chapter": 19,
+  "title": "Числа 19 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/04_19.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4323,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 8486,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 25318,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36806,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 47453,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 57941,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 72791,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 86061,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 98109,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 122486,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 147204,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 154989,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 174083,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 203483,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 220175,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 228941,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 244192,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 262985,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 293106,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 318084,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 342521,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 361495,
+      "verseStart": 22,
+      "attachments": []
+    }
+  ]
+}

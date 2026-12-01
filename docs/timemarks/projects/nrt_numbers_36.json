@@ -1,0 +1,63 @@
+{
+  "id": "gh_nrt_numbers_36",
+  "translationCode": "NRT",
+  "bookId": "numbers",
+  "chapter": 36,
+  "title": "Числа 36 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "04_36.mp3",
+  "cues": [
+    {
+      "timeMs": 3942,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17811,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30178,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47448,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 61457,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 69782,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 80468,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90394,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103602,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 113207,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117630,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126835,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 136982,
+      "verseStart": 13
+    }
+  ]
+}

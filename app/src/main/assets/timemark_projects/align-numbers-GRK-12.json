@@ -1,0 +1,91 @@
+{
+  "id": "align-numbers-GRK-12",
+  "translationCode": "PODSTR",
+  "bookId": "numbers",
+  "chapter": 12,
+  "title": "Числа 12 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/04_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4623,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 12930,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 19594,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25919,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35446,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 44393,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 54820,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 58883,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 70272,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 73534,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 82921,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 91067,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 97231,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 101975,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 114424,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 121990,
+      "verseStart": 16,
+      "attachments": []
+    }
+  ]
+}
