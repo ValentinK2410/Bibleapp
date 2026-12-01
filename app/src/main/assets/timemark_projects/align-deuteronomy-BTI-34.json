@@ -1,0 +1,71 @@
+{
+  "id": "align-deuteronomy-BTI-34",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6384,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 23656,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35004,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 46992,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 78313,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 87199,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 98407,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 110175,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 122464,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 141697,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 154886,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 168075,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

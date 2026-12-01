@@ -1,0 +1,139 @@
+{
+  "id": "gh_rbo_deuteronomy_12",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 12,
+  "title": "Второзаконие 12 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_12.mp3",
+  "cues": [
+    {
+      "timeMs": 5364,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 24477,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 38506,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56178,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62322,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76372,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 90502,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 105772,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 114158,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 124064,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 143297,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 166473,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 186927,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 191950,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 206160,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 230156,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 236621,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 255494,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 280150,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 285054,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 300084,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 318416,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 329184,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 340371,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 345635,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 355061,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 364868,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 383501,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 401773,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 414021,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 432414,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 450346,
+      "verseStart": 32
+    }
+  ]
+}

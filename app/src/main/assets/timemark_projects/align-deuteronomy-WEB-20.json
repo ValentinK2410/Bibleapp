@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-WEB-20",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 20,
+  "title": "Второзаконие 20 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/05_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2382,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14770,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20194,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32243,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 39027,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 51296,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 61763,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 72311,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 84939,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 93005,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 98089,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 108536,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 114260,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 121365,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 134434,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 141719,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 149424,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 159892,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 169278,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 186630,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

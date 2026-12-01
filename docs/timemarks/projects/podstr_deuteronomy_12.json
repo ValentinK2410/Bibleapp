@@ -1,0 +1,135 @@
+{
+  "id": "gh_podstr_deuteronomy_12",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 12,
+  "title": "Второзаконие 12 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_12.mp3",
+  "cues": [
+    {
+      "timeMs": 4923,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18893,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32883,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46872,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50235,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 61783,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73591,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84839,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 90863,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98628,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 110697,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 129930,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 144180,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 149964,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 160171,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 174921,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 180125,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 194174,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 213708,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 220512,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 234622,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 252374,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 261761,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 271047,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 276211,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 283896,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 293103,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 306032,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 321582,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 332710,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 348421,
+      "verseStart": 31
+    }
+  ]
+}

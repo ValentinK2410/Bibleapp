@@ -1,0 +1,59 @@
+{
+  "id": "gh_web_deuteronomy_34",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_34.mp3",
+  "cues": [
+    {
+      "timeMs": 3243,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12690,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19055,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24640,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 38171,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 43895,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 51942,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 59248,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 68015,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 78984,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 85289,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 93655,
+      "verseStart": 12
+    }
+  ]
+}

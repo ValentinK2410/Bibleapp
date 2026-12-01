@@ -1,0 +1,115 @@
+{
+  "id": "gh_web_deuteronomy_27",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 27,
+  "title": "Второзаконие 27 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_27.mp3",
+  "cues": [
+    {
+      "timeMs": 2982,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 10266,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19953,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34001,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44568,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52893,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61018,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66622,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 72065,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 81511,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 88755,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 91998,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 102504,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110549,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 115412,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 129681,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 136645,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 142089,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 148273,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 155437,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 163262,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 168485,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 176010,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 181073,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 186537,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 193041,
+      "verseStart": 26
+    }
+  ]
+}

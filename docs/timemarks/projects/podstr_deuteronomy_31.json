@@ -1,0 +1,131 @@
+{
+  "id": "gh_podstr_deuteronomy_31",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 31,
+  "title": "Второзаконие 31 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_31.mp3",
+  "cues": [
+    {
+      "timeMs": 10027,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14630,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 27478,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40387,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48312,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55117,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 67965,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87198,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95843,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106671,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 114836,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 126123,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 143955,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 160766,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 175876,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 184002,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 201834,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 219445,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 227971,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 242540,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 257931,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 276103,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 283327,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 297317,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 303701,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 310365,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 319171,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 333140,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 346369,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 365642,
+      "verseStart": 30
+    }
+  ]
+}

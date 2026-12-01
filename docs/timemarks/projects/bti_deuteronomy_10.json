@@ -1,0 +1,99 @@
+{
+  "id": "gh_bti_deuteronomy_10",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 10,
+  "title": "Второзаконие 10 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_10.mp3",
+  "cues": [
+    {
+      "timeMs": 4523,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26679,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40349,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 52737,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 73232,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 87222,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 103813,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 115041,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 139759,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 157491,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 176845,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 198500,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 229682,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 245533,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 261445,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 278417,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 287803,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 312100,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 329773,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 343963,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 359113,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 374544,
+      "verseStart": 22
+    }
+  ]
+}

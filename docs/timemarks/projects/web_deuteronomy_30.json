@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_deuteronomy_30",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "title": "Второзаконие 30 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_30.mp3",
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13610,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23377,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33544,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 41990,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51777,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 61784,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 68469,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 75514,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90645,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104095,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110099,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 117264,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 124489,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131354,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 137819,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 152830,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 160435,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 169982,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 181691,
+      "verseStart": 20
+    }
+  ]
+}

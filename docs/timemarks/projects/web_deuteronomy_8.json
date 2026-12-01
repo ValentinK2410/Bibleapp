@@ -1,0 +1,91 @@
+{
+  "id": "gh_web_deuteronomy_8",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 8,
+  "title": "Второзаконие 8 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_08.mp3",
+  "cues": [
+    {
+      "timeMs": 1361,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11989,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 25839,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44994,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51659,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 59925,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 66149,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76898,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 84743,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96212,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 102557,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 110082,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 115446,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 123052,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 131078,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 142547,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 152074,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 158839,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 170287,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 182977,
+      "verseStart": 20
+    }
+  ]
+}

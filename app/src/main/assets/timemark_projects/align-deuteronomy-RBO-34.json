@@ -1,0 +1,71 @@
+{
+  "id": "align-deuteronomy-RBO-34",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/05_34.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5524,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19673,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 28459,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36684,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 52314,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58638,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 68585,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80513,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 91700,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 106710,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 117717,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 128844,
+      "verseStart": 12,
+      "attachments": []
+    }
+  ]
+}

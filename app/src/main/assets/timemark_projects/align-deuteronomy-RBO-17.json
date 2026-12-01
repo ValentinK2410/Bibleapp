@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-RBO-17",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 17,
+  "title": "Второзаконие 17 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/05_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5584,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 19974,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33503,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45971,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 58940,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71228,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 81435,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 92062,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 108573,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 118520,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 132109,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 144478,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 158687,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 167313,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 181823,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 197794,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 214365,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 226413,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 236240,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 252651,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

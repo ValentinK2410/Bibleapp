@@ -1,0 +1,101 @@
+{
+  "id": "align-deuteronomy-SYN-13",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 13,
+  "title": "Второзаконие 13 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/05_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3702,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 11307,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 24676,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 43468,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57537,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 87656,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 109050,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 121157,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 131544,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 141991,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 155379,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 165206,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 172810,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 186519,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 197286,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 208533,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 228146,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 244896,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

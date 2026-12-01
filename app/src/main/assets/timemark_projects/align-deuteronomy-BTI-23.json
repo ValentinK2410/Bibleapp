@@ -1,0 +1,136 @@
+{
+  "id": "align-deuteronomy-BTI-23",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 23,
+  "title": "Второзаконие 23 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_23.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20694,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 40768,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 57560,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 78554,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 90202,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 101170,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 118662,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 129229,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 141017,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 155767,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 168356,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 178203,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 194154,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 221373,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 229718,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 239946,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 256237,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 280594,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 296505,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 321582,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 338373,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 344718,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 365412,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 381683,
+      "verseStart": 25,
+      "attachments": []
+    }
+  ]
+}

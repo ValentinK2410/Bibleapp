@@ -1,0 +1,131 @@
+{
+  "id": "gh_bti_deuteronomy_22",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 22,
+  "title": "Второзаконие 22 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_22.mp3",
+  "cues": [
+    {
+      "timeMs": 4423,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 21735,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 41269,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 56219,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 70989,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 86920,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 105193,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 122304,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 139696,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 157929,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 167556,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 178523,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 188570,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 198377,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 211286,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 224675,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 237144,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 263562,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 269266,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 295584,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 306051,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 339154,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 361129,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 371456,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 400056,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 416908,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 431838,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 441945,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 453373,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 475828,
+      "verseStart": 30
+    }
+  ]
+}

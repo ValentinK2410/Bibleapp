@@ -1,0 +1,111 @@
+{
+  "id": "gh_web_deuteronomy_23",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 23,
+  "title": "Второзаконие 23 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_23.mp3",
+  "cues": [
+    {
+      "timeMs": 2702,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9847,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 17973,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 26919,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39688,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49374,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 55819,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 64325,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 71630,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 77914,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 87801,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 96707,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 101431,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 112939,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 127369,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 132692,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 143300,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 149144,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 159951,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 168797,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 182867,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 191573,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 195136,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 206143,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 213428,
+      "verseStart": 25
+    }
+  ]
+}

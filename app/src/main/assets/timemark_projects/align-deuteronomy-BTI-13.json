@@ -1,0 +1,101 @@
+{
+  "id": "align-deuteronomy-BTI-13",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 13,
+  "title": "Второзаконие 13 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_13.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5304,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17312,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35625,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 59181,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 80376,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 111337,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 135114,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 141778,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 156829,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 172720,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 190572,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 201840,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 211467,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 231020,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 253196,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 272669,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 300929,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 323224,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

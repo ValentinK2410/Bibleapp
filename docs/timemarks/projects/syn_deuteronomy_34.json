@@ -1,0 +1,59 @@
+{
+  "id": "gh_syn_deuteronomy_34",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_34.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20394,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32723,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40648,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 64125,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 72811,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84919,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 97007,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 109416,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 127088,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 137015,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 151365,
+      "verseStart": 12
+    }
+  ]
+}

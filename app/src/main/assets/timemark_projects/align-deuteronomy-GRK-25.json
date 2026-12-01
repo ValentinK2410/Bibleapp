@@ -1,0 +1,106 @@
+{
+  "id": "align-deuteronomy-GRK-25",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 25,
+  "title": "Второзаконие 25 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/05_25.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4883,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 14150,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22635,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31661,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 35464,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 49714,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 57679,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 72929,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 79514,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 93383,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 98767,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 112156,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 116699,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 122463,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 126966,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 141195,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 146999,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 152963,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 164831,
+      "verseStart": 19,
+      "attachments": []
+    }
+  ]
+}

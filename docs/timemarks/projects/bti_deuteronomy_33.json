@@ -1,0 +1,127 @@
+{
+  "id": "gh_bti_deuteronomy_33",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 33,
+  "title": "Второзаконие 33 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_33.mp3",
+  "cues": [
+    {
+      "timeMs": 4143,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15330,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 44729,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 62161,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 70546,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 85856,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 96403,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 120399,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 140092,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 169411,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 188964,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 214941,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 243600,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 261972,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 271498,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 280204,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 303399,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 332178,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 345566,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 364619,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 383471,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 410849,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 423617,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 442590,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 463864,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 480295,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 493864,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 514437,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 534610,
+      "verseStart": 29
+    }
+  ]
+}

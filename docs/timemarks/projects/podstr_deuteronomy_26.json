@@ -1,0 +1,87 @@
+{
+  "id": "gh_podstr_deuteronomy_26",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 26,
+  "title": "Второзаконие 26 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_26.mp3",
+  "cues": [
+    {
+      "timeMs": 8185,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16151,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30920,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 43809,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49933,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62922,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69026,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79833,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 88538,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96444,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 108592,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 119159,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132648,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 149939,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 164188,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 179999,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 194689,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 205235,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 214742,
+      "verseStart": 19
+    }
+  ]
+}

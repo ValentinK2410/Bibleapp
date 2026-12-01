@@ -1,0 +1,241 @@
+{
+  "id": "align-deuteronomy-RBO-01",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 1,
+  "title": "Второзаконие 1 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/05_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 10367,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 26058,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 34524,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45711,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 58480,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 66986,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 76052,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 95826,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 113018,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 119242,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 125887,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 138295,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 144619,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 154806,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 158909,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 180204,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 195815,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 215768,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 222753,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 241346,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 252413,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 269605,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 286597,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 295003,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 303829,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 314176,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 321901,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 335470,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 357986,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 362729,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 374597,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 388867,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 395332,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 409822,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 416026,
+      "verseStart": 35,
+      "attachments": []
+    },
+    {
+      "timeMs": 426773,
+      "verseStart": 36,
+      "attachments": []
+    },
+    {
+      "timeMs": 442644,
+      "verseStart": 37,
+      "attachments": []
+    },
+    {
+      "timeMs": 451390,
+      "verseStart": 38,
+      "attachments": []
+    },
+    {
+      "timeMs": 464899,
+      "verseStart": 39,
+      "attachments": []
+    },
+    {
+      "timeMs": 484073,
+      "verseStart": 40,
+      "attachments": []
+    },
+    {
+      "timeMs": 492678,
+      "verseStart": 41,
+      "attachments": []
+    },
+    {
+      "timeMs": 507829,
+      "verseStart": 42,
+      "attachments": []
+    },
+    {
+      "timeMs": 518736,
+      "verseStart": 43,
+      "attachments": []
+    },
+    {
+      "timeMs": 528383,
+      "verseStart": 44,
+      "attachments": []
+    },
+    {
+      "timeMs": 540932,
+      "verseStart": 45,
+      "attachments": []
+    },
+    {
+      "timeMs": 548837,
+      "verseStart": 46,
+      "attachments": []
+    }
+  ]
+}

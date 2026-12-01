@@ -1,0 +1,127 @@
+{
+  "id": "gh_nrt_deuteronomy_3",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 3,
+  "title": "Второзаконие 3 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_03.mp3",
+  "cues": [
+    {
+      "timeMs": 3803,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16571,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30861,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 42488,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56058,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66825,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76491,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80514,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89940,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 94483,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 104070,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 123483,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 135331,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147279,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 162108,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 164830,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 177038,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 186805,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 202736,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 210301,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 228293,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 243123,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 253530,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 256071,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 272862,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 280928,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 290754,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 304944,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 315851,
+      "verseStart": 29
+    }
+  ]
+}

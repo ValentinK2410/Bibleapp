@@ -1,0 +1,103 @@
+{
+  "id": "gh_rbo_deuteronomy_21",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 21,
+  "title": "Второзаконие 21 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_21.mp3",
+  "cues": [
+    {
+      "timeMs": 5584,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16952,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 24016,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37305,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 49954,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 68166,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76892,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84717,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103090,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 110495,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119181,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128047,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 133411,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 147260,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 158888,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 171336,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 183324,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 199175,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 209102,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 213505,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 222431,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 233839,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 242825,
+      "verseStart": 23
+    }
+  ]
+}

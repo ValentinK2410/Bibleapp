@@ -1,0 +1,91 @@
+{
+  "id": "gh_nrt_deuteronomy_30",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 30,
+  "title": "Второзаконие 30 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "05_30.mp3",
+  "cues": [
+    {
+      "timeMs": 4884,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16032,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26399,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34925,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 43111,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 54319,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64026,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71411,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78857,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 98931,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117424,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 123589,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 132435,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 142402,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 150208,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 156132,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 174706,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 183572,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 195781,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 208070,
+      "verseStart": 20
+    }
+  ]
+}

@@ -944,6 +944,346 @@
       "file": "projects/bti_colossians_4.json"
     },
     {
+      "id": "gh_bti_deuteronomy_1",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 1,
+      "title": "Второзаконие 1 · Кулаковых",
+      "cueCount": 46,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_1.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_10",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 10,
+      "title": "Второзаконие 10 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_10.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_11",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 11,
+      "title": "Второзаконие 11 · Кулаковых",
+      "cueCount": 32,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_11.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_12",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 12,
+      "title": "Второзаконие 12 · Кулаковых",
+      "cueCount": 32,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_12.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_13",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 13,
+      "title": "Второзаконие 13 · Кулаковых",
+      "cueCount": 18,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_13.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_14",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 14,
+      "title": "Второзаконие 14 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_14.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_15",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 15,
+      "title": "Второзаконие 15 · Кулаковых",
+      "cueCount": 23,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_15.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_16",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 16,
+      "title": "Второзаконие 16 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_16.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_17",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 17,
+      "title": "Второзаконие 17 · Кулаковых",
+      "cueCount": 19,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_17.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_18",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 18,
+      "title": "Второзаконие 18 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_18.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_19",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 19,
+      "title": "Второзаконие 19 · Кулаковых",
+      "cueCount": 21,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_19.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_2",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "title": "Второзаконие 2 · Кулаковых",
+      "cueCount": 37,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_2.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_20",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 20,
+      "title": "Второзаконие 20 · Кулаковых",
+      "cueCount": 20,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_20.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_21",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 21,
+      "title": "Второзаконие 21 · Кулаковых",
+      "cueCount": 23,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_21.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_22",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 22,
+      "title": "Второзаконие 22 · Кулаковых",
+      "cueCount": 30,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_22.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_23",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 23,
+      "title": "Второзаконие 23 · Кулаковых",
+      "cueCount": 25,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_23.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_24",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 24,
+      "title": "Второзаконие 24 · Кулаковых",
+      "cueCount": 22,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_24.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_25",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 25,
+      "title": "Второзаконие 25 · Кулаковых",
+      "cueCount": 19,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_25.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_26",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "title": "Второзаконие 26 · Кулаковых",
+      "cueCount": 19,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_26.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_27",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 27,
+      "title": "Второзаконие 27 · Кулаковых",
+      "cueCount": 26,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_27.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_28",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 28,
+      "title": "Второзаконие 28 · Кулаковых",
+      "cueCount": 68,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_28.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_29",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 29,
+      "title": "Второзаконие 29 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_29.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_3",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "title": "Второзаконие 3 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_3.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_30",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "title": "Второзаконие 30 · Кулаковых",
+      "cueCount": 20,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_30.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_31",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 31,
+      "title": "Второзаконие 31 · Кулаковых",
+      "cueCount": 30,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_31.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_32",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 32,
+      "title": "Второзаконие 32 · Кулаковых",
+      "cueCount": 52,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_32.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_33",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 33,
+      "title": "Второзаконие 33 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_33.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_34",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 34,
+      "title": "Второзаконие 34 · Кулаковых",
+      "cueCount": 12,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_34.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_4",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 4,
+      "title": "Второзаконие 4 · Кулаковых",
+      "cueCount": 49,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_4.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_5",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 5,
+      "title": "Второзаконие 5 · Кулаковых",
+      "cueCount": 33,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_5.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_6",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 6,
+      "title": "Второзаконие 6 · Кулаковых",
+      "cueCount": 25,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_6.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_7",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 7,
+      "title": "Второзаконие 7 · Кулаковых",
+      "cueCount": 26,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_7.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_8",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 8,
+      "title": "Второзаконие 8 · Кулаковых",
+      "cueCount": 20,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_8.json"
+    },
+    {
+      "id": "gh_bti_deuteronomy_9",
+      "translationCode": "BTI",
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "title": "Второзаконие 9 · Кулаковых",
+      "cueCount": 29,
+      "narratorId": "bti",
+      "file": "projects/bti_deuteronomy_9.json"
+    },
+    {
       "id": "gh_bti_ephesians_1",
       "translationCode": "BTI",
       "bookId": "ephesians",
@@ -9554,6 +9894,346 @@
       "file": "projects/nrt_colossians_4.json"
     },
     {
+      "id": "gh_nrt_deuteronomy_1",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 1,
+      "title": "Второзаконие 1 · Новый русский",
+      "cueCount": 46,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_1.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_10",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 10,
+      "title": "Второзаконие 10 · Новый русский",
+      "cueCount": 22,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_10.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_11",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 11,
+      "title": "Второзаконие 11 · Новый русский",
+      "cueCount": 32,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_11.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_12",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 12,
+      "title": "Второзаконие 12 · Новый русский",
+      "cueCount": 32,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_12.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_13",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 13,
+      "title": "Второзаконие 13 · Новый русский",
+      "cueCount": 18,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_13.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_14",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 14,
+      "title": "Второзаконие 14 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_14.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_15",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 15,
+      "title": "Второзаконие 15 · Новый русский",
+      "cueCount": 23,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_15.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_16",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 16,
+      "title": "Второзаконие 16 · Новый русский",
+      "cueCount": 22,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_16.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_17",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 17,
+      "title": "Второзаконие 17 · Новый русский",
+      "cueCount": 20,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_17.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_18",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 18,
+      "title": "Второзаконие 18 · Новый русский",
+      "cueCount": 22,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_18.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_19",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 19,
+      "title": "Второзаконие 19 · Новый русский",
+      "cueCount": 21,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_19.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_2",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "title": "Второзаконие 2 · Новый русский",
+      "cueCount": 37,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_2.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_20",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 20,
+      "title": "Второзаконие 20 · Новый русский",
+      "cueCount": 20,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_20.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_21",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 21,
+      "title": "Второзаконие 21 · Новый русский",
+      "cueCount": 23,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_21.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_22",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 22,
+      "title": "Второзаконие 22 · Новый русский",
+      "cueCount": 30,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_22.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_23",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 23,
+      "title": "Второзаконие 23 · Новый русский",
+      "cueCount": 25,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_23.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_24",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 24,
+      "title": "Второзаконие 24 · Новый русский",
+      "cueCount": 22,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_24.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_25",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 25,
+      "title": "Второзаконие 25 · Новый русский",
+      "cueCount": 19,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_25.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_26",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "title": "Второзаконие 26 · Новый русский",
+      "cueCount": 19,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_26.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_27",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 27,
+      "title": "Второзаконие 27 · Новый русский",
+      "cueCount": 26,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_27.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_28",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 28,
+      "title": "Второзаконие 28 · Новый русский",
+      "cueCount": 68,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_28.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_29",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 29,
+      "title": "Второзаконие 29 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_29.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_3",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "title": "Второзаконие 3 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_3.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_30",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "title": "Второзаконие 30 · Новый русский",
+      "cueCount": 20,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_30.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_31",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 31,
+      "title": "Второзаконие 31 · Новый русский",
+      "cueCount": 30,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_31.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_32",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 32,
+      "title": "Второзаконие 32 · Новый русский",
+      "cueCount": 52,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_32.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_33",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 33,
+      "title": "Второзаконие 33 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_33.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_34",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 34,
+      "title": "Второзаконие 34 · Новый русский",
+      "cueCount": 12,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_34.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_4",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 4,
+      "title": "Второзаконие 4 · Новый русский",
+      "cueCount": 49,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_4.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_5",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 5,
+      "title": "Второзаконие 5 · Новый русский",
+      "cueCount": 33,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_5.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_6",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 6,
+      "title": "Второзаконие 6 · Новый русский",
+      "cueCount": 25,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_6.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_7",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 7,
+      "title": "Второзаконие 7 · Новый русский",
+      "cueCount": 26,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_7.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_8",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 8,
+      "title": "Второзаконие 8 · Новый русский",
+      "cueCount": 20,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_8.json"
+    },
+    {
+      "id": "gh_nrt_deuteronomy_9",
+      "translationCode": "NRT",
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "title": "Второзаконие 9 · Новый русский",
+      "cueCount": 29,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_deuteronomy_9.json"
+    },
+    {
       "id": "gh_nrt_ephesians_1",
       "translationCode": "NRT",
       "bookId": "ephesians",
@@ -13554,6 +14234,316 @@
       "file": "projects/nrt_titus_3.json"
     },
     {
+      "id": "gh_podstr_deuteronomy_1",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 1,
+      "title": "Второзаконие 1 · Иврит",
+      "cueCount": 46,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_1.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_10",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 10,
+      "title": "Второзаконие 10 · Иврит",
+      "cueCount": 22,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_10.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_11",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 11,
+      "title": "Второзаконие 11 · Иврит",
+      "cueCount": 32,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_11.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_12",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 12,
+      "title": "Второзаконие 12 · Иврит",
+      "cueCount": 31,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_12.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_14",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 14,
+      "title": "Второзаконие 14 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_14.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_15",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 15,
+      "title": "Второзаконие 15 · Иврит",
+      "cueCount": 23,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_15.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_16",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 16,
+      "title": "Второзаконие 16 · Иврит",
+      "cueCount": 22,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_16.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_17",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 17,
+      "title": "Второзаконие 17 · Иврит",
+      "cueCount": 20,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_17.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_18",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 18,
+      "title": "Второзаконие 18 · Иврит",
+      "cueCount": 22,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_18.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_19",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 19,
+      "title": "Второзаконие 19 · Иврит",
+      "cueCount": 21,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_19.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_2",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "title": "Второзаконие 2 · Иврит",
+      "cueCount": 37,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_2.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_20",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 20,
+      "title": "Второзаконие 20 · Иврит",
+      "cueCount": 20,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_20.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_21",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 21,
+      "title": "Второзаконие 21 · Иврит",
+      "cueCount": 23,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_21.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_22",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 22,
+      "title": "Второзаконие 22 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_22.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_24",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 24,
+      "title": "Второзаконие 24 · Иврит",
+      "cueCount": 22,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_24.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_25",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 25,
+      "title": "Второзаконие 25 · Иврит",
+      "cueCount": 19,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_25.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_26",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "title": "Второзаконие 26 · Иврит",
+      "cueCount": 19,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_26.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_27",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 27,
+      "title": "Второзаконие 27 · Иврит",
+      "cueCount": 26,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_27.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_28",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 28,
+      "title": "Второзаконие 28 · Иврит",
+      "cueCount": 68,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_28.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_3",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "title": "Второзаконие 3 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_3.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_30",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "title": "Второзаконие 30 · Иврит",
+      "cueCount": 20,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_30.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_31",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 31,
+      "title": "Второзаконие 31 · Иврит",
+      "cueCount": 30,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_31.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_32",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 32,
+      "title": "Второзаконие 32 · Иврит",
+      "cueCount": 52,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_32.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_33",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 33,
+      "title": "Второзаконие 33 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_33.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_34",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 34,
+      "title": "Второзаконие 34 · Иврит",
+      "cueCount": 12,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_34.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_4",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 4,
+      "title": "Второзаконие 4 · Иврит",
+      "cueCount": 49,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_4.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_5",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 5,
+      "title": "Второзаконие 5 · Иврит",
+      "cueCount": 33,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_5.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_6",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 6,
+      "title": "Второзаконие 6 · Иврит",
+      "cueCount": 25,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_6.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_7",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 7,
+      "title": "Второзаконие 7 · Иврит",
+      "cueCount": 26,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_7.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_8",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 8,
+      "title": "Второзаконие 8 · Иврит",
+      "cueCount": 20,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_8.json"
+    },
+    {
+      "id": "gh_podstr_deuteronomy_9",
+      "translationCode": "PODSTR",
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "title": "Второзаконие 9 · Иврит",
+      "cueCount": 29,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_deuteronomy_9.json"
+    },
+    {
       "id": "gh_podstr_exodus_1",
       "translationCode": "PODSTR",
       "bookId": "exodus",
@@ -16602,6 +17592,346 @@
       "cueCount": 18,
       "narratorId": "rbo",
       "file": "projects/rbo_colossians_4.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_1",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 1,
+      "title": "Второзаконие 1 · РБО",
+      "cueCount": 46,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_1.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_10",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 10,
+      "title": "Второзаконие 10 · РБО",
+      "cueCount": 22,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_10.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_11",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 11,
+      "title": "Второзаконие 11 · РБО",
+      "cueCount": 32,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_11.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_12",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 12,
+      "title": "Второзаконие 12 · РБО",
+      "cueCount": 32,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_12.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_13",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 13,
+      "title": "Второзаконие 13 · РБО",
+      "cueCount": 18,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_13.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_14",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 14,
+      "title": "Второзаконие 14 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_14.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_15",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 15,
+      "title": "Второзаконие 15 · РБО",
+      "cueCount": 23,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_15.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_16",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 16,
+      "title": "Второзаконие 16 · РБО",
+      "cueCount": 22,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_16.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_17",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 17,
+      "title": "Второзаконие 17 · РБО",
+      "cueCount": 20,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_17.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_18",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 18,
+      "title": "Второзаконие 18 · РБО",
+      "cueCount": 22,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_18.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_19",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 19,
+      "title": "Второзаконие 19 · РБО",
+      "cueCount": 21,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_19.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_2",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "title": "Второзаконие 2 · РБО",
+      "cueCount": 37,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_2.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_20",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 20,
+      "title": "Второзаконие 20 · РБО",
+      "cueCount": 20,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_20.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_21",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 21,
+      "title": "Второзаконие 21 · РБО",
+      "cueCount": 23,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_21.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_22",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 22,
+      "title": "Второзаконие 22 · РБО",
+      "cueCount": 30,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_22.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_23",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 23,
+      "title": "Второзаконие 23 · РБО",
+      "cueCount": 25,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_23.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_24",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 24,
+      "title": "Второзаконие 24 · РБО",
+      "cueCount": 22,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_24.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_25",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 25,
+      "title": "Второзаконие 25 · РБО",
+      "cueCount": 19,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_25.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_26",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "title": "Второзаконие 26 · РБО",
+      "cueCount": 19,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_26.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_27",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 27,
+      "title": "Второзаконие 27 · РБО",
+      "cueCount": 26,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_27.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_28",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 28,
+      "title": "Второзаконие 28 · РБО",
+      "cueCount": 68,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_28.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_29",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 29,
+      "title": "Второзаконие 29 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_29.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_3",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "title": "Второзаконие 3 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_3.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_30",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "title": "Второзаконие 30 · РБО",
+      "cueCount": 20,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_30.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_31",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 31,
+      "title": "Второзаконие 31 · РБО",
+      "cueCount": 30,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_31.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_32",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 32,
+      "title": "Второзаконие 32 · РБО",
+      "cueCount": 52,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_32.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_33",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 33,
+      "title": "Второзаконие 33 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_33.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_34",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 34,
+      "title": "Второзаконие 34 · РБО",
+      "cueCount": 12,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_34.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_4",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 4,
+      "title": "Второзаконие 4 · РБО",
+      "cueCount": 49,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_4.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_5",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 5,
+      "title": "Второзаконие 5 · РБО",
+      "cueCount": 33,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_5.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_6",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 6,
+      "title": "Второзаконие 6 · РБО",
+      "cueCount": 25,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_6.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_7",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 7,
+      "title": "Второзаконие 7 · РБО",
+      "cueCount": 26,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_7.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_8",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 8,
+      "title": "Второзаконие 8 · РБО",
+      "cueCount": 20,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_8.json"
+    },
+    {
+      "id": "gh_rbo_deuteronomy_9",
+      "translationCode": "RBO",
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "title": "Второзаконие 9 · РБО",
+      "cueCount": 29,
+      "narratorId": "rbo",
+      "file": "projects/rbo_deuteronomy_9.json"
     },
     {
       "id": "gh_rbo_ephesians_1",
@@ -22602,6 +23932,346 @@
       "cueCount": 18,
       "narratorId": "bondarenko",
       "file": "projects/syn_colossians_4.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_1",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 1,
+      "title": "Второзаконие 1 · Синодальный · Бондаренко",
+      "cueCount": 46,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_1.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_10",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 10,
+      "title": "Второзаконие 10 · Синодальный · Бондаренко",
+      "cueCount": 22,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_10.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_11",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 11,
+      "title": "Второзаконие 11 · Синодальный · Бондаренко",
+      "cueCount": 32,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_11.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_12",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 12,
+      "title": "Второзаконие 12 · Синодальный · Бондаренко",
+      "cueCount": 32,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_12.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_13",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 13,
+      "title": "Второзаконие 13 · Синодальный · Бондаренко",
+      "cueCount": 18,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_13.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_14",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 14,
+      "title": "Второзаконие 14 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_14.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_15",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 15,
+      "title": "Второзаконие 15 · Синодальный · Бондаренко",
+      "cueCount": 23,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_15.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_16",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 16,
+      "title": "Второзаконие 16 · Синодальный · Бондаренко",
+      "cueCount": 22,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_16.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_17",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 17,
+      "title": "Второзаконие 17 · Синодальный · Бондаренко",
+      "cueCount": 20,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_17.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_18",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 18,
+      "title": "Второзаконие 18 · Синодальный · Бондаренко",
+      "cueCount": 22,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_18.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_19",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 19,
+      "title": "Второзаконие 19 · Синодальный · Бондаренко",
+      "cueCount": 21,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_19.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_2",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "title": "Второзаконие 2 · Синодальный · Бондаренко",
+      "cueCount": 37,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_2.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_20",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 20,
+      "title": "Второзаконие 20 · Синодальный · Бондаренко",
+      "cueCount": 20,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_20.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_21",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 21,
+      "title": "Второзаконие 21 · Синодальный · Бондаренко",
+      "cueCount": 23,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_21.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_22",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 22,
+      "title": "Второзаконие 22 · Синодальный · Бондаренко",
+      "cueCount": 30,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_22.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_23",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 23,
+      "title": "Второзаконие 23 · Синодальный · Бондаренко",
+      "cueCount": 25,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_23.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_24",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 24,
+      "title": "Второзаконие 24 · Синодальный · Бондаренко",
+      "cueCount": 22,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_24.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_25",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 25,
+      "title": "Второзаконие 25 · Синодальный · Бондаренко",
+      "cueCount": 19,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_25.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_26",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "title": "Второзаконие 26 · Синодальный · Бондаренко",
+      "cueCount": 19,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_26.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_27",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 27,
+      "title": "Второзаконие 27 · Синодальный · Бондаренко",
+      "cueCount": 26,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_27.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_28",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 28,
+      "title": "Второзаконие 28 · Синодальный · Бондаренко",
+      "cueCount": 68,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_28.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_29",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 29,
+      "title": "Второзаконие 29 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_29.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_3",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "title": "Второзаконие 3 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_3.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_30",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "title": "Второзаконие 30 · Синодальный · Бондаренко",
+      "cueCount": 20,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_30.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_31",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 31,
+      "title": "Второзаконие 31 · Синодальный · Бондаренко",
+      "cueCount": 30,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_31.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_32",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 32,
+      "title": "Второзаконие 32 · Синодальный · Бондаренко",
+      "cueCount": 52,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_32.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_33",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 33,
+      "title": "Второзаконие 33 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_33.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_34",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 34,
+      "title": "Второзаконие 34 · Синодальный · Бондаренко",
+      "cueCount": 12,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_34.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_4",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 4,
+      "title": "Второзаконие 4 · Синодальный · Бондаренко",
+      "cueCount": 49,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_4.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_5",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 5,
+      "title": "Второзаконие 5 · Синодальный · Бондаренко",
+      "cueCount": 33,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_5.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_6",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 6,
+      "title": "Второзаконие 6 · Синодальный · Бондаренко",
+      "cueCount": 25,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_6.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_7",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 7,
+      "title": "Второзаконие 7 · Синодальный · Бондаренко",
+      "cueCount": 26,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_7.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_8",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 8,
+      "title": "Второзаконие 8 · Синодальный · Бондаренко",
+      "cueCount": 20,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_8.json"
+    },
+    {
+      "id": "gh_syn_deuteronomy_9",
+      "translationCode": "SYN",
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "title": "Второзаконие 9 · Синодальный · Бондаренко",
+      "cueCount": 29,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_deuteronomy_9.json"
     },
     {
       "id": "gh_syn_ephesians_1",
@@ -28612,6 +30282,346 @@
       "cueCount": 18,
       "narratorId": "web",
       "file": "projects/web_colossians_4.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_1",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 1,
+      "title": "Второзаконие 1 · WEB (англ.)",
+      "cueCount": 46,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_1.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_10",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 10,
+      "title": "Второзаконие 10 · WEB (англ.)",
+      "cueCount": 22,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_10.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_11",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 11,
+      "title": "Второзаконие 11 · WEB (англ.)",
+      "cueCount": 32,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_11.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_12",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 12,
+      "title": "Второзаконие 12 · WEB (англ.)",
+      "cueCount": 32,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_12.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_13",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 13,
+      "title": "Второзаконие 13 · WEB (англ.)",
+      "cueCount": 18,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_13.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_14",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 14,
+      "title": "Второзаконие 14 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_14.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_15",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 15,
+      "title": "Второзаконие 15 · WEB (англ.)",
+      "cueCount": 23,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_15.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_16",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 16,
+      "title": "Второзаконие 16 · WEB (англ.)",
+      "cueCount": 22,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_16.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_17",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 17,
+      "title": "Второзаконие 17 · WEB (англ.)",
+      "cueCount": 20,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_17.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_18",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 18,
+      "title": "Второзаконие 18 · WEB (англ.)",
+      "cueCount": 22,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_18.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_19",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 19,
+      "title": "Второзаконие 19 · WEB (англ.)",
+      "cueCount": 21,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_19.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_2",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 2,
+      "title": "Второзаконие 2 · WEB (англ.)",
+      "cueCount": 37,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_2.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_20",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 20,
+      "title": "Второзаконие 20 · WEB (англ.)",
+      "cueCount": 20,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_20.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_21",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 21,
+      "title": "Второзаконие 21 · WEB (англ.)",
+      "cueCount": 23,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_21.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_22",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 22,
+      "title": "Второзаконие 22 · WEB (англ.)",
+      "cueCount": 30,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_22.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_23",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 23,
+      "title": "Второзаконие 23 · WEB (англ.)",
+      "cueCount": 25,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_23.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_24",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 24,
+      "title": "Второзаконие 24 · WEB (англ.)",
+      "cueCount": 22,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_24.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_25",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 25,
+      "title": "Второзаконие 25 · WEB (англ.)",
+      "cueCount": 19,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_25.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_26",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 26,
+      "title": "Второзаконие 26 · WEB (англ.)",
+      "cueCount": 19,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_26.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_27",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 27,
+      "title": "Второзаконие 27 · WEB (англ.)",
+      "cueCount": 26,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_27.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_28",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 28,
+      "title": "Второзаконие 28 · WEB (англ.)",
+      "cueCount": 68,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_28.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_29",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 29,
+      "title": "Второзаконие 29 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_29.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_3",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 3,
+      "title": "Второзаконие 3 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_3.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_30",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 30,
+      "title": "Второзаконие 30 · WEB (англ.)",
+      "cueCount": 20,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_30.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_31",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 31,
+      "title": "Второзаконие 31 · WEB (англ.)",
+      "cueCount": 30,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_31.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_32",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 32,
+      "title": "Второзаконие 32 · WEB (англ.)",
+      "cueCount": 52,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_32.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_33",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 33,
+      "title": "Второзаконие 33 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_33.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_34",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 34,
+      "title": "Второзаконие 34 · WEB (англ.)",
+      "cueCount": 12,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_34.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_4",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 4,
+      "title": "Второзаконие 4 · WEB (англ.)",
+      "cueCount": 49,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_4.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_5",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 5,
+      "title": "Второзаконие 5 · WEB (англ.)",
+      "cueCount": 33,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_5.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_6",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 6,
+      "title": "Второзаконие 6 · WEB (англ.)",
+      "cueCount": 25,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_6.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_7",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 7,
+      "title": "Второзаконие 7 · WEB (англ.)",
+      "cueCount": 26,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_7.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_8",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 8,
+      "title": "Второзаконие 8 · WEB (англ.)",
+      "cueCount": 20,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_8.json"
+    },
+    {
+      "id": "gh_web_deuteronomy_9",
+      "translationCode": "WEB",
+      "bookId": "deuteronomy",
+      "chapter": 9,
+      "title": "Второзаконие 9 · WEB (англ.)",
+      "cueCount": 29,
+      "narratorId": "web",
+      "file": "projects/web_deuteronomy_9.json"
     },
     {
       "id": "gh_web_ephesians_1",

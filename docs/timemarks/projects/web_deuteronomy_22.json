@@ -1,0 +1,131 @@
+{
+  "id": "gh_web_deuteronomy_22",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 22,
+  "title": "Второзаконие 22 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_22.mp3",
+  "cues": [
+    {
+      "timeMs": 2902,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11548,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23717,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36987,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 46033,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56220,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 69110,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 78496,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87463,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 96229,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 99551,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 105115,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 111440,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 115063,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 124309,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 132715,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 139320,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 152449,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 156252,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 170762,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 175906,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 191958,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 204006,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 210731,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 227003,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 235949,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 246817,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 253242,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 260507,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 272876,
+      "verseStart": 30
+    }
+  ]
+}

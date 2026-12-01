@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_deuteronomy_13",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 13,
+  "title": "Второзаконие 13 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_13.mp3",
+  "cues": [
+    {
+      "timeMs": 5103,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 11808,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 23535,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36584,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 51313,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 76029,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 93901,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101386,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 109811,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120618,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 132746,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 141812,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150237,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 160644,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 171591,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 183659,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 202571,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 221303,
+      "verseStart": 18
+    }
+  ]
+}

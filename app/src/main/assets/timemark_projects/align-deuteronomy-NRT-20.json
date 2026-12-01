@@ -1,0 +1,111 @@
+{
+  "id": "align-deuteronomy-NRT-20",
+  "translationCode": "NRT",
+  "bookId": "deuteronomy",
+  "chapter": 20,
+  "title": "Второзаконие 20 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/05_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3142,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16851,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 22295,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 36044,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 42769,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 57219,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 69947,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 81275,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 90962,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 95405,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 100588,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 106792,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 112236,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 117900,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 130768,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 138173,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 146139,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 155685,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 166132,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 180262,
+      "verseStart": 20,
+      "attachments": []
+    }
+  ]
+}

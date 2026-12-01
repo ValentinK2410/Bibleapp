@@ -1,0 +1,99 @@
+{
+  "id": "gh_rbo_deuteronomy_24",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 24,
+  "title": "Второзаконие 24 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_24.mp3",
+  "cues": [
+    {
+      "timeMs": 5304,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20113,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26017,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37145,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57658,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75370,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 85777,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 102328,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 116357,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 123542,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 129826,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136470,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 141434,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154742,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 166570,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 183662,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 198311,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 204736,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 217164,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 233995,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 244842,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 254088,
+      "verseStart": 22
+    }
+  ]
+}

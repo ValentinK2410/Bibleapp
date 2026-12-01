@@ -1,0 +1,161 @@
+{
+  "id": "align-deuteronomy-BTI-22",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 22,
+  "title": "Второзаконие 22 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/05_22.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4423,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 21735,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 41269,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 56219,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 70989,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 86920,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 105193,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 122304,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 139696,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 157929,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 167556,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 178523,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 188570,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 198377,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 211286,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 224675,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 237144,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 263562,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 269266,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 295584,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 306051,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 339154,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 361129,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 371456,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 400056,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 416908,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 431838,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 441945,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 453373,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 475828,
+      "verseStart": 30,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gh_rbo_deuteronomy_34",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 34,
+  "title": "Второзаконие 34 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_34.mp3",
+  "cues": [
+    {
+      "timeMs": 5524,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 19673,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28459,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 36684,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52314,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58638,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 68585,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 80513,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 91700,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 106710,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117717,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 128844,
+      "verseStart": 12
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "gh_rbo_deuteronomy_1",
+  "translationCode": "RBO",
+  "bookId": "deuteronomy",
+  "chapter": 1,
+  "title": "Второзаконие 1 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "05_01.mp3",
+  "cues": [
+    {
+      "timeMs": 10367,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 26058,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34524,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45711,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 58480,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66986,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 76052,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 95826,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 113018,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 119242,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125887,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 138295,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 144619,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154806,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 158909,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 180204,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 195815,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 215768,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 222753,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 241346,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 252413,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 269605,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 286597,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 295003,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 303829,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 314176,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 321901,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 335470,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 357986,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 362729,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 374597,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 388867,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 395332,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 409822,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 416026,
+      "verseStart": 35
+    },
+    {
+      "timeMs": 426773,
+      "verseStart": 36
+    },
+    {
+      "timeMs": 442644,
+      "verseStart": 37
+    },
+    {
+      "timeMs": 451390,
+      "verseStart": 38
+    },
+    {
+      "timeMs": 464899,
+      "verseStart": 39
+    },
+    {
+      "timeMs": 484073,
+      "verseStart": 40
+    },
+    {
+      "timeMs": 492678,
+      "verseStart": 41
+    },
+    {
+      "timeMs": 507829,
+      "verseStart": 42
+    },
+    {
+      "timeMs": 518736,
+      "verseStart": 43
+    },
+    {
+      "timeMs": 528383,
+      "verseStart": 44
+    },
+    {
+      "timeMs": 540932,
+      "verseStart": 45
+    },
+    {
+      "timeMs": 548837,
+      "verseStart": 46
+    }
+  ]
+}

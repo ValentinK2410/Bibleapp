@@ -1,0 +1,103 @@
+{
+  "id": "gh_syn_deuteronomy_15",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "title": "Второзаконие 15 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_15.mp3",
+  "cues": [
+    {
+      "timeMs": 3703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7145,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26038,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33083,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 47273,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58581,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 78334,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 96987,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 105413,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129290,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 146381,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 161852,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 175161,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 182066,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 193034,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 205002,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 214489,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 226016,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 245090,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 263983,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 274450,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 285438,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 294804,
+      "verseStart": 23
+    }
+  ]
+}

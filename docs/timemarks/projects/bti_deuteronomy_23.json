@@ -1,0 +1,111 @@
+{
+  "id": "gh_bti_deuteronomy_23",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 23,
+  "title": "Второзаконие 23 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_23.mp3",
+  "cues": [
+    {
+      "timeMs": 5264,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20694,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40768,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 57560,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 78554,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 90202,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 101170,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 118662,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 129229,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 141017,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 155767,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 168356,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 178203,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 194154,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 221373,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 229718,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 239946,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 256237,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 280594,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 296505,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 321582,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 338373,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 344718,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 365412,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 381683,
+      "verseStart": 25
+    }
+  ]
+}

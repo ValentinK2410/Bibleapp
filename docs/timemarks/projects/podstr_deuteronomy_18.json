@@ -1,0 +1,99 @@
+{
+  "id": "gh_podstr_deuteronomy_18",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 18,
+  "title": "Второзаконие 18 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "05_18.mp3",
+  "cues": [
+    {
+      "timeMs": 4863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 14810,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 22114,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 34983,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42307,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51453,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63361,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 70145,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 77590,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 84875,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 92960,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 99044,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 107769,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 110811,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 121838,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 129944,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 144653,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 150057,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 160463,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 167608,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 179936,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 186160,
+      "verseStart": 22
+    }
+  ]
+}

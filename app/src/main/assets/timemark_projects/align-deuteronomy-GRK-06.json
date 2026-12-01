@@ -1,0 +1,136 @@
+{
+  "id": "align-deuteronomy-GRK-06",
+  "translationCode": "PODSTR",
+  "bookId": "deuteronomy",
+  "chapter": 6,
+  "title": "Второзаконие 6 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/05_06.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 5664,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17433,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32904,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 45954,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51318,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 59924,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64868,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 75275,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 80439,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 85022,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 98853,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 111582,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 118327,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 123851,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 130215,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 141344,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 146427,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 154333,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 165842,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 171266,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 180032,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 189319,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 197004,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 205050,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 215718,
+      "verseStart": 25,
+      "attachments": []
+    }
+  ]
+}

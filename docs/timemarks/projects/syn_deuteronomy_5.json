@@ -1,0 +1,143 @@
+{
+  "id": "gh_syn_deuteronomy_5",
+  "translationCode": "SYN",
+  "bookId": "deuteronomy",
+  "chapter": 5,
+  "title": "Второзаконие 5 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "05_05.mp3",
+  "cues": [
+    {
+      "timeMs": 3102,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23435,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 29079,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 38185,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44690,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62021,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70587,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76270,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 89639,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 108291,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117417,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131587,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 140333,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 145356,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 174935,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 194308,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 212240,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 214181,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 216423,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 218044,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 223527,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 242520,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 260772,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 272760,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 291592,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 303820,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 314888,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 329597,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 346448,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 361158,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 366021,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 386235,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 396741,
+      "verseStart": 33
+    }
+  ]
+}

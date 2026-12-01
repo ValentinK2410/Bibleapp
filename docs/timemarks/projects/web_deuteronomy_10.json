@@ -1,0 +1,99 @@
+{
+  "id": "gh_web_deuteronomy_10",
+  "translationCode": "WEB",
+  "bookId": "deuteronomy",
+  "chapter": 10,
+  "title": "Второзаконие 10 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "05_10.mp3",
+  "cues": [
+    {
+      "timeMs": 2842,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12388,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19353,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28059,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39967,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50534,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63963,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 71869,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 82756,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 91042,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 101189,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 111196,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 125045,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 131269,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 139195,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 149442,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 154485,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 163951,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 171356,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 176860,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 184205,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 192070,
+      "verseStart": 22
+    }
+  ]
+}

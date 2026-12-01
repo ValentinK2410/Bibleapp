@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_deuteronomy_15",
+  "translationCode": "BTI",
+  "bookId": "deuteronomy",
+  "chapter": 15,
+  "title": "Второзаконие 15 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "05_15.mp3",
+  "cues": [
+    {
+      "timeMs": 4063,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13129,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 35244,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 47292,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 60621,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74150,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 102750,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 123404,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 134111,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 163011,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 180082,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 209542,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 228115,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 233158,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 248849,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 264300,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 275607,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 296361,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 322359,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 340651,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 354201,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 370512,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 382800,
+      "verseStart": 23
+    }
+  ]
+}
