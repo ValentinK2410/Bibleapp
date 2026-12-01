@@ -3354,6 +3354,246 @@
       "file": "projects/bti_john_9.json"
     },
     {
+      "id": "gh_bti_joshua_1",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 1,
+      "title": "Иисус Навин 1 · Кулаковых",
+      "cueCount": 18,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_1.json"
+    },
+    {
+      "id": "gh_bti_joshua_10",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 10,
+      "title": "Иисус Навин 10 · Кулаковых",
+      "cueCount": 43,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_10.json"
+    },
+    {
+      "id": "gh_bti_joshua_11",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 11,
+      "title": "Иисус Навин 11 · Кулаковых",
+      "cueCount": 23,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_11.json"
+    },
+    {
+      "id": "gh_bti_joshua_12",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 12,
+      "title": "Иисус Навин 12 · Кулаковых",
+      "cueCount": 24,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_12.json"
+    },
+    {
+      "id": "gh_bti_joshua_13",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 13,
+      "title": "Иисус Навин 13 · Кулаковых",
+      "cueCount": 33,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_13.json"
+    },
+    {
+      "id": "gh_bti_joshua_14",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 14,
+      "title": "Иисус Навин 14 · Кулаковых",
+      "cueCount": 15,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_14.json"
+    },
+    {
+      "id": "gh_bti_joshua_15",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 15,
+      "title": "Иисус Навин 15 · Кулаковых",
+      "cueCount": 63,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_15.json"
+    },
+    {
+      "id": "gh_bti_joshua_16",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 16,
+      "title": "Иисус Навин 16 · Кулаковых",
+      "cueCount": 10,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_16.json"
+    },
+    {
+      "id": "gh_bti_joshua_17",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 17,
+      "title": "Иисус Навин 17 · Кулаковых",
+      "cueCount": 18,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_17.json"
+    },
+    {
+      "id": "gh_bti_joshua_18",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 18,
+      "title": "Иисус Навин 18 · Кулаковых",
+      "cueCount": 28,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_18.json"
+    },
+    {
+      "id": "gh_bti_joshua_19",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 19,
+      "title": "Иисус Навин 19 · Кулаковых",
+      "cueCount": 51,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_19.json"
+    },
+    {
+      "id": "gh_bti_joshua_2",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 2,
+      "title": "Иисус Навин 2 · Кулаковых",
+      "cueCount": 24,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_2.json"
+    },
+    {
+      "id": "gh_bti_joshua_20",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 20,
+      "title": "Иисус Навин 20 · Кулаковых",
+      "cueCount": 9,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_20.json"
+    },
+    {
+      "id": "gh_bti_joshua_21",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 21,
+      "title": "Иисус Навин 21 · Кулаковых",
+      "cueCount": 45,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_21.json"
+    },
+    {
+      "id": "gh_bti_joshua_22",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 22,
+      "title": "Иисус Навин 22 · Кулаковых",
+      "cueCount": 34,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_22.json"
+    },
+    {
+      "id": "gh_bti_joshua_23",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 23,
+      "title": "Иисус Навин 23 · Кулаковых",
+      "cueCount": 16,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_23.json"
+    },
+    {
+      "id": "gh_bti_joshua_24",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 24,
+      "title": "Иисус Навин 24 · Кулаковых",
+      "cueCount": 33,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_24.json"
+    },
+    {
+      "id": "gh_bti_joshua_3",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 3,
+      "title": "Иисус Навин 3 · Кулаковых",
+      "cueCount": 17,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_3.json"
+    },
+    {
+      "id": "gh_bti_joshua_4",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 4,
+      "title": "Иисус Навин 4 · Кулаковых",
+      "cueCount": 24,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_4.json"
+    },
+    {
+      "id": "gh_bti_joshua_5",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 5,
+      "title": "Иисус Навин 5 · Кулаковых",
+      "cueCount": 16,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_5.json"
+    },
+    {
+      "id": "gh_bti_joshua_6",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 6,
+      "title": "Иисус Навин 6 · Кулаковых",
+      "cueCount": 26,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_6.json"
+    },
+    {
+      "id": "gh_bti_joshua_7",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 7,
+      "title": "Иисус Навин 7 · Кулаковых",
+      "cueCount": 26,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_7.json"
+    },
+    {
+      "id": "gh_bti_joshua_8",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 8,
+      "title": "Иисус Навин 8 · Кулаковых",
+      "cueCount": 35,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_8.json"
+    },
+    {
+      "id": "gh_bti_joshua_9",
+      "translationCode": "BTI",
+      "bookId": "joshua",
+      "chapter": 9,
+      "title": "Иисус Навин 9 · Кулаковых",
+      "cueCount": 27,
+      "narratorId": "bti",
+      "file": "projects/bti_joshua_9.json"
+    },
+    {
       "id": "gh_bti_jude_1",
       "translationCode": "BTI",
       "bookId": "jude",
@@ -12304,6 +12544,246 @@
       "file": "projects/nrt_john_9.json"
     },
     {
+      "id": "gh_nrt_joshua_1",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 1,
+      "title": "Иисус Навин 1 · Новый русский",
+      "cueCount": 18,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_1.json"
+    },
+    {
+      "id": "gh_nrt_joshua_10",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 10,
+      "title": "Иисус Навин 10 · Новый русский",
+      "cueCount": 43,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_10.json"
+    },
+    {
+      "id": "gh_nrt_joshua_11",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 11,
+      "title": "Иисус Навин 11 · Новый русский",
+      "cueCount": 23,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_11.json"
+    },
+    {
+      "id": "gh_nrt_joshua_12",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 12,
+      "title": "Иисус Навин 12 · Новый русский",
+      "cueCount": 24,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_12.json"
+    },
+    {
+      "id": "gh_nrt_joshua_13",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 13,
+      "title": "Иисус Навин 13 · Новый русский",
+      "cueCount": 33,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_13.json"
+    },
+    {
+      "id": "gh_nrt_joshua_14",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 14,
+      "title": "Иисус Навин 14 · Новый русский",
+      "cueCount": 15,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_14.json"
+    },
+    {
+      "id": "gh_nrt_joshua_15",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 15,
+      "title": "Иисус Навин 15 · Новый русский",
+      "cueCount": 63,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_15.json"
+    },
+    {
+      "id": "gh_nrt_joshua_16",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 16,
+      "title": "Иисус Навин 16 · Новый русский",
+      "cueCount": 10,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_16.json"
+    },
+    {
+      "id": "gh_nrt_joshua_17",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 17,
+      "title": "Иисус Навин 17 · Новый русский",
+      "cueCount": 18,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_17.json"
+    },
+    {
+      "id": "gh_nrt_joshua_18",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 18,
+      "title": "Иисус Навин 18 · Новый русский",
+      "cueCount": 28,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_18.json"
+    },
+    {
+      "id": "gh_nrt_joshua_19",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 19,
+      "title": "Иисус Навин 19 · Новый русский",
+      "cueCount": 51,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_19.json"
+    },
+    {
+      "id": "gh_nrt_joshua_2",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 2,
+      "title": "Иисус Навин 2 · Новый русский",
+      "cueCount": 24,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_2.json"
+    },
+    {
+      "id": "gh_nrt_joshua_20",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 20,
+      "title": "Иисус Навин 20 · Новый русский",
+      "cueCount": 9,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_20.json"
+    },
+    {
+      "id": "gh_nrt_joshua_21",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 21,
+      "title": "Иисус Навин 21 · Новый русский",
+      "cueCount": 45,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_21.json"
+    },
+    {
+      "id": "gh_nrt_joshua_22",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 22,
+      "title": "Иисус Навин 22 · Новый русский",
+      "cueCount": 34,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_22.json"
+    },
+    {
+      "id": "gh_nrt_joshua_23",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 23,
+      "title": "Иисус Навин 23 · Новый русский",
+      "cueCount": 16,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_23.json"
+    },
+    {
+      "id": "gh_nrt_joshua_24",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 24,
+      "title": "Иисус Навин 24 · Новый русский",
+      "cueCount": 33,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_24.json"
+    },
+    {
+      "id": "gh_nrt_joshua_3",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 3,
+      "title": "Иисус Навин 3 · Новый русский",
+      "cueCount": 17,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_3.json"
+    },
+    {
+      "id": "gh_nrt_joshua_4",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 4,
+      "title": "Иисус Навин 4 · Новый русский",
+      "cueCount": 24,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_4.json"
+    },
+    {
+      "id": "gh_nrt_joshua_5",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 5,
+      "title": "Иисус Навин 5 · Новый русский",
+      "cueCount": 15,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_5.json"
+    },
+    {
+      "id": "gh_nrt_joshua_6",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 6,
+      "title": "Иисус Навин 6 · Новый русский",
+      "cueCount": 26,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_6.json"
+    },
+    {
+      "id": "gh_nrt_joshua_7",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 7,
+      "title": "Иисус Навин 7 · Новый русский",
+      "cueCount": 26,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_7.json"
+    },
+    {
+      "id": "gh_nrt_joshua_8",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 8,
+      "title": "Иисус Навин 8 · Новый русский",
+      "cueCount": 35,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_8.json"
+    },
+    {
+      "id": "gh_nrt_joshua_9",
+      "translationCode": "NRT",
+      "bookId": "joshua",
+      "chapter": 9,
+      "title": "Иисус Навин 9 · Новый русский",
+      "cueCount": 27,
+      "narratorId": "new-russian",
+      "file": "projects/nrt_joshua_9.json"
+    },
+    {
       "id": "gh_nrt_jude_1",
       "translationCode": "NRT",
       "bookId": "jude",
@@ -16052,6 +16532,246 @@
       "cueCount": 22,
       "narratorId": "hebrew-ot",
       "file": "projects/podstr_isaiah_8.json"
+    },
+    {
+      "id": "gh_podstr_joshua_1",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 1,
+      "title": "Иисус Навин 1 · Иврит",
+      "cueCount": 18,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_1.json"
+    },
+    {
+      "id": "gh_podstr_joshua_10",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 10,
+      "title": "Иисус Навин 10 · Иврит",
+      "cueCount": 43,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_10.json"
+    },
+    {
+      "id": "gh_podstr_joshua_11",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 11,
+      "title": "Иисус Навин 11 · Иврит",
+      "cueCount": 23,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_11.json"
+    },
+    {
+      "id": "gh_podstr_joshua_12",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 12,
+      "title": "Иисус Навин 12 · Иврит",
+      "cueCount": 24,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_12.json"
+    },
+    {
+      "id": "gh_podstr_joshua_13",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 13,
+      "title": "Иисус Навин 13 · Иврит",
+      "cueCount": 33,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_13.json"
+    },
+    {
+      "id": "gh_podstr_joshua_14",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 14,
+      "title": "Иисус Навин 14 · Иврит",
+      "cueCount": 15,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_14.json"
+    },
+    {
+      "id": "gh_podstr_joshua_15",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 15,
+      "title": "Иисус Навин 15 · Иврит",
+      "cueCount": 63,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_15.json"
+    },
+    {
+      "id": "gh_podstr_joshua_16",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 16,
+      "title": "Иисус Навин 16 · Иврит",
+      "cueCount": 10,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_16.json"
+    },
+    {
+      "id": "gh_podstr_joshua_17",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 17,
+      "title": "Иисус Навин 17 · Иврит",
+      "cueCount": 18,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_17.json"
+    },
+    {
+      "id": "gh_podstr_joshua_18",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 18,
+      "title": "Иисус Навин 18 · Иврит",
+      "cueCount": 28,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_18.json"
+    },
+    {
+      "id": "gh_podstr_joshua_19",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 19,
+      "title": "Иисус Навин 19 · Иврит",
+      "cueCount": 51,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_19.json"
+    },
+    {
+      "id": "gh_podstr_joshua_2",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 2,
+      "title": "Иисус Навин 2 · Иврит",
+      "cueCount": 24,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_2.json"
+    },
+    {
+      "id": "gh_podstr_joshua_20",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 20,
+      "title": "Иисус Навин 20 · Иврит",
+      "cueCount": 9,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_20.json"
+    },
+    {
+      "id": "gh_podstr_joshua_21",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 21,
+      "title": "Иисус Навин 21 · Иврит",
+      "cueCount": 45,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_21.json"
+    },
+    {
+      "id": "gh_podstr_joshua_22",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 22,
+      "title": "Иисус Навин 22 · Иврит",
+      "cueCount": 34,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_22.json"
+    },
+    {
+      "id": "gh_podstr_joshua_23",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 23,
+      "title": "Иисус Навин 23 · Иврит",
+      "cueCount": 16,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_23.json"
+    },
+    {
+      "id": "gh_podstr_joshua_24",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 24,
+      "title": "Иисус Навин 24 · Иврит",
+      "cueCount": 33,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_24.json"
+    },
+    {
+      "id": "gh_podstr_joshua_3",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 3,
+      "title": "Иисус Навин 3 · Иврит",
+      "cueCount": 17,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_3.json"
+    },
+    {
+      "id": "gh_podstr_joshua_4",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 4,
+      "title": "Иисус Навин 4 · Иврит",
+      "cueCount": 24,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_4.json"
+    },
+    {
+      "id": "gh_podstr_joshua_5",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 5,
+      "title": "Иисус Навин 5 · Иврит",
+      "cueCount": 15,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_5.json"
+    },
+    {
+      "id": "gh_podstr_joshua_6",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 6,
+      "title": "Иисус Навин 6 · Иврит",
+      "cueCount": 27,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_6.json"
+    },
+    {
+      "id": "gh_podstr_joshua_7",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 7,
+      "title": "Иисус Навин 7 · Иврит",
+      "cueCount": 26,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_7.json"
+    },
+    {
+      "id": "gh_podstr_joshua_8",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 8,
+      "title": "Иисус Навин 8 · Иврит",
+      "cueCount": 35,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_8.json"
+    },
+    {
+      "id": "gh_podstr_joshua_9",
+      "translationCode": "PODSTR",
+      "bookId": "joshua",
+      "chapter": 9,
+      "title": "Иисус Навин 9 · Иврит",
+      "cueCount": 27,
+      "narratorId": "hebrew-ot",
+      "file": "projects/podstr_joshua_9.json"
     },
     {
       "id": "gh_podstr_leviticus_1",
@@ -19992,6 +20712,246 @@
       "cueCount": 41,
       "narratorId": "rbo",
       "file": "projects/rbo_john_9.json"
+    },
+    {
+      "id": "gh_rbo_joshua_1",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 1,
+      "title": "Иисус Навин 1 · РБО",
+      "cueCount": 18,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_1.json"
+    },
+    {
+      "id": "gh_rbo_joshua_10",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 10,
+      "title": "Иисус Навин 10 · РБО",
+      "cueCount": 43,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_10.json"
+    },
+    {
+      "id": "gh_rbo_joshua_11",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 11,
+      "title": "Иисус Навин 11 · РБО",
+      "cueCount": 23,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_11.json"
+    },
+    {
+      "id": "gh_rbo_joshua_12",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 12,
+      "title": "Иисус Навин 12 · РБО",
+      "cueCount": 24,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_12.json"
+    },
+    {
+      "id": "gh_rbo_joshua_13",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 13,
+      "title": "Иисус Навин 13 · РБО",
+      "cueCount": 33,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_13.json"
+    },
+    {
+      "id": "gh_rbo_joshua_14",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 14,
+      "title": "Иисус Навин 14 · РБО",
+      "cueCount": 15,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_14.json"
+    },
+    {
+      "id": "gh_rbo_joshua_15",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 15,
+      "title": "Иисус Навин 15 · РБО",
+      "cueCount": 63,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_15.json"
+    },
+    {
+      "id": "gh_rbo_joshua_16",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 16,
+      "title": "Иисус Навин 16 · РБО",
+      "cueCount": 10,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_16.json"
+    },
+    {
+      "id": "gh_rbo_joshua_17",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 17,
+      "title": "Иисус Навин 17 · РБО",
+      "cueCount": 18,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_17.json"
+    },
+    {
+      "id": "gh_rbo_joshua_18",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 18,
+      "title": "Иисус Навин 18 · РБО",
+      "cueCount": 28,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_18.json"
+    },
+    {
+      "id": "gh_rbo_joshua_19",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 19,
+      "title": "Иисус Навин 19 · РБО",
+      "cueCount": 51,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_19.json"
+    },
+    {
+      "id": "gh_rbo_joshua_2",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 2,
+      "title": "Иисус Навин 2 · РБО",
+      "cueCount": 24,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_2.json"
+    },
+    {
+      "id": "gh_rbo_joshua_20",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 20,
+      "title": "Иисус Навин 20 · РБО",
+      "cueCount": 9,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_20.json"
+    },
+    {
+      "id": "gh_rbo_joshua_21",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 21,
+      "title": "Иисус Навин 21 · РБО",
+      "cueCount": 45,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_21.json"
+    },
+    {
+      "id": "gh_rbo_joshua_22",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 22,
+      "title": "Иисус Навин 22 · РБО",
+      "cueCount": 34,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_22.json"
+    },
+    {
+      "id": "gh_rbo_joshua_23",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 23,
+      "title": "Иисус Навин 23 · РБО",
+      "cueCount": 16,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_23.json"
+    },
+    {
+      "id": "gh_rbo_joshua_24",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 24,
+      "title": "Иисус Навин 24 · РБО",
+      "cueCount": 33,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_24.json"
+    },
+    {
+      "id": "gh_rbo_joshua_3",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 3,
+      "title": "Иисус Навин 3 · РБО",
+      "cueCount": 17,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_3.json"
+    },
+    {
+      "id": "gh_rbo_joshua_4",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 4,
+      "title": "Иисус Навин 4 · РБО",
+      "cueCount": 24,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_4.json"
+    },
+    {
+      "id": "gh_rbo_joshua_5",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 5,
+      "title": "Иисус Навин 5 · РБО",
+      "cueCount": 16,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_5.json"
+    },
+    {
+      "id": "gh_rbo_joshua_6",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 6,
+      "title": "Иисус Навин 6 · РБО",
+      "cueCount": 26,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_6.json"
+    },
+    {
+      "id": "gh_rbo_joshua_7",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 7,
+      "title": "Иисус Навин 7 · РБО",
+      "cueCount": 26,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_7.json"
+    },
+    {
+      "id": "gh_rbo_joshua_8",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 8,
+      "title": "Иисус Навин 8 · РБО",
+      "cueCount": 35,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_8.json"
+    },
+    {
+      "id": "gh_rbo_joshua_9",
+      "translationCode": "RBO",
+      "bookId": "joshua",
+      "chapter": 9,
+      "title": "Иисус Навин 9 · РБО",
+      "cueCount": 27,
+      "narratorId": "rbo",
+      "file": "projects/rbo_joshua_9.json"
     },
     {
       "id": "gh_rbo_jude_1",
@@ -26344,6 +27304,246 @@
       "file": "projects/syn_john_9.json"
     },
     {
+      "id": "gh_syn_joshua_1",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 1,
+      "title": "Иисус Навин 1 · Синодальный · Бондаренко",
+      "cueCount": 18,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_1.json"
+    },
+    {
+      "id": "gh_syn_joshua_10",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 10,
+      "title": "Иисус Навин 10 · Синодальный · Бондаренко",
+      "cueCount": 43,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_10.json"
+    },
+    {
+      "id": "gh_syn_joshua_11",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 11,
+      "title": "Иисус Навин 11 · Синодальный · Бондаренко",
+      "cueCount": 23,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_11.json"
+    },
+    {
+      "id": "gh_syn_joshua_12",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 12,
+      "title": "Иисус Навин 12 · Синодальный · Бондаренко",
+      "cueCount": 24,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_12.json"
+    },
+    {
+      "id": "gh_syn_joshua_13",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 13,
+      "title": "Иисус Навин 13 · Синодальный · Бондаренко",
+      "cueCount": 33,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_13.json"
+    },
+    {
+      "id": "gh_syn_joshua_14",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 14,
+      "title": "Иисус Навин 14 · Синодальный · Бондаренко",
+      "cueCount": 15,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_14.json"
+    },
+    {
+      "id": "gh_syn_joshua_15",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 15,
+      "title": "Иисус Навин 15 · Синодальный · Бондаренко",
+      "cueCount": 63,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_15.json"
+    },
+    {
+      "id": "gh_syn_joshua_16",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 16,
+      "title": "Иисус Навин 16 · Синодальный · Бондаренко",
+      "cueCount": 10,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_16.json"
+    },
+    {
+      "id": "gh_syn_joshua_17",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 17,
+      "title": "Иисус Навин 17 · Синодальный · Бондаренко",
+      "cueCount": 18,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_17.json"
+    },
+    {
+      "id": "gh_syn_joshua_18",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 18,
+      "title": "Иисус Навин 18 · Синодальный · Бондаренко",
+      "cueCount": 28,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_18.json"
+    },
+    {
+      "id": "gh_syn_joshua_19",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 19,
+      "title": "Иисус Навин 19 · Синодальный · Бондаренко",
+      "cueCount": 51,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_19.json"
+    },
+    {
+      "id": "gh_syn_joshua_2",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 2,
+      "title": "Иисус Навин 2 · Синодальный · Бондаренко",
+      "cueCount": 24,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_2.json"
+    },
+    {
+      "id": "gh_syn_joshua_20",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 20,
+      "title": "Иисус Навин 20 · Синодальный · Бондаренко",
+      "cueCount": 9,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_20.json"
+    },
+    {
+      "id": "gh_syn_joshua_21",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 21,
+      "title": "Иисус Навин 21 · Синодальный · Бондаренко",
+      "cueCount": 45,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_21.json"
+    },
+    {
+      "id": "gh_syn_joshua_22",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 22,
+      "title": "Иисус Навин 22 · Синодальный · Бондаренко",
+      "cueCount": 34,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_22.json"
+    },
+    {
+      "id": "gh_syn_joshua_23",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 23,
+      "title": "Иисус Навин 23 · Синодальный · Бондаренко",
+      "cueCount": 16,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_23.json"
+    },
+    {
+      "id": "gh_syn_joshua_24",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 24,
+      "title": "Иисус Навин 24 · Синодальный · Бондаренко",
+      "cueCount": 33,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_24.json"
+    },
+    {
+      "id": "gh_syn_joshua_3",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 3,
+      "title": "Иисус Навин 3 · Синодальный · Бондаренко",
+      "cueCount": 17,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_3.json"
+    },
+    {
+      "id": "gh_syn_joshua_4",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 4,
+      "title": "Иисус Навин 4 · Синодальный · Бондаренко",
+      "cueCount": 24,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_4.json"
+    },
+    {
+      "id": "gh_syn_joshua_5",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 5,
+      "title": "Иисус Навин 5 · Синодальный · Бондаренко",
+      "cueCount": 16,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_5.json"
+    },
+    {
+      "id": "gh_syn_joshua_6",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 6,
+      "title": "Иисус Навин 6 · Синодальный · Бондаренко",
+      "cueCount": 26,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_6.json"
+    },
+    {
+      "id": "gh_syn_joshua_7",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 7,
+      "title": "Иисус Навин 7 · Синодальный · Бондаренко",
+      "cueCount": 26,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_7.json"
+    },
+    {
+      "id": "gh_syn_joshua_8",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 8,
+      "title": "Иисус Навин 8 · Синодальный · Бондаренко",
+      "cueCount": 35,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_8.json"
+    },
+    {
+      "id": "gh_syn_joshua_9",
+      "translationCode": "SYN",
+      "bookId": "joshua",
+      "chapter": 9,
+      "title": "Иисус Навин 9 · Синодальный · Бондаренко",
+      "cueCount": 27,
+      "narratorId": "bondarenko",
+      "file": "projects/syn_joshua_9.json"
+    },
+    {
       "id": "gh_syn_jude_1",
       "translationCode": "SYN",
       "bookId": "jude",
@@ -32692,6 +33892,246 @@
       "cueCount": 41,
       "narratorId": "web",
       "file": "projects/web_john_9.json"
+    },
+    {
+      "id": "gh_web_joshua_1",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 1,
+      "title": "Иисус Навин 1 · WEB (англ.)",
+      "cueCount": 18,
+      "narratorId": "web",
+      "file": "projects/web_joshua_1.json"
+    },
+    {
+      "id": "gh_web_joshua_10",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 10,
+      "title": "Иисус Навин 10 · WEB (англ.)",
+      "cueCount": 43,
+      "narratorId": "web",
+      "file": "projects/web_joshua_10.json"
+    },
+    {
+      "id": "gh_web_joshua_11",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 11,
+      "title": "Иисус Навин 11 · WEB (англ.)",
+      "cueCount": 23,
+      "narratorId": "web",
+      "file": "projects/web_joshua_11.json"
+    },
+    {
+      "id": "gh_web_joshua_12",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 12,
+      "title": "Иисус Навин 12 · WEB (англ.)",
+      "cueCount": 24,
+      "narratorId": "web",
+      "file": "projects/web_joshua_12.json"
+    },
+    {
+      "id": "gh_web_joshua_13",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 13,
+      "title": "Иисус Навин 13 · WEB (англ.)",
+      "cueCount": 33,
+      "narratorId": "web",
+      "file": "projects/web_joshua_13.json"
+    },
+    {
+      "id": "gh_web_joshua_14",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 14,
+      "title": "Иисус Навин 14 · WEB (англ.)",
+      "cueCount": 15,
+      "narratorId": "web",
+      "file": "projects/web_joshua_14.json"
+    },
+    {
+      "id": "gh_web_joshua_15",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 15,
+      "title": "Иисус Навин 15 · WEB (англ.)",
+      "cueCount": 63,
+      "narratorId": "web",
+      "file": "projects/web_joshua_15.json"
+    },
+    {
+      "id": "gh_web_joshua_16",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 16,
+      "title": "Иисус Навин 16 · WEB (англ.)",
+      "cueCount": 10,
+      "narratorId": "web",
+      "file": "projects/web_joshua_16.json"
+    },
+    {
+      "id": "gh_web_joshua_17",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 17,
+      "title": "Иисус Навин 17 · WEB (англ.)",
+      "cueCount": 18,
+      "narratorId": "web",
+      "file": "projects/web_joshua_17.json"
+    },
+    {
+      "id": "gh_web_joshua_18",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 18,
+      "title": "Иисус Навин 18 · WEB (англ.)",
+      "cueCount": 28,
+      "narratorId": "web",
+      "file": "projects/web_joshua_18.json"
+    },
+    {
+      "id": "gh_web_joshua_19",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 19,
+      "title": "Иисус Навин 19 · WEB (англ.)",
+      "cueCount": 51,
+      "narratorId": "web",
+      "file": "projects/web_joshua_19.json"
+    },
+    {
+      "id": "gh_web_joshua_2",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 2,
+      "title": "Иисус Навин 2 · WEB (англ.)",
+      "cueCount": 24,
+      "narratorId": "web",
+      "file": "projects/web_joshua_2.json"
+    },
+    {
+      "id": "gh_web_joshua_20",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 20,
+      "title": "Иисус Навин 20 · WEB (англ.)",
+      "cueCount": 9,
+      "narratorId": "web",
+      "file": "projects/web_joshua_20.json"
+    },
+    {
+      "id": "gh_web_joshua_21",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 21,
+      "title": "Иисус Навин 21 · WEB (англ.)",
+      "cueCount": 45,
+      "narratorId": "web",
+      "file": "projects/web_joshua_21.json"
+    },
+    {
+      "id": "gh_web_joshua_22",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 22,
+      "title": "Иисус Навин 22 · WEB (англ.)",
+      "cueCount": 34,
+      "narratorId": "web",
+      "file": "projects/web_joshua_22.json"
+    },
+    {
+      "id": "gh_web_joshua_23",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 23,
+      "title": "Иисус Навин 23 · WEB (англ.)",
+      "cueCount": 16,
+      "narratorId": "web",
+      "file": "projects/web_joshua_23.json"
+    },
+    {
+      "id": "gh_web_joshua_24",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 24,
+      "title": "Иисус Навин 24 · WEB (англ.)",
+      "cueCount": 33,
+      "narratorId": "web",
+      "file": "projects/web_joshua_24.json"
+    },
+    {
+      "id": "gh_web_joshua_3",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 3,
+      "title": "Иисус Навин 3 · WEB (англ.)",
+      "cueCount": 17,
+      "narratorId": "web",
+      "file": "projects/web_joshua_3.json"
+    },
+    {
+      "id": "gh_web_joshua_4",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 4,
+      "title": "Иисус Навин 4 · WEB (англ.)",
+      "cueCount": 24,
+      "narratorId": "web",
+      "file": "projects/web_joshua_4.json"
+    },
+    {
+      "id": "gh_web_joshua_5",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 5,
+      "title": "Иисус Навин 5 · WEB (англ.)",
+      "cueCount": 15,
+      "narratorId": "web",
+      "file": "projects/web_joshua_5.json"
+    },
+    {
+      "id": "gh_web_joshua_6",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 6,
+      "title": "Иисус Навин 6 · WEB (англ.)",
+      "cueCount": 27,
+      "narratorId": "web",
+      "file": "projects/web_joshua_6.json"
+    },
+    {
+      "id": "gh_web_joshua_7",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 7,
+      "title": "Иисус Навин 7 · WEB (англ.)",
+      "cueCount": 26,
+      "narratorId": "web",
+      "file": "projects/web_joshua_7.json"
+    },
+    {
+      "id": "gh_web_joshua_8",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 8,
+      "title": "Иисус Навин 8 · WEB (англ.)",
+      "cueCount": 35,
+      "narratorId": "web",
+      "file": "projects/web_joshua_8.json"
+    },
+    {
+      "id": "gh_web_joshua_9",
+      "translationCode": "WEB",
+      "bookId": "joshua",
+      "chapter": 9,
+      "title": "Иисус Навин 9 · WEB (англ.)",
+      "cueCount": 27,
+      "narratorId": "web",
+      "file": "projects/web_joshua_9.json"
     },
     {
       "id": "gh_web_jude_1",

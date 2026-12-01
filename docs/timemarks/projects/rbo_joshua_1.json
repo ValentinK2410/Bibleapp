@@ -1,0 +1,83 @@
+{
+  "id": "gh_rbo_joshua_1",
+  "translationCode": "RBO",
+  "bookId": "joshua",
+  "chapter": 1,
+  "title": "Иисус Навин 1 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "06_01.mp3",
+  "cues": [
+    {
+      "timeMs": 8086,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15851,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 26398,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 33303,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 45631,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 58880,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 70548,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 87919,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 107192,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118880,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 120381,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 135231,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 142056,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 151662,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 168054,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 187246,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 196153,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 206880,
+      "verseStart": 18
+    }
+  ]
+}

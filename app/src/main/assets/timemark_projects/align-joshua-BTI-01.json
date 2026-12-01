@@ -1,0 +1,101 @@
+{
+  "id": "align-joshua-BTI-01",
+  "translationCode": "BTI",
+  "bookId": "joshua",
+  "chapter": 1,
+  "title": "Иисус Навин 1 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/06_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 9367,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18794,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32724,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 40310,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 57603,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71053,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 88946,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 111343,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 134880,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 153894,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 156636,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 176871,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 184317,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 196326,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 214399,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 239298,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 247484,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 258752,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

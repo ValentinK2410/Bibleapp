@@ -1,0 +1,123 @@
+{
+  "id": "gh_web_joshua_18",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 18,
+  "title": "Иисус Навин 18 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "06_18.mp3",
+  "cues": [
+    {
+      "timeMs": 2642,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13730,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19894,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28940,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40889,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 51376,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 62304,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 79716,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 94847,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 104934,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 114881,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 125248,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139999,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 154909,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 174023,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 183570,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 200642,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 213711,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 220536,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 232824,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 243492,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 251337,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 254800,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 257562,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 264907,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 267229,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 270311,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 273913,
+      "verseStart": 28
+    }
+  ]
+}

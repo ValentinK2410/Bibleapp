@@ -1,0 +1,143 @@
+{
+  "id": "gh_rbo_joshua_24",
+  "translationCode": "RBO",
+  "bookId": "joshua",
+  "chapter": 24,
+  "title": "Иисус Навин 24 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "06_24.mp3",
+  "cues": [
+    {
+      "timeMs": 5364,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 17672,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 37526,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 53597,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 65886,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 75412,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 84378,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 106454,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 120383,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 129550,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 138336,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 156208,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 166655,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 182066,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 200299,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 221873,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 229579,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 246290,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 258058,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 272749,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 285437,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 291582,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 303490,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 314658,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 322803,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 332710,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 341436,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 357908,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 362811,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 371297,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 379262,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 392411,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 412065,
+      "verseStart": 33
+    }
+  ]
+}
