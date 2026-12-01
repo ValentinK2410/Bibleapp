@@ -1,0 +1,56 @@
+{
+  "id": "align-joshua-RBO-20",
+  "translationCode": "RBO",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/06_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4784,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 7526,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14251,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 23778,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 37108,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 48437,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 64229,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 76978,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 92250,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

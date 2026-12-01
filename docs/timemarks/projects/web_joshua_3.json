@@ -1,0 +1,79 @@
+{
+  "id": "gh_web_joshua_3",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 3,
+  "title": "Иисус Навин 3 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "06_03.mp3",
+  "cues": [
+    {
+      "timeMs": 2462,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12748,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 16771,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 28679,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 42888,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 50733,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63861,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76049,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 87177,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 93441,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 109691,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 115835,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 122600,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 141232,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 149297,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 161105,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 181798,
+      "verseStart": 17
+    }
+  ]
+}

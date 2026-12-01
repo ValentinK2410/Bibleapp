@@ -1,0 +1,103 @@
+{
+  "id": "gh_bti_joshua_11",
+  "translationCode": "BTI",
+  "bookId": "joshua",
+  "chapter": 11,
+  "title": "Иисус Навин 11 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "06_11.mp3",
+  "cues": [
+    {
+      "timeMs": 4303,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16331,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 28259,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 46471,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 62562,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 74229,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 94443,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 101808,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 123862,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 135270,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 147698,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 160707,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 172554,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 182841,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 194329,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 211821,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 224249,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 239279,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 244682,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 258211,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 275723,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 296036,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 307184,
+      "verseStart": 23
+    }
+  ]
+}

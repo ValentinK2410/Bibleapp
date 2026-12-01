@@ -1,0 +1,75 @@
+{
+  "id": "gh_syn_joshua_23",
+  "translationCode": "SYN",
+  "bookId": "joshua",
+  "chapter": 23,
+  "title": "Иисус Навин 23 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "06_23.mp3",
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 16171,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 32342,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44691,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57980,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 73191,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 88481,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 104733,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111677,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 120484,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 130691,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 136655,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 151245,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 178063,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 208004,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 228518,
+      "verseStart": 16
+    }
+  ]
+}

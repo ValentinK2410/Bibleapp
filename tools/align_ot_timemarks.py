@@ -132,6 +132,13 @@ SKIP_AUDIO = {
     ("RBO", "exodus", 6),
 }
 
+# Стихи есть в тексте, но диктор их не читает.
+# Синодальный Иисус Навин 24:34–36 — добавка Септуагинты. Бондаренко
+# заканчивает на 24:33, как еврейский и английский текст.
+UNREAD_VERSES = {
+    ("SYN", "joshua", 24): {34, 35, 36},
+}
+
 CONTENT_STOP = set(
     """и в во на не ни что он она они его ее её их к ко с со а но то это как по
     из у о об же бы ли да за от до для при или я ты мы вы мне тебя господа
@@ -620,6 +627,9 @@ def main() -> None:
                     print(f"{code} {book_id} {chapter}: short audio", flush=True)
                     continue
                 verses = chapters[chapter]
+                unread = UNREAD_VERSES.get((code, book_id, chapter))
+                if unread:
+                    verses = [verse for verse in verses if verse["number"] not in unread]
                 align_src, emit, text_label = alignment_verses(code, book_id, chapter, verses, kjv)
                 try:
                     cues, mean, weak = align_chapter(fa, code, dest, align_src, emit, text_label, length)

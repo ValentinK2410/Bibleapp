@@ -1,0 +1,47 @@
+{
+  "id": "gh_rbo_joshua_20",
+  "translationCode": "RBO",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "06_20.mp3",
+  "cues": [
+    {
+      "timeMs": 4784,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 7526,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14251,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 23778,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 37108,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 48437,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 64229,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 76978,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 92250,
+      "verseStart": 9
+    }
+  ]
+}

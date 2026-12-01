@@ -1,0 +1,47 @@
+{
+  "id": "gh_web_joshua_20",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "06_20.mp3",
+  "cues": [
+    {
+      "timeMs": 2502,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 5684,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 14890,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 25037,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 40227,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 52535,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 71947,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 82955,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 98645,
+      "verseStart": 9
+    }
+  ]
+}
