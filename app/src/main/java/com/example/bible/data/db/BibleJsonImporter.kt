@@ -5,6 +5,9 @@ import com.example.bible.data.TranslationId
 import com.example.bible.data.verseSearchNormForStored
 import org.json.JSONArray
 import org.json.JSONObject
+import java.io.BufferedReader
+import java.io.InputStreamReader
+import java.util.zip.GZIPInputStream
 
 /**
  * Первичное заполнение [BibleDatabase] из тех же JSON в [android.content.res.AssetManager], что и в проекте на JSON.
@@ -190,16 +193,22 @@ object BibleJsonImporter {
         val folder = "bible/${translation.assetsFolder}"
         return try {
             context.assets.list(folder)
-                ?.filter { it.endsWith(".json") }
-                ?.map { it.removeSuffix(".json") }
+                ?.filter { it.endsWith(".json") || it.endsWith(".json.gz") }
+                ?.map { it.removeSuffix(".json.gz").removeSuffix(".json") }
                 ?.takeIf { it.isNotEmpty() }
         } catch (_: Exception) {
             null
         }
     }
 
-    private fun readAssetString(context: Context, name: String): String =
-        context.assets.open(name).bufferedReader().use { it.readText() }
+    private fun readAssetString(context: Context, name: String): String {
+        val stream = context.assets.open(name)
+        return if (name.endsWith(".gz")) {
+            GZIPInputStream(stream).bufferedReader().use { it.readText() }
+        } else {
+            stream.bufferedReader().use { it.readText() }
+        }
+    }
 
     private const val PREFS_NAME = "bible_json_import"
     private const val KEY_NRT_REVISION = "nrt_asset_revision"

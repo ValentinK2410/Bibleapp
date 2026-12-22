@@ -48,7 +48,8 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         ndk {
-            abiFilters += listOf("x86", "x86_64", "armeabi-v7a", "arm64-v8a")
+            // Только ARM для физических устройств — экономит ~400MB
+            abiFilters += listOf("armeabi-v7a", "arm64-v8a")
         }
     }
 
@@ -86,9 +87,11 @@ android {
         }
     }
     // MediaPipe / ML: .task в assets должны попадать в APK без сжатия — иначе openFd и загрузка модели падают.
+    // .gz файлы уже сжаты — не сжимать повторно.
     androidResources {
         noCompress += "task"
         noCompress += "m4a"
+        noCompress += "gz"
     }
 }
 
