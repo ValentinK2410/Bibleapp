@@ -129,6 +129,7 @@ import com.example.bible.data.ParsedScriptureNavigation
 import com.example.bible.data.ScriptureAudioNavigation
 import com.example.bible.data.ScriptureAudioPlayMode
 import com.example.bible.data.TranslationId
+import com.example.bible.data.isInterlinear
 import com.example.bible.data.SemanticHighlightSession
 import com.example.bible.data.SemanticLexiconRule
 import com.example.bible.data.UserNote
@@ -1238,7 +1239,7 @@ private fun PaneTopBar(
         }
 
         // Alphabet reference for interlinear
-        if (state.translation == TranslationId.INTERLINEAR) {
+        if (state.translation.isInterlinear) {
             TextButton(
                 onClick = { showAlphabet = true },
                 modifier = Modifier
@@ -2157,7 +2158,7 @@ private fun ReaderPane(
     var wordMediaDialog by remember { mutableStateOf<Pair<VerseHighlightSelection, WordSpanMediaAttachment?>?>(null) }
 
     val interlinearTts = remember(translation) {
-        if (translation == TranslationId.INTERLINEAR) InterlinearTts(paneContext.applicationContext) else null
+        if (translation.isInterlinear) InterlinearTts(paneContext.applicationContext) else null
     }
     DisposableEffect(interlinearTts) {
         onDispose { interlinearTts?.shutdown() }
@@ -2370,7 +2371,7 @@ private fun ReaderPane(
                     listOf("interlinear_chapter_tts"),
                     key = { it },
                 ) {
-                    if (translation == TranslationId.INTERLINEAR) {
+                    if (translation.isInterlinear) {
                         val origNarrator = remember(bookId) {
                             com.example.bible.data.originalLanguageNarratorForBook(bookId)
                         }

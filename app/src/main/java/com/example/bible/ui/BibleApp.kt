@@ -212,6 +212,7 @@ import com.example.bible.data.findForTap
 import com.example.bible.data.newWordSpanMediaId
 import com.example.bible.data.CanonBookEntry
 import com.example.bible.data.TranslationId
+import com.example.bible.data.isInterlinear
 import com.example.bible.data.AttachmentKind
 import com.example.bible.data.VerseAttachment
 import com.example.bible.data.VerseAttachmentStore

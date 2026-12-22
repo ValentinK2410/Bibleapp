@@ -254,11 +254,7 @@ internal fun rememberPassageCoverageChapters(
 ): Pair<Set<Int>, Set<Int>> {
     val readKeys by viewModel.coverageReadChapters.collectAsStateWithLifecycle()
     val listenKeys by viewModel.coverageListenChapters.collectAsStateWithLifecycle()
-    val listenTrack = if (translation == TranslationId.INTERLINEAR) {
-        if (BibleCanon.isOldTestament(bookId)) BibleCoverage.HEBREW else BibleCoverage.GREEK
-    } else {
-        translation.code
-    }
+    val listenTrack = BibleCoverage.listenTrackFor(translation, bookId)
     val readChapters = remember(readKeys, translation, bookId) {
         BibleCoverage.chaptersMarked(readKeys, translation.code, bookId)
     }

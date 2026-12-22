@@ -95,6 +95,7 @@ fun narratorForTranslation(
         TranslationId.NRT -> BibleAudioNarrators.byId("new-russian")
         TranslationId.SYNODAL,
         TranslationId.INTERLINEAR,
+        TranslationId.INTERLINEAR_ALEXEEV,
         -> {
             val id = if (preferredNarratorId == "web") "bondarenko" else preferredNarratorId
             BibleAudioNarrators.byId(id)
@@ -118,7 +119,7 @@ fun narratorForReading(
     bookId: String,
     preferredNarratorId: String,
 ): AudioNarrator =
-    if (translation == TranslationId.INTERLINEAR) {
+    if (translation.isInterlinear) {
         originalLanguageNarratorForBook(bookId) ?: narratorForTranslation(translation, preferredNarratorId)
     } else {
         narratorForTranslation(translation, preferredNarratorId)

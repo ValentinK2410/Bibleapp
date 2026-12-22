@@ -8,6 +8,21 @@ package com.example.bible.data
 object VinokurovInterlinearFixes {
 
     private val PHRASES: List<Pair<String, String>> = listOf(
+        "имея был дивинелй предупредил" to "быв предупреждены от Бога",
+        "дивинелй предупредил" to "предупреждённый от Бога",
+        "имея падший вниз" to "пав ниц",
+        "имея прийти" to "придя",
+        "имея открыл" to "открыв",
+        "они поклонялся" to "они поклонились",
+        "они увидел" to "они увидели",
+        "они принёс" to "они принесли",
+        "они вифдрев" to "они ушли",
+        "франкинкенсе" to "ладан",
+        "мйррх." to "мирру.",
+        "мйррх" to "мирру",
+        "руте" to "путём",
+        "вифдрев" to "ушли",
+        "дивинелй" to "божественно",
         "он был спичлесс." to "он был безмолвен.",
         "персуасиве спич;" to "убедительной речью;",
         "в спич я есмь," to "в слове я",
@@ -497,6 +512,12 @@ object VinokurovInterlinearFixes {
                 preserveCaseReplacement(match.value, to)
             }
         }
+        // Автоматическое исправление согласования мн. ч.: "они увидел" -> "они увидели"
+        s = s.replace(Regex("\\b(они)\\s+([а-яё]+[алмяоеиу])л\\b", RegexOption.IGNORE_CASE)) { match ->
+            "${match.groupValues[1]} ${match.groupValues[2]}ли"
+        }
+        s = s.replace(Regex("\\bони\\s+принёс\\b", RegexOption.IGNORE_CASE)) { "они принесли" }
+        s = s.replace(Regex("\\bони\\s+принес\\b", RegexOption.IGNORE_CASE)) { "они принесли" }
         return s
     }
 

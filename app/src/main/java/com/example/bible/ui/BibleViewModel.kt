@@ -23,6 +23,7 @@ import com.example.bible.data.AiChatTtsController
 import com.example.bible.data.AiChatTtsEngine
 import com.example.bible.data.AiChatTtsIntonation
 import com.example.bible.data.AiChatTtsSettings
+import com.example.bible.data.isInterlinear
 import com.example.bible.data.BibleTtsController
 import com.example.bible.data.TtsUserSettings
 import com.example.bible.data.ExportBundleOptions
@@ -1382,7 +1383,7 @@ class BibleViewModel(
     }
 
     fun playVerseAudio(translation: TranslationId, bookId: String, chapter: Int, ttsFallback: () -> Unit) {
-        if (translation == TranslationId.INTERLINEAR) {
+        if (translation.isInterlinear) {
             com.example.bible.data.originalLanguageNarratorForBook(bookId)?.let { narrator ->
                 com.example.bible.data.BibleAudioPlayer.playChapter(appContext, narrator, bookId, chapter)
                 return

@@ -15,6 +15,7 @@ enum class TranslationId(
     RBO("RBO", "РБО", "РБО", "RBO"),
     BTI("BTI", "Кулаковых", "КУЛ", "BTI"),
     INTERLINEAR("PODSTR", "Подстрочный (Винокуров)", "ПОДСТР", "PODSTR"),
+    INTERLINEAR_ALEXEEV("PODSTR_ALEX", "Подстрочник (Алексеева)", "АЛЕКС", "PODSTR_ALEX"),
     ;
 
     companion object {
@@ -22,3 +23,7 @@ enum class TranslationId(
             entries.find { it.code.equals(code, ignoreCase = true) } ?: SYNODAL
     }
 }
+
+val TranslationId.isInterlinear: Boolean
+    get() = this == TranslationId.INTERLINEAR || this == TranslationId.INTERLINEAR_ALEXEEV
+

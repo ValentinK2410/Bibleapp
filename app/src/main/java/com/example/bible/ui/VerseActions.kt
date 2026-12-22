@@ -98,6 +98,7 @@ import com.example.bible.data.DictionaryEntry
 import com.example.bible.data.NoteScriptureLinks
 import com.example.bible.data.ScriptureAudioPlayMode
 import com.example.bible.data.TranslationId
+import com.example.bible.data.isInterlinear
 import com.example.bible.data.UserNote
 import com.example.bible.data.VerseAttachment
 import com.example.bible.data.VerseAttachmentStore
@@ -1154,7 +1155,7 @@ fun VerseActionsBottomSheet(
                 )
             }
             if (onOpenInterlinearHebrewSandboxWholeVerse != null &&
-                target.ref.translation == TranslationId.INTERLINEAR &&
+                target.ref.translation.isInterlinear &&
                 BibleCanon.isOldTestament(target.ref.bookId)
             ) {
                 ListItem(
