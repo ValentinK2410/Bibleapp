@@ -57,6 +57,7 @@ import com.example.bible.data.InterlinearWord
 import com.example.bible.data.StrongsConcordance
 import com.example.bible.data.StrongsDictionary
 import com.example.bible.data.StrongVerseRef
+import com.example.bible.data.TranslationId
 import com.example.bible.data.VerseAttachment
 import com.example.bible.data.VerseRef
 
@@ -309,7 +310,11 @@ private fun InterlinearWordDetail(
     val strongsEntry = remember(word.strong) { strongsDict.lookup(word.strong) }
     var concordance by remember(word.strong) { mutableStateOf<List<StrongVerseRef>>(emptyList()) }
     LaunchedEffect(word.strong) {
-        concordance = StrongsConcordance.loadOccurrences(context, word.strong)
+        concordance = StrongsConcordance.loadOccurrences(
+            context,
+            word.strong,
+            currentVerseRef?.translation ?: TranslationId.INTERLINEAR,
+        )
     }
     val maxShow = 100
     val shown = remember(concordance) { concordance.take(maxShow) }

@@ -171,7 +171,11 @@ abstract class BibleDao {
         deleteVersesForBook(code, id)
         deleteBook(code, id)
         insertBook(book)
-        if (verses.isNotEmpty()) insertVerses(verses)
-        if (interlinear.isNotEmpty()) insertInterlinear(interlinear)
+        verses.chunked(400).forEach { chunk ->
+            if (chunk.isNotEmpty()) insertVerses(chunk)
+        }
+        interlinear.chunked(400).forEach { chunk ->
+            if (chunk.isNotEmpty()) insertInterlinear(chunk)
+        }
     }
 }

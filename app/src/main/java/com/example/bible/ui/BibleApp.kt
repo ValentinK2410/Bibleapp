@@ -3425,7 +3425,7 @@ private fun BibleNavHost(
                                             },
                                         )
                                     }
-                                    if (translation == TranslationId.INTERLINEAR) {
+                                    if (translation.isInterlinear) {
                                         DropdownMenuItem(
                                             text = { Text("Алфавит Αβ") },
                                             onClick = { showMoreMenu = false; showAlphabet = true },
@@ -3452,7 +3452,7 @@ private fun BibleNavHost(
                                         )
                                     }
                                     if (interlinearHebrewSandboxAvailable &&
-                                        translation == TranslationId.INTERLINEAR
+                                        translation.isInterlinear
                                     ) {
                                         DropdownMenuItem(
                                             text = { Text(stringResource(R.string.interlinear_menu_hebrew_sandbox_whole)) },
@@ -3472,7 +3472,7 @@ private fun BibleNavHost(
                                             },
                                         )
                                     }
-                                    if (BibleCanon.isOldTestament(bookId) || BibleCanon.isNewTestament(bookId) || translation == TranslationId.INTERLINEAR) {
+                                    if (BibleCanon.isOldTestament(bookId) || BibleCanon.isNewTestament(bookId) || translation.isInterlinear) {
                                         HorizontalDivider()
                                     }
                                     DropdownMenuItem(
@@ -3855,7 +3855,7 @@ private fun BibleNavHost(
                             val isReaderPagerPageActive =
                                 isSettledTranslationPage && !pagerState.isScrollInProgress
                             val onHebrewSandboxWholeVerse = remember(bookId, pageTrans) {
-                                if (pageTrans != TranslationId.INTERLINEAR ||
+                                if (!pageTrans.isInterlinear ||
                                     !BibleCanon.isOldTestament(bookId)
                                 ) {
                                     null
@@ -7012,7 +7012,7 @@ private fun ReaderContent(
     var wordMediaDialog by remember { mutableStateOf<Pair<VerseHighlightSelection, WordSpanMediaAttachment?>?>(null) }
 
     val interlinearTts = remember(translation) {
-        if (translation == TranslationId.INTERLINEAR) InterlinearTts(readerContext.applicationContext) else null
+        if (translation.isInterlinear) InterlinearTts(readerContext.applicationContext) else null
     }
     DisposableEffect(interlinearTts) {
         onDispose { interlinearTts?.shutdown() }
@@ -7181,7 +7181,7 @@ private fun ReaderContent(
                 listOf("interlinear_chapter_tts"),
                 key = { it },
             ) {
-                if (translation == TranslationId.INTERLINEAR) {
+                if (translation.isInterlinear) {
                     val origNarrator = remember(bookId) {
                         com.example.bible.data.originalLanguageNarratorForBook(bookId)
                     }
