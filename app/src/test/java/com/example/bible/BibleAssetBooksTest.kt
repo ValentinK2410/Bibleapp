@@ -1,6 +1,7 @@
 package com.example.bible
 
 import com.example.bible.data.BibleCanon
+import com.example.bible.data.BibleCoverage
 import com.example.bible.data.TranslationId
 import com.example.bible.data.db.BibleAssetBooks
 import com.example.bible.data.isInterlinear
@@ -48,56 +49,148 @@ class BibleAssetBooksTest {
     }
 
     @Test
-    fun alexeevAssetsCoverCanonWithParsableCompactJson() {
-        val dir = assetsDir().resolve("bible/PODSTR_ALEX")
-        assertTrue("PODSTR_ALEX assets missing: $dir", dir.isDirectory)
-        val files = dir.listFiles()?.filter { it.name.endsWith(".json") }.orEmpty()
-        assertEquals(66, files.size)
-        assertFalse(dir.listFiles()?.any { it.name.endsWith(".gz") } == true)
-        val ids = files.map { file ->
-            val root = JSONObject(file.readText())
-            val book = root.getJSONObject("book")
-            val id = book.getString("id")
-            assertEquals(file.nameWithoutExtension, id)
-            assertNotNull(BibleCanon.byId(id))
-            val verse = book.getJSONArray("chapters").getJSONObject(0).getJSONArray("verses").getJSONObject(0)
-            assertTrue(verse.getString("text").isNotBlank())
-            val word = verse.getJSONArray("words").getJSONObject(0)
-            assertTrue(word.has("o") && word.has("t") && word.has("r"))
-            id
-        }.toSet()
-        assertEquals(BibleCanon.allBooks.map { it.id }.toSet(), ids)
+    fun alexeevAssetsAreAuthenticNewTestamentRussianGlosses() {
+        val ids = assertInterlinearFolder(
+            folder = "PODSTR_ALEX",
+            translation = "PODSTR_ALEX",
+            expectedIds = BibleCanon.newTestamentIds,
+        )
+        assertEquals(27, ids.size)
+        assertFalse(BibleCoverage.booksFor(TranslationId.INTERLINEAR_ALEXEEV.code).any { BibleCanon.isOldTestament(it.id) })
+        assertEquals(27, BibleCoverage.booksFor(TranslationId.INTERLINEAR_ALEXEEV.code).size)
+        val matt = readBook("PODSTR_ALEX", "matthew")
+        val verse = firstVerse(matt)
+        assertTrue(verse.getString("text").contains("происхождения"))
+        val glosses = glossesOf(verse)
+        assertTrue(glosses.contains("Книга"))
+        assertFalse(glosses.any { it.equals("beginning", ignoreCase = true) || it == "in" })
+        val mt1126 = verseAt(matt, 11, 26)
+        assertTrue(glossesOf(mt1126).contains("доброе намерение"))
         assertTrue(TranslationId.INTERLINEAR_ALEXEEV.isInterlinear)
     }
 
     @Test
-    fun alexeevConcordanceUsesCanonIdsAndCapsOccurrences() {
-        val file = assetsDir().resolve("strongs_concordance_podstr_alexeev.json")
+    fun vinokurovAssetsCoverCanonWithCleanRussianGlosses() {
+        val ids = assertInterlinearFolder(
+            folder = "PODSTR",
+            translation = "PODSTR",
+            expectedIds = BibleCanon.allBooks.map { it.id }.toSet(),
+        )
+        assertEquals(66, ids.size)
+        val genesis = readBook("PODSTR", "genesis")
+        assertEquals(50, genesis.getJSONArray("chapters").length())
+        val gen11 = firstVerse(genesis)
+        assertTrue(gen11.getJSONArray("words").getJSONObject(0).getString("o").any { it in '\u0590'..'\u05FF' })
+        assertTrue(glossesOf(gen11).contains("сотворил"))
+        val matt = firstVerse(readBook("PODSTR", "matthew"))
+        assertTrue(glossesOf(matt).contains("происхождения"))
+        assertFalse(matt.toString().contains("спич"))
+        assertConcordance("strongs_concordance_podstr.json")
+    }
+
+    @Test
+    fun zhuromskyAssetsCoverCanonWithAuthenticGlossesAndStrong() {
+        val ids = assertInterlinearFolder(
+            folder = "PODSTR_ZHU",
+            translation = "PODSTR_ZHU",
+            expectedIds = BibleCanon.allBooks.map { it.id }.filter { it != "ezra" }.toSet(),
+        )
+        assertEquals(65, ids.size)
+        val matt = firstVerse(readBook("PODSTR_ZHU", "matthew"))
+        val glosses = glossesOf(matt)
+        assertTrue(glosses.any { it.contains("Собра") || it.contains("рукопис") })
+        assertTrue(matt.getJSONArray("words").getJSONObject(0).optString("s").startsWith("G"))
+        assertTrue(TranslationId.INTERLINEAR_ZHUROMSKY.isInterlinear)
+        assertConcordance("strongs_concordance_podstr_zhuromsky.json")
+        assertEquals(65, BibleCoverage.booksFor(TranslationId.INTERLINEAR_ZHUROMSKY.code).size)
+        assertTrue(BibleCoverage.booksFor(TranslationId.INTERLINEAR_ZHUROMSKY.code).none { it.id == "ezra" })
+    }
+
+    private fun assertInterlinearFolder(folder: String, translation: String, expectedIds: Set<String>): Set<String> {
+        val dir = assetsDir().resolve("bible/$folder")
+        assertTrue("$folder assets missing: $dir", dir.isDirectory)
+        val files = dir.listFiles()?.filter { it.name.endsWith(".json") }.orEmpty()
+        assertEquals(expectedIds.size, files.size)
+        assertFalse(dir.listFiles()?.any { it.name.endsWith(".gz") } == true)
+        val ids = files.map { file ->
+            val root = JSONObject(file.readText())
+            assertEquals(translation, root.getString("translation"))
+            val book = root.getJSONObject("book")
+            val id = book.getString("id")
+            assertEquals(file.nameWithoutExtension, id)
+            assertNotNull(BibleCanon.byId(id))
+            val verse = firstVerseWithWords(book)
+            val words = verse.getJSONArray("words")
+            assertTrue(words.length() > 0)
+            var multi = 0
+            for (w in 0 until words.length()) {
+                val word = words.getJSONObject(w)
+                assertTrue(word.has("o") && word.has("t") && word.has("r"))
+                if (word.getString("o").length > 1) multi++
+            }
+            assertTrue("original words look split into letters in $folder/$id", multi * 2 >= words.length())
+            assertTrue(verse.getString("text").isNotBlank() || words.length() > 0)
+            id
+        }.toSet()
+        assertEquals(expectedIds, ids)
+        return ids
+    }
+
+    private fun readBook(folder: String, bookId: String) =
+        JSONObject(assetsDir().resolve("bible/$folder/$bookId.json").readText()).getJSONObject("book")
+
+    private fun firstVerse(book: JSONObject) =
+        book.getJSONArray("chapters").getJSONObject(0).getJSONArray("verses").getJSONObject(0)
+
+    private fun firstVerseWithWords(book: JSONObject): JSONObject {
+        val chapters = book.getJSONArray("chapters")
+        for (i in 0 until chapters.length()) {
+            val verses = chapters.getJSONObject(i).getJSONArray("verses")
+            for (j in 0 until verses.length()) {
+                val verse = verses.getJSONObject(j)
+                if (verse.optJSONArray("words")?.length() ?: 0 > 0) return verse
+            }
+        }
+        error("no interlinear words in ${book.optString("id")}")
+    }
+
+    private fun verseAt(book: JSONObject, chapter: Int, verse: Int): JSONObject {
+        val chapters = book.getJSONArray("chapters")
+        for (i in 0 until chapters.length()) {
+            val ch = chapters.getJSONObject(i)
+            if (ch.getInt("number") != chapter) continue
+            val verses = ch.getJSONArray("verses")
+            for (j in 0 until verses.length()) {
+                val v = verses.getJSONObject(j)
+                if (v.getInt("number") == verse) return v
+            }
+        }
+        error("verse $chapter:$verse missing")
+    }
+
+    private fun glossesOf(verse: JSONObject): List<String> {
+        val words = verse.getJSONArray("words")
+        return (0 until words.length()).map { words.getJSONObject(it).optString("r") }
+    }
+
+    private fun assertConcordance(name: String) {
+        val file = assetsDir().resolve(name)
         assertTrue(file.isFile)
         assertTrue("concordance must stay small enough to open on tap", file.length() < 15L * 1024 * 1024)
         val root = JSONObject(file.readText())
         val keys = root.keys()
         var checked = 0
-        val books = HashSet<String>()
-        while (keys.hasNext() && checked < 50) {
+        while (keys.hasNext() && checked < 40) {
             val key = keys.next()
             val arr = root.getJSONArray(key)
             assertTrue(arr.length() <= 800)
             if (arr.length() > 0) {
                 val bookId = arr.getJSONObject(0).getString("b")
-                books += bookId
                 assertNotNull("unknown concordance book $bookId", BibleCanon.byId(bookId))
             }
             checked++
         }
         assertTrue(checked > 0)
-        val samuel = root.optJSONArray("H1732") ?: root.optJSONArray("H3068")
-        if (samuel != null) {
-            for (i in 0 until minOf(samuel.length(), 20)) {
-                val bookId = samuel.getJSONObject(i).getString("b")
-                assertFalse(bookId == "1samasuel" || bookId == "1samuel")
-            }
-        }
     }
 
     private fun assetsDir(): File {

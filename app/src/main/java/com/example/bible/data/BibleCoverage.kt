@@ -29,6 +29,7 @@ object BibleCoverage {
         Track(TranslationId.WEB.code, "WEB", "WEB (англ.)", TranslationId.WEB, hasListen = true, hasRead = true),
         Track(TranslationId.INTERLINEAR.code, "ПОДСТР", "Подстрочный", TranslationId.INTERLINEAR, hasListen = false, hasRead = true),
         Track(TranslationId.INTERLINEAR_ALEXEEV.code, "АЛЕКС", "Подстрочник (Алексеева)", TranslationId.INTERLINEAR_ALEXEEV, hasListen = false, hasRead = true),
+        Track(TranslationId.INTERLINEAR_ZHUROMSKY.code, "ЖУР", "Подстрочник (Журомского)", TranslationId.INTERLINEAR_ZHUROMSKY, hasListen = false, hasRead = true),
         Track(HEBREW, "ИВР", "Иврит (ВЗ)", textTranslation = null, hasListen = true, hasRead = false),
         Track(GREEK, "ГРЕЧ", "Греческий (НЗ)", textTranslation = null, hasListen = true, hasRead = false),
     )
@@ -79,6 +80,7 @@ object BibleCoverage {
         TranslationId.WEB.code to 0xFF00838F.toInt(),
         TranslationId.INTERLINEAR.code to 0xFF6D4C41.toInt(),
         TranslationId.INTERLINEAR_ALEXEEV.code to 0xFF4E342E.toInt(),
+        TranslationId.INTERLINEAR_ZHUROMSKY.code to 0xFF37474F.toInt(),
         HEBREW to 0xFFC62828.toInt(),
         GREEK to 0xFF283593.toInt(),
     )
@@ -258,6 +260,8 @@ object BibleCoverage {
     fun booksFor(trackId: String): List<CanonBookEntry> = when (trackId) {
         HEBREW -> BibleCanon.allBooks.filter { BibleCanon.isOldTestament(it.id) }
         GREEK -> BibleCanon.allBooks.filter { BibleCanon.isNewTestament(it.id) }
+        TranslationId.INTERLINEAR_ALEXEEV.code -> BibleCanon.allBooks.filter { BibleCanon.isNewTestament(it.id) }
+        TranslationId.INTERLINEAR_ZHUROMSKY.code -> BibleCanon.allBooks.filter { it.id != "ezra" }
         else -> BibleCanon.allBooks
     }
 

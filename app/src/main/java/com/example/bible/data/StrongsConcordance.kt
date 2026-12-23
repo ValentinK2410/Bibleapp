@@ -63,11 +63,15 @@ class StrongsConcordance(
     companion object {
         private const val ASSET_PODSTR = "strongs_concordance_podstr.json"
         private const val ASSET_ALEX = "strongs_concordance_podstr_alexeev.json"
+        private const val ASSET_ZHU = "strongs_concordance_podstr_zhuromsky.json"
         private val cacheLock = Any()
         private val cache = HashMap<String, JSONObject>()
 
-        fun assetNameFor(translation: TranslationId): String =
-            if (translation == TranslationId.INTERLINEAR_ALEXEEV) ASSET_ALEX else ASSET_PODSTR
+        fun assetNameFor(translation: TranslationId): String = when (translation) {
+            TranslationId.INTERLINEAR_ALEXEEV -> ASSET_ALEX
+            TranslationId.INTERLINEAR_ZHUROMSKY -> ASSET_ZHU
+            else -> ASSET_PODSTR
+        }
 
         suspend fun loadOccurrences(
             context: Context,
