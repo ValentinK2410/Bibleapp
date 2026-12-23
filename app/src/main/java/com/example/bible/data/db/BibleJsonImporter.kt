@@ -16,13 +16,13 @@ object BibleJsonImporter {
     private const val NRT_ASSET_REVISION = 2
 
     /** Увеличивать при смене JSON Подстрочника Алексеева — перезапишет PODSTR_ALEX у установленных пользователей. */
-    private const val ALEX_ASSET_REVISION = 2
+    private const val ALEX_ASSET_REVISION = 3
 
     /** Увеличивать при смене JSON подстрочника Винокурова. */
     private const val PODSTR_ASSET_REVISION = 1
 
     /** Увеличивать при смене JSON подстрочника Журомского. */
-    private const val ZHU_ASSET_REVISION = 1
+    private const val ZHU_ASSET_REVISION = 2
 
     private const val INSERT_CHUNK = 400
 
