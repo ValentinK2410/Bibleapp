@@ -84,13 +84,12 @@ class BibleRepository(
     fun loadChapter(translation: TranslationId, bookId: String, chapterNum: Int): BibleChapter? {
         if (!dao.hasBook(translation.code, bookId)) return null
         val code = translation.code
-        val fixGloss = translation == TranslationId.INTERLINEAR
         val rows = dao.getVersesForChapter(code, bookId, chapterNum)
         if (rows.isEmpty()) return null
         val wordsByVerse = dao.getInterlinearForChapter(code, bookId, chapterNum)
             .groupBy { it.verseNumber }
         val verses = rows.sortedBy { it.verseNumber }.map { row ->
-            mapVerseRow(row, wordsByVerse[row.verseNumber].orEmpty(), fixGloss)
+            mapVerseRow(row, wordsByVerse[row.verseNumber].orEmpty())
         }
         return BibleChapter(number = chapterNum, verses = verses)
     }
@@ -99,7 +98,6 @@ class BibleRepository(
         if (!dao.hasBook(translation.code, bookId)) return null
         val name = dao.getBookName(translation.code, bookId) ?: return null
         val code = translation.code
-        val fixGloss = translation == TranslationId.INTERLINEAR
         val rows = dao.getVersesForBook(code, bookId)
         if (rows.isEmpty()) {
             return BibleBook(id = bookId, name = name, chapters = emptyList())
@@ -111,7 +109,7 @@ class BibleRepository(
         val chapters = chapterNumbers.map { chNum ->
             val list = byChapter.getValue(chNum).sortedBy { it.verseNumber }
             val verses = list.map { row ->
-                mapVerseRow(row, wordsByVerse[chNum to row.verseNumber].orEmpty(), fixGloss)
+                mapVerseRow(row, wordsByVerse[chNum to row.verseNumber].orEmpty())
             }
             BibleChapter(number = chNum, verses = verses)
         }
@@ -121,7 +119,6 @@ class BibleRepository(
     private fun mapVerseRow(
         row: com.example.bible.data.db.BibleVerseEntity,
         words: List<com.example.bible.data.db.BibleInterlinearWordEntity>,
-        fixGloss: Boolean,
     ): BibleVerse {
         val interlinear: List<InterlinearWord>? =
             if (words.isEmpty()) {
@@ -132,11 +129,7 @@ class BibleRepository(
                     InterlinearWord(
                         original = w.original,
                         transliteration = w.transliteration,
-                        translation = if (fixGloss) {
-                            VinokurovInterlinearFixes.fixRussianGloss(gloss, w.strong.orEmpty())
-                        } else {
-                            gloss
-                        },
+                        translation = gloss,
                         strong = w.strong,
                         morph = w.morph,
                     )

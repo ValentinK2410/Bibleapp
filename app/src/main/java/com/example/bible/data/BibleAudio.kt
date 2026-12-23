@@ -96,6 +96,7 @@ fun narratorForTranslation(
         TranslationId.SYNODAL,
         TranslationId.INTERLINEAR,
         TranslationId.INTERLINEAR_ALEXEEV,
+        TranslationId.INTERLINEAR_ZHUROMSKY,
         -> {
             val id = if (preferredNarratorId == "web") "bondarenko" else preferredNarratorId
             BibleAudioNarrators.byId(id)

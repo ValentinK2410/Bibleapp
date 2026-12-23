@@ -22,7 +22,7 @@ data class BibleInterlinearWordEntity(
     val wordIndex: Int,
     val original: String,
     val transliteration: String,
-    /** Сырое поле r из JSON; для подстрочника при отображении применяется VinokurovInterlinearFixes. */
+    /** Поле r из JSON подстрочника. */
     val gloss: String,
     val strong: String?,
     val morph: String?,

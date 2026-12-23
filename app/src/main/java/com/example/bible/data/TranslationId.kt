@@ -16,6 +16,7 @@ enum class TranslationId(
     BTI("BTI", "Кулаковых", "КУЛ", "BTI"),
     INTERLINEAR("PODSTR", "Подстрочный (Винокуров)", "ПОДСТР", "PODSTR"),
     INTERLINEAR_ALEXEEV("PODSTR_ALEX", "Подстрочник (Алексеева)", "АЛЕКС", "PODSTR_ALEX"),
+    INTERLINEAR_ZHUROMSKY("PODSTR_ZHU", "Подстрочник (Журомского)", "ЖУР", "PODSTR_ZHU"),
     ;
 
     companion object {
@@ -25,5 +26,6 @@ enum class TranslationId(
 }
 
 val TranslationId.isInterlinear: Boolean
-    get() = this == TranslationId.INTERLINEAR || this == TranslationId.INTERLINEAR_ALEXEEV
-
+    get() = this == TranslationId.INTERLINEAR ||
+        this == TranslationId.INTERLINEAR_ALEXEEV ||
+        this == TranslationId.INTERLINEAR_ZHUROMSKY

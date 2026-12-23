@@ -1735,9 +1735,10 @@ private fun timemarkProjectSuffix(translation: TranslationId): String = when (tr
     TranslationId.WEB -> "web"
     TranslationId.INTERLINEAR -> "подстр"
     TranslationId.INTERLINEAR_ALEXEEV -> "алекс"
+    TranslationId.INTERLINEAR_ZHUROMSKY -> "жур"
 }
 
-private val timemarkProjectSuffixes = listOf("син", "кулаков", "клаков", "рбо", "нрп", "web", "подстр", "алекс")
+private val timemarkProjectSuffixes = listOf("син", "кулаков", "клаков", "рбо", "нрп", "web", "подстр", "алекс", "жур")
 
 private fun stripTimemarkProjectSuffix(title: String): String {
     val trimmed = title.trim()

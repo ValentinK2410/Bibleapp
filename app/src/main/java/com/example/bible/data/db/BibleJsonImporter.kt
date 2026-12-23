@@ -16,7 +16,13 @@ object BibleJsonImporter {
     private const val NRT_ASSET_REVISION = 2
 
     /** Увеличивать при смене JSON Подстрочника Алексеева — перезапишет PODSTR_ALEX у установленных пользователей. */
-    private const val ALEX_ASSET_REVISION = 1
+    private const val ALEX_ASSET_REVISION = 2
+
+    /** Увеличивать при смене JSON подстрочника Винокурова. */
+    private const val PODSTR_ASSET_REVISION = 1
+
+    /** Увеличивать при смене JSON подстрочника Журомского. */
+    private const val ZHU_ASSET_REVISION = 1
 
     private const val INSERT_CHUNK = 400
 
@@ -26,6 +32,8 @@ object BibleJsonImporter {
             if (dao.countAllVerses() > 0) {
                 reimportNrtIfNeeded(context, database)
                 reimportAlexIfNeeded(context, database)
+                reimportPodstrIfNeeded(context, database)
+                reimportZhuIfNeeded(context, database)
                 return
             }
             importAllFromAssets(context, database)
@@ -48,6 +56,8 @@ object BibleJsonImporter {
         }
         markNrtAssetRevisionApplied(context)
         markAlexAssetRevisionApplied(context)
+        markRevisionApplied(context, KEY_PODSTR_REVISION, PODSTR_ASSET_REVISION)
+        markRevisionApplied(context, KEY_ZHU_REVISION, ZHU_ASSET_REVISION)
     }
 
     private fun importTranslationSafely(
@@ -80,7 +90,7 @@ object BibleJsonImporter {
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
         val dao = database.bibleDao()
         val revisionOk = prefs.getInt(KEY_ALEX_REVISION, 0) >= ALEX_ASSET_REVISION
-        val booksOk = dao.countBooksForTranslation(TranslationId.INTERLINEAR_ALEXEEV.code) >= 66
+        val booksOk = dao.countBooksForTranslation(TranslationId.INTERLINEAR_ALEXEEV.code) >= 27
         if (revisionOk && booksOk) return
         if (!hasTranslationFolder(context, TranslationId.INTERLINEAR_ALEXEEV)) return
         try {
@@ -102,9 +112,60 @@ object BibleJsonImporter {
     }
 
     private fun markAlexAssetRevisionApplied(context: Context) {
+        markRevisionApplied(context, KEY_ALEX_REVISION, ALEX_ASSET_REVISION)
+    }
+
+    private fun reimportPodstrIfNeeded(context: Context, database: BibleDatabase) {
+        reimportTranslationIfNeeded(
+            context,
+            database,
+            TranslationId.INTERLINEAR,
+            KEY_PODSTR_REVISION,
+            PODSTR_ASSET_REVISION,
+            minBooks = 66,
+        )
+    }
+
+    private fun reimportZhuIfNeeded(context: Context, database: BibleDatabase) {
+        reimportTranslationIfNeeded(
+            context,
+            database,
+            TranslationId.INTERLINEAR_ZHUROMSKY,
+            KEY_ZHU_REVISION,
+            ZHU_ASSET_REVISION,
+            minBooks = 65,
+        )
+    }
+
+    private fun reimportTranslationIfNeeded(
+        context: Context,
+        database: BibleDatabase,
+        translation: TranslationId,
+        revisionKey: String,
+        revision: Int,
+        minBooks: Int,
+    ) {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val dao = database.bibleDao()
+        val revisionOk = prefs.getInt(revisionKey, 0) >= revision
+        val booksOk = dao.countBooksForTranslation(translation.code) >= minBooks
+        if (revisionOk && booksOk) return
+        if (!hasTranslationFolder(context, translation)) return
+        try {
+            database.runInTransaction {
+                dao.deleteTranslation(translation.code)
+                importTranslationFromAssets(context, dao, translation)
+            }
+            markRevisionApplied(context, revisionKey, revision)
+        } catch (_: Exception) {
+            // Повторная попытка при следующем запуске: ревизию не помечаем.
+        }
+    }
+
+    private fun markRevisionApplied(context: Context, key: String, revision: Int) {
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             .edit()
-            .putInt(KEY_ALEX_REVISION, ALEX_ASSET_REVISION)
+            .putInt(key, revision)
             .apply()
     }
 
@@ -293,4 +354,6 @@ object BibleJsonImporter {
     private const val PREFS_NAME = "bible_json_import"
     private const val KEY_NRT_REVISION = "nrt_asset_revision"
     private const val KEY_ALEX_REVISION = "podstr_alex_asset_revision"
+    private const val KEY_PODSTR_REVISION = "podstr_asset_revision"
+    private const val KEY_ZHU_REVISION = "podstr_zhu_asset_revision"
 }
