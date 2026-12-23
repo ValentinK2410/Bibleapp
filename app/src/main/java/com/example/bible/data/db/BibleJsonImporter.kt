@@ -5,9 +5,6 @@ import com.example.bible.data.TranslationId
 import com.example.bible.data.verseSearchNormForStored
 import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedReader
-import java.io.InputStreamReader
-import java.util.zip.GZIPInputStream
 
 /**
  * Первичное заполнение [BibleDatabase] из тех же JSON в [android.content.res.AssetManager], что и в проекте на JSON.
@@ -18,31 +15,53 @@ object BibleJsonImporter {
     /** Увеличивать при смене JSON в assets/bible/NRT/ — перезапишет НРП в Room у установленных пользователей. */
     private const val NRT_ASSET_REVISION = 2
 
+    /** Увеличивать при смене JSON Подстрочника Алексеева — перезапишет PODSTR_ALEX у установленных пользователей. */
+    private const val ALEX_ASSET_REVISION = 1
+
+    private const val INSERT_CHUNK = 400
+
     fun importFromAssetsIfNeeded(context: Context, database: BibleDatabase) {
         synchronized(importLock) {
             val dao = database.bibleDao()
             if (dao.countAllVerses() > 0) {
                 reimportNrtIfNeeded(context, database)
+                reimportAlexIfNeeded(context, database)
                 return
             }
-            database.runInTransaction {
-                if (dao.countAllVerses() > 0) return@runInTransaction
-                importAllFromAssets(context, dao)
-            }
+            importAllFromAssets(context, database)
         }
     }
 
-    private fun importAllFromAssets(context: Context, dao: BibleDao) {
+    private fun importAllFromAssets(context: Context, database: BibleDatabase) {
+        val dao = database.bibleDao()
         val hadPerBook = TranslationId.entries.any { hasTranslationFolder(context, it) }
         if (hadPerBook) {
             for (t in TranslationId.entries) {
-                importTranslationFromAssets(context, dao, t)
+                importTranslationSafely(context, database, t)
             }
         } else {
-            importLegacyIfPresent(context, TranslationId.WEB, "bible_web_sample.json", dao)
-            importLegacyIfPresent(context, TranslationId.SYNODAL, "bible_synodal_sample.json", dao)
+            database.runInTransaction {
+                if (dao.countAllVerses() > 0) return@runInTransaction
+                importLegacyIfPresent(context, TranslationId.WEB, "bible_web_sample.json", dao)
+                importLegacyIfPresent(context, TranslationId.SYNODAL, "bible_synodal_sample.json", dao)
+            }
         }
         markNrtAssetRevisionApplied(context)
+        markAlexAssetRevisionApplied(context)
+    }
+
+    private fun importTranslationSafely(
+        context: Context,
+        database: BibleDatabase,
+        translation: TranslationId,
+    ) {
+        try {
+            database.runInTransaction {
+                importTranslationFromAssets(context, database.bibleDao(), translation)
+            }
+        } catch (_: Exception) {
+            // Один повреждённый перевод не должен откатывать остальные и ронять запуск.
+        }
     }
 
     private fun reimportNrtIfNeeded(context: Context, database: BibleDatabase) {
@@ -57,6 +76,24 @@ object BibleJsonImporter {
         markNrtAssetRevisionApplied(context)
     }
 
+    private fun reimportAlexIfNeeded(context: Context, database: BibleDatabase) {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val dao = database.bibleDao()
+        val revisionOk = prefs.getInt(KEY_ALEX_REVISION, 0) >= ALEX_ASSET_REVISION
+        val booksOk = dao.countBooksForTranslation(TranslationId.INTERLINEAR_ALEXEEV.code) >= 66
+        if (revisionOk && booksOk) return
+        if (!hasTranslationFolder(context, TranslationId.INTERLINEAR_ALEXEEV)) return
+        try {
+            database.runInTransaction {
+                dao.deleteTranslation(TranslationId.INTERLINEAR_ALEXEEV.code)
+                importTranslationFromAssets(context, dao, TranslationId.INTERLINEAR_ALEXEEV)
+            }
+            markAlexAssetRevisionApplied(context)
+        } catch (_: Exception) {
+            // Повторная попытка при следующем запуске: ревизию не помечаем.
+        }
+    }
+
     private fun markNrtAssetRevisionApplied(context: Context) {
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             .edit()
@@ -64,13 +101,34 @@ object BibleJsonImporter {
             .apply()
     }
 
+    private fun markAlexAssetRevisionApplied(context: Context) {
+        context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+            .edit()
+            .putInt(KEY_ALEX_REVISION, ALEX_ASSET_REVISION)
+            .apply()
+    }
+
     private fun importTranslationFromAssets(context: Context, dao: BibleDao, translation: TranslationId) {
-        val ids = listBookFileIds(context, translation) ?: return
-        for (bookId in ids) {
-            val path = "bible/${translation.assetsFolder}/$bookId.json"
-            val json = readAssetString(context, path)
+        val books = listBookAssets(context, translation) ?: return
+        for (book in books) {
+            val json = readAssetString(context, book.assetPath) ?: continue
             val parsed = parseSingleBookToRows(translation, json) ?: continue
-            dao.replaceBook(parsed.book, parsed.verses, parsed.interlinear)
+            replaceBookChunked(dao, parsed)
+        }
+    }
+
+    private fun replaceBookChunked(dao: BibleDao, parsed: BookRows) {
+        val code = parsed.book.translationCode
+        val id = parsed.book.bookId
+        dao.deleteInterlinearForBook(code, id)
+        dao.deleteVersesForBook(code, id)
+        dao.deleteBook(code, id)
+        dao.insertBook(parsed.book)
+        parsed.verses.chunked(INSERT_CHUNK).forEach { chunk ->
+            if (chunk.isNotEmpty()) dao.insertVerses(chunk)
+        }
+        parsed.interlinear.chunked(INSERT_CHUNK).forEach { chunk ->
+            if (chunk.isNotEmpty()) dao.insertInterlinear(chunk)
         }
     }
 
@@ -81,10 +139,10 @@ object BibleJsonImporter {
         dao: BibleDao,
     ) {
         if (hasTranslationFolder(context, translation)) return
-        val data = readAssetString(context, assetName)
+        val data = readAssetString(context, assetName) ?: return
         val books = parseLegacyWholeToBooks(translation, data) ?: return
         for (b in books) {
-            dao.replaceBook(b.book, b.verses, b.interlinear)
+            replaceBookChunked(dao, b)
         }
     }
 
@@ -94,12 +152,17 @@ object BibleJsonImporter {
         val interlinear: List<BibleInterlinearWordEntity>,
     )
 
+    private data class BookAsset(
+        val bookId: String,
+        val assetPath: String,
+    )
+
     private fun parseSingleBookToRows(translation: TranslationId, json: String): BookRows? {
         return runCatching {
             val code = translation.code
             val root = JSONObject(json)
             val b = root.getJSONObject("book")
-            val bookId = b.getString("id")
+            val bookId = BibleAssetBooks.canonicalBibleBookId(b.getString("id"))
             val name = b.getString("name")
             val book = BibleBookEntity(code, bookId, name)
             val chaptersArray = b.getJSONArray("chapters")
@@ -131,11 +194,11 @@ object BibleJsonImporter {
                                     chapterNumber = chNum,
                                     verseNumber = vNum,
                                     wordIndex = i,
-                                    original = w.getString("o"),
-                                    transliteration = w.getString("t"),
-                                    gloss = w.getString("r"),
-                                    strong = if (w.has("s")) w.getString("s") else null,
-                                    morph = if (w.has("m")) w.getString("m") else null,
+                                    original = w.optString("o"),
+                                    transliteration = w.optString("t"),
+                                    gloss = w.optString("r"),
+                                    strong = w.optString("s").takeIf { it.isNotBlank() && it != "null" },
+                                    morph = w.optString("m").takeIf { it.isNotBlank() && it != "null" },
                                 ),
                             )
                         }
@@ -154,7 +217,7 @@ object BibleJsonImporter {
             val out = ArrayList<BookRows>(booksArray.length())
             for (i in 0 until booksArray.length()) {
                 val b = booksArray.getJSONObject(i)
-                val bookId = b.getString("id")
+                val bookId = BibleAssetBooks.canonicalBibleBookId(b.getString("id"))
                 val name = b.getString("name")
                 val book = BibleBookEntity(code, bookId, name)
                 val chaptersArray = b.getJSONArray("chapters")
@@ -189,27 +252,45 @@ object BibleJsonImporter {
             false
         }
 
-    private fun listBookFileIds(context: Context, translation: TranslationId): List<String>? {
+    private fun listBookAssets(context: Context, translation: TranslationId): List<BookAsset>? {
         val folder = "bible/${translation.assetsFolder}"
         return try {
-            context.assets.list(folder)
-                ?.filter { it.endsWith(".json") || it.endsWith(".json.gz") }
-                ?.map { it.removeSuffix(".json.gz").removeSuffix(".json") }
-                ?.takeIf { it.isNotEmpty() }
+            val names = context.assets.list(folder) ?: return null
+            val byId = LinkedHashMap<String, BookAsset>()
+            for (name in names) {
+                val bookId = BibleAssetBooks.bookIdFromAssetFileName(name) ?: continue
+                val path = "$folder/$name"
+                val existing = byId[bookId]
+                if (existing == null || name.endsWith(".json")) {
+                    byId[bookId] = BookAsset(bookId, path)
+                }
+            }
+            byId.values.toList().takeIf { it.isNotEmpty() }
         } catch (_: Exception) {
             null
         }
     }
 
-    private fun readAssetString(context: Context, name: String): String {
-        val stream = context.assets.open(name)
-        return if (name.endsWith(".gz")) {
-            GZIPInputStream(stream).bufferedReader().use { it.readText() }
-        } else {
-            stream.bufferedReader().use { it.readText() }
+    private fun readAssetString(context: Context, name: String): String? {
+        val candidates = LinkedHashSet<String>()
+        candidates += name
+        if (name.endsWith(".json")) {
+            candidates += "$name.gz"
+        } else if (name.endsWith(".json.gz")) {
+            candidates += name.removeSuffix(".gz")
         }
+        for (candidate in candidates) {
+            try {
+                val bytes = context.assets.open(candidate).use { it.readBytes() }
+                if (bytes.isNotEmpty()) return BibleAssetBooks.decodeAssetText(bytes)
+            } catch (_: Exception) {
+                // Пробуем запасное имя: AAPT2 мог снять или оставить .gz.
+            }
+        }
+        return null
     }
 
     private const val PREFS_NAME = "bible_json_import"
     private const val KEY_NRT_REVISION = "nrt_asset_revision"
+    private const val KEY_ALEX_REVISION = "podstr_alex_asset_revision"
 }

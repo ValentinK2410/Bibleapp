@@ -6,8 +6,9 @@ import kotlinx.coroutines.withContext
 import org.json.JSONObject
 
 /**
- * Употребления номера Стронга в подстрочнике Винокурова (PODSTR), из [strongs_concordance_podstr.json].
- * При генерации индекса на один номер ограничено число вхождений (см. скрипт).
+ * Употребления номера Стронга в подстрочнике.
+ * Индекс читается только по запросу (тап по слову), не при старте приложения.
+ * При генерации на один номер ограничено число вхождений.
  */
 data class StrongVerseRef(
     val bookId: String,
@@ -15,28 +16,19 @@ data class StrongVerseRef(
     val verse: Int,
 )
 
-class StrongsConcordance(private val context: Context) {
-
-    private var root: JSONObject? = null
-
-    private fun ensureLoadedSync() {
-        if (root != null) return
-        try {
-            val text = context.assets.open(ASSET_NAME).bufferedReader().use { it.readText() }
-            root = JSONObject(text)
-        } catch (_: Exception) {
-            root = JSONObject()
-        }
-    }
+class StrongsConcordance(
+    private val context: Context,
+    private val translation: TranslationId = TranslationId.INTERLINEAR,
+) {
 
     /**
      * Синхронная загрузка (вызывать с [Dispatchers.IO]).
      */
     fun occurrencesSync(strongCode: String?): List<StrongVerseRef> {
         if (strongCode.isNullOrBlank()) return emptyList()
-        ensureLoadedSync()
+        val root = rootFor(translation) ?: return emptyList()
         val key = StrongsDictionary.normalizeStrongCode(strongCode)
-        val arr = root?.optJSONArray(key) ?: return emptyList()
+        val arr = root.optJSONArray(key) ?: return emptyList()
         val out = ArrayList<StrongVerseRef>(arr.length())
         for (i in 0 until arr.length()) {
             val o = arr.optJSONObject(i) ?: continue
@@ -51,12 +43,39 @@ class StrongsConcordance(private val context: Context) {
         return out
     }
 
-    companion object {
-        private const val ASSET_NAME = "strongs_concordance_podstr.json"
+    private fun rootFor(translation: TranslationId): JSONObject? {
+        val asset = assetNameFor(translation)
+        synchronized(cacheLock) {
+            cache[asset]?.let { return it }
+        }
+        val loaded = try {
+            val text = context.assets.open(asset).bufferedReader().use { it.readText() }
+            JSONObject(text)
+        } catch (_: Exception) {
+            JSONObject()
+        }
+        synchronized(cacheLock) {
+            cache[asset] = loaded
+        }
+        return loaded
+    }
 
-        suspend fun loadOccurrences(context: Context, strongCode: String?): List<StrongVerseRef> =
+    companion object {
+        private const val ASSET_PODSTR = "strongs_concordance_podstr.json"
+        private const val ASSET_ALEX = "strongs_concordance_podstr_alexeev.json"
+        private val cacheLock = Any()
+        private val cache = HashMap<String, JSONObject>()
+
+        fun assetNameFor(translation: TranslationId): String =
+            if (translation == TranslationId.INTERLINEAR_ALEXEEV) ASSET_ALEX else ASSET_PODSTR
+
+        suspend fun loadOccurrences(
+            context: Context,
+            strongCode: String?,
+            translation: TranslationId = TranslationId.INTERLINEAR,
+        ): List<StrongVerseRef> =
             withContext(Dispatchers.IO) {
-                StrongsConcordance(context.applicationContext).occurrencesSync(strongCode)
+                StrongsConcordance(context.applicationContext, translation).occurrencesSync(strongCode)
             }
     }
 }

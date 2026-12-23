@@ -1,35 +1,56 @@
 #!/usr/bin/env python3
-"""Gzip-compress all PODSTR_ALEX JSON files to reduce APK size."""
+"""Rewrite PODSTR_ALEX books as compact JSON with canonical book ids.
+
+AAPT2 unpacks .json.gz and strips the .gz suffix, so gzip in assets does not
+survive packaging. Compact JSON keeps APK smaller and matches other translations.
+"""
 
 import gzip
-import shutil
+import json
 from pathlib import Path
 
 PODSTR_ALEX = Path("app/src/main/assets/bible/PODSTR_ALEX")
 
+ALIASES = {
+    "1samasuel": "1_samuel",
+    "2samasuel": "2_samuel",
+    "songofsolomon": "song_of_solomon",
+}
+
+
+def canonical_book_id(raw: str) -> str:
+    if raw in ALIASES:
+        return ALIASES[raw]
+    if len(raw) >= 2 and raw[0] in "123" and raw[1] != "_" and raw[1].isalpha():
+        return f"{raw[0]}_{raw[1:]}"
+    return raw
+
+
+def load_book(path: Path):
+    if path.name.endswith(".gz"):
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            return json.load(f)
+    with path.open("r", encoding="utf-8") as f:
+        return json.load(f)
+
+
 def main():
-    total_orig = 0
-    total_gz = 0
-    count = 0
+    sources = sorted(PODSTR_ALEX.glob("*.json.gz")) + sorted(PODSTR_ALEX.glob("*.json"))
+    written = 0
+    for src in sources:
+        data = load_book(src)
+        book = data["book"]
+        canon = canonical_book_id(book["id"])
+        book["id"] = canon
+        dest = PODSTR_ALEX / f"{canon}.json"
+        with dest.open("w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+        written += 1
+        if src.resolve() != dest.resolve():
+            src.unlink()
+        print(f"  {src.name} -> {dest.name}")
+    print(f"Wrote {written} books")
 
-    for json_file in sorted(PODSTR_ALEX.glob("*.json")):
-        orig_size = json_file.stat().st_size
-        total_orig += orig_size
-        
-        gz_file = Path(str(json_file) + ".gz")
-        with open(json_file, 'rb') as f_in:
-            with gzip.open(gz_file, 'wb', compresslevel=9) as f_out:
-                shutil.copyfileobj(f_in, f_out)
-        
-        gz_size = gz_file.stat().st_size
-        total_gz += gz_size
-        count += 1
-        
-        ratio = (1 - gz_size / orig_size) * 100
-        print(f"  {json_file.name}: {orig_size/1024/1024:.1f}MB -> {gz_size/1024/1024:.1f}MB ({ratio:.0f}% smaller)")
-
-    print(f"\nTotal: {total_orig/1024/1024:.1f}MB -> {total_gz/1024/1024:.1f}MB ({(1-total_gz/total_orig)*100:.0f}% smaller)")
-    print(f"Files: {count}")
 
 if __name__ == "__main__":
     main()
