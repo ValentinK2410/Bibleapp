@@ -47,10 +47,7 @@ data class VideoInfo(
 
 object VideoExtractor {
 
-    private fun isYouTubeUrl(url: String): Boolean {
-        val l = url.lowercase()
-        return "youtube.com" in l || "youtu.be" in l
-    }
+    private fun isYouTubeUrl(url: String): Boolean = YoutubeDownloadSupport.isYouTubeUrl(url)
 
     private fun isVkUrl(url: String): Boolean {
         val l = url.lowercase()
@@ -114,51 +111,30 @@ object VideoExtractor {
         if ("vkvideo.ru/video_ext.php" in trimmed.lowercase()) {
             return trimmed.replace(Regex("""https?://(?:m\.)?vkvideo\.ru/video_ext\.php""", RegexOption.IGNORE_CASE), "https://vk.com/video_ext.php")
         }
+        if (YoutubeDownloadSupport.isYouTubeUrl(trimmed)) {
+            return YoutubeDownloadSupport.normalizeUrl(trimmed)
+        }
         return trimmed
     }
 
-    /**
-     * Клиенты плеера YouTube по очереди: сначала выбор самого yt-dlp, затем запасные.
-     * YouTube регулярно перестаёт отдавать форматы то одному, то другому клиенту.
-     */
-    private val YoutubeClientStrategies: List<String?> = listOf(
-        null,
-        "youtube:player_client=default,mweb",
-        "youtube:player_client=tv,web_safari",
-        "youtube:player_client=android_vr",
-        "youtube:player_client=android",
-    )
+    private val YoutubeClientStrategies: List<String?>
+        get() = YoutubeDownloadSupport.clientStrategies
 
     private fun YoutubeDLRequest.addYoutubeClient(url: String, strategy: String?) {
         if (!isYouTubeUrl(url) || strategy == null) return
         addOption("--extractor-args", strategy)
     }
 
-    private fun YoutubeDLRequest.addYoutubeBotWorkaroundsIfNeeded(url: String) = addYoutubeClient(url, null)
-
     /** Ошибка, при которой стоит попробовать другой клиент YouTube или обновить yt-dlp. */
-    private fun isClientProblem(msg: String): Boolean {
-        val m = msg.lowercase()
-        return "requested format is not available" in m ||
-            "sign in to confirm" in m || "not a bot" in m ||
-            "unable to extract" in m || "failed to extract any player response" in m ||
-            "http error 403" in m || "po token" in m || "only images are available" in m ||
-            "unsupported url" in m || "is not a valid url" in m ||
-            "this video is not available" in m && "playlist" !in m
-    }
+    private fun isClientProblem(msg: String): Boolean = YoutubeDownloadSupport.isRetryableError(msg)
 
     /** Обрыв связи: повторяем ту же попытку через IPv4. */
-    private fun isNetworkGlitch(msg: String): Boolean {
-        val m = msg.lowercase()
-        return "unexpected_eof" in m || "eof occurred" in m || "ssl" in m ||
-            "timed out" in m || "connection reset" in m || "remote end closed" in m ||
-            "incompleteread" in m || "broken pipe" in m
-    }
+    private fun isNetworkGlitch(msg: String): Boolean = YoutubeDownloadSupport.isNetworkGlitch(msg)
 
     fun isPlaylistUrl(url: String): Boolean {
         val l = url.trim().lowercase()
-        if (isYouTubeUrl(l)) {
-            return "/playlist" in l || ("list=" in l && "v=" !in l && "youtu.be/" !in l)
+        if (isYouTubeUrl(url)) {
+            return YoutubeDownloadSupport.isPlaylistUrl(url)
         }
         if (extractVkPlaylistIds(url) != null) return true
         if (isVkUrl(l) && ("/playlist/" in l || "section=album_" in l || "/@" in l)) return true
@@ -193,15 +169,17 @@ object VideoExtractor {
         }
     }
 
-    private const val UPDATE_INTERVAL_MS = 20L * 60 * 60 * 1000
+    private const val UPDATE_INTERVAL_MS = 6L * 60 * 60 * 1000
 
-    /** Обновляет yt-dlp не чаще раза в сутки: YouTube часто ломает старые версии. */
+    /** Обновляет yt-dlp, если сборка устарела для YouTube или прошло несколько часов. */
     suspend fun ensureUpdated(context: Context) = withContext(Dispatchers.IO) {
         if (updated) return@withContext
         init(context)
         val prefs = context.applicationContext.getSharedPreferences("ytdlp", Context.MODE_PRIVATE)
         val last = prefs.getLong("last_update", 0L)
-        if (System.currentTimeMillis() - last > UPDATE_INTERVAL_MS) {
+        val version = YoutubeDL.versionName(context.applicationContext)
+        val stale = YoutubeDownloadSupport.isYtDlpTooOld(version)
+        if (stale || System.currentTimeMillis() - last > UPDATE_INTERVAL_MS) {
             runCatching { updateWithFallback(context) }
                 .onSuccess { prefs.edit().putLong("last_update", System.currentTimeMillis()).apply() }
                 .onFailure { Log.w(TAG, "yt-dlp update failed: ${it.message}") }
@@ -209,14 +187,30 @@ object VideoExtractor {
         updated = true
     }
 
-    /** Ночная сборка yt-dlp быстрее получает исправления для YouTube; если не вышло — стабильная. */
-    private fun updateWithFallback(context: Context): YoutubeDL.UpdateStatus? =
-        try {
+    /**
+     * Ночная сборка yt-dlp быстрее получает исправления для YouTube.
+     * Если GitHub API или короткий таймаут библиотеки не сработали — качаем бинарник напрямую.
+     */
+    private fun updateWithFallback(context: Context): YoutubeDL.UpdateStatus? {
+        val libraryResult = runCatching {
             YoutubeDL.getInstance().updateYoutubeDL(context, YoutubeDL.UpdateChannel.NIGHTLY)
-        } catch (e: Exception) {
-            Log.w(TAG, "nightly update failed, trying stable: ${e.message}")
+        }.recoverCatching {
+            Log.w(TAG, "nightly update failed, trying stable: ${it.message}")
             YoutubeDL.getInstance().updateYoutubeDL(context, YoutubeDL.UpdateChannel.STABLE)
         }
+        val version = YoutubeDL.versionName(context.applicationContext)
+        if (libraryResult.isSuccess && !YoutubeDownloadSupport.isYtDlpTooOld(version)) {
+            return libraryResult.getOrNull()
+        }
+        libraryResult.exceptionOrNull()?.let {
+            Log.w(TAG, "library yt-dlp update failed: ${it.message}")
+        }
+        if (YtDlpBinaryUpdater.installLatest(context)) {
+            return YoutubeDL.UpdateStatus.DONE
+        }
+        libraryResult.getOrThrow()
+        return libraryResult.getOrNull()
+    }
 
     suspend fun updateYtDlp(context: Context): YoutubeDL.UpdateStatus? = withContext(Dispatchers.IO) {
         init(context)
@@ -236,11 +230,16 @@ object VideoExtractor {
                 try {
                     val req = YoutubeDLRequest(normalizedUrl)
                     req.addYoutubeClient(normalizedUrl, strategy)
+                    req.addOption("--no-playlist")
                     found = YoutubeDL.getInstance().getInfo(req)
                     break
                 } catch (e: Exception) {
                     lastError = e
-                    if (!isClientProblem(e.message.orEmpty())) break
+                    val ctx = appContext
+                    if (ctx != null && !retriedAfterUpdate && isClientProblem(e.message.orEmpty())) {
+                        retriedAfterUpdate = true
+                        runCatching { updateYtDlp(ctx) }
+                    }
                 }
             }
             found ?: throw (lastError ?: RuntimeException("Не удалось получить сведения о ролике"))
@@ -389,42 +388,62 @@ object VideoExtractor {
                 }
             }
 
-            val normalized = normalizeInputUrl(trimmed)
-            val req = YoutubeDLRequest(normalized)
-            req.addYoutubeBotWorkaroundsIfNeeded(normalized)
-            req.addOption("--dump-single-json")
-            req.addOption("--no-warnings")
-            req.addOption("--skip-download")
-            if (flatPlaylist) {
-                req.addOption("--flat-playlist")
+            val normalized = if (YoutubeDownloadSupport.isPlaylistUrl(trimmed)) {
+                trimmed
+            } else {
+                normalizeInputUrl(trimmed)
             }
-            if (!isYouTubeUrl(normalized)) {
-                req.addOption("--force-ipv4")
+            val strategies = if (isYouTubeUrl(normalized) || isYouTubeUrl(trimmed)) {
+                YoutubeClientStrategies
+            } else {
+                listOf(null)
             }
-            if (isVkUrl(normalized)) {
-                req.addOption("--user-agent", DESKTOP_USER_AGENT)
-            }
-            req.addOption("--socket-timeout", "60")
-            req.addOption("--retries", "3")
-
-            Log.d(TAG, "inspectPlaylist: $normalized (raw=$trimmed) flat=$flatPlaylist")
-            val response = try {
-                YoutubeDL.getInstance().execute(req, null, null)
-            } catch (e: YoutubeDLException) {
-                Log.e(TAG, "inspectPlaylist YoutubeDLException", e)
-                val ctx = appContext
-                if (ctx != null && !retriedAfterUpdate && isClientProblem(e.message.orEmpty())) {
-                    retriedAfterUpdate = true
-                    runCatching { updateYtDlp(ctx) }
-                    return@withContext inspectPlaylist(normalized, flatPlaylist)
+            var lastError: Throwable? = null
+            var response: com.yausername.youtubedl_android.YoutubeDLResponse? = null
+            strategyLoop@ for (strategy in strategies) {
+                val req = YoutubeDLRequest(normalized)
+                req.addYoutubeClient(normalized, strategy)
+                req.addOption("--dump-single-json")
+                req.addOption("--no-warnings")
+                req.addOption("--skip-download")
+                if (flatPlaylist) {
+                    req.addOption("--flat-playlist")
                 }
-                throw RuntimeException(e.message ?: "Не удалось прочитать список", e)
-            } catch (e: InterruptedException) {
-                Log.e(TAG, "inspectPlaylist interrupted", e)
-                throw RuntimeException("Операция прервана", e)
+                if (!isYouTubeUrl(normalized)) {
+                    req.addOption("--force-ipv4")
+                }
+                if (isVkUrl(normalized)) {
+                    req.addOption("--user-agent", DESKTOP_USER_AGENT)
+                }
+                req.addOption("--socket-timeout", "60")
+                req.addOption("--retries", "3")
+
+                Log.d(TAG, "inspectPlaylist: $normalized (raw=$trimmed) flat=$flatPlaylist client=$strategy")
+                try {
+                    response = YoutubeDL.getInstance().execute(req, null, null)
+                    break@strategyLoop
+                } catch (e: YoutubeDLException) {
+                    Log.e(TAG, "inspectPlaylist YoutubeDLException", e)
+                    lastError = e
+                    val ctx = appContext
+                    if (ctx != null && !retriedAfterUpdate && isClientProblem(e.message.orEmpty())) {
+                        retriedAfterUpdate = true
+                        runCatching { updateYtDlp(ctx) }
+                    }
+                    if (!isYouTubeUrl(normalized) && !isYouTubeUrl(trimmed)) {
+                        throw RuntimeException(e.message ?: "Не удалось прочитать список", e)
+                    }
+                } catch (e: InterruptedException) {
+                    Log.e(TAG, "inspectPlaylist interrupted", e)
+                    throw RuntimeException("Операция прервана", e)
+                }
             }
+            val dump = response ?: throw RuntimeException(
+                lastError?.message ?: "Не удалось прочитать список",
+                lastError,
+            )
             try {
-                parsePlaylistDumpJson(response.out.trim(), pageUrlFallback = normalized)
+                parsePlaylistDumpJson(dump.out.trim(), pageUrlFallback = normalized)
             } catch (e: JSONException) {
                 Log.e(TAG, "Playlist JSON parse failed", e)
                 throw RuntimeException("Не удалось разобрать ответ yt-dlp", e)
@@ -593,7 +612,7 @@ object VideoExtractor {
 
         val normalizedUrl = normalizeInputUrl(url)
 
-        fun buildRequest(strategy: String?, forceIpv4: Boolean): YoutubeDLRequest {
+        fun buildRequest(strategy: String?, forceIpv4: Boolean, simpleFormat: Boolean): YoutubeDLRequest {
             val request = YoutubeDLRequest(normalizedUrl)
             request.addYoutubeClient(normalizedUrl, strategy)
             request.addOption("-o", dir.absolutePath + "/%(title).100s.%(ext)s")
@@ -618,13 +637,23 @@ object VideoExtractor {
             // Докачиваем прерванный файл вместо повторного скачивания с нуля — нужно для паузы.
             request.addOption("--continue")
             if (audioOnly) {
-                request.addOption("-f", "ba/b")
+                val format = if (simpleFormat) {
+                    YoutubeDownloadSupport.fallbackAudioFormatSelector()
+                } else {
+                    YoutubeDownloadSupport.audioFormatSelector()
+                }
+                request.addOption("-f", format)
                 request.addOption("-x")
                 request.addOption("--audio-format", "mp3")
                 request.addOption("--audio-quality", "0")
             } else {
                 val q = videoQuality
-                request.addOption("-f", "bv*[height<=$q]+ba/b[height<=$q]/bv*+ba/b")
+                val format = if (simpleFormat) {
+                    YoutubeDownloadSupport.fallbackVideoFormatSelector()
+                } else {
+                    YoutubeDownloadSupport.videoFormatSelector(q)
+                }
+                request.addOption("-f", format)
                 request.addOption("-S", "res:$q,ext:mp4:m4a")
                 request.addOption("--merge-output-format", "mp4")
             }
@@ -634,41 +663,60 @@ object VideoExtractor {
         val strategies = if (isYouTubeUrl(normalizedUrl)) YoutubeClientStrategies else listOf(null)
         var attempt: com.yausername.youtubedl_android.YoutubeDLResponse? = null
         var lastError: Throwable? = null
-        loop@ for (strategy in strategies) {
-            for ((attemptNo, forceIpv4) in listOf(false, true, true, true, true).withIndex()) {
-                if (attemptNo > 1) Thread.sleep(attemptNo * 8_000L)
-                Log.d(TAG, "yt-dlp: $normalizedUrl (raw=$url) audioOnly=$audioOnly q=$videoQuality client=$strategy ipv4=$forceIpv4")
-                try {
-                    attempt = YoutubeDL.getInstance().execute(buildRequest(strategy, forceIpv4), processId) { progress, etaInSeconds, line ->
-                        try {
-                            onProgress(progress, etaInSeconds)
-                            val total = MediaDownloadSize.totalBytesFromYtDlp(line?.toString())
-                            if (total > 0L) onTotalBytes(total)
-                        } catch (t: Throwable) {
-                            Log.w(TAG, "onProgress error: ${t.message}")
-                        }
-                    }
-                    break@loop
-                } catch (e: InterruptedException) {
-                    throw RuntimeException("Скачивание прервано", e)
-                } catch (e: YoutubeDL.CanceledException) {
-                    throw RuntimeException("Скачивание прервано", e)
-                } catch (e: Throwable) {
-                    Log.w(TAG, "yt-dlp attempt failed: ${e.message?.take(300)}")
-                    lastError = e
-                    val msg = e.message.orEmpty()
-                    when {
-                        isNetworkGlitch(msg) -> continue
-                        isClientProblem(msg) -> {
-                            val ctx = appContext
-                            if (ctx != null && !retriedAfterUpdate) {
-                                retriedAfterUpdate = true
-                                runCatching { updateYtDlp(ctx) }
-                                continue
+        loop@ for (simpleFormat in listOf(false, true)) {
+            if (simpleFormat && !isYouTubeUrl(normalizedUrl)) break
+            for (strategy in strategies) {
+                for ((attemptNo, forceIpv4) in listOf(false, true, true, true, true).withIndex()) {
+                    if (attemptNo > 1) Thread.sleep(attemptNo * 8_000L)
+                    Log.d(
+                        TAG,
+                        "yt-dlp: $normalizedUrl (raw=$url) audioOnly=$audioOnly q=$videoQuality " +
+                            "client=$strategy ipv4=$forceIpv4 simple=$simpleFormat",
+                    )
+                    try {
+                        attempt = YoutubeDL.getInstance().execute(
+                            buildRequest(strategy, forceIpv4, simpleFormat),
+                            processId,
+                        ) { progress, etaInSeconds, line ->
+                            try {
+                                onProgress(progress, etaInSeconds)
+                                val total = MediaDownloadSize.totalBytesFromYtDlp(line?.toString())
+                                if (total > 0L) onTotalBytes(total)
+                            } catch (t: Throwable) {
+                                Log.w(TAG, "onProgress error: ${t.message}")
                             }
-                            continue@loop
                         }
-                        else -> break@loop
+                        break@loop
+                    } catch (e: InterruptedException) {
+                        throw RuntimeException("Скачивание прервано", e)
+                    } catch (e: YoutubeDL.CanceledException) {
+                        throw RuntimeException("Скачивание прервано", e)
+                    } catch (e: Throwable) {
+                        Log.w(TAG, "yt-dlp attempt failed: ${e.message?.take(300)}")
+                        lastError = e
+                        val msg = e.message.orEmpty()
+                        when {
+                            isNetworkGlitch(msg) -> continue
+                            isYouTubeUrl(normalizedUrl) -> {
+                                val ctx = appContext
+                                if (ctx != null && !retriedAfterUpdate) {
+                                    retriedAfterUpdate = true
+                                    runCatching { updateYtDlp(ctx) }
+                                    continue
+                                }
+                                break
+                            }
+                            isClientProblem(msg) -> {
+                                val ctx = appContext
+                                if (ctx != null && !retriedAfterUpdate) {
+                                    retriedAfterUpdate = true
+                                    runCatching { updateYtDlp(ctx) }
+                                    continue
+                                }
+                                break
+                            }
+                            else -> break@loop
+                        }
                     }
                 }
             }
@@ -725,7 +773,7 @@ object VideoExtractor {
             "Связь с YouTube постоянно обрывается — похоже, сеть замедляет YouTube. Нажмите «Повторить ошибки» позже, " +
                 "попробуйте другую сеть (Wi\u2011Fi / мобильный интернет) или включите VPN."
         "HTTP Error 403" in msg ->
-            "Доступ запрещён (403). Возможно, ссылка устарела."
+            "YouTube отклонил ссылку на файл (403). Нажмите ↻, обновите yt-dlp и повторите."
         "HTTP Error 404" in msg ->
             "Видео не найдено (404). Проверьте ссылку."
         "is not a valid URL" in msg || "Unsupported URL" in msg ->
@@ -743,7 +791,7 @@ object VideoExtractor {
     fun detectPlatform(url: String): String {
         val lower = url.lowercase()
         return when {
-            "youtube.com" in lower || "youtu.be" in lower -> "YouTube"
+            YoutubeDownloadSupport.isYouTubeUrl(url) -> "YouTube"
             "rutube.ru" in lower -> "Rutube"
             "vk.com/video" in lower || "vkvideo" in lower || "vk.com/clip" in lower -> "VK Video"
             "dailymotion" in lower -> "Dailymotion"
