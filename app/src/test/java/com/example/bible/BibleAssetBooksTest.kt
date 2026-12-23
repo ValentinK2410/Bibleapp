@@ -67,6 +67,9 @@ class BibleAssetBooksTest {
         val mt1126 = verseAt(matt, 11, 26)
         assertTrue(glossesOf(mt1126).contains("доброе намерение"))
         assertTrue(TranslationId.INTERLINEAR_ALEXEEV.isInterlinear)
+        assertTrue(verse.getJSONArray("words").getJSONObject(0).optString("s").startsWith("G"))
+        assertStrongCoverage("PODSTR_ALEX", minGreekRatio = 0.99)
+        assertConcordance("strongs_concordance_podstr_alexeev.json")
     }
 
     @Test
@@ -100,7 +103,15 @@ class BibleAssetBooksTest {
         val glosses = glossesOf(matt)
         assertTrue(glosses.any { it.contains("Собра") || it.contains("рукопис") })
         assertTrue(matt.getJSONArray("words").getJSONObject(0).optString("s").startsWith("G"))
+        val beatitude = verseAt(readBook("PODSTR_ZHU", "matthew"), 5, 3)
+        val firstGreek = beatitude.getJSONArray("words").let { words ->
+            (0 until words.length()).map { words.getJSONObject(it) }
+                .first { it.getString("o").any { ch -> ch in '\u0370'..'\u03FF' || ch in '\u1F00'..'\u1FFF' } }
+        }
+        assertEquals("G3107", firstGreek.optString("s"))
+        assertTrue(firstGreek.optString("r").isNotBlank())
         assertTrue(TranslationId.INTERLINEAR_ZHUROMSKY.isInterlinear)
+        assertStrongCoverage("PODSTR_ZHU", minGreekRatio = 0.99)
         assertConcordance("strongs_concordance_podstr_zhuromsky.json")
         assertEquals(65, BibleCoverage.booksFor(TranslationId.INTERLINEAR_ZHUROMSKY.code).size)
         assertTrue(BibleCoverage.booksFor(TranslationId.INTERLINEAR_ZHUROMSKY.code).none { it.id == "ezra" })
@@ -171,6 +182,37 @@ class BibleAssetBooksTest {
     private fun glossesOf(verse: JSONObject): List<String> {
         val words = verse.getJSONArray("words")
         return (0 until words.length()).map { words.getJSONObject(it).optString("r") }
+    }
+
+    private fun assertStrongCoverage(folder: String, minGreekRatio: Double) {
+        val dir = assetsDir().resolve("bible/$folder")
+        var greek = 0
+        var coded = 0
+        dir.listFiles()?.filter { it.name.endsWith(".json") }?.forEach { file ->
+            val book = JSONObject(file.readText()).getJSONObject("book")
+            val chapters = book.getJSONArray("chapters")
+            for (i in 0 until chapters.length()) {
+                val verses = chapters.getJSONObject(i).getJSONArray("verses")
+                for (j in 0 until verses.length()) {
+                    val words = verses.getJSONObject(j).optJSONArray("words") ?: continue
+                    for (w in 0 until words.length()) {
+                        val word = words.getJSONObject(w)
+                        val original = word.optString("o")
+                        val isGreek = original.any { ch ->
+                            ch in '\u0370'..'\u03FF' || ch in '\u1F00'..'\u1FFF' || ch == '\u0305'
+                        }
+                        if (!isGreek) continue
+                        greek++
+                        if (word.optString("s").startsWith("G") || word.optString("s").startsWith("H")) {
+                            coded++
+                        }
+                    }
+                }
+            }
+        }
+        assertTrue("$folder has Greek words", greek > 1000)
+        val ratio = coded.toDouble() / greek.toDouble()
+        assertTrue("$folder Strong coverage $coded/$greek = $ratio", ratio >= minGreekRatio)
     }
 
     private fun assertConcordance(name: String) {

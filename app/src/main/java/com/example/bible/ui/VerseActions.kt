@@ -27,6 +27,8 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Comment
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
@@ -112,6 +114,14 @@ data class VerseActionTarget(
     val verseText: String,
     val bookName: String,
 )
+
+/**
+ * Пункты «Скопировать ссылку на озвучку» всегда есть в меню номера стиха.
+ * Режим заметок на их показ не влияет.
+ */
+internal fun verseMenuShowsAudioLinkActions(notesActionsEnabled: Boolean): Boolean {
+    return true
+}
 
 data class VerseRangeCopyRequest(
     val audioLink: Boolean,
@@ -837,7 +847,11 @@ fun VerseActionsBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
     ) {
-        Column(Modifier.padding(bottom = 24.dp)) {
+        Column(
+            Modifier
+                .padding(bottom = 24.dp)
+                .verticalScroll(rememberScrollState()),
+        ) {
             Text(
                 text = stringResource(
                     R.string.verse_actions_title,
@@ -1053,35 +1067,9 @@ fun VerseActionsBottomSheet(
                         },
                 )
             }
-            ListItem(
-                headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_verse)) },
-                leadingContent = {
-                    Icon(Icons.Default.Headphones, contentDescription = null)
-                },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable {
-                        copyAudioLink(
-                            ScriptureAudioPlayMode.VERSE,
-                            setOf(target.ref.verse),
-                        )
-                        onDismiss()
-                    },
-            )
-            if (chapterVerseCount > target.ref.verse) {
+            if (verseMenuShowsAudioLinkActions(onCreateNoteForVerse != null || onOpenExistingVerseNote != null)) {
                 ListItem(
-                    headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_range)) },
-                    leadingContent = {
-                        Icon(Icons.Default.Headphones, contentDescription = null)
-                    },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .clickable {
-                            openRangeCopy(audioLink = true)
-                        },
-                )
-                ListItem(
-                    headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_to_end)) },
+                    headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_verse)) },
                     leadingContent = {
                         Icon(Icons.Default.Headphones, contentDescription = null)
                     },
@@ -1089,12 +1077,40 @@ fun VerseActionsBottomSheet(
                         .fillMaxWidth()
                         .clickable {
                             copyAudioLink(
-                                ScriptureAudioPlayMode.TO_CHAPTER_END,
+                                ScriptureAudioPlayMode.VERSE,
                                 setOf(target.ref.verse),
                             )
                             onDismiss()
                         },
                 )
+                if (chapterVerseCount > target.ref.verse) {
+                    ListItem(
+                        headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_range)) },
+                        leadingContent = {
+                            Icon(Icons.Default.Headphones, contentDescription = null)
+                        },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable {
+                                openRangeCopy(audioLink = true)
+                            },
+                    )
+                    ListItem(
+                        headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_to_end)) },
+                        leadingContent = {
+                            Icon(Icons.Default.Headphones, contentDescription = null)
+                        },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable {
+                                copyAudioLink(
+                                    ScriptureAudioPlayMode.TO_CHAPTER_END,
+                                    setOf(target.ref.verse),
+                                )
+                                onDismiss()
+                            },
+                    )
+                }
             }
             ListItem(
                 headlineContent = { Text(stringResource(R.string.verse_action_share)) },

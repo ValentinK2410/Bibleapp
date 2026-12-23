@@ -1846,6 +1846,16 @@ internal fun BiblePaneColumn(
                             onVerseNote = onVerseNote,
                             onOpenVerseNote = onOpenVerseNote,
                             scrollToVerseRequest = quickNavScroll ?: scrollToVerseRequest,
+                            onNavigateToVerse = { targetBookId, targetChapter, targetVerse ->
+                                onStateChange(state.copy(bookId = targetBookId, chapter = targetChapter))
+                                quickNavScroll = VerseScrollRequest(
+                                    bookId = targetBookId,
+                                    chapter = targetChapter,
+                                    verses = setOf(targetVerse),
+                                    showFullChapter = true,
+                                    nonce = System.currentTimeMillis(),
+                                )
+                            },
                             onPlayChapterFromVerse = onPlayChapterFromVerse,
                             viewModel = viewModel,
                             onOpenDeepSeekSettings = onOpenDeepSeekSettings,
@@ -2107,6 +2117,7 @@ private fun ReaderPane(
     onVerseNote: ((VerseRef, bookName: String, verseText: String) -> Unit)? = null,
     onOpenVerseNote: ((String) -> Unit)? = null,
     scrollToVerseRequest: VerseScrollRequest? = null,
+    onNavigateToVerse: ((String, Int, Int) -> Unit)? = null,
     onPlayChapterFromVerse: ((ScriptureAudioPlayRequest) -> Unit)? = null,
     viewModel: BibleViewModel? = null,
     onOpenDeepSeekSettings: () -> Unit = {},
@@ -2513,6 +2524,7 @@ private fun ReaderPane(
                                     }
                                 },
                                 onAttachmentImageClick = { attachmentPreview = it },
+                                onNavigateToVerse = onNavigateToVerse,
                                 verseNumberColor = MaterialTheme.colorScheme.primary,
                                 hasVerseNote = verse.number in verseNumbersWithNotes,
                                 onVerseNoteIconClick = if (firstNoteId != null && onOpenVerseNote != null) {
@@ -2790,6 +2802,7 @@ private fun ReaderPane(
             onOpenCommentary = { ref ->
                 onVerseCommentary(ref)
             },
+            onNavigateToVerse = onNavigateToVerse,
             onAskDeepSeek = viewModel?.let { { t: VerseActionTarget -> deepSeekTarget = t } },
             onAskGigaChat = viewModel?.let {
                 { t: VerseActionTarget ->
