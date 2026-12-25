@@ -14,7 +14,7 @@ import java.util.concurrent.Executors
 /**
  * Тексты Библии в [BibleDatabase] (Room). JSON в assets используется только при первом запуске (импорт).
  */
-class BibleRepository(
+open class BibleRepository(
     private val context: Context,
 ) {
     private val database: BibleDatabase by lazy { BibleDatabase.getInstance(context) }
@@ -49,15 +49,15 @@ class BibleRepository(
         return lib
     }
 
-    internal fun legacyDataIfMissing(): Map<TranslationId, BibleData>? = null
+    internal open fun legacyDataIfMissing(): Map<TranslationId, BibleData>? = null
 
-    fun hasTranslationFolder(translation: TranslationId): Boolean =
+    open fun hasTranslationFolder(translation: TranslationId): Boolean =
         dao.countBooksForTranslation(translation.code) > 0
 
-    fun hasBookAsset(translation: TranslationId, bookId: String): Boolean =
+    open fun hasBookAsset(translation: TranslationId, bookId: String): Boolean =
         dao.hasBook(translation.code, bookId)
 
-    fun loadBookShell(translation: TranslationId, bookId: String): BibleBook? {
+    open fun loadBookShell(translation: TranslationId, bookId: String): BibleBook? {
         if (!dao.hasBook(translation.code, bookId)) return null
         val name = dao.getBookName(translation.code, bookId) ?: return null
         val maxChapter = dao.getMaxChapterNumber(translation.code, bookId)
@@ -75,13 +75,13 @@ class BibleRepository(
         return dao.getMaxVerseNumber(translation.code, bookId, chapterNum)
     }
 
-    fun verseCountsByChapter(translation: TranslationId, bookId: String): Map<Int, Int> {
+    open fun verseCountsByChapter(translation: TranslationId, bookId: String): Map<Int, Int> {
         if (!dao.hasBook(translation.code, bookId)) return emptyMap()
         return dao.getVerseCountsByChapter(translation.code, bookId)
             .associate { it.chapterNumber to it.verseCount }
     }
 
-    fun loadChapter(translation: TranslationId, bookId: String, chapterNum: Int): BibleChapter? {
+    open fun loadChapter(translation: TranslationId, bookId: String, chapterNum: Int): BibleChapter? {
         if (!dao.hasBook(translation.code, bookId)) return null
         val code = translation.code
         val rows = dao.getVersesForChapter(code, bookId, chapterNum)
@@ -94,7 +94,7 @@ class BibleRepository(
         return BibleChapter(number = chapterNum, verses = verses)
     }
 
-    fun loadBook(translation: TranslationId, bookId: String): BibleBook? {
+    open fun loadBook(translation: TranslationId, bookId: String): BibleBook? {
         if (!dao.hasBook(translation.code, bookId)) return null
         val name = dao.getBookName(translation.code, bookId) ?: return null
         val code = translation.code

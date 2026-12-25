@@ -144,7 +144,6 @@ import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.windowInsetsTopHeight
-import com.example.bible.data.TimemarkStore
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.statusBars
 import kotlin.math.roundToInt
@@ -1732,14 +1731,13 @@ internal fun BiblePaneColumn(
                 val readingAudioNarrator = remember(state.translation, chrome?.narratorId, bid) {
                     narratorForReading(state.translation, bid, chrome?.narratorId ?: "bondarenko")
                 }
-                val hasChapterTimemarks = remember(state.translation, bid, chapterNum, paneContext) {
-                    TimemarkStore.hasTimemarksForChapter(
-                        paneContext,
-                        state.translation.code,
-                        bid,
-                        chapterNum,
-                    )
-                }
+                val hasChapterTimemarks = rememberChapterHasTimemarks(
+                    context = paneContext,
+                    translationCode = state.translation.code,
+                    bookId = bid,
+                    chapter = chapterNum,
+                )
+                PrefetchReaderNeighborhood(library, state.translation, bid, chapterNum)
 
                 Column(Modifier.weight(1f).fillMaxSize()) {
                     if (chrome != null) {

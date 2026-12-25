@@ -50,6 +50,20 @@ class MediaRepository(private val context: Context) {
     fun hasChapterAudio(translation: TranslationId, bookId: String, chapter: Int): Boolean =
         findAssetAudioPath(translation, bookId, chapter) != null
 
+    /** Номера глав с mp3 в assets — один list каталога вместо open на каждую главу. */
+    fun chaptersWithAssetAudio(translation: TranslationId, bookId: String): Set<Int> {
+        val base = "audio/${translation.code}/$bookId"
+        val files = try {
+            context.assets.list(base)
+        } catch (_: Exception) {
+            null
+        } ?: return emptySet()
+        return files.mapNotNull { name ->
+            if (!name.endsWith(".mp3")) return@mapNotNull null
+            name.removeSuffix(".mp3").toIntOrNull()
+        }.toSet()
+    }
+
     fun hasChapterAudioDownloaded(narratorId: String, bookId: String, chapter: Int): Boolean =
         isChapterDownloaded(context, narratorId, bookId, chapter)
 

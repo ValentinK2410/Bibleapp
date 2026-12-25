@@ -22,6 +22,27 @@ object TimemarkStore {
     @Volatile
     private var presenceCache: PresenceCache? = null
 
+    private val projectLock = Any()
+
+    @Volatile
+    private var projectFileIndex: ProjectFileIndex? = null
+
+    private val parsedProjects = HashMap<String, TimemarkProject>()
+    private val bundledProjectCache = HashMap<String, TimemarkProject?>()
+    private val overrideProjectCache = HashMap<String, TimemarkProject?>()
+    private var cacheDirPath: String? = null
+
+    /** Сколько раз разобрали JSON проекта. Нужен unit-тестам кэша. */
+    @Volatile
+    internal var debugProjectParseCount: Int = 0
+        private set
+
+    private data class ProjectFileIndex(
+        val epoch: Int,
+        val dirPath: String,
+        val idsByChapter: Map<String, List<String>>,
+    )
+
     private fun dir(context: Context): File =
         File(context.filesDir, "timemark_projects").also { it.mkdirs() }
 
@@ -30,6 +51,38 @@ object TimemarkStore {
 
     private fun invalidatePresenceCache() {
         presenceEpoch.incrementAndGet()
+        synchronized(projectLock) {
+            projectFileIndex = null
+            parsedProjects.clear()
+            bundledProjectCache.clear()
+            overrideProjectCache.clear()
+        }
+    }
+
+    private fun bindCacheDir(context: Context) {
+        val path = dir(context).absolutePath
+        if (cacheDirPath == path) return
+        synchronized(projectLock) {
+            if (cacheDirPath == path) return
+            projectFileIndex = null
+            parsedProjects.clear()
+            bundledProjectCache.clear()
+            overrideProjectCache.clear()
+            cacheDirPath = path
+        }
+    }
+
+    internal fun debugResetParseCount() {
+        debugProjectParseCount = 0
+    }
+
+    /**
+     * Прогревает индекс файлов таймкодов в фоне, чтобы читалка не сканировала
+     * тысячи JSON на главном потоке при открытии главы или смене перевода.
+     */
+    fun warmCaches(context: Context) {
+        presenceIndex(context)
+        ensureProjectFileIndex(context)
     }
 
     /**
@@ -76,9 +129,17 @@ object TimemarkStore {
             ?: emptyList()
 
     fun load(context: Context, id: String): TimemarkProject? {
+        bindCacheDir(context)
+        synchronized(projectLock) {
+            parsedProjects[id]?.let { return it }
+        }
         val f = File(dir(context), "$id.json")
         if (!f.exists()) return null
-        return runCatching { parseJson(f.readText()) }.getOrNull()
+        val parsed = runCatching { parseJson(f.readText()) }.getOrNull() ?: return null
+        synchronized(projectLock) {
+            parsedProjects[id] = parsed
+        }
+        return parsed
     }
 
     fun save(context: Context, project: TimemarkProject) {
@@ -138,14 +199,10 @@ object TimemarkStore {
         bookId: String,
         chapter: Int,
     ): List<TimemarkProject> {
-        val out = mutableListOf<TimemarkProject>()
-        for (f in listProjectFiles(context)) {
-            val p = load(context, f.nameWithoutExtension) ?: continue
-            if (p.translationCode == translationCode && p.bookId == bookId && p.chapter == chapter) {
-                out.add(p)
-            }
-        }
-        return out.sortedByDescending { it.updatedAt }
+        val ids = ensureProjectFileIndex(context).idsByChapter[chapterIndexKey(translationCode, bookId, chapter)]
+            .orEmpty()
+        return ids.mapNotNull { load(context, it) }
+            .sortedByDescending { it.updatedAt }
     }
 
     fun listAllProjects(context: Context): List<TimemarkProject> =
@@ -165,13 +222,7 @@ object TimemarkStore {
     ): Boolean {
         val bundled = loadBundledProject(context, translationCode, bookId, chapter)
         if (bundled != null && bundled.cues.isNotEmpty()) return true
-        if (listProjectsForChapter(context, translationCode, bookId, chapter).any { it.cues.isNotEmpty() }) {
-            return true
-        }
-        return listOverrideProjects(context).any {
-            it.translationCode == translationCode && it.bookId == bookId && it.chapter == chapter &&
-                it.cues.isNotEmpty()
-        }
+        return translationCode in presenceIndex(context).forChapter(bookId, chapter)
     }
 
     /** Номера глав книги, для которых есть метки в данном переводе. */
@@ -179,20 +230,21 @@ object TimemarkStore {
         context: Context,
         translationCode: String,
         bookId: String,
-    ): Set<Int> = listProjectsForBook(context, bookId)
-        .asSequence()
-        .filter { it.translationCode == translationCode && it.cues.isNotEmpty() }
-        .map { it.chapter }
-        .toSet()
+    ): Set<Int> {
+        val byChapter = presenceIndex(context).translationsByChapter[bookId].orEmpty()
+        return byChapter.mapNotNull { (chapter, translations) ->
+            chapter.takeIf { translationCode in translations }
+        }.toSet()
+    }
 
     /** Id книг, у которых есть хотя бы одна глава с метками в данном переводе. */
     fun booksWithTimemarks(
         context: Context,
         translationCode: String,
-    ): Set<String> = listAllProjects(context)
-        .asSequence()
-        .filter { it.translationCode == translationCode && it.cues.isNotEmpty() }
-        .map { it.bookId }
+    ): Set<String> = presenceIndex(context).translationsByBook
+        .mapNotNull { (bookId, translations) ->
+            bookId.takeIf { translationCode in translations }
+        }
         .toSet()
 
     /**
@@ -285,14 +337,23 @@ object TimemarkStore {
         chapter: Int,
     ): TimemarkProject? {
         val track = TimemarkEffective.bundledTrackForTranslation(translationCode) ?: return null
+        bindCacheDir(context)
+        val cacheKey = "$translationCode|$bookId|$chapter"
+        synchronized(projectLock) {
+            if (bundledProjectCache.containsKey(cacheKey)) return bundledProjectCache[cacheKey]
+        }
         val name = TimemarkEffective.bundledAssetFileName(bookId, track, chapter)
         val fromAsset = readAssetText(context, "timemark_projects/$name")
-        if (fromAsset != null) {
-            return runCatching { parseJson(fromAsset) }.getOrNull()
+        val parsed = if (fromAsset != null) {
+            runCatching { parseJson(fromAsset) }.getOrNull()
+        } else {
+            val file = File(dir(context), name)
+            if (!file.isFile) null else runCatching { parseJson(file.readText()) }.getOrNull()
         }
-        val file = File(dir(context), name)
-        if (!file.isFile) return null
-        return runCatching { parseJson(file.readText()) }.getOrNull()
+        synchronized(projectLock) {
+            bundledProjectCache[cacheKey] = parsed
+        }
+        return parsed
     }
 
     /**
@@ -435,10 +496,66 @@ object TimemarkStore {
         chapter: Int,
         narratorId: String,
     ): TimemarkProject? {
+        bindCacheDir(context)
         val id = chapterOverrideId(translationCode, bookId, chapter, narratorId)
+        synchronized(projectLock) {
+            if (overrideProjectCache.containsKey(id)) return overrideProjectCache[id]
+        }
         val file = File(overrideDir(context), "$id.json")
-        if (!file.isFile) return null
-        return runCatching { parseJson(file.readText()) }.getOrNull()
+        val parsed = if (!file.isFile) {
+            null
+        } else {
+            runCatching { parseJson(file.readText()) }.getOrNull()
+        }
+        synchronized(projectLock) {
+            overrideProjectCache[id] = parsed
+        }
+        return parsed
+    }
+
+    private fun chapterIndexKey(translationCode: String, bookId: String, chapter: Int): String =
+        "$translationCode|$bookId|$chapter"
+
+    private fun ensureProjectFileIndex(context: Context): ProjectFileIndex {
+        bindCacheDir(context)
+        val dirPath = dir(context).absolutePath
+        val epoch = presenceEpoch.get()
+        projectFileIndex?.let { cached ->
+            if (cached.epoch == epoch && cached.dirPath == dirPath) return cached
+        }
+        synchronized(projectLock) {
+            projectFileIndex?.let { cached ->
+                if (cached.epoch == epoch && cached.dirPath == dirPath) return cached
+            }
+            val idsByChapter = mutableMapOf<String, MutableList<String>>()
+            for (file in listProjectFiles(context)) {
+                val header = readPresenceHeader(file)
+                val translation: String
+                val bookId: String
+                val chapter: Int
+                if (header != null && header.bookId.isNotBlank() && header.translationCode.isNotBlank()) {
+                    translation = header.translationCode
+                    bookId = header.bookId
+                    chapter = header.chapter
+                } else {
+                    val parsed = load(context, file.nameWithoutExtension) ?: continue
+                    translation = parsed.translationCode
+                    bookId = parsed.bookId
+                    chapter = parsed.chapter
+                }
+                idsByChapter.getOrPut(chapterIndexKey(translation, bookId, chapter)) { mutableListOf() }
+                    .add(file.nameWithoutExtension)
+            }
+            val built = ProjectFileIndex(
+                epoch = epoch,
+                dirPath = dirPath,
+                idsByChapter = idsByChapter.mapValues { it.value.toList() },
+            )
+            if (presenceEpoch.get() == epoch) {
+                projectFileIndex = built
+            }
+            return built
+        }
     }
 
     private fun listOverrideFiles(context: Context): List<File> =
@@ -559,6 +676,7 @@ object TimemarkStore {
                 )
             }
         }
+        debugProjectParseCount++
         return TimemarkProject(
             id = o.getString("id"),
             translationCode = o.getString("translationCode"),

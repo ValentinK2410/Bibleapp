@@ -21,9 +21,12 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -51,13 +54,19 @@ internal fun BiblePassagePickerChapterStep(
     onChapterSelected: (Int) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val chaptersWithAudio = remember(translation, bookId, narratorId, downloadTick) {
-        val fromAssets = book.chapters.mapNotNull { ch ->
-            if (viewModel.hasChapterAudio(translation, bookId, ch.number)) ch.number else null
-        }.toSet()
-        val eff = com.example.bible.data.narratorForTranslation(translation, narratorId).id
-        val downloaded = viewModel.downloadedChaptersFor(eff, bookId)
-        fromAssets + downloaded
+    val chaptersWithAudio by produceState(
+        emptySet<Int>(),
+        translation,
+        bookId,
+        narratorId,
+        downloadTick,
+        book.chapters.size,
+    ) {
+        value = withContext(Dispatchers.IO) {
+            val fromAssets = viewModel.chaptersWithAssetAudio(translation, bookId)
+            val eff = com.example.bible.data.narratorForTranslation(translation, narratorId).id
+            fromAssets + viewModel.downloadedChaptersFor(eff, bookId)
+        }
     }
     if (book.chapters.isEmpty()) {
         Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) {

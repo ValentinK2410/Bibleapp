@@ -266,6 +266,68 @@ class TimemarkStoreTest {
     }
 
     @Test
+    fun listProjectsForChapter_secondLookupUsesCacheWithoutReparsingOthers() {
+        val root = tempDir.newFolder("files")
+        val context = FakeContext(root)
+        TimemarkStore.save(
+            context,
+            com.example.bible.data.TimemarkProject(
+                id = "gen-syn",
+                translationCode = "SYN",
+                bookId = "genesis",
+                chapter = 1,
+                title = "Gen",
+                audioFilePath = "",
+                cues = listOf(com.example.bible.data.TimemarkCue(0, 1)),
+            ),
+        )
+        TimemarkStore.save(
+            context,
+            com.example.bible.data.TimemarkProject(
+                id = "exo-rbo",
+                translationCode = "RBO",
+                bookId = "exodus",
+                chapter = 2,
+                title = "Ex",
+                audioFilePath = "",
+                cues = listOf(com.example.bible.data.TimemarkCue(0, 1)),
+            ),
+        )
+        TimemarkStore.debugResetParseCount()
+        val first = TimemarkStore.listProjectsForChapter(context, "SYN", "genesis", 1)
+        assertEquals(listOf("gen-syn"), first.map { it.id })
+        val parsesAfterFirst = TimemarkStore.debugProjectParseCount
+        assertTrue(parsesAfterFirst >= 1)
+        val second = TimemarkStore.listProjectsForChapter(context, "SYN", "genesis", 1)
+        assertEquals(listOf("gen-syn"), second.map { it.id })
+        assertEquals(parsesAfterFirst, TimemarkStore.debugProjectParseCount)
+        assertTrue(TimemarkStore.listProjectsForChapter(context, "RBO", "exodus", 2).any { it.id == "exo-rbo" })
+    }
+
+    @Test
+    fun hasTimemarksForChapter_seesSavedProjectWithoutScanningUnrelatedCues() {
+        val root = tempDir.newFolder("files")
+        val context = FakeContext(root)
+        TimemarkStore.save(
+            context,
+            com.example.bible.data.TimemarkProject(
+                id = "john-web",
+                translationCode = "WEB",
+                bookId = "john",
+                chapter = 3,
+                title = "John",
+                audioFilePath = "",
+                cues = listOf(com.example.bible.data.TimemarkCue(10, 16)),
+            ),
+        )
+        assertTrue(TimemarkStore.hasTimemarksForChapter(context, "WEB", "john", 3))
+        assertFalse(TimemarkStore.hasTimemarksForChapter(context, "WEB", "john", 4))
+        assertFalse(TimemarkStore.hasTimemarksForChapter(context, "SYN", "john", 3))
+        TimemarkStore.delete(context, "john-web")
+        assertFalse(TimemarkStore.hasTimemarksForChapter(context, "WEB", "john", 3))
+    }
+
+    @Test
     fun scanTimemarkPresence_matchesParsedAssets() {
         val dir = listOf(
             File("src/main/assets/timemark_projects"),
