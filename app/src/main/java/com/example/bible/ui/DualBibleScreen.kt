@@ -195,6 +195,11 @@ data class VerseScrollRequest(
     fun matchesChapter(currentBookId: String, currentChapter: Int): Boolean =
         bookId == currentBookId && chapter == currentChapter
 
+    fun matchesTranslation(current: com.example.bible.data.TranslationId): Boolean {
+        val code = translationCode ?: return true
+        return code.equals(current.code, ignoreCase = true)
+    }
+
     fun scrollToVerse(): Int = verses.minOrNull() ?: 1
 }
 
@@ -1585,6 +1590,7 @@ internal fun BiblePaneColumn(
     val paneContext = LocalContext.current
     var showQuickNav by remember { mutableStateOf(false) }
     var quickNavScroll by remember { mutableStateOf<VerseScrollRequest?>(null) }
+    var skippedNoteAudioNonce by remember { mutableLongStateOf(-1L) }
     var showStudyTools by remember { mutableStateOf(false) }
     var studyVerse by remember { mutableIntStateOf(1) }
     var showTextSizeDialog by remember { mutableStateOf(false) }
@@ -1722,6 +1728,28 @@ internal fun BiblePaneColumn(
                 }
 
                 val effectiveVerses = localChapter?.verses ?: onlineVerses
+                val pendingNoteAudio = scrollToVerseRequest?.takeIf {
+                    it.playAudio && it.matchesChapter(bid, chapterNum) && it.matchesTranslation(state.translation)
+                }
+                LaunchedEffect(
+                    pendingNoteAudio?.nonce,
+                    chapterLoad,
+                    onlineLoading,
+                    onlineError,
+                    effectiveVerses,
+                    isOnlinePane,
+                    state.translation,
+                ) {
+                    val req = pendingNoteAudio ?: return@LaunchedEffect
+                    if (!req.matchesTranslation(state.translation)) return@LaunchedEffect
+                    val loading = (!isOnlinePane && chapterLoad is BibleChapterLoadState.Loading) ||
+                        (isOnlinePane && onlineLoading)
+                    if (loading) return@LaunchedEffect
+                    if (effectiveVerses != null && effectiveVerses.isNotEmpty()) return@LaunchedEffect
+                    if (skippedNoteAudioNonce == req.nonce) return@LaunchedEffect
+                    skippedNoteAudioNonce = req.nonce
+                    skipFailedNoteAudioPlayback()
+                }
                 val totalChapters = when (bookShell) {
                     is BibleBookShellState.Ready -> bookShell.book.chapters.size
                     is BibleBookShellState.Fallback -> bookShell.book.chapters.size
@@ -2248,9 +2276,10 @@ private fun ReaderPane(
             listState = listState,
             onCleared = onReturnHighlightCleared,
         )
-        var placedInitialVerse by remember { mutableStateOf(initialScrollVerse <= 0) }
-        var appliedInitialScroll by remember { mutableStateOf(false) }
-        LaunchedEffect(initialScrollVerse, displayVerses) {
+    var placedInitialVerse by remember { mutableStateOf(initialScrollVerse <= 0) }
+    var appliedInitialScroll by remember { mutableStateOf(false) }
+    var skippedNoteAudioNonce by remember { mutableLongStateOf(-1L) }
+    LaunchedEffect(initialScrollVerse, displayVerses) {
             if (appliedInitialScroll) return@LaunchedEffect
             if (initialScrollVerse <= 0 || displayVerses.isEmpty()) {
                 placedInitialVerse = true
@@ -2287,9 +2316,10 @@ private fun ReaderPane(
                 }
         }
 
-        LaunchedEffect(scrollToVerseRequest?.nonce, displayVerses, verses.size) {
+        LaunchedEffect(scrollToVerseRequest?.nonce, displayVerses, verses.size, translation) {
             val request = scrollToVerseRequest ?: return@LaunchedEffect
             if (!request.matchesChapter(bookId, chapterNum)) return@LaunchedEffect
+            if (!request.matchesTranslation(translation)) return@LaunchedEffect
             val parsedNav = ParsedScriptureNavigation(
                 bookId = request.bookId,
                 chapter = request.chapter,
@@ -2319,7 +2349,13 @@ private fun ReaderPane(
             val target = audioSegment?.startVerse ?: request.scrollToVerse()
             if (target <= 0) return@LaunchedEffect
             val verseIdx = displayVerses.indexOfFirst { it.number == target }
-            if (verseIdx < 0) return@LaunchedEffect
+            if (verseIdx < 0) {
+                if (request.playAudio && verses.isNotEmpty() && skippedNoteAudioNonce != request.nonce) {
+                    skippedNoteAudioNonce = request.nonce
+                    skipFailedNoteAudioPlayback()
+                }
+                return@LaunchedEffect
+            }
             val listIndex = verseIdx + READER_LAZY_HEADER_ITEMS
             listState.scrollToItem(listIndex, scrollOffset = 0)
             if (request.playAudio && audioSegment != null) {

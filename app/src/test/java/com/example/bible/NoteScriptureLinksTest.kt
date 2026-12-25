@@ -316,11 +316,77 @@ class NoteScriptureLinksTest {
     }
 
     @Test
-    fun consecutiveAudioLinks_stopAtOtherText() {
+    fun consecutiveAudioLinks_continueAcrossOtherNoteText() {
         val text = "🔊 Рим 6:22@RBO\nмоя заметка\n🔊 Рим 6:23@RBO"
         val links = NoteScriptureLinks.findInText(text).filter { it.isAudioLink }
         assertEquals(2, links.size)
         val chain = NoteScriptureLinks.consecutiveAudioLinks(text, links[0].start)
-        assertEquals(1, chain.size)
+        assertEquals(listOf(22, 23), chain.map { it.verse })
+    }
+
+    @Test
+    fun consecutiveAudioLinks_sameVerseAcrossTranslationsAndHeadings() {
+        val text = """
+            Евреям 2:7
+
+            Синодальный
+            не много Ты унизил его пред Ангелами
+            🔊 Евр 2:7@SYN
+
+            Новый русский
+            Ненадолго Ты сделал его ниже ангелов
+            🔊 Евр 2:7@NRT
+
+            РБО
+            Ты ненадолго поставил его ниже ангелов
+            🔊 Евр 2:7@RBO
+        """.trimIndent()
+        val links = NoteScriptureLinks.findInText(text).filter { it.isAudioLink }
+        assertEquals(3, links.size)
+        assertEquals(listOf("SYN", "NRT", "RBO"), links.map { it.translationCode })
+        assertEquals(listOf("hebrews", "hebrews", "hebrews"), links.map { it.bookId })
+        assertEquals(listOf(7, 7, 7), links.map { it.verse })
+        val chain = NoteScriptureLinks.consecutiveAudioLinks(text, links[0].start)
+        assertEquals(listOf("SYN", "NRT", "RBO"), chain.map { it.translationCode })
+        val fromNrt = NoteScriptureLinks.consecutiveAudioLinks(text, links[1].start)
+        assertEquals(listOf("NRT", "RBO"), fromNrt.map { it.translationCode })
+        assertEquals(1, NoteScriptureLinks.nextNoteAudioChainIndex(0, chain.size))
+        assertEquals(2, NoteScriptureLinks.nextNoteAudioChainIndex(1, chain.size))
+        assertEquals(null, NoteScriptureLinks.nextNoteAudioChainIndex(2, chain.size))
+    }
+
+    @Test
+    fun consecutiveAudioLinks_rangesAcrossTranslations() {
+        val text = """
+            🔊 Евр 2:5-8@SYN
+            5. Ибо не Ангелам
+            Кулаковых
+            🔊 Евр 2:5-8@BTI
+            WEB
+            🔊 Евр 2:5-8@WEB
+        """.trimIndent()
+        val links = NoteScriptureLinks.findInText(text).filter { it.isAudioLink }
+        assertEquals(3, links.size)
+        val chain = NoteScriptureLinks.consecutiveAudioLinks(text, links[0].start)
+        assertEquals(listOf("SYN", "BTI", "WEB"), chain.map { it.translationCode })
+        assertEquals(setOf(5, 6, 7, 8), chain[0].verses)
+        assertEquals(ScriptureAudioPlayMode.RANGE, chain[1].audioPlayMode)
+        assertEquals("5-8", chain[2].segmentSpec)
+        val fromSecond = NoteScriptureLinks.consecutiveAudioLinks(text, links[1].start)
+        assertEquals(2, fromSecond.size)
+        assertEquals("BTI", fromSecond[0].translationCode)
+    }
+
+    @Test
+    fun consecutiveAudioLinks_differentBooksAndChaptersStayInDocumentOrder() {
+        val text = "🔊 Быт 1:1@SYN\nпотом\n🔊 Ин 3:16@NRT\n🔊 Рим 8:28-30@RBO"
+        val links = NoteScriptureLinks.findInText(text).filter { it.isAudioLink }
+        assertEquals(3, links.size)
+        val chain = NoteScriptureLinks.consecutiveAudioLinks(text, links[0].start)
+        assertEquals(listOf("genesis", "john", "romans"), chain.map { it.bookId })
+        assertEquals(listOf(1, 3, 8), chain.map { it.chapter })
+        assertEquals(setOf(28, 29, 30), chain[2].verses)
+        val fromJohn = NoteScriptureLinks.consecutiveAudioLinks(text, links[1].start)
+        assertEquals(listOf("john", "romans"), fromJohn.map { it.bookId })
     }
 }

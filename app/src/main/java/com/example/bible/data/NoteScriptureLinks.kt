@@ -163,34 +163,22 @@ object NoteScriptureLinks {
         mode == ScriptureAudioPlayMode.RANGE || mode == ScriptureAudioPlayMode.SEGMENTS
 
     /**
-     * Ссылки на озвучку, которые идут сразу за [anchorStart]: в той же строке,
-     * с переноса или через текст стихов, вставленный вместе со ссылкой.
-     * Обычный текст между ними очередь обрывает.
+     * Все ссылки на озвучку в заметке, начиная с нажатой [anchorStart], в порядке текста.
+     * Заголовки переводов, текст стихов и обычные пометки очередь не обрывают:
+     * после «🔊 Евр 2:7@SYN» дальше звучат «@NRT», «@RBO» и остальные ссылки ниже.
      */
     fun consecutiveAudioLinks(text: String, anchorStart: Int): List<ScriptureLinkRange> {
         val audio = findInText(text).filter { it.isAudioLink }
         val index = audio.indexOfFirst { it.start == anchorStart }
         if (index < 0) return emptyList()
-        val run = ArrayList<ScriptureLinkRange>()
-        run += audio[index]
-        var cursor = index
-        while (cursor + 1 < audio.size) {
-            val gap = text.substring(audio[cursor].end, audio[cursor + 1].start)
-            if (!isAdjacentAudioGap(gap)) break
-            run += audio[cursor + 1]
-            cursor++
-        }
-        return run
+        return audio.subList(index, audio.size)
     }
 
-    /** Пустой промежуток или строки вида «22. текст стиха» из скопированной ссылки. */
-    private fun isAdjacentAudioGap(gap: String): Boolean =
-        gap.lines().all { line ->
-            val trimmed = line.trim()
-            trimmed.isEmpty() || copiedVerseLine.matches(trimmed)
-        }
-
-    private val copiedVerseLine = Regex("""\d+\.\s+\S.*""")
+    /** Следующий индекс очереди озвучки заметки или null, если текущая ссылка последняя. */
+    fun nextNoteAudioChainIndex(currentIndex: Int, chainSize: Int): Int? {
+        val next = currentIndex + 1
+        return next.takeIf { chainSize > 0 && next < chainSize }
+    }
 
     fun resolveAudioSegment(
         nav: ParsedScriptureNavigation,
