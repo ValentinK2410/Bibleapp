@@ -3,46 +3,65 @@ package com.example.bible.data
 import com.example.bible.data.db.BibleVerseSearchRow
 import com.example.bible.ui.SearchScope
 import com.example.bible.ui.SearchSettings
+import java.util.concurrent.ConcurrentHashMap
 
 class BibleLibrary(
     private val repository: BibleRepository,
 ) {
     private val legacy: Map<TranslationId, BibleData>? = repository.legacyDataIfMissing()
-    private val cache = mutableMapOf<Pair<TranslationId, String>, BibleBook?>()
-    private val chapterCache = mutableMapOf<Triple<TranslationId, String, Int>, BibleChapter?>()
-    private val shellCache = mutableMapOf<Pair<TranslationId, String>, BibleBook?>()
-    private val nameCache = mutableMapOf<Pair<TranslationId, String>, String?>()
-    private val verseCountCache = mutableMapOf<Pair<TranslationId, String>, Map<Int, Int>>()
+    private val cache = ConcurrentHashMap<Pair<TranslationId, String>, CacheBox<BibleBook?>>()
+    private val chapterCache = ConcurrentHashMap<Triple<TranslationId, String, Int>, CacheBox<BibleChapter?>>()
+    private val shellCache = ConcurrentHashMap<Pair<TranslationId, String>, CacheBox<BibleBook?>>()
+    private val nameCache = ConcurrentHashMap<Pair<TranslationId, String>, CacheBox<String?>>()
+    private val verseCountCache = ConcurrentHashMap<Pair<TranslationId, String>, Map<Int, Int>>()
     private val searchResultsCache = BibleSearchResultsCache()
+
+    private data class CacheBox<T>(val value: T)
+
+    fun peekChapter(translation: TranslationId, bookId: String, chapterNum: Int): BibleChapter? =
+        chapterCache[Triple(translation, bookId, chapterNum)]?.value
+
+    fun isChapterCached(translation: TranslationId, bookId: String, chapterNum: Int): Boolean =
+        chapterCache.containsKey(Triple(translation, bookId, chapterNum))
+
+    fun peekBookShell(translation: TranslationId, bookId: String): BibleBook? =
+        shellCache[translation to bookId]?.value
+
+    fun isBookShellCached(translation: TranslationId, bookId: String): Boolean =
+        shellCache.containsKey(translation to bookId)
+
+    fun peekBookName(translation: TranslationId, bookId: String): String? =
+        nameCache[translation to bookId]?.value
+            ?: peekBookShell(translation, bookId)?.name
 
     fun loadChapter(translation: TranslationId, bookId: String, chapterNum: Int): BibleChapter? {
         val key = Triple(translation, bookId, chapterNum)
-        if (chapterCache.containsKey(key)) return chapterCache[key]
+        chapterCache[key]?.let { return it.value }
         if (repository.hasBookAsset(translation, bookId)) {
             val chapter = repository.loadChapter(translation, bookId, chapterNum)
-            chapterCache[key] = chapter
+            chapterCache[key] = CacheBox(chapter)
             return chapter
         }
         legacy?.get(translation)?.books?.find { it.id == bookId }
             ?.chapters?.find { it.number == chapterNum }
             ?.let { return it }
-        chapterCache[key] = null
+        chapterCache[key] = CacheBox(null)
         return null
     }
 
     fun loadBookShell(translation: TranslationId, bookId: String): BibleBook? {
         val key = translation to bookId
-        if (shellCache.containsKey(key)) return shellCache[key]
+        shellCache[key]?.let { return it.value }
         if (repository.hasBookAsset(translation, bookId)) {
             val shell = repository.loadBookShell(translation, bookId)
-            shellCache[key] = shell
+            shellCache[key] = CacheBox(shell)
             return shell
         }
         legacy?.get(translation)?.books?.find { it.id == bookId }?.let { book ->
-            shellCache[key] = book
+            shellCache[key] = CacheBox(book)
             return book
         }
-        shellCache[key] = null
+        shellCache[key] = CacheBox(null)
         return null
     }
 
@@ -64,26 +83,44 @@ class BibleLibrary(
 
     fun bookName(translation: TranslationId, bookId: String): String? {
         val key = translation to bookId
-        if (nameCache.containsKey(key)) return nameCache[key]
+        nameCache[key]?.let { return it.value }
         val name = loadBookShell(translation, bookId)?.name
             ?: legacy?.get(translation)?.books?.find { it.id == bookId }?.name
-        nameCache[key] = name
+        nameCache[key] = CacheBox(name)
         return name
     }
 
     fun getBook(translation: TranslationId, bookId: String): BibleBook? {
         val key = translation to bookId
-        cache[key]?.let { return it }
+        cache[key]?.let { return it.value }
         if (repository.hasBookAsset(translation, bookId)) {
             val book = repository.loadBook(translation, bookId) ?: run {
-                cache[key] = null
+                cache[key] = CacheBox(null)
                 return null
             }
-            cache[key] = book
+            cache[key] = CacheBox(book)
             return book
         }
         legacy?.get(translation)?.books?.find { it.id == bookId }?.let { return it }
         return null
+    }
+
+    /**
+     * Фоновая подгрузка текущей главы, соседних глав и той же главы в остальных переводах.
+     * Смена вкладки и переход к следующей главе тогда открываются из памяти.
+     */
+    fun prefetchReaderNeighborhood(translation: TranslationId, bookId: String, chapterNum: Int) {
+        val maxChapter = BibleCanon.byId(bookId)?.chapters ?: chapterNum
+        loadBookShell(translation, bookId)
+        loadChapter(translation, bookId, chapterNum)
+        if (chapterNum > 1) loadChapter(translation, bookId, chapterNum - 1)
+        if (chapterNum < maxChapter) loadChapter(translation, bookId, chapterNum + 1)
+        for (tid in TranslationId.entries) {
+            if (tid == translation) continue
+            loadBookShell(tid, bookId)
+            bookName(tid, bookId)
+            loadChapter(tid, bookId, chapterNum)
+        }
     }
 
     fun hasLocalBook(translation: TranslationId, bookId: String): Boolean {
@@ -92,7 +129,9 @@ class BibleLibrary(
     }
 
     fun isOnlineOnly(translation: TranslationId, bookId: String): Boolean {
-        if (shellCache.containsKey(translation to bookId)) return shellCache[translation to bookId] == null && translation.onlineCode != null
+        if (shellCache.containsKey(translation to bookId)) {
+            return shellCache[translation to bookId]?.value == null && translation.onlineCode != null
+        }
         if (cache.containsKey(translation to bookId)) return false
         if (repository.hasBookAsset(translation, bookId)) return false
         if (legacy?.get(translation)?.books?.any { it.id == bookId } == true) return false
@@ -100,7 +139,7 @@ class BibleLibrary(
     }
 
     fun putOnlineBook(translation: TranslationId, book: BibleBook) {
-        cache[translation to book.id] = book
+        cache[translation to book.id] = CacheBox(book)
     }
 
     fun invalidate() {

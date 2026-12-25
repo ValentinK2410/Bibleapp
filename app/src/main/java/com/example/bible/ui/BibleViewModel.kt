@@ -1375,6 +1375,9 @@ class BibleViewModel(
     fun hasChapterAudio(translation: TranslationId, bookId: String, chapter: Int): Boolean =
         mediaRepository.hasChapterAudio(translation, bookId, chapter)
 
+    fun chaptersWithAssetAudio(translation: TranslationId, bookId: String): Set<Int> =
+        mediaRepository.chaptersWithAssetAudio(translation, bookId)
+
     fun downloadedChaptersFor(narratorId: String, bookId: String): Set<Int> =
         mediaRepository.downloadedChaptersFor(narratorId, bookId)
 
@@ -3476,11 +3479,11 @@ class BibleViewModel(
         }
 
     fun maxVersesInChapter(bookId: String, chapter: Int, translation: TranslationId): Int {
+        repository.maxVerseInChapter(translation, bookId, chapter)?.let { return it }
         repository.loadChapter(translation, bookId, chapter)
             ?.verses
             ?.maxOfOrNull { it.number }
             ?.let { return it }
-        repository.maxVerseInChapter(translation, bookId, chapter)?.let { return it }
         return 50
     }
 

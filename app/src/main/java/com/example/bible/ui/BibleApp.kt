@@ -278,7 +278,6 @@ import androidx.core.content.ContextCompat
 import com.example.bible.data.BibleAudioNarrators
 import com.example.bible.data.BibleAudioPlayer
 import com.example.bible.data.TimemarkProject
-import com.example.bible.data.TimemarkStore
 import com.example.bible.data.timemarkPlaybackStartMs
 import com.example.bible.data.verseRangeForTimemarkPosition
 
@@ -2955,6 +2954,7 @@ private fun BibleNavHost(
                 )
             }
             val chapterShortTitle = readerChapterTitle(bookId, chapterNum, readerVisibleVerse)
+            PrefetchReaderNeighborhood(library, translation, bookId, chapterNum)
 
             if (chapterShown == null && !isOnline && chapterLoad is BibleChapterLoadState.Loading) {
                 Scaffold(
@@ -3148,19 +3148,13 @@ private fun BibleNavHost(
                 readerLifecycleOwner.lifecycle.addObserver(observer)
                 onDispose { readerLifecycleOwner.lifecycle.removeObserver(observer) }
             }
-            val hasChapterTimemarks = remember(
-                translation,
-                bookId,
-                chapterNum,
-                timemarkProjectsRefresh,
-            ) {
-                TimemarkStore.hasTimemarksForChapter(
-                    readerContext,
-                    translation.code,
-                    bookId,
-                    chapterNum,
-                )
-            }
+            val hasChapterTimemarks = rememberChapterHasTimemarks(
+                context = readerContext,
+                translationCode = translation.code,
+                bookId = bookId,
+                chapter = chapterNum,
+                refreshTick = timemarkProjectsRefresh,
+            )
             LaunchedEffect(bookId) {
                 val st = com.example.bible.data.BibleAudioPlayer.state.value
                 if (
@@ -3810,6 +3804,7 @@ private fun BibleNavHost(
                                 is BibleChapterLoadState.Ready -> pageChapterLoad.chapter
                                 else -> null
                             }
+                            val pageChapterLoading = pageChapterLoad is BibleChapterLoadState.Loading
                             val effectiveVerses = pageChapter?.verses ?: onlineVersesPage
                             val effectiveBookName = when (pageChapterLoad) {
                                 is BibleChapterLoadState.Ready -> pageChapterLoad.bookName
@@ -3822,21 +3817,17 @@ private fun BibleNavHost(
                                     )
                                 }
                             }
-                            val timemarkForPage = remember(
-                                pageTrans,
-                                bookId,
-                                chapterNum,
-                                readingAudioNarrator.id,
-                                timemarkProjectsRefresh,
-                            ) {
-                                TimemarkStore.findProjectMatchingNarration(
-                                    readerContext,
-                                    pageTrans.code,
-                                    bookId,
-                                    chapterNum,
-                                    readingAudioNarrator.id,
-                                )
+                            val pageNarrator = remember(pageTrans, narratorId, bookId) {
+                                com.example.bible.data.narratorForReading(pageTrans, bookId, narratorId)
                             }
+                            val timemarkForPage = rememberMatchingTimemarkProject(
+                                context = readerContext,
+                                translationCode = pageTrans.code,
+                                bookId = bookId,
+                                chapter = chapterNum,
+                                narratorId = pageNarrator.id,
+                                refreshTick = timemarkProjectsRefresh,
+                            )
                             val verseNumbersWithNotes = remember(userNotes, bookId, chapterNum) {
                                 userNotes.verseNumbersWithNotesInChapter(bookId, chapterNum)
                             }
@@ -3990,7 +3981,7 @@ private fun BibleNavHost(
                                     )
                                     }
                                 }
-                                isPageOnline && onlineLoadingPage -> {
+                                pageChapterLoading || (isPageOnline && onlineLoadingPage) -> {
                                     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                             CircularProgressIndicator()
@@ -7760,9 +7751,17 @@ private fun ChaptersRouteContent(
                 },
                 actions = {
                     if (book.chapters.isNotEmpty() && dlProgress == null && !isOnlineTranslation) {
-                        val chaptersWithAudioForBtn = remember(translation, bookId, narratorId, downloadTick) {
-                            val eff = com.example.bible.data.narratorForTranslation(translation, narratorId).id
-                            viewModel.downloadedChaptersFor(eff, bookId)
+                        val chaptersWithAudioForBtn by produceState(
+                            emptySet<Int>(),
+                            translation,
+                            bookId,
+                            narratorId,
+                            downloadTick,
+                        ) {
+                            value = withContext(Dispatchers.IO) {
+                                val eff = com.example.bible.data.narratorForTranslation(translation, narratorId).id
+                                viewModel.downloadedChaptersFor(eff, bookId)
+                            }
                         }
                         val allDownloaded = chaptersWithAudioForBtn.size >= book.chapters.size
                         IconButton(
@@ -7843,13 +7842,19 @@ private fun ChaptersRouteContent(
                         modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
                     )
                 }
-                val chaptersWithAudio = remember(translation, bookId, narratorId, downloadTick) {
-                    val fromAssets = book.chapters.mapNotNull { ch ->
-                        if (viewModel.hasChapterAudio(translation, bookId, ch.number)) ch.number else null
-                    }.toSet()
-                    val eff = com.example.bible.data.narratorForTranslation(translation, narratorId).id
-                    val downloaded = viewModel.downloadedChaptersFor(eff, bookId)
-                    fromAssets + downloaded
+                val chaptersWithAudio by produceState(
+                    emptySet<Int>(),
+                    translation,
+                    bookId,
+                    narratorId,
+                    downloadTick,
+                    book.chapters.size,
+                ) {
+                    value = withContext(Dispatchers.IO) {
+                        val fromAssets = viewModel.chaptersWithAssetAudio(translation, bookId)
+                        val eff = com.example.bible.data.narratorForTranslation(translation, narratorId).id
+                        fromAssets + viewModel.downloadedChaptersFor(eff, bookId)
+                    }
                 }
                 var verseCounts by remember(translation, bookId) { mutableStateOf(emptyMap<Int, Int>()) }
                 LaunchedEffect(translation, bookId) {

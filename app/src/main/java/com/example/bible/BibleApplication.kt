@@ -35,6 +35,7 @@ class BibleApplication : Application(), ImageLoaderFactory {
         }
         bibleDbWarmExecutor.execute {
             com.example.bible.data.TimemarkStore.importBundled(app)
+            com.example.bible.data.TimemarkStore.warmCaches(app)
             com.example.bible.data.db.BibleDatabase.getInstance(app)
             kotlinx.coroutines.runBlocking {
                 val entries = com.example.bible.data.BiblePreferences(app).dailyJournalEntries.first()
