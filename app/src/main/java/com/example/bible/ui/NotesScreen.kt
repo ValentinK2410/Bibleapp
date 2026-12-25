@@ -121,6 +121,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.bible.R
 import androidx.compose.ui.text.buildAnnotatedString
+import com.example.bible.data.NoteAudioQueue
 import com.example.bible.data.NoteJournalEntry
 import com.example.bible.data.NoteScriptureLinks
 import com.example.bible.data.ParsedScriptureNavigation
@@ -583,14 +584,7 @@ fun NoteEditorScreen(
     var lastNavShowFullChapter by remember { mutableStateOf(false) }
     var lastAudioLinkKey by remember { mutableStateOf<String?>(null) }
     var lastAudioSegmentIndex by remember { mutableIntStateOf(-1) }
-    var audioChain by remember { mutableStateOf<List<ParsedScriptureNavigation>>(emptyList()) }
-    var audioChainIndex by remember { mutableIntStateOf(0) }
-    val audioChainRef = remember {
-        object {
-            var items: List<ParsedScriptureNavigation> = emptyList()
-            var index: Int = 0
-        }
-    }
+    val audioQueue = remember { NoteAudioQueue() }
     fun openNoteAudio(parsed: ParsedScriptureNavigation, segmentIndex: Int) {
         val audio = parsed.audio ?: return
         lastAudioLinkKey = NoteScriptureLinks.formatNavigationAnnotation(
@@ -614,24 +608,16 @@ fun NoteEditorScreen(
         )
     }
     fun installAudioChainListener() {
-        audioChainRef.items = audioChain
-        audioChainRef.index = audioChainIndex
-        if (audioChain.size <= 1) {
+        if (audioQueue.size <= 1) {
             setNoteAudioAdvanceListener(null)
             return
         }
         setNoteAudioAdvanceListener {
-            val nextIndex = NoteScriptureLinks.nextNoteAudioChainIndex(
-                audioChainRef.index,
-                audioChainRef.items.size,
-            )
-            val next = nextIndex?.let { audioChainRef.items.getOrNull(it) }
+            val next = audioQueue.advance()
             if (next?.audio == null) {
                 setNoteAudioAdvanceListener(null)
                 return@setNoteAudioAdvanceListener
             }
-            audioChainRef.index = nextIndex
-            audioChainIndex = nextIndex
             openNoteAudio(next, segmentIndex = 0)
         }
     }
@@ -659,16 +645,14 @@ fun NoteEditorScreen(
                 0
             }
             if (segmentIndex == 0) {
-                audioChain = if (sourceText != null && linkStart >= 0) {
+                val chain = if (sourceText != null && linkStart >= 0) {
                     NoteScriptureLinks.consecutiveAudioLinks(sourceText, linkStart)
                         .map { it.toParsedNavigation() }
                         .ifEmpty { listOf(parsed) }
                 } else {
                     listOf(parsed)
                 }
-                audioChainIndex = 0
-                audioChainRef.items = audioChain
-                audioChainRef.index = 0
+                audioQueue.start(chain)
                 installAudioChainListener()
             }
             openNoteAudio(parsed, segmentIndex)

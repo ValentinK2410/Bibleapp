@@ -169,7 +169,9 @@ object NoteScriptureLinks {
      */
     fun consecutiveAudioLinks(text: String, anchorStart: Int): List<ScriptureLinkRange> {
         val audio = findInText(text).filter { it.isAudioLink }
-        val index = audio.indexOfFirst { it.start == anchorStart }
+        val index = audio.indexOfFirst { link ->
+            link.start == anchorStart || anchorStart in link.start until link.end
+        }
         if (index < 0) return emptyList()
         return audio.subList(index, audio.size)
     }
@@ -236,10 +238,11 @@ object NoteScriptureLinks {
                 if (text.startsWith(prefix, i)) {
                     isAudio = true
                     i += prefix.length
+                    if (i < text.length && text[i] == '\uFE0F') i++
                     break
                 }
             }
-            while (i < text.length && text[i].isWhitespace()) i++
+            while (i < text.length && (text[i].isWhitespace() || text[i] == '\uFE0F')) i++
             val slice = text.substring(i)
             val bookMatch = GenealogyScriptureParser.matchBook(slice) ?: run {
                 i = linkStart + 1
