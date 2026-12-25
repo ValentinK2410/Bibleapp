@@ -28,7 +28,9 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items as lazyGridItems
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.lazy.items as lazyColumnItems
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -45,6 +47,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -559,6 +562,7 @@ fun BookSelectionContent(
     listenVerseKeys: Set<String> = emptySet(),
     onBookClick: (String) -> Unit,
     onBookLongPress: (CanonBookEntry) -> Unit = {},
+    highlightedBookId: String? = null,
 ) {
     when (layoutMode) {
         BookLayoutMode.GRID -> BookSelectionGrid(
@@ -572,6 +576,7 @@ fun BookSelectionContent(
             listenVerseKeys = listenVerseKeys,
             onBookClick = onBookClick,
             onBookLongPress = onBookLongPress,
+            highlightedBookId = highlightedBookId,
         )
         BookLayoutMode.LIST -> BookSelectionList(
             modifier = modifier,
@@ -584,6 +589,7 @@ fun BookSelectionContent(
             listenVerseKeys = listenVerseKeys,
             onBookClick = onBookClick,
             onBookLongPress = onBookLongPress,
+            highlightedBookId = highlightedBookId,
         )
     }
 }
@@ -600,17 +606,26 @@ fun BookSelectionGrid(
     listenVerseKeys: Set<String> = emptySet(),
     onBookClick: (String) -> Unit,
     onBookLongPress: (CanonBookEntry) -> Unit = {},
+    highlightedBookId: String? = null,
 ) {
     var selectedId by remember { mutableStateOf<String?>(null) }
     var infoBook by remember { mutableStateOf<CanonBookEntry?>(null) }
     val presence = rememberTimemarkPresenceIndex()
     val tabColors = rememberTranslationTabColorsMap()
     val listenRepeatsByBook = rememberListenRepeats(passageActivity, translation)
+    val gridState = rememberLazyGridState()
+
+    LaunchedEffect(highlightedBookId) {
+        val bookId = highlightedBookId ?: return@LaunchedEffect
+        val index = bookPickerItemIndex(bookId) ?: return@LaunchedEffect
+        gridState.animateScrollToItem(index)
+    }
 
     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
         Box(modifier.fillMaxSize()) {
             LazyVerticalGrid(
                 columns = GridCells.Fixed(5),
+                state = gridState,
                 modifier = Modifier
                     .fillMaxSize()
                     .background(MaterialTheme.colorScheme.background),
@@ -657,6 +672,7 @@ fun BookSelectionGrid(
                         BookCell(
                             entry = entry,
                             selected = selectedId == entry.id,
+                            highlighted = highlightedBookId == entry.id,
                             hasAudio = entry.id in booksWithAudio,
                             readChapters = coverage?.readChapters ?: 0,
                             listenedChapters = coverage?.listenedChapters ?: 0,
@@ -704,13 +720,21 @@ private fun BookSelectionList(
     listenVerseKeys: Set<String> = emptySet(),
     onBookClick: (String) -> Unit,
     onBookLongPress: (CanonBookEntry) -> Unit = {},
+    highlightedBookId: String? = null,
 ) {
     val presence = rememberTimemarkPresenceIndex()
     val tabColors = rememberTranslationTabColorsMap()
     val listenRepeatsByBook = rememberListenRepeats(passageActivity, translation)
     var infoBook by remember { mutableStateOf<CanonBookEntry?>(null) }
+    val listState = rememberLazyListState()
+    LaunchedEffect(highlightedBookId) {
+        val bookId = highlightedBookId ?: return@LaunchedEffect
+        val index = bookPickerItemIndex(bookId) ?: return@LaunchedEffect
+        listState.animateScrollToItem(index)
+    }
     Box(modifier.fillMaxSize()) {
     LazyColumn(
+        state = listState,
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background),
@@ -748,6 +772,7 @@ private fun BookSelectionList(
                 }
                 BookListRow(
                     entry = entry,
+                    highlighted = highlightedBookId == entry.id,
                     hasAudio = entry.id in booksWithAudio,
                     readChapters = coverage?.readChapters ?: 0,
                     listenedChapters = coverage?.listenedChapters ?: 0,
@@ -785,6 +810,7 @@ private fun BookSelectionList(
 @Composable
 private fun BookListRow(
     entry: CanonBookEntry,
+    highlighted: Boolean = false,
     hasAudio: Boolean,
     readChapters: Int,
     listenedChapters: Int,
@@ -802,6 +828,17 @@ private fun BookListRow(
     Row(
         modifier = Modifier
             .fillMaxWidth()
+            .then(
+                if (highlighted) {
+                    Modifier
+                        .padding(horizontal = 6.dp, vertical = 2.dp)
+                        .clip(RoundedCornerShape(12.dp))
+                        .background(textColor.copy(alpha = 0.12f))
+                        .border(1.5.dp, textColor.copy(alpha = 0.55f), RoundedCornerShape(12.dp))
+                } else {
+                    Modifier
+                },
+            )
             .combinedClickable(
                 onClick = onClick,
                 onLongClick = onLongClick,
@@ -1015,6 +1052,7 @@ private fun CoverageMiniBar(
 private fun BookCell(
     entry: CanonBookEntry,
     selected: Boolean,
+    highlighted: Boolean = false,
     hasAudio: Boolean = false,
     readChapters: Int = 0,
     listenedChapters: Int = 0,
@@ -1030,7 +1068,8 @@ private fun BookCell(
     val textColor = groupTextColor(entry.group)
     val scheme = MaterialTheme.colorScheme
     val shape = RoundedCornerShape(16.dp)
-    val borderColor = if (selected) textColor else textColor.copy(alpha = 0.28f)
+    val emphasized = selected || highlighted
+    val borderColor = if (emphasized) textColor else textColor.copy(alpha = 0.28f)
     Surface(
         modifier = Modifier
             .fillMaxWidth()
@@ -1039,10 +1078,14 @@ private fun BookCell(
                 onClick = onClick,
                 onLongClick = onLongClick,
             )
-            .border(width = if (selected) 1.5.dp else 1.dp, color = borderColor, shape = shape),
+            .border(
+                width = if (highlighted) 2.dp else if (selected) 1.5.dp else 1.dp,
+                color = borderColor,
+                shape = shape,
+            ),
         shape = shape,
-        color = scheme.surface,
-        shadowElevation = if (selected) 4.dp else 1.dp,
+        color = if (highlighted) textColor.copy(alpha = 0.10f) else scheme.surface,
+        shadowElevation = if (emphasized) 4.dp else 1.dp,
     ) {
         Column(Modifier.fillMaxWidth()) {
             Box(
@@ -1065,7 +1108,7 @@ private fun BookCell(
                     .background(
                         Brush.verticalGradient(
                             listOf(
-                                textColor.copy(alpha = if (selected) 0.16f else 0.08f),
+                                textColor.copy(alpha = if (emphasized) 0.18f else 0.08f),
                                 scheme.surface,
                             ),
                         ),
