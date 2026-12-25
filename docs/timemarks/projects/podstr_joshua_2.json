@@ -1,0 +1,107 @@
+{
+  "id": "gh_podstr_joshua_2",
+  "translationCode": "PODSTR",
+  "bookId": "joshua",
+  "chapter": 2,
+  "title": "Иисус Навин 2 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "06_02.mp3",
+  "cues": [
+    {
+      "timeMs": 7685,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 29980,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 40987,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 54356,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 66944,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 82454,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 91800,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 106009,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 111973,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 127063,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 149938,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 163587,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 179937,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 190364,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 207395,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 216962,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 234893,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 243719,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 264112,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 281224,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 290370,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 303838,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 316847,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 330816,
+      "verseStart": 24
+    }
+  ]
+}

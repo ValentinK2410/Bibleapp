@@ -1,0 +1,123 @@
+{
+  "id": "gh_syn_joshua_18",
+  "translationCode": "SYN",
+  "bookId": "joshua",
+  "chapter": 18,
+  "title": "Иисус Навин 18 · Синодальный · Бондаренко",
+  "narratorId": "bondarenko",
+  "audioFileName": "06_18.mp3",
+  "cues": [
+    {
+      "timeMs": 3442,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13349,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20134,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32243,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 44631,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 55899,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 65746,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 83219,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101291,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 111258,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 119924,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131873,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 146403,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 159612,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 176344,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 184790,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 198960,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 211709,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 215792,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 231183,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 238127,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 247754,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 251857,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 255480,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 262425,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 265627,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 268869,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 272331,
+      "verseStart": 28
+    }
+  ]
+}

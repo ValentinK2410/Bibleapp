@@ -1,0 +1,71 @@
+{
+  "id": "gh_podstr_joshua_14",
+  "translationCode": "PODSTR",
+  "bookId": "joshua",
+  "chapter": 14,
+  "title": "Иисус Навин 14 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "06_14.mp3",
+  "cues": [
+    {
+      "timeMs": 4744,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20335,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 30423,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 40910,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 57303,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 65389,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 85904,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 100194,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 109802,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 125553,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 145588,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 159478,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 180374,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 187039,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 200289,
+      "verseStart": 15
+    }
+  ]
+}

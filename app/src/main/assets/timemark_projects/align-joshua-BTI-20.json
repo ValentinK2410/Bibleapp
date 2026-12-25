@@ -1,0 +1,56 @@
+{
+  "id": "align-joshua-BTI-20",
+  "translationCode": "BTI",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · Кулаковых",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bti/06_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 9527,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20774,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31082,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 52797,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 67247,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 92404,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 108856,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 127929,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

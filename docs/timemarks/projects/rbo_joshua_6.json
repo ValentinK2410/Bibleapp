@@ -1,0 +1,115 @@
+{
+  "id": "gh_rbo_joshua_6",
+  "translationCode": "RBO",
+  "bookId": "joshua",
+  "chapter": 6,
+  "title": "Иисус Навин 6 · РБО",
+  "narratorId": "rbo",
+  "audioFileName": "06_06.mp3",
+  "cues": [
+    {
+      "timeMs": 4703,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 13169,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20735,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32903,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48654,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62544,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 73611,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 88041,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 101831,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 118142,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 125307,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 132232,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 150405,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 159671,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 171400,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 183428,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 204743,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 219353,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 228820,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 247773,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 259201,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 273030,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 286220,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 297728,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 316201,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 334293,
+      "verseStart": 26
+    }
+  ]
+}

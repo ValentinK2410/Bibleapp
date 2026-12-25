@@ -1,0 +1,51 @@
+{
+  "id": "gh_web_joshua_16",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 16,
+  "title": "Иисус Навин 16 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "06_16.mp3",
+  "cues": [
+    {
+      "timeMs": 2542,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 12930,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 19615,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 30743,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36408,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 47276,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59325,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 66971,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 78840,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 86525,
+      "verseStart": 10
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gh_nrt_joshua_5",
+  "translationCode": "NRT",
+  "bookId": "joshua",
+  "chapter": 5,
+  "title": "Иисус Навин 5 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "06_05.mp3",
+  "cues": [
+    {
+      "timeMs": 6545,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 23436,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 31602,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 37466,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 48254,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 56480,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 79556,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 89303,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 95447,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 105434,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 114940,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 122886,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 137376,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 150245,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 161833,
+      "verseStart": 15
+    }
+  ]
+}

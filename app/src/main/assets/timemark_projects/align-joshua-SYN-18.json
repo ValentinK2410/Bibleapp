@@ -1,0 +1,151 @@
+{
+  "id": "align-joshua-SYN-18",
+  "translationCode": "SYN",
+  "bookId": "joshua",
+  "chapter": 18,
+  "title": "Иисус Навин 18 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/06_18.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3442,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 13349,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 20134,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 32243,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 44631,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 55899,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 65746,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 83219,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 101291,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 111258,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 119924,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 131873,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 146403,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 159612,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 176344,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 184790,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 198960,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 211709,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 215792,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 231183,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 238127,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 247754,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 251857,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 255480,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 262425,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 265627,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 268869,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 272331,
+      "verseStart": 28,
+      "attachments": []
+    }
+  ]
+}

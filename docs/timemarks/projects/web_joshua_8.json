@@ -1,0 +1,151 @@
+{
+  "id": "gh_web_joshua_8",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 8,
+  "title": "Иисус Навин 8 · WEB (англ.)",
+  "narratorId": "web",
+  "audioFileName": "06_08.mp3",
+  "cues": [
+    {
+      "timeMs": 3262,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 18552,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 34743,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 45710,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 56177,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 66624,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 77071,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 84896,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 96864,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 109412,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 117578,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 131447,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 139592,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 151280,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 169312,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 175796,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 184222,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 193048,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 205996,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 217324,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 232694,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 242501,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 253988,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 259732,
+      "verseStart": 24
+    },
+    {
+      "timeMs": 278164,
+      "verseStart": 25
+    },
+    {
+      "timeMs": 286910,
+      "verseStart": 26
+    },
+    {
+      "timeMs": 296536,
+      "verseStart": 27
+    },
+    {
+      "timeMs": 305662,
+      "verseStart": 28
+    },
+    {
+      "timeMs": 313107,
+      "verseStart": 29
+    },
+    {
+      "timeMs": 333261,
+      "verseStart": 30
+    },
+    {
+      "timeMs": 339125,
+      "verseStart": 31
+    },
+    {
+      "timeMs": 358818,
+      "verseStart": 32
+    },
+    {
+      "timeMs": 367023,
+      "verseStart": 33
+    },
+    {
+      "timeMs": 394061,
+      "verseStart": 34
+    },
+    {
+      "timeMs": 402186,
+      "verseStart": 35
+    }
+  ]
+}

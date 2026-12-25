@@ -1,0 +1,186 @@
+{
+  "id": "align-joshua-GRK-08",
+  "translationCode": "PODSTR",
+  "bookId": "joshua",
+  "chapter": 8,
+  "title": "Иисус Навин 8 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/06_08.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 3202,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20693,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 35783,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 50633,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 63481,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 75749,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 87796,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 96502,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 108490,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 123539,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 133426,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 148235,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 159502,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 174012,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 193584,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 202090,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 212797,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 226966,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 240855,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 254644,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 271875,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 286324,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 302214,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 309119,
+      "verseStart": 24,
+      "attachments": []
+    },
+    {
+      "timeMs": 328531,
+      "verseStart": 25,
+      "attachments": []
+    },
+    {
+      "timeMs": 338938,
+      "verseStart": 26,
+      "attachments": []
+    },
+    {
+      "timeMs": 350265,
+      "verseStart": 27,
+      "attachments": []
+    },
+    {
+      "timeMs": 359971,
+      "verseStart": 28,
+      "attachments": []
+    },
+    {
+      "timeMs": 368477,
+      "verseStart": 29,
+      "attachments": []
+    },
+    {
+      "timeMs": 392312,
+      "verseStart": 30,
+      "attachments": []
+    },
+    {
+      "timeMs": 399176,
+      "verseStart": 31,
+      "attachments": []
+    },
+    {
+      "timeMs": 418569,
+      "verseStart": 32,
+      "attachments": []
+    },
+    {
+      "timeMs": 426494,
+      "verseStart": 33,
+      "attachments": []
+    },
+    {
+      "timeMs": 455132,
+      "verseStart": 34,
+      "attachments": []
+    },
+    {
+      "timeMs": 463518,
+      "verseStart": 35,
+      "attachments": []
+    }
+  ]
+}

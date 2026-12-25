@@ -1,0 +1,56 @@
+{
+  "id": "align-joshua-WEB-20",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/06_20.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2502,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 5684,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 14890,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 25037,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 40227,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52535,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 71947,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 82955,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 98645,
+      "verseStart": 9,
+      "attachments": []
+    }
+  ]
+}

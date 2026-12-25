@@ -1,0 +1,101 @@
+{
+  "id": "align-joshua-GRK-01",
+  "translationCode": "PODSTR",
+  "bookId": "joshua",
+  "chapter": 1,
+  "title": "Иисус Навин 1 · Иврит",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/hebrew-ot/06_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8085,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18052,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 32761,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 42168,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 58218,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 71907,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 82974,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 99585,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 117036,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 130105,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 134288,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 155802,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 165328,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 177136,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 195448,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 220184,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 230470,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 241698,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

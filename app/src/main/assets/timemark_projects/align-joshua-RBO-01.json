@@ -1,0 +1,101 @@
+{
+  "id": "align-joshua-RBO-01",
+  "translationCode": "RBO",
+  "bookId": "joshua",
+  "chapter": 1,
+  "title": "Иисус Навин 1 · РБО",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/rbo/06_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8086,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 15851,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 26398,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 33303,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45631,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 58880,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70548,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 87919,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 107192,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 118880,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 120381,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 135231,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 142056,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 151662,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 168054,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 187246,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 196153,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 206880,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}
