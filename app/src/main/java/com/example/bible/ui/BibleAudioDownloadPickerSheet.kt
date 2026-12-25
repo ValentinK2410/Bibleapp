@@ -1,18 +1,23 @@
 package com.example.bible.ui
 
 import android.widget.Toast
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CloudDownload
@@ -22,6 +27,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalIconButton
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
@@ -29,6 +35,7 @@ import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
@@ -37,12 +44,15 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.bible.R
+import com.example.bible.data.AudioNarrator
 import com.example.bible.data.BibleAudioDownloadQueue
 import com.example.bible.data.BibleAudioNarrators
 import com.example.bible.data.BibleAudioPreviewPlayer
@@ -60,6 +70,7 @@ fun BibleAudioDownloadPickerSheet(
     val context = LocalContext.current
     val downloadState by BibleAudioDownloadQueue.state.collectAsStateWithLifecycle()
     val previewId by BibleAudioPreviewPlayer.playingNarratorId.collectAsStateWithLifecycle()
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     var selected by remember {
         mutableStateOf(setOf(initialSelectedId))
@@ -76,136 +87,104 @@ fun BibleAudioDownloadPickerSheet(
         }
     }
 
-    ModalBottomSheet(onDismissRequest = {
-        if (!downloadState.running) BibleAudioPreviewPlayer.stop()
-        onDismiss()
-    }) {
+    ModalBottomSheet(
+        onDismissRequest = {
+            if (!downloadState.running) BibleAudioPreviewPlayer.stop()
+            onDismiss()
+        },
+        sheetState = sheetState,
+    ) {
         Column(
             Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 20.dp)
-                .padding(bottom = 28.dp)
-                .verticalScroll(rememberScrollState()),
+                .then(
+                    if (downloadState.running) Modifier else Modifier.fillMaxHeight(0.92f),
+                )
+                .navigationBarsPadding()
+                .padding(horizontal = 16.dp)
+                .padding(bottom = 12.dp),
         ) {
             Text(
-                stringResource(R.string.bible_audio_download_sheet_title),
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
+                stringResource(
+                    if (downloadState.running) {
+                        R.string.bible_audio_download_progress_title
+                    } else {
+                        R.string.bible_audio_download_sheet_title
+                    },
+                ),
+                style = MaterialTheme.typography.titleMedium,
+                fontWeight = FontWeight.SemiBold,
             )
             Text(
-                stringResource(R.string.bible_audio_download_sheet_hint),
-                style = MaterialTheme.typography.bodyMedium,
+                stringResource(
+                    if (downloadState.running) {
+                        R.string.bible_audio_download_progress_hint
+                    } else {
+                        R.string.bible_audio_download_sheet_hint
+                    },
+                ),
+                style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.padding(top = 6.dp, bottom = 12.dp),
+                modifier = Modifier.padding(top = 4.dp, bottom = 10.dp),
             )
 
             if (downloadState.running) {
-                LinearProgressIndicator(
-                    progress = {
-                        if (downloadState.totalChapters > 0) {
-                            downloadState.doneChapters.toFloat() / downloadState.totalChapters
-                        } else {
-                            0f
-                        }
-                    },
-                    modifier = Modifier.fillMaxWidth(),
+                DownloadProgressBlock(
+                    done = downloadState.doneChapters,
+                    total = downloadState.totalChapters,
+                    currentLabel = downloadState.currentLabel,
+                    errors = downloadState.errors,
+                    onCancel = { BibleAudioDownloadService.cancel(context) },
                 )
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    stringResource(
-                        R.string.download_full_bible_progress,
-                        downloadState.doneChapters,
-                        downloadState.totalChapters,
-                    ),
-                    style = MaterialTheme.typography.bodyMedium,
-                )
-                if (downloadState.currentLabel.isNotBlank()) {
-                    Text(
-                        downloadState.currentLabel,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
-                }
-                if (downloadState.errors > 0) {
-                    Text(
-                        stringResource(R.string.bible_audio_download_errors, downloadState.errors),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.error,
-                    )
-                }
-                Spacer(Modifier.height(12.dp))
-                OutlinedButton(
-                    onClick = { BibleAudioDownloadService.cancel(context) },
-                    modifier = Modifier.fillMaxWidth(),
-                ) {
-                    Text(stringResource(R.string.bible_audio_download_cancel))
-                }
             } else {
                 Row(
                     Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    horizontalArrangement = Arrangement.spacedBy(4.dp),
+                    verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    TextButton(onClick = { selected = allIds.toSet() }) {
+                    TextButton(
+                        onClick = { selected = allIds.toSet() },
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp),
+                    ) {
                         Text(stringResource(R.string.bible_audio_download_select_all))
                     }
-                    TextButton(onClick = { selected = emptySet() }) {
+                    TextButton(
+                        onClick = { selected = emptySet() },
+                        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp),
+                    ) {
                         Text(stringResource(R.string.bible_audio_download_select_none))
                     }
                 }
 
-                Column(Modifier.heightIn(max = 360.dp)) {
-                    BibleAudioNarrators.forPicker.forEach { narrator ->
-                        val checked = narrator.id in selected
-                        val (bookId, chapter) = previewChapterForNarrator(narrator)
-                        val bookLabel = BibleCanon.byId(bookId)?.abbrRu ?: bookId
-                        Row(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .clickable {
-                                    selected = if (checked) selected - narrator.id else selected + narrator.id
+                LazyColumn(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                    contentPadding = PaddingValues(bottom = 4.dp),
+                ) {
+                    items(BibleAudioNarrators.forPicker, key = { it.id }) { narrator ->
+                        NarratorDownloadRow(
+                            narrator = narrator,
+                            checked = narrator.id in selected,
+                            previewPlaying = previewId == narrator.id,
+                            onToggle = {
+                                selected = if (narrator.id in selected) {
+                                    selected - narrator.id
+                                } else {
+                                    selected + narrator.id
                                 }
-                                .padding(vertical = 6.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            Checkbox(
-                                checked = checked,
-                                onCheckedChange = { on ->
-                                    selected = if (on) selected + narrator.id else selected - narrator.id
-                                },
-                            )
-                            Column(Modifier.weight(1f)) {
-                                Text(
-                                    narrator.name,
-                                    style = MaterialTheme.typography.bodyLarge,
-                                    fontWeight = if (checked) FontWeight.SemiBold else FontWeight.Normal,
-                                )
-                                Text(
-                                    stringResource(
-                                        R.string.bible_audio_download_sample,
-                                        bookLabel,
-                                        chapter,
-                                    ),
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                )
-                            }
-                            FilledTonalIconButton(
-                                onClick = {
-                                    BibleAudioPreviewPlayer.previewSample(context, narrator.id) { err ->
-                                        Toast.makeText(context, err, Toast.LENGTH_SHORT).show()
-                                    }
-                                },
-                            ) {
-                                Icon(
-                                    if (previewId == narrator.id) Icons.Filled.Pause else Icons.Filled.PlayArrow,
-                                    contentDescription = stringResource(R.string.bible_audio_download_preview),
-                                )
-                            }
-                        }
+                            },
+                            onPreview = {
+                                BibleAudioPreviewPlayer.previewSample(context, narrator.id) { err ->
+                                    Toast.makeText(context, err, Toast.LENGTH_SHORT).show()
+                                }
+                            },
+                        )
                     }
                 }
 
-                Spacer(Modifier.height(12.dp))
+                HorizontalDivider(Modifier.padding(top = 8.dp, bottom = 8.dp))
                 Text(
                     stringResource(
                         R.string.bible_audio_download_summary,
@@ -215,7 +194,7 @@ fun BibleAudioDownloadPickerSheet(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
-                Spacer(Modifier.height(12.dp))
+                Spacer(Modifier.height(8.dp))
                 Button(
                     onClick = {
                         if (selected.isEmpty()) {
@@ -266,6 +245,118 @@ fun BibleAudioDownloadPickerSheet(
                     Text(stringResource(R.string.bible_audio_download_done_btn))
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun DownloadProgressBlock(
+    done: Int,
+    total: Int,
+    currentLabel: String,
+    errors: Int,
+    onCancel: () -> Unit,
+) {
+    LinearProgressIndicator(
+        progress = {
+            if (total > 0) done.toFloat() / total else 0f
+        },
+        modifier = Modifier.fillMaxWidth(),
+    )
+    Spacer(Modifier.height(8.dp))
+    Text(
+        stringResource(R.string.download_full_bible_progress, done, total),
+        style = MaterialTheme.typography.bodyMedium,
+        fontWeight = FontWeight.Medium,
+    )
+    if (currentLabel.isNotBlank()) {
+        Text(
+            currentLabel,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+    if (errors > 0) {
+        Text(
+            stringResource(R.string.bible_audio_download_errors, errors),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.error,
+        )
+    }
+    Spacer(Modifier.height(12.dp))
+    OutlinedButton(
+        onClick = onCancel,
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Text(stringResource(R.string.bible_audio_download_cancel))
+    }
+}
+
+@Composable
+private fun NarratorDownloadRow(
+    narrator: AudioNarrator,
+    checked: Boolean,
+    previewPlaying: Boolean,
+    onToggle: () -> Unit,
+    onPreview: () -> Unit,
+) {
+    val (bookId, chapter) = previewChapterForNarrator(narrator)
+    val bookLabel = BibleCanon.byId(bookId)?.abbrRu ?: bookId
+    val translation = narrator.translationLabel.ifBlank { narrator.name }
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(12.dp))
+            .background(
+                if (checked) {
+                    MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f)
+                } else {
+                    MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f)
+                },
+            )
+            .clickable(onClick = onToggle)
+            .padding(start = 4.dp, end = 6.dp, top = 4.dp, bottom = 4.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Checkbox(
+            checked = checked,
+            onCheckedChange = { onToggle() },
+        )
+        Column(Modifier.weight(1f)) {
+            Text(
+                narrator.pickerTitle,
+                style = MaterialTheme.typography.bodyMedium,
+                fontWeight = if (checked) FontWeight.SemiBold else FontWeight.Medium,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                translation,
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            Text(
+                stringResource(
+                    R.string.bible_audio_download_sample,
+                    bookLabel,
+                    chapter,
+                ),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        FilledTonalIconButton(
+            onClick = onPreview,
+            modifier = Modifier.size(40.dp),
+        ) {
+            Icon(
+                if (previewPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
+                contentDescription = stringResource(R.string.bible_audio_download_preview),
+            )
         }
     }
 }

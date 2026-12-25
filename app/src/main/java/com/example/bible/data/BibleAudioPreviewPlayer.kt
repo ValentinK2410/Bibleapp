@@ -32,17 +32,59 @@ object BibleAudioPreviewPlayer {
         val (bookId, chapter) = previewChapterForNarrator(narrator)
         val local = localAudioFile(context, narrator.id, bookId, chapter)
         val bundled = openBundledBibleChapterAudio(context, narrator.id, bookId, chapter)
-        val remoteUrl = when {
-            local.exists() && local.length() > 1024 -> null
-            bundled != null -> null
-            narrator.id == "web" -> webChapterAudioUrl(bookId, chapter)
-            narrator.id == "hebrew-ot" -> hebrewOtChapterAudioUrl(bookId, chapter)
-            narrator.id == "greek-nt" -> greekNtChapterAudioUrl(bookId, chapter)
-            else -> chapterAudioUrl(narrator, bookId, chapter)
+        val remoteUrls = when {
+            local.exists() && local.length() > 1024 -> emptyList()
+            bundled != null -> emptyList()
+            else -> chapterAudioUrlCandidates(narrator, bookId, chapter)
         }
 
-        if (!local.exists() && bundled == null && remoteUrl.isNullOrBlank()) {
+        if (!local.exists() && bundled == null && remoteUrls.isEmpty()) {
             onError("Образец недоступен")
+            return
+        }
+
+        fun startRemote(urlIndex: Int) {
+            val remoteUrl = remoteUrls.getOrNull(urlIndex)
+            if (remoteUrl == null) {
+                stop()
+                onError("Не удалось воспроизвести образец")
+                return
+            }
+            try {
+                val mp = MediaPlayer()
+                player = mp
+                mp.setBibleAudioRemoteDataSource(context, remoteUrl)
+                mp.setOnPreparedListener { prepared ->
+                    if (player !== prepared) return@setOnPreparedListener
+                    _playingNarratorId.value = narratorId
+                    prepared.start()
+                    val r = Runnable { stop() }
+                    stopRunnable = r
+                    mainHandler.postDelayed(r, PREVIEW_MS.toLong())
+                }
+                mp.setOnCompletionListener { stop() }
+                mp.setOnErrorListener { _, _, _ ->
+                    stop()
+                    if (urlIndex + 1 < remoteUrls.size) {
+                        startRemote(urlIndex + 1)
+                    } else {
+                        onError("Не удалось воспроизвести образец")
+                    }
+                    true
+                }
+                mp.prepareAsync()
+            } catch (e: Exception) {
+                stop()
+                if (urlIndex + 1 < remoteUrls.size) {
+                    startRemote(urlIndex + 1)
+                } else {
+                    onError(e.message ?: "Ошибка воспроизведения")
+                }
+            }
+        }
+
+        if (remoteUrls.isNotEmpty()) {
+            startRemote(0)
             return
         }
 
@@ -54,7 +96,6 @@ object BibleAudioPreviewPlayer {
                 bundled != null -> bundled.use {
                     mp.setDataSource(it.fileDescriptor, it.startOffset, it.length)
                 }
-                else -> mp.setDataSource(remoteUrl!!)
             }
             mp.setOnPreparedListener { prepared ->
                 if (player !== prepared) return@setOnPreparedListener

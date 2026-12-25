@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.res.AssetFileDescriptor
 import android.media.PlaybackParams
 import android.media.MediaPlayer
+import android.net.Uri
 import android.os.Build
 import android.os.Handler
 import android.os.Looper
@@ -21,6 +22,7 @@ import java.io.File
 import java.io.FileOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
+import java.net.URLEncoder
 
 private const val TAG = "BibleAudio"
 
@@ -34,26 +36,42 @@ data class AudioNarrator(
     val id: String,
     val name: String,
     val urlFolder: String,
+    /** Короткое имя для списка скачивания. */
+    val pickerTitle: String = name,
+    /** Перевод или язык, чтобы в списке было понятно, что именно скачивается. */
+    val translationLabel: String = "",
 )
 
 object BibleAudioNarrators {
     val all = listOf(
-        AudioNarrator("bondarenko", "Бондаренко (Синод.)", "syn-bondarenko"),
-        AudioNarrator("kozlov", "Козлов (Синод.)", "syn-kozlov"),
-        AudioNarrator("efimov", "Ефимов (Синод.)", "syn-efimov"),
-        AudioNarrator("jbl", "Свет на Востоке (Синод.)", "syn-jbl"),
-        AudioNarrator("new-russian", "Новый русский перевод", "new-russian"),
-        AudioNarrator("rbo", "РБО", "rbo-orgin"),
-        AudioNarrator("bti", "Кулаковых", "bti-prozorovsky"),
+        AudioNarrator("bondarenko", "Бондаренко · Синодальный", "syn-bondarenko", "Бондаренко", "Синодальный перевод"),
+        AudioNarrator("kozlov", "Козлов · Синодальный", "syn-kozlov", "Козлов", "Синодальный перевод"),
+        AudioNarrator("efimov", "Ефимов · Синодальный", "syn-efimov", "Ефимов", "Синодальный перевод"),
+        AudioNarrator("jbl", "Свет на Востоке · Синодальный", "syn-jbl", "Свет на Востоке", "Синодальный перевод"),
+        AudioNarrator("new-russian", "Новый русский перевод", "new-russian", "Новый русский перевод", "Современный перевод НРП"),
+        AudioNarrator("rbo", "РБО · современный перевод", "rbo-orgin", "Дмитрий Оргин", "Современный перевод РБО"),
+        AudioNarrator("bti", "Кулаковых · Прозоровский", "bti-prozorovsky", "Никита Прозоровский", "Перевод Кулаковых"),
         /** Англ. WEB: публичные MP3 (WordProject → wordpocket.org), кэш в bible_audio/web/ */
-        AudioNarrator("web", "WEB (англ.)", ""),
+        AudioNarrator("web", "WEB · английский", "", "World English Bible", "Английский перевод WEB"),
     )
 
     /** Иврит ВЗ: Talking Bibles / Mechon Mamre (порядок книг как на сайте, не как в сетке 1…39). */
-    val hebrewOt = AudioNarrator("hebrew-ot", "На иврите (ВЗ)", "")
+    val hebrewOt = AudioNarrator(
+        "hebrew-ot",
+        "Иврит · Ветхий Завет",
+        "",
+        "Чтение на иврите",
+        "Ветхий Завет, язык оригинала",
+    )
 
     /** Koine НЗ: WordProAudio (нумерация книг 40…66 как у KJV audio). */
-    val greekNt = AudioNarrator("greek-nt", "На греческом (НЗ)", "")
+    val greekNt = AudioNarrator(
+        "greek-nt",
+        "Греческий · Новый Завет",
+        "",
+        "Чтение на греческом",
+        "Новый Завет, язык оригинала",
+    )
 
     /** Все дикторы + языки оригинала для диалога выбора озвучки. */
     val forPicker: List<AudioNarrator> by lazy {
@@ -135,7 +153,7 @@ fun webChapterAudioUrl(bookId: String, chapter: Int): String? {
     return "https://www.wordpocket.org/bibles/app/audio/1/$bookNum/$chapter.mp3"
 }
 
-/** Нумерация книг 1…66 для русских дорожек (4bbl.ru) — совпадает с порядком [BibleCanon.allBooks]. */
+/** Нумерация книг 1…66 для русских дорожек bible.by — совпадает с порядком [BibleCanon.allBooks]. */
 private val CANON_GRID_BOOK_NUMBER: Map<String, Int> by lazy {
     BibleCanon.allBooks.mapIndexed { index, entry ->
         entry.id to (index + 1)
@@ -258,15 +276,156 @@ fun bookAudioNumber(narratorId: String, bookId: String): String? {
     return "%02d".format(num)
 }
 
-fun chapterAudioUrl(narrator: AudioNarrator, bookId: String, chapter: Int): String? {
-    when (narrator.id) {
-        "hebrew-ot" -> return hebrewOtChapterAudioUrl(bookId, chapter)
-        "greek-nt" -> return greekNtChapterAudioUrl(bookId, chapter)
+/**
+ * Основной URL главы. Русские дорожки раньше брались с 4bbl.ru/data/… — эти файлы
+ * больше не отдаются (HTTP 404). Актуальный поток — bible.by, нумерация книг как в [BibleCanon].
+ * Запись Ефимова на bible.by сейчас снята, поэтому для неё основной источник — AudioPower.
+ */
+fun chapterAudioUrl(narrator: AudioNarrator, bookId: String, chapter: Int): String? =
+    chapterAudioUrlCandidates(narrator, bookId, chapter).firstOrNull()
+
+/** Все рабочие адреса главы: основной и запасные, без пустых значений. */
+fun chapterAudioUrlCandidates(narrator: AudioNarrator, bookId: String, chapter: Int): List<String> {
+    val urls = when (narrator.id) {
+        "web" -> listOfNotNull(webChapterAudioUrl(bookId, chapter))
+        "hebrew-ot" -> listOfNotNull(hebrewOtChapterAudioUrl(bookId, chapter))
+        "greek-nt" -> listOfNotNull(greekNtChapterAudioUrl(bookId, chapter))
+        "efimov" -> listOfNotNull(
+            efimovChapterAudioUrl(bookId, chapter),
+            efimovWordProjectChapterAudioUrl(bookId, chapter),
+            bibleByChapterAudioUrl(narrator, bookId, chapter),
+        )
+        else -> listOfNotNull(bibleByChapterAudioUrl(narrator, bookId, chapter))
     }
-    val bookNum = bookAudioNumber(narrator.id, bookId) ?: return null
-    val chapNum = "%02d".format(chapter)
-    return "https://4bbl.ru/data/${narrator.urlFolder}/$bookNum/$chapNum.mp3"
+    return urls.distinct()
 }
+
+/** Поток bible.by: `/i/php/audio-stream.php?audio=syn-bondarenko&book=1&chapter=1`. */
+fun bibleByChapterAudioUrl(narrator: AudioNarrator, bookId: String, chapter: Int): String? {
+    if (narrator.urlFolder.isBlank()) return null
+    val bookNum = CANON_GRID_BOOK_NUMBER[bookId] ?: return null
+    if (chapter < 1) return null
+    return "https://bible.by/i/php/audio-stream.php?audio=${narrator.urlFolder}&book=$bookNum&chapter=$chapter"
+}
+
+/**
+ * Ефимов, Синодальный: прямые MP3 AudioPower (RUSV).
+ * Имена файлов на сайте русские, у одноглавных книг номер главы не пишется.
+ */
+fun efimovChapterAudioUrl(bookId: String, chapter: Int): String? {
+    val prefix = EFIMOV_BOOK_FILE[bookId] ?: return null
+    val chapters = BibleCanon.byId(bookId)?.chapters ?: return null
+    if (chapter !in 1..chapters) return null
+    val fileName = if (bookId in EFIMOV_SINGLE_CHAPTER_BOOKS) "$prefix.mp3" else "$prefix $chapter.mp3"
+    return "https://theaudiopower.org/RUSV/Recordings/${encodeAudioPathSegment(fileName)}"
+}
+
+/** Запасная русская дорожка WordProject, нумерация книг протестантская 1…66. */
+fun efimovWordProjectChapterAudioUrl(bookId: String, chapter: Int): String? {
+    val bookNum = WORDPROJECT_BOOK_NUMBER[bookId] ?: return null
+    if (chapter < 1) return null
+    return "https://www.wordproaudio.net/bibles/app/audio/8/$bookNum/$chapter.mp3"
+}
+
+fun bibleAudioHttpHeaders(url: String): Map<String, String> {
+    val headers = linkedMapOf(
+        "User-Agent" to AUDIO_DOWNLOAD_USER_AGENT,
+        "Accept" to "*/*",
+    )
+    when {
+        "bible.by" in url -> {
+            headers["Referer"] = "https://bible.by/"
+            headers["Sec-Fetch-Dest"] = "audio"
+            headers["Sec-Fetch-Mode"] = "no-cors"
+            headers["Sec-Fetch-Site"] = "same-origin"
+        }
+        "wordpocket.org" in url -> headers["Referer"] = "https://www.wordpocket.org/"
+        "wordproaudio.net" in url -> headers["Referer"] = "https://www.wordproaudio.net/"
+        "mechon-mamre.org" in url -> headers["Referer"] = "https://www.mechon-mamre.org/"
+        "theaudiopower.org" in url -> headers["Referer"] = "https://theaudiopower.org/"
+    }
+    return headers
+}
+
+fun MediaPlayer.setBibleAudioRemoteDataSource(context: Context, url: String) {
+    setDataSource(context.applicationContext, Uri.parse(url), bibleAudioHttpHeaders(url))
+}
+
+private fun encodeAudioPathSegment(value: String): String =
+    URLEncoder.encode(value, Charsets.UTF_8.name()).replace("+", "%20")
+
+private val EFIMOV_SINGLE_CHAPTER_BOOKS = setOf(
+    "obadiah", "2_john", "3_john", "jude", "philemon",
+)
+
+private val EFIMOV_BOOK_FILE: Map<String, String> = mapOf(
+    "genesis" to "Бытие",
+    "exodus" to "Исход",
+    "leviticus" to "Левит",
+    "numbers" to "Числа",
+    "deuteronomy" to "Второзаконие",
+    "joshua" to "Иисус Навин",
+    "judges" to "Книга Судей",
+    "ruth" to "Руфь",
+    "1_samuel" to "1-я Царств",
+    "2_samuel" to "2-я Царств",
+    "1_kings" to "3-я Царств",
+    "2_kings" to "4-я Царств",
+    "1_chronicles" to "1-я Паралипоменон",
+    "2_chronicles" to "2-я Паралипоменон",
+    "ezra" to "Ездра",
+    "nehemiah" to "Неемия",
+    "esther" to "Есфирь",
+    "job" to "Иов",
+    "psalms" to "Псалтирь",
+    "proverbs" to "Притчи",
+    "ecclesiastes" to "Екклесиаст",
+    "song_of_solomon" to "Песни Песней",
+    "isaiah" to "Исаия",
+    "jeremiah" to "Иеремия",
+    "lamentations" to "Плач Иеремии",
+    "ezekiel" to "Иезекииль",
+    "daniel" to "Даниил",
+    "hosea" to "Осия",
+    "joel" to "Иоиль",
+    "amos" to "Амос",
+    "obadiah" to "Авдия",
+    "jonah" to "Иона",
+    "micah" to "Михей",
+    "nahum" to "Наум",
+    "habakkuk" to "Аввакум",
+    "zephaniah" to "Софония",
+    "haggai" to "Аггей",
+    "zechariah" to "Захария",
+    "malachi" to "Малахия",
+    "matthew" to "Матфея",
+    "mark" to "Марка",
+    "luke" to "Луки",
+    "john" to "Иоанна",
+    "acts" to "Деяния",
+    "james" to "Иакова",
+    "1_peter" to "1-e Петра",
+    "2_peter" to "2-e Петра",
+    "1_john" to "1-e Иоанна",
+    "2_john" to "2-e Иоанна",
+    "3_john" to "3-e Иоанна",
+    "jude" to "Иуда",
+    "romans" to "Римлянам",
+    "1_corinthians" to "1-е Коринфянам",
+    "2_corinthians" to "2-е Коринфянам",
+    "galatians" to "Галатам",
+    "ephesians" to "Ефесянам",
+    "philippians" to "Филиппийцам",
+    "colossians" to "Колоссянам",
+    "1_thessalonians" to "1-е Фессалоникийцам",
+    "2_thessalonians" to "2-е Фессалоникийцам",
+    "1_timothy" to "1-е Тимофею",
+    "2_timothy" to "2-е Тимофею",
+    "titus" to "Титу",
+    "philemon" to "Филимону",
+    "hebrews" to "Евреям",
+    "revelation" to "Откровение",
+)
 
 fun localAudioFile(context: Context, narratorId: String, bookId: String, chapter: Int): File {
     val dir = File(context.filesDir, "bible_audio/$narratorId")
@@ -1006,12 +1165,7 @@ object BibleAudioPlayer {
         val remoteUrl: String? = if ((local.exists() && local.length() > 1024) || bundledAfd != null) {
             null
         } else {
-            when {
-                narrator.id == "web" -> webChapterAudioUrl(bookId, chapter)
-                narrator.id == "hebrew-ot" -> hebrewOtChapterAudioUrl(bookId, chapter)
-                narrator.id == "greek-nt" -> greekNtChapterAudioUrl(bookId, chapter)
-                else -> chapterAudioUrl(narrator, bookId, chapter)
-            }
+            chapterAudioUrl(narrator, bookId, chapter)
         }
 
         if (!local.exists() || local.length() <= 1024) {
@@ -1029,7 +1183,7 @@ object BibleAudioPlayer {
                 bundledAfd != null -> bundledAfd.use {
                     mp.setDataSource(it.fileDescriptor, it.startOffset, it.length)
                 }
-                else -> mp.setDataSource(remoteUrl!!)
+                else -> mp.setBibleAudioRemoteDataSource(context, remoteUrl!!)
             }
             mp.setOnPreparedListener { prepared ->
                 if (player !== mp) {
@@ -1314,48 +1468,101 @@ object BibleAudioPlayer {
             }
         }
 
-        val url = when {
-            narrator.id == "web" -> webChapterAudioUrl(bookId, chapter)
-            narrator.id == "hebrew-ot" -> hebrewOtChapterAudioUrl(bookId, chapter)
-            narrator.id == "greek-nt" -> greekNtChapterAudioUrl(bookId, chapter)
-            else -> chapterAudioUrl(narrator, bookId, chapter)
-        } ?: throw IllegalArgumentException("Unknown book: $bookId")
+        val urls = chapterAudioUrlCandidates(narrator, bookId, chapter)
+        if (urls.isEmpty()) throw IllegalArgumentException("Unknown book: $bookId")
 
-        val conn = URL(url).openConnection() as HttpURLConnection
-        conn.setRequestProperty("User-Agent", AUDIO_DOWNLOAD_USER_AGENT)
-        conn.setRequestProperty("Accept", "*/*")
-        when {
-            "wordpocket.org" in url -> conn.setRequestProperty("Referer", "https://www.wordpocket.org/")
-            "wordproaudio.net" in url -> conn.setRequestProperty("Referer", "https://www.wordproaudio.net/")
-            "mechon-mamre.org" in url -> conn.setRequestProperty("Referer", "https://www.mechon-mamre.org/")
-        }
-        conn.instanceFollowRedirects = true
-        conn.connectTimeout = 15_000
-        conn.readTimeout = 30_000
-        conn.connect()
-
-        if (conn.responseCode != 200) {
-            throw Exception("HTTP ${conn.responseCode}")
-        }
-
-        val total = conn.contentLength
-        var downloaded = 0
-        val tmp = File(dest.parentFile, "${dest.name}.tmp")
-
-        conn.inputStream.use { input ->
-            tmp.outputStream().use { output ->
-                val buf = ByteArray(8192)
-                var n: Int
-                while (input.read(buf).also { n = it } != -1) {
-                    output.write(buf, 0, n)
-                    downloaded += n
-                    if (total > 0) onProgress((downloaded * 100L / total).toInt())
-                }
+        var lastError: Exception? = null
+        for (url in urls) {
+            try {
+                downloadChapterFromUrl(url, dest, onProgress)
+                _downloadTick.value++
+                return@withContext dest
+            } catch (e: Exception) {
+                lastError = e
+                runCatching { File(dest.parentFile, "${dest.name}.tmp").delete() }
             }
         }
-        tmp.renameTo(dest)
-        _downloadTick.value++
-        dest
+        throw lastError ?: IllegalStateException("Не удалось скачать главу")
+    }
+
+    private fun downloadChapterFromUrl(
+        url: String,
+        dest: File,
+        onProgress: (Int) -> Unit,
+    ) {
+        var lastError: Exception? = null
+        repeat(3) { attempt ->
+            val conn = (URL(url).openConnection() as HttpURLConnection).apply {
+                bibleAudioHttpHeaders(url).forEach { (key, value) -> setRequestProperty(key, value) }
+                instanceFollowRedirects = true
+                connectTimeout = 15_000
+                readTimeout = 30_000
+            }
+            try {
+                conn.connect()
+                val code = conn.responseCode
+                if (code == 503 || code == 502) {
+                    lastError = Exception("HTTP $code")
+                    if (attempt < 2) {
+                        Thread.sleep(400L * (attempt + 1))
+                        return@repeat
+                    }
+                    throw lastError!!
+                }
+                if (code != 200) {
+                    throw Exception("HTTP $code")
+                }
+                val contentType = conn.contentType.orEmpty()
+                if (contentType.contains("text/html", ignoreCase = true)) {
+                    throw Exception("HTTP $code")
+                }
+
+                val total = conn.contentLength
+                var downloaded = 0
+                dest.parentFile?.mkdirs()
+                val tmp = File(dest.parentFile, "${dest.name}.tmp")
+                conn.inputStream.use { input ->
+                    tmp.outputStream().use { output ->
+                        val buf = ByteArray(8192)
+                        var n: Int
+                        while (input.read(buf).also { n = it } != -1) {
+                            output.write(buf, 0, n)
+                            downloaded += n
+                            if (total > 0) onProgress((downloaded * 100L / total).toInt())
+                        }
+                    }
+                }
+                if (tmp.length() <= 1024 || looksLikeHtmlFile(tmp)) {
+                    tmp.delete()
+                    throw Exception("Пустой или повреждённый файл")
+                }
+                if (dest.exists()) dest.delete()
+                if (!tmp.renameTo(dest)) {
+                    tmp.copyTo(dest, overwrite = true)
+                    tmp.delete()
+                }
+                onProgress(100)
+                return
+            } catch (e: Exception) {
+                lastError = e
+                if (attempt < 2 && (e.message?.contains("HTTP 503") == true || e.message?.contains("HTTP 502") == true)) {
+                    Thread.sleep(400L * (attempt + 1))
+                } else {
+                    throw e
+                }
+            } finally {
+                conn.disconnect()
+            }
+        }
+        throw lastError ?: IllegalStateException("Не удалось скачать главу")
+    }
+
+    private fun looksLikeHtmlFile(file: File): Boolean {
+        val head = ByteArray(16)
+        val read = file.inputStream().use { it.read(head) }
+        if (read <= 0) return true
+        val text = head.decodeToString(0, read).trimStart().lowercase()
+        return text.startsWith("<!doctyp") || text.startsWith("<html")
     }
 
     /**
