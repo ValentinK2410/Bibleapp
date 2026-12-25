@@ -11,12 +11,19 @@ import java.nio.charset.StandardCharsets
 /**
  * Разбор и сборка ссылок, которые открывают приложение.
  *
- * Своя схема `bible://` работает сразу. Форма `https://` — Android App Links:
- * хост по умолчанию `bible.example.com` (заглушка, её же пишет `BuildConfig.DEEP_LINK_HOST`
- * и placeholder `deepLinkHost` в манифесте). Пока на домене нет
- * `https://<хост>/.well-known/assetlinks.json` с пакетом `com.example.bible.sqlite`
- * и SHA-256 сертификата подписи, система не отдаёт https-ссылку приложению
- * (её откроет браузер). Схема `bible://` проверки домена не требует.
+ * Своя схема `bible://` работает сразу. Для мессенджеров нужна кликабельная
+ * https-ссылка GitHub Pages:
+ * `https://valentink2410.github.io/Bibleapp/open/?p=verse/{перевод}/{книга}/{глава}/{стих}`.
+ * Хост по умолчанию — [DEFAULT_HTTPS_HOST] (его же пишет `BuildConfig.DEEP_LINK_HOST`
+ * и placeholder `deepLinkHost` в манифесте). Страница `/Bibleapp/open/` открывает
+ * приложение схемой `bible://` или `intent://` и предлагает скачать APK.
+ *
+ * [parse] понимает и путь `/Bibleapp/verse/...`, и путь без префикса `/verse/...`,
+ * и параметры `p` / `to` на странице открытия.
+ *
+ * Пока на корне хоста нет `/.well-known/assetlinks.json` с пакетом
+ * `com.example.bible.sqlite` и SHA-256 сертификата, система не отдаёт https-ссылку
+ * приложению напрямую (её откроет браузер или страница GitHub Pages).
  *
  * Неизвестная ссылка нашей схемы или нашего хоста не роняет приложение:
  * [parse] возвращает домашний экран книг.
@@ -30,7 +37,12 @@ object BibleDeepLinks {
     const val SCHEME = "bible"
 
     /** Держите в синхроне с `deepLinkHost` в `app/build.gradle.kts`. */
-    const val DEFAULT_HTTPS_HOST = "bible.example.com"
+    const val DEFAULT_HTTPS_HOST = "valentink2410.github.io"
+
+    /** Базовый путь проекта на GitHub Pages: `https://<хост>/Bibleapp/`. */
+    const val PAGES_PATH_PREFIX = "Bibleapp"
+
+    const val OPEN_PAGE_SEGMENT = "open"
 
     private const val MAX_VERSE = 200
 
@@ -157,6 +169,27 @@ object BibleDeepLinks {
 
     private val KINDS = setOf("verse", "chapter", "section", "style", "home", "books")
 
+    /** Короткие английские коды книг, которых нет в [BibleCanon] id. */
+    private val BOOK_ALIASES = mapOf(
+        "heb" to "hebrews",
+        "gen" to "genesis",
+        "exo" to "exodus",
+        "lev" to "leviticus",
+        "num" to "numbers",
+        "deu" to "deuteronomy",
+        "psa" to "psalms",
+        "psalm" to "psalms",
+        "matt" to "matthew",
+        "mat" to "matthew",
+        "mrk" to "mark",
+        "luk" to "luke",
+        "jhn" to "john",
+        "jn" to "john",
+        "act" to "acts",
+        "rom" to "romans",
+        "rev" to "revelation",
+    )
+
     fun isAppLink(raw: String?, httpsHost: String = DEFAULT_HTTPS_HOST): Boolean {
         val parts = raw?.trim()?.takeIf { it.isNotEmpty() }?.let(::splitLink) ?: return false
         if (parts.scheme == SCHEME) return true
@@ -171,8 +204,10 @@ object BibleDeepLinks {
     fun parse(raw: String?, httpsHost: String = DEFAULT_HTTPS_HOST): Target {
         val parts = raw?.trim()?.takeIf { it.isNotEmpty() }?.let(::splitLink) ?: return Target.HOME
         if (!isAppLink(raw, httpsHost)) return Target.HOME
+        val embedded = embeddedTarget(parts)
         val style = canonicalStyle(parts.query["style"])
-        val segments = logicalSegments(parts, httpsHost)
+            ?: canonicalStyle(embedded?.query?.get("style"))
+        val segments = logicalSegments(parts, httpsHost, embedded)
         if (segments.isEmpty()) return Target(route = "books", translationCode = null, styleKey = style)
         val kind = segments[0].lowercase()
         val rest = segments.drop(1)
@@ -273,7 +308,7 @@ object BibleDeepLinks {
         httpsHost = httpsHost,
     )
 
-    /** Текст «поделиться стихом» плюс https-ссылка и ссылка своей схемы. */
+    /** Текст «поделиться стихом» плюс одна кликабельная https-ссылка. */
     fun appendToShareText(
         body: String,
         translation: TranslationId,
@@ -290,23 +325,33 @@ object BibleDeepLinks {
             https = true,
             httpsHost = httpsHost,
         )
-        val custom = verseUrl(
-            translation = translation,
-            bookId = bookId,
-            chapter = chapter,
-            verse = verse,
-            https = false,
-            httpsHost = httpsHost,
-        )
         val trimmed = body.trimEnd()
-        return if (trimmed.isEmpty()) "$https\n$custom" else "$trimmed\n\n$https\n$custom"
+        return if (trimmed.isEmpty()) https else "$trimmed\n\n$https"
     }
 
     private fun link(path: String, styleKey: String?, https: Boolean, httpsHost: String): String {
         val style = canonicalStyle(styleKey)
+        if (!https) {
+            val query = if (style != null) "?style=$style" else ""
+            return "$SCHEME://$path$query"
+        }
+        if (usesGithubPagesLinks(httpsHost)) {
+            val query = buildString {
+                append("?p=")
+                append(path)
+                if (style != null) {
+                    append("&style=")
+                    append(style)
+                }
+            }
+            return "https://$httpsHost/$PAGES_PATH_PREFIX/$OPEN_PAGE_SEGMENT/$query"
+        }
         val query = if (style != null) "?style=$style" else ""
-        return if (https) "https://$httpsHost/$path$query" else "$SCHEME://$path$query"
+        return "https://$httpsHost/$path$query"
     }
+
+    private fun usesGithubPagesLinks(httpsHost: String): Boolean =
+        httpsHost.equals(DEFAULT_HTTPS_HOST, ignoreCase = true)
 
     private fun parseVerse(parts: List<String>, style: String?): Target? {
         val located = locatePassage(parts, withVerse = true) ?: return null
@@ -371,7 +416,11 @@ object BibleDeepLinks {
     private fun resolveBook(raw: String): com.example.bible.data.CanonBookEntry? {
         val trimmed = decode(raw).trim()
         if (trimmed.isEmpty()) return null
-        BibleCanon.byId(trimmed.lowercase())?.let { return it }
+        val lowered = trimmed.lowercase()
+        BibleCanon.byId(lowered)?.let { return it }
+        BOOK_ALIASES[lowered]?.let { aliasId ->
+            BibleCanon.byId(aliasId)?.let { return it }
+        }
         return BibleCanon.allBooks.find { book ->
             book.nameEn.equals(trimmed, ignoreCase = true) ||
                 book.nameRu.equals(trimmed, ignoreCase = true) ||
@@ -410,13 +459,63 @@ object BibleDeepLinks {
             ?.storageKey
     }
 
-    private fun logicalSegments(parts: LinkParts, httpsHost: String): List<String> {
+    private fun logicalSegments(
+        parts: LinkParts,
+        httpsHost: String,
+        embedded: EmbeddedTarget?,
+    ): List<String> {
         val host = parts.host.lowercase()
         val hostIsKind = parts.scheme == SCHEME &&
             host in KINDS &&
             !host.equals(httpsHost, ignoreCase = true)
-        return if (hostIsKind) listOf(host) + parts.pathSegments else parts.pathSegments
+        if (hostIsKind) return listOf(host) + parts.pathSegments
+        if (embedded != null) return embedded.segments
+        return stripPagesPrefix(parts.pathSegments)
     }
+
+    /**
+     * Страница открытия: `/Bibleapp/open/?p=verse/...` или `?to=...`.
+     * Значение — только внутренний путь приложения, без схемы и чужого хоста.
+     */
+    private fun embeddedTarget(parts: LinkParts): EmbeddedTarget? {
+        if (parts.scheme != "https" && parts.scheme != "http") return null
+        val path = stripPagesPrefix(parts.pathSegments)
+        val openPage = path.isEmpty() ||
+            (path.size == 1 && path[0].equals(OPEN_PAGE_SEGMENT, ignoreCase = true)) ||
+            (path.size == 2 &&
+                path[0].equals(OPEN_PAGE_SEGMENT, ignoreCase = true) &&
+                path[1].equals("index.html", ignoreCase = true))
+        if (!openPage) return null
+        val raw = parts.query["p"] ?: parts.query["to"] ?: return EmbeddedTarget(emptyList(), emptyMap())
+        return parseEmbeddedPath(raw)
+    }
+
+    private fun parseEmbeddedPath(raw: String): EmbeddedTarget {
+        val trimmed = raw.trim()
+        if (trimmed.isEmpty()) return EmbeddedTarget(emptyList(), emptyMap())
+        if (trimmed.contains("://") || trimmed.startsWith("//") || trimmed.contains('\\') ||
+            trimmed.contains("..") || trimmed.contains(':')
+        ) {
+            return EmbeddedTarget(emptyList(), emptyMap())
+        }
+        val queryStart = trimmed.indexOf('?')
+        val pathPart = if (queryStart >= 0) trimmed.substring(0, queryStart) else trimmed
+        val queryRaw = if (queryStart >= 0) trimmed.substring(queryStart + 1) else ""
+        val segments = pathPart.split('/').filter { it.isNotEmpty() }.map(::decode)
+        return EmbeddedTarget(segments, parseQuery(queryRaw))
+    }
+
+    private fun stripPagesPrefix(segments: List<String>): List<String> {
+        if (segments.firstOrNull()?.equals(PAGES_PATH_PREFIX, ignoreCase = true) == true) {
+            return segments.drop(1)
+        }
+        return segments
+    }
+
+    private data class EmbeddedTarget(
+        val segments: List<String>,
+        val query: Map<String, String>,
+    )
 
     private data class LinkParts(
         val scheme: String,
