@@ -585,6 +585,12 @@ fun NoteEditorScreen(
     var lastAudioSegmentIndex by remember { mutableIntStateOf(-1) }
     var audioChain by remember { mutableStateOf<List<ParsedScriptureNavigation>>(emptyList()) }
     var audioChainIndex by remember { mutableIntStateOf(0) }
+    val audioChainRef = remember {
+        object {
+            var items: List<ParsedScriptureNavigation> = emptyList()
+            var index: Int = 0
+        }
+    }
     fun openNoteAudio(parsed: ParsedScriptureNavigation, segmentIndex: Int) {
         val audio = parsed.audio ?: return
         lastAudioLinkKey = NoteScriptureLinks.formatNavigationAnnotation(
@@ -608,17 +614,23 @@ fun NoteEditorScreen(
         )
     }
     fun installAudioChainListener() {
+        audioChainRef.items = audioChain
+        audioChainRef.index = audioChainIndex
         if (audioChain.size <= 1) {
             setNoteAudioAdvanceListener(null)
             return
         }
         setNoteAudioAdvanceListener {
-            val nextIndex = audioChainIndex + 1
-            val next = audioChain.getOrNull(nextIndex)
+            val nextIndex = NoteScriptureLinks.nextNoteAudioChainIndex(
+                audioChainRef.index,
+                audioChainRef.items.size,
+            )
+            val next = nextIndex?.let { audioChainRef.items.getOrNull(it) }
             if (next?.audio == null) {
                 setNoteAudioAdvanceListener(null)
                 return@setNoteAudioAdvanceListener
             }
+            audioChainRef.index = nextIndex
             audioChainIndex = nextIndex
             openNoteAudio(next, segmentIndex = 0)
         }
@@ -655,6 +667,8 @@ fun NoteEditorScreen(
                     listOf(parsed)
                 }
                 audioChainIndex = 0
+                audioChainRef.items = audioChain
+                audioChainRef.index = 0
                 installAudioChainListener()
             }
             openNoteAudio(parsed, segmentIndex)
@@ -738,6 +752,7 @@ fun NoteEditorScreen(
         onDispose {
             viewModel.clearDeepSeekNoteAssist()
             setNoteAudioAdvanceListener(null)
+            stopReaderChapterAudio()
         }
     }
 

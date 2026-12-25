@@ -656,6 +656,17 @@ object BibleAudioPlayer {
         segmentStopListener = listener
     }
 
+    /** Сообщить очереди сегментов или заметки, что текущий отрывок закончился или не открылся. */
+    fun dispatchSegmentStopListener() {
+        stopAtPositionMs = null
+        stopSegmentStopPolling()
+        val listener = segmentStopListener
+        segmentStopListener = null
+        if (listener != null) {
+            mainHandler.post(listener)
+        }
+    }
+
     private val _state = MutableStateFlow(BiblePlayerState())
     val state: StateFlow<BiblePlayerState> = _state.asStateFlow()
 
@@ -895,13 +906,7 @@ object BibleAudioPlayer {
             }
         } catch (_: Exception) {
         }
-        stopAtPositionMs = null
-        stopSegmentStopPolling()
-        val listener = segmentStopListener
-        segmentStopListener = null
-        if (listener != null) {
-            mainHandler.post(listener)
-        }
+        dispatchSegmentStopListener()
     }
 
     fun setPlaybackSpeed(speed: Float) {
@@ -1271,11 +1276,9 @@ object BibleAudioPlayer {
                     return@setOnCompletionListener
                 }
                 if (segmentStopListener != null) {
-                    val listener = segmentStopListener
-                    segmentStopListener = null
                     clearStopAtPosition()
                     _state.value = _state.value.copy(isPlaying = false, positionMs = endPos)
-                    listener?.let { mainHandler.post(it) }
+                    dispatchSegmentStopListener()
                     return@setOnCompletionListener
                 }
                 val mode = _repeatMode.value
@@ -1343,6 +1346,7 @@ object BibleAudioPlayer {
                     isLoading = false,
                     error = "Ошибка воспроизведения",
                 )
+                dispatchSegmentStopListener()
                 true
             }
             mp.prepareAsync()

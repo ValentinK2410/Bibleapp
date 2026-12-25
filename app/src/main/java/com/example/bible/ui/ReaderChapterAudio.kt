@@ -582,6 +582,13 @@ fun stopReaderChapterAudio() {
     BibleAudioPlayer.stopForNavigation()
 }
 
+/** Пропустить текущую ссылку очереди заметки, если главу или дорожку открыть не удалось. */
+fun skipFailedNoteAudioPlayback() {
+    val listener = onNoteAudioAdvance ?: return
+    noteAdvanceArmed = false
+    listener.invoke()
+}
+
 private fun armNoteAudioAdvance() {
     noteAdvanceArmed = onNoteAudioAdvance != null
 }
@@ -851,7 +858,12 @@ fun playReaderChapterAudio(
         chapter,
         narrator.id,
     )
-    val knownDurationMs = BibleAudioPlayer.state.value.durationMs
+    val st = BibleAudioPlayer.state.value
+    val sameTrack = st.bookId == bookId &&
+        st.chapter == chapter &&
+        st.narratorId == narrator.id
+    // Длительность предыдущего перевода нельзя брать для старта того же стиха в другой озвучке.
+    val knownDurationMs = if (sameTrack) st.durationMs else 0
     val rawStartMs = timemarkPlaybackStartMs(timemark, visibleVerse)
         ?: estimatedPlaybackStartMs(visibleVerse, chapterVerseCount, knownDurationMs)
         ?: if (forceVerseStart && visibleVerse <= 1) 0 else null
@@ -865,16 +877,13 @@ fun playReaderChapterAudio(
         if (knownDurationMs > 0) withOffset.coerceIn(0, knownDurationMs) else withOffset.coerceAtLeast(0)
     }
 
-    val st = BibleAudioPlayer.state.value
-    val isThisChapter = st.bookId == bookId &&
-        st.chapter == chapter &&
-        st.narratorId == narrator.id
+    val isThisChapter = sameTrack
 
     if (!playToChapterEnd && stopAfterVerse != null) {
         val timemarkStop = timemarkPlaybackStopAfterMs(
             timemark,
             stopAfterVerse,
-            chapterDurationMs = st.durationMs.takeIf { it > 0 },
+            chapterDurationMs = knownDurationMs.takeIf { it > 0 },
         )
         BibleAudioPlayer.applySegmentStop(stopAfterVerse, chapterVerseCount, timemarkStop)
     } else {
@@ -894,6 +903,7 @@ fun playReaderChapterAudio(
             preserveSegmentStop = preserveSegmentStop,
         )
         bindPlaybackEnd(fromQueue, preserveSegmentStop)
+        skipNoteAudioIfPlaybackFailedToStart()
         return
     }
     when {
@@ -917,6 +927,13 @@ fun playReaderChapterAudio(
         )
     }
     bindPlaybackEnd(fromQueue, preserveSegmentStop)
+    skipNoteAudioIfPlaybackFailedToStart()
+}
+
+private fun skipNoteAudioIfPlaybackFailedToStart() {
+    val st = BibleAudioPlayer.state.value
+    if (st.error.isNullOrBlank() || st.isLoading || st.isPlaying) return
+    BibleAudioPlayer.dispatchSegmentStopListener()
 }
 
 private fun bindPlaybackEnd(fromQueue: Boolean, hasSingleSegmentStop: Boolean = false) {
