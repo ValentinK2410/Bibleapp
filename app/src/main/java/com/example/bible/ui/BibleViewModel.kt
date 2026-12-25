@@ -3409,36 +3409,45 @@ class BibleViewModel(
     val passagePickerBookId: StateFlow<String?> = _passagePickerBookId.asStateFlow()
     private val _passagePickerChapter = MutableStateFlow(0)
     val passagePickerChapter: StateFlow<Int> = _passagePickerChapter.asStateFlow()
+    private val _passagePickerHighlightBookId = MutableStateFlow<String?>(null)
+    val passagePickerHighlightBookId: StateFlow<String?> = _passagePickerHighlightBookId.asStateFlow()
+
+    private fun passagePickerState(): PassagePickerNavState = PassagePickerNavState(
+        bookId = _passagePickerBookId.value,
+        chapter = _passagePickerChapter.value,
+        highlightBookId = _passagePickerHighlightBookId.value,
+    )
+
+    private fun applyPassagePicker(state: PassagePickerNavState) {
+        _passagePickerBookId.value = state.bookId
+        _passagePickerChapter.value = state.chapter
+        _passagePickerHighlightBookId.value = state.highlightBookId
+    }
 
     fun passagePickerSelectBook(bookId: String) {
-        _passagePickerBookId.value = bookId
-        _passagePickerChapter.value = 0
+        applyPassagePicker(passagePickerState().selectBook(bookId))
     }
 
     fun passagePickerSelectChapter(chapter: Int) {
-        _passagePickerChapter.value = chapter
+        applyPassagePicker(passagePickerState().selectChapter(chapter))
     }
 
     fun passagePickerGoTo(bookId: String, chapter: Int) {
-        _passagePickerBookId.value = bookId
-        _passagePickerChapter.value = chapter.coerceAtLeast(0)
+        applyPassagePicker(passagePickerState().goTo(bookId, chapter))
     }
 
-    fun passagePickerBack(): Boolean = when {
-        _passagePickerChapter.value > 0 -> {
-            _passagePickerChapter.value = 0
-            true
-        }
-        _passagePickerBookId.value != null -> {
-            _passagePickerBookId.value = null
-            true
-        }
-        else -> false
+    fun passagePickerBack(): Boolean {
+        val (next, handled) = passagePickerState().back()
+        if (handled) applyPassagePicker(next)
+        return handled
     }
 
     fun passagePickerReset() {
-        _passagePickerBookId.value = null
-        _passagePickerChapter.value = 0
+        applyPassagePicker(passagePickerState().reset())
+    }
+
+    fun clearPassagePickerHighlight() {
+        applyPassagePicker(passagePickerState().clearHighlight())
     }
 
     suspend fun verseNumbersForPicker(bookId: String, chapter: Int, translation: TranslationId): List<Int> =
