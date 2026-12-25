@@ -22,11 +22,79 @@ class BibleDeepLinkTest {
     @Test
     fun verseHttpsWithStyleQuery() {
         val target = BibleDeepLinks.parse(
-            "https://bible.example.com/verse/WEB/psalms/23/1?style=starfield",
+            "https://valentink2410.github.io/verse/WEB/psalms/23/1?style=starfield",
         )
         assertEquals("read/psalms/23/1", target.route)
         assertEquals("WEB", target.translationCode)
         assertEquals("starfield", target.styleKey)
+    }
+
+    @Test
+    fun verseGithubPagesOpenQuery() {
+        val target = BibleDeepLinks.parse(
+            "https://valentink2410.github.io/Bibleapp/open/?p=verse/nrt/heb/2/7",
+        )
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
+        assertNull(target.styleKey)
+        assertTrue(
+            BibleDeepLinks.isAppLink(
+                "https://valentink2410.github.io/Bibleapp/open/?p=verse/nrt/heb/2/7",
+            ),
+        )
+    }
+
+    @Test
+    fun verseGithubPagesOpenToQuery() {
+        val target = BibleDeepLinks.parse(
+            "https://valentink2410.github.io/Bibleapp/open/?to=verse/nrt/heb/2/7",
+        )
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
+    }
+
+    @Test
+    fun verseGithubPagesPrefixedPath() {
+        val target = BibleDeepLinks.parse(
+            "https://valentink2410.github.io/Bibleapp/verse/nrt/heb/2/7",
+        )
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
+    }
+
+    @Test
+    fun verseGithubPagesUnprefixedPath() {
+        val target = BibleDeepLinks.parse(
+            "https://valentink2410.github.io/verse/nrt/heb/2/7",
+        )
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
+    }
+
+    @Test
+    fun verseCustomSchemeHebrewsAlias() {
+        val target = BibleDeepLinks.parse("bible://verse/nrt/heb/2/7")
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
+    }
+
+    @Test
+    fun verseOpenQueryKeepsStyle() {
+        val target = BibleDeepLinks.parse(
+            "https://valentink2410.github.io/Bibleapp/open/?p=verse/nrt/heb/2/7&style=starfield",
+        )
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
+        assertEquals("starfield", target.styleKey)
+    }
+
+    @Test
+    fun verseOpenQueryEncodedPath() {
+        val target = BibleDeepLinks.parse(
+            "https://valentink2410.github.io/Bibleapp/open/?p=verse%2Fnrt%2Fheb%2F2%2F7",
+        )
+        assertEquals("read/hebrews/2/7", target.route)
+        assertEquals("NRT", target.translationCode)
     }
 
     @Test
@@ -45,14 +113,30 @@ class BibleDeepLinkTest {
 
     @Test
     fun chapterWithoutTranslation() {
-        val target = BibleDeepLinks.parse("https://bible.example.com/chapter/1_john/2")
+        val target = BibleDeepLinks.parse("https://valentink2410.github.io/chapter/1_john/2")
         assertEquals("read/1_john/2/1", target.route)
         assertNull(target.translationCode)
     }
 
     @Test
+    fun chapterGithubPagesOpenAndPrefixedPath() {
+        assertEquals(
+            "read/matthew/5/1",
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/open/?p=chapter/SYN/matthew/5",
+            ).route,
+        )
+        assertEquals(
+            "read/matthew/5/1",
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/chapter/SYN/matthew/5",
+            ).route,
+        )
+    }
+
+    @Test
     fun httpHostAndTrailingSlash() {
-        val target = BibleDeepLinks.parse("http://bible.example.com/verse/RBO/acts/2/4/")
+        val target = BibleDeepLinks.parse("http://valentink2410.github.io/verse/RBO/acts/2/4/")
         assertEquals("read/acts/2/4", target.route)
         assertEquals("RBO", target.translationCode)
     }
@@ -86,7 +170,16 @@ class BibleDeepLinkTest {
     @Test
     fun sectionSearchBookmarksAndAliases() {
         assertEquals("search", BibleDeepLinks.parse("bible://section/search").route)
-        assertEquals("bookmarks", BibleDeepLinks.parse("https://bible.example.com/section/bookmarks").route)
+        assertEquals(
+            "bookmarks",
+            BibleDeepLinks.parse("https://valentink2410.github.io/section/bookmarks").route,
+        )
+        assertEquals(
+            "bookmarks",
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/open/?p=section/bookmarks",
+            ).route,
+        )
         assertEquals("theme_studio", BibleDeepLinks.parse("bible://section/theme").route)
         assertEquals("timemark_editor", BibleDeepLinks.parse("bible://section/timemark").route)
         assertEquals("my_travels", BibleDeepLinks.parse("bible://section/travel").route)
@@ -111,7 +204,13 @@ class BibleDeepLinkTest {
         assertEquals("night_garden", target.styleKey)
         assertEquals(
             Target(route = "theme_studio", translationCode = null, styleKey = "leather"),
-            BibleDeepLinks.parse("https://bible.example.com/style/leather"),
+            BibleDeepLinks.parse("https://valentink2410.github.io/style/leather"),
+        )
+        assertEquals(
+            Target(route = "theme_studio", translationCode = null, styleKey = "papyrus"),
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/open/?p=style/papyrus",
+            ),
         )
     }
 
@@ -133,7 +232,7 @@ class BibleDeepLinkTest {
     @Test
     fun unknownStyleOnlyFallsHome() {
         assertEquals(Target.HOME, BibleDeepLinks.parse("bible://style/nope"))
-        assertEquals(Target.HOME, BibleDeepLinks.parse("https://bible.example.com/style/"))
+        assertEquals(Target.HOME, BibleDeepLinks.parse("https://valentink2410.github.io/style/"))
     }
 
     @Test
@@ -160,10 +259,34 @@ class BibleDeepLinkTest {
     fun foreignHostIsNotAnAppLink() {
         assertFalse(BibleDeepLinks.isAppLink("https://evil.example/verse/SYN/john/3/16"))
         assertEquals(Target.HOME, BibleDeepLinks.parse("https://evil.example/verse/SYN/john/3/16"))
-        assertFalse(BibleDeepLinks.isAppLink("https://bible.example.com.evil/verse/SYN/john/3/16"))
+        assertFalse(BibleDeepLinks.isAppLink("https://bible.example.com/verse/SYN/john/3/16"))
+        assertEquals(Target.HOME, BibleDeepLinks.parse("https://bible.example.com/verse/SYN/john/3/16"))
+        assertFalse(BibleDeepLinks.isAppLink("https://valentink2410.github.io.evil/verse/SYN/john/3/16"))
         assertTrue(BibleDeepLinks.isAppLink("bible://verse/SYN/john/3/16"))
         assertFalse(BibleDeepLinks.isAppLink(null))
         assertFalse(BibleDeepLinks.isAppLink("content://file/a.zip"))
+    }
+
+    @Test
+    fun invalidOpenQueryFallsHome() {
+        assertEquals(
+            Target.HOME,
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/open/?p=https://evil.example/verse/SYN/john/3/16",
+            ),
+        )
+        assertEquals(
+            Target.HOME,
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/open/?p=javascript:alert(1)",
+            ),
+        )
+        assertEquals(
+            Target.HOME,
+            BibleDeepLinks.parse(
+                "https://valentink2410.github.io/Bibleapp/open/?p=../verse/SYN/john/3/16",
+            ),
+        )
     }
 
     @Test
@@ -193,9 +316,20 @@ class BibleDeepLinkTest {
             BibleDeepLinks.parse(verse),
         )
         val https = BibleDeepLinks.verseUrl(TranslationId.WEB, "psalms", 23, 1)
-        assertEquals("https://bible.example.com/verse/WEB/psalms/23/1", https)
         assertEquals(
-            "https://bible.example.com/chapter/SYN/matthew/5",
+            "https://valentink2410.github.io/Bibleapp/open/?p=verse/WEB/psalms/23/1",
+            https,
+        )
+        assertEquals(
+            Target(route = "read/psalms/23/1", translationCode = "WEB", styleKey = null),
+            BibleDeepLinks.parse(https),
+        )
+        assertEquals(
+            "https://valentink2410.github.io/Bibleapp/open/?p=verse/WEB/psalms/23/1&style=starfield",
+            BibleDeepLinks.verseUrl(TranslationId.WEB, "psalms", 23, 1, styleKey = "starfield"),
+        )
+        assertEquals(
+            "https://valentink2410.github.io/Bibleapp/open/?p=chapter/SYN/matthew/5",
             BibleDeepLinks.chapterUrl(TranslationId.SYNODAL, "matthew", 5),
         )
         assertEquals(
@@ -203,13 +337,23 @@ class BibleDeepLinkTest {
             BibleDeepLinks.sectionUrl("search", https = false),
         )
         assertEquals(
-            "https://bible.example.com/style/papyrus",
+            "https://valentink2410.github.io/Bibleapp/open/?p=style/papyrus",
             BibleDeepLinks.styleUrl("papyrus"),
+        )
+        assertEquals(
+            "https://bible.my-domain.test/verse/WEB/psalms/23/1",
+            BibleDeepLinks.verseUrl(
+                translation = TranslationId.WEB,
+                bookId = "psalms",
+                chapter = 23,
+                verse = 1,
+                httpsHost = "bible.my-domain.test",
+            ),
         )
     }
 
     @Test
-    fun shareTextContainsBothLinks() {
+    fun shareTextContainsHttpsLinkOnly() {
         val text = BibleDeepLinks.appendToShareText(
             body = "От Иоанна 3:16\nИбо так возлюбил",
             translation = TranslationId.SYNODAL,
@@ -218,8 +362,19 @@ class BibleDeepLinkTest {
             verse = 16,
         )
         assertTrue(text.startsWith("От Иоанна 3:16\nИбо так возлюбил\n\n"))
-        assertTrue(text.contains("https://bible.example.com/verse/SYN/john/3/16"))
-        assertTrue(text.contains("bible://verse/SYN/john/3/16"))
+        assertTrue(text.contains("https://valentink2410.github.io/Bibleapp/open/?p=verse/SYN/john/3/16"))
+        assertFalse(text.contains("bible://"))
+        assertFalse(text.contains("bible.example.com"))
+        assertEquals(
+            "https://valentink2410.github.io/Bibleapp/open/?p=verse/SYN/john/3/16",
+            BibleDeepLinks.appendToShareText(
+                body = "  ",
+                translation = TranslationId.SYNODAL,
+                bookId = "john",
+                chapter = 3,
+                verse = 16,
+            ),
+        )
     }
 
     @Test
@@ -231,6 +386,13 @@ class BibleDeepLinkTest {
         )
         assertEquals("search", fromLink?.route)
         assertEquals(7L, fromLink?.nonce)
+        val fromHttps = BibleDeepLinks.requestFrom(
+            dataString = "https://valentink2410.github.io/Bibleapp/open/?p=verse/nrt/heb/2/7",
+            startRouteExtra = "notes",
+            nonce = 9,
+        )
+        assertEquals("read/hebrews/2/7", fromHttps?.route)
+        assertEquals("NRT", fromHttps?.translationCode)
         val fromExtra = BibleDeepLinks.requestFrom(
             dataString = null,
             startRouteExtra = "read/john/1/1",

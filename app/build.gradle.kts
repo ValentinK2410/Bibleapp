@@ -37,11 +37,10 @@ android {
         val mapkitKey = localProperties.getProperty("MAPKIT_API_KEY", "")
         buildConfigField("String", "MAPKIT_API_KEY", "\"${mapkitKey.replace("\"", "\\\"")}\"")
 
-        // Хост Android App Links. Заглушка: без своего домена и файла
-        // https://<хост>/.well-known/assetlinks.json (пакет com.example.bible.sqlite
-        // и SHA-256 сертификата) https-ссылки не открывают приложение.
+        // Хост Android App Links: GitHub Pages проекта.
+        // Ссылки вида https://valentink2410.github.io/Bibleapp/open/?p=verse/...
         // Держите строку в синхроне с BibleDeepLinks.DEFAULT_HTTPS_HOST.
-        val deepLinkHost = "bible.example.com"
+        val deepLinkHost = "valentink2410.github.io"
         manifestPlaceholders["deepLinkHost"] = deepLinkHost
         buildConfigField("String", "DEEP_LINK_HOST", "\"$deepLinkHost\"")
 

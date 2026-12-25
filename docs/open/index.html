@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Библия — открыть стих</title>
+  <meta name="description" content="Откройте стих в приложении «Библия» или скачайте APK.">
+  <meta property="og:title" content="Библия — открыть стих">
+  <meta property="og:description" content="Откройте стих в приложении «Библия». Если приложения ещё нет — скачайте APK.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Библия — открыть стих">
+  <meta name="twitter:description" content="Откройте стих в приложении «Библия» или скачайте APK.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4efe6;
+      --card: #fffdf8;
+      --text: #2a241c;
+      --muted: #6b6156;
+      --line: #e2d8c8;
+      --accent: #6b4f2a;
+      --accent-text: #fffdf8;
+      --secondary: #efe6d6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161310;
+        --card: #221e19;
+        --text: #f3ece2;
+        --muted: #b7aa9a;
+        --line: #3a332b;
+        --accent: #d7b483;
+        --accent-text: #1b1611;
+        --secondary: #2c261f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    main {
+      width: min(440px, 100%);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 22px 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.45rem;
+      line-height: 1.25;
+    }
+    p { margin: 0 0 14px; line-height: 1.45; }
+    .label {
+      font-size: 1.05rem;
+      font-weight: 650;
+      margin-bottom: 18px;
+    }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    .actions { display: grid; gap: 10px; margin: 18px 0 8px; }
+    a.btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-weight: 650;
+    }
+    a.primary { background: var(--accent); color: var(--accent-text); }
+    a.secondary { background: var(--secondary); color: var(--text); border: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Библия — открыть стих</h1>
+    <p class="label" id="target-label">Открытие в приложении «Библия»</p>
+    <p class="muted" id="status">Пробуем открыть приложение…</p>
+    <div class="actions">
+      <a class="btn primary" id="open-app" href="#">Открыть в приложении</a>
+      <a class="btn secondary" id="download-apk" href="https://github.com/ValentinK2410/Bibleapp/releases/download/latest/Bible.apk">Скачать приложение (APK)</a>
+    </div>
+    <p class="muted">Если приложение уже установлено и не открылось само (так бывает во встроенном браузере Telegram или VK), нажмите «Открыть в приложении» или откройте эту страницу во внешнем браузере.</p>
+  </main>
+  <script>
+    (function () {
+      var APK = "https://github.com/ValentinK2410/Bibleapp/releases/download/latest/Bible.apk";
+      var PACKAGE = "com.example.bible.sqlite";
+      var KINDS = { verse: 1, chapter: 1, section: 1, style: 1, home: 1, books: 1 };
+      var SEGMENT = /^[A-Za-z0-9_\-\u0400-\u04FF.]+$/;
+      var STYLE = /^[A-Za-z0-9_\-]+$/;
+      var BOOKS = {
+        genesis: "Бытие", exodus: "Исход", leviticus: "Левит", numbers: "Числа",
+        deuteronomy: "Второзаконие", joshua: "Иисус Навин", judges: "Судьи", ruth: "Руфь",
+        "1_samuel": "1 Царств", "2_samuel": "2 Царств", "1_kings": "3 Царств", "2_kings": "4 Царств",
+        "1_chronicles": "1 Паралипоменон", "2_chronicles": "2 Паралипоменон", ezra: "Ездра",
+        nehemiah: "Неемия", esther: "Есфирь", job: "Иов", psalms: "Псалтирь", proverbs: "Притчи",
+        ecclesiastes: "Екклесиаст", song_of_solomon: "Песнь Песней", isaiah: "Исаия",
+        jeremiah: "Иеремия", lamentations: "Плач Иеремии", ezekiel: "Иезекииль", daniel: "Даниил",
+        hosea: "Осия", joel: "Иоиль", amos: "Амос", obadiah: "Авдий", jonah: "Иона", micah: "Михей",
+        nahum: "Наум", habakkuk: "Аввакум", zephaniah: "Софония", haggai: "Аггей",
+        zechariah: "Захария", malachi: "Малахия", matthew: "От Матфея", mark: "От Марка",
+        luke: "От Луки", john: "От Иоанна", acts: "Деяния", james: "Иакова",
+        "1_peter": "1 Петра", "2_peter": "2 Петра", "1_john": "1 Иоанна", "2_john": "2 Иоанна",
+        "3_john": "3 Иоанна", jude: "Иуды", romans: "Римлянам", "1_corinthians": "1 Коринфянам",
+        "2_corinthians": "2 Коринфянам", galatians: "Галатам", ephesians: "Ефесянам",
+        philippians: "Филиппийцам", colossians: "Колоссянам", "1_thessalonians": "1 Фессалоникийцам",
+        "2_thessalonians": "2 Фессалоникийцам", "1_timothy": "1 Тимофею", "2_timothy": "2 Тимофею",
+        titus: "Титу", philemon: "Филимону", hebrews: "Евреям", revelation: "Откровение",
+        heb: "Евреям", gen: "Бытие", psa: "Псалтирь", jhn: "От Иоанна", matt: "От Матфея"
+      };
+
+      function decodeSafe(value) {
+        try {
+          return decodeURIComponent(String(value).replace(/\+/g, " "));
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function queryMap(search) {
+        var out = {};
+        var raw = String(search || "").replace(/^\?/, "");
+        if (!raw) return out;
+        raw.split("&").forEach(function (part) {
+          if (!part) return;
+          var eq = part.indexOf("=");
+          var name = decodeSafe(eq < 0 ? part : part.slice(0, eq));
+          var value = decodeSafe(eq < 0 ? "" : part.slice(eq + 1));
+          if (name) out[name] = value == null ? "" : value;
+        });
+        return out;
+      }
+
+      function safePath(raw) {
+        if (raw == null) return null;
+        var value = String(raw).trim();
+        if (!value) return null;
+        if (value.indexOf("://") !== -1 || value.indexOf("//") === 0 || value.indexOf("\\") !== -1) return null;
+        if (value.indexOf("..") !== -1 || value.indexOf(":") !== -1) return null;
+        var q = value.indexOf("?");
+        var path = (q >= 0 ? value.slice(0, q) : value).replace(/^\/+/, "").replace(/\/+$/, "");
+        var extra = q >= 0 ? value.slice(q + 1) : "";
+        if (!path) return null;
+        var segs = path.split("/").filter(Boolean).map(decodeSafe);
+        if (!segs.length || segs.some(function (s) { return !s || !SEGMENT.test(s); })) return null;
+        if (!KINDS[segs[0].toLowerCase()]) return null;
+        return { segments: segs, extraQuery: extra };
+      }
+
+      function pathFromLocation() {
+        var params = queryMap(location.search);
+        var fromQuery = safePath(params.p || params.to || "");
+        if (fromQuery) {
+          fromQuery.style = safeStyle(params.style) || styleFromExtra(fromQuery.extraQuery);
+          return fromQuery;
+        }
+        var pathname = String(location.pathname || "");
+        var stripped = pathname.replace(/^\/Bibleapp\/?/i, "/");
+        var fromPath = safePath(stripped);
+        if (fromPath) {
+          fromPath.style = safeStyle(params.style);
+          return fromPath;
+        }
+        return { segments: [], extraQuery: "", style: safeStyle(params.style) };
+      }
+
+      function safeStyle(value) {
+        if (!value) return null;
+        var decoded = decodeSafe(value);
+        return decoded && STYLE.test(decoded) ? decoded : null;
+      }
+
+      function styleFromExtra(extra) {
+        if (!extra) return null;
+        return safeStyle(queryMap(extra).style);
+      }
+
+      function biblePath(target) {
+        var path = target.segments.join("/");
+        if (target.style) path += "?style=" + encodeURIComponent(target.style);
+        return path;
+      }
+
+      function humanLabel(target) {
+        var segs = target.segments;
+        if (!segs.length) return "Открытие в приложении «Библия»";
+        var kind = segs[0].toLowerCase();
+        if (kind === "verse" || kind === "chapter") {
+          var i = 1;
+          var translation = "";
+          if (segs.length >= (kind === "verse" ? 4 : 3) && /^[A-Za-z0-9_]+$/.test(segs[1]) && segs[1].length <= 16) {
+            translation = segs[1].toUpperCase();
+            i = 2;
+          }
+          var book = BOOKS[segs[i]] || BOOKS[String(segs[i] || "").toLowerCase()] || segs[i];
+          var chapter = segs[i + 1];
+          var verse = segs[i + 2];
+          if (!book || !chapter) return "Открытие в приложении «Библия»";
+          var ref = kind === "verse" && verse ? book + " " + chapter + ":" + verse : book + " " + chapter;
+          return translation ? translation + " · " + ref : ref;
+        }
+        if (kind === "section" && segs[1]) return "Раздел: " + segs[1];
+        if (kind === "style" && segs[1]) return "Оформление: " + segs[1];
+        return "Открытие в приложении «Библия»";
+      }
+
+      var target = pathFromLocation();
+      var label = document.getElementById("target-label");
+      var status = document.getElementById("status");
+      var openBtn = document.getElementById("open-app");
+      var apkBtn = document.getElementById("download-apk");
+      apkBtn.setAttribute("href", APK);
+      label.textContent = humanLabel(target);
+
+      var customUrl = "";
+      var intentUrl = "";
+      if (target.segments.length) {
+        var path = biblePath(target);
+        customUrl = "bible://" + path;
+        intentUrl = "intent://" + path + "#Intent;scheme=bible;package=" + PACKAGE + ";end";
+      } else {
+        customUrl = "bible://home";
+        intentUrl = "intent://home#Intent;scheme=bible;package=" + PACKAGE + ";end";
+      }
+
+      var android = /Android/i.test(navigator.userAgent || "");
+      openBtn.setAttribute("href", android ? intentUrl : customUrl);
+
+      if (android) {
+        status.textContent = "Открываем приложение «Библия»…";
+        window.location.href = intentUrl;
+        setTimeout(function () {
+          status.textContent = "Если приложение не открылось, нажмите кнопку ниже или скачайте APK.";
+        }, 1400);
+      } else {
+        status.textContent = "Откройте ссылку на телефоне Android или скачайте приложение.";
+      }
+    })();
+  </script>
+</body>
+</html>

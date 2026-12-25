@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Библия — открыть стих</title>
+  <meta name="description" content="Откройте стих в приложении «Библия» или скачайте APK.">
+  <meta property="og:title" content="Библия — открыть стих">
+  <meta property="og:description" content="Откройте стих в приложении «Библия». Если приложения ещё нет — скачайте APK.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4efe6;
+      --card: #fffdf8;
+      --text: #2a241c;
+      --muted: #6b6156;
+      --line: #e2d8c8;
+      --accent: #6b4f2a;
+      --accent-text: #fffdf8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161310;
+        --card: #221e19;
+        --text: #f3ece2;
+        --muted: #b7aa9a;
+        --line: #3a332b;
+        --accent: #d7b483;
+        --accent-text: #1b1611;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    main {
+      width: min(440px, 100%);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 22px 24px;
+    }
+    h1 { margin: 0 0 10px; font-size: 1.4rem; }
+    p { margin: 0 0 12px; line-height: 1.45; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Страница не найдена</h1>
+    <p id="hint">Если это ссылка на стих, сейчас откроется страница приложения «Библия».</p>
+    <p><a href="/Bibleapp/open/">Открыть приложение «Библия»</a></p>
+    <p><a href="https://github.com/ValentinK2410/Bibleapp/releases/download/latest/Bible.apk">Скачать приложение (APK)</a></p>
+  </main>
+  <script>
+    (function () {
+      var KINDS = /^(verse|chapter|section|style|home|books)$/i;
+      var SEGMENT = /^[A-Za-z0-9_\-\u0400-\u04FF.]+$/;
+
+      function decodeSafe(value) {
+        try {
+          return decodeURIComponent(String(value).replace(/\+/g, " "));
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function safeInternalPath(raw) {
+        if (!raw) return null;
+        var value = String(raw).trim().replace(/^\/+/, "").replace(/\/+$/, "");
+        if (!value) return null;
+        if (value.indexOf("://") !== -1 || value.indexOf("\\") !== -1 || value.indexOf("..") !== -1) return null;
+        if (value.indexOf(":") !== -1) return null;
+        var segs = value.split("/").filter(Boolean).map(decodeSafe);
+        if (!segs.length || segs.some(function (s) { return !s || !SEGMENT.test(s); })) return null;
+        if (!KINDS.test(segs[0])) return null;
+        return segs.join("/");
+      }
+
+      var pathname = String(location.pathname || "");
+      var stripped = pathname.replace(/^\/Bibleapp\/?/i, "/");
+      var internal = safeInternalPath(stripped);
+      if (!internal && /^\/Bibleapp\/open\/?$/i.test(pathname)) {
+        location.replace("/Bibleapp/open/" + location.search + location.hash);
+        return;
+      }
+      if (internal) {
+        var dest = "/Bibleapp/open/?p=" + encodeURIComponent(internal);
+        var search = String(location.search || "").replace(/^\?/, "");
+        if (search) dest += "&" + search;
+        location.replace(dest + location.hash);
+        return;
+      }
+      document.getElementById("hint").textContent =
+        "Такой страницы нет. Можно открыть приложение «Библия» или скачать APK.";
+    })();
+  </script>
+</body>
+</html>
