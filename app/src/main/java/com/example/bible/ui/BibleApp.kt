@@ -8,6 +8,7 @@ import android.util.Log
 import com.example.bible.BuildConfig
 import com.example.bible.deeplink.DeepLinkRequest
 import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -957,7 +958,17 @@ private fun BibleNavHost(
             val booksScreenContext = LocalContext.current
             val pickerBookId by viewModel.passagePickerBookId.collectAsStateWithLifecycle()
             val pickerChapter by viewModel.passagePickerChapter.collectAsStateWithLifecycle()
+            val highlightBookId by viewModel.passagePickerHighlightBookId.collectAsStateWithLifecycle()
             val canPop = navController.previousBackStackEntry != null
+            BackHandler(enabled = pickerBookId != null) {
+                viewModel.passagePickerBack()
+            }
+            LaunchedEffect(highlightBookId) {
+                if (highlightBookId != null) {
+                    delay(4000)
+                    viewModel.clearPassagePickerHighlight()
+                }
+            }
             Scaffold(
                 containerColor = MaterialTheme.colorScheme.background,
                 topBar = {
@@ -1269,6 +1280,7 @@ private fun BibleNavHost(
                                             listenVerseKeys = coverageListenVerses,
                                             onBookClick = onBookClick,
                                             onBookLongPress = onBookLongPress,
+                                            highlightedBookId = highlightBookId,
                                         )
                                     }
                                     DailyVerseCard(
@@ -1304,6 +1316,7 @@ private fun BibleNavHost(
                             listenVerseKeys = coverageListenVerses,
                             onBookClick = onBookClick,
                             onBookLongPress = onBookLongPress,
+                            highlightedBookId = highlightBookId,
                         )
                         }
                     } else when (val shellState = rememberBookShell(library, translation, pickerBookId!!)) {
@@ -3219,10 +3232,12 @@ private fun BibleNavHost(
                                 title = chapterShortTitle,
                                 onTitleClick = {
                                     com.example.bible.data.BibleAudioPlayer.stopForNavigation()
-                                    viewModel.passagePickerReset()
-                                    navController.navigate("books") {
-                                        popUpTo("books") { inclusive = false }
-                                        launchSingleTop = true
+                                    if (readerTitleChaptersRoute(bookId) != null) {
+                                        viewModel.passagePickerGoTo(bookId, 0)
+                                        navController.navigate("books") {
+                                            popUpTo("books") { inclusive = false }
+                                            launchSingleTop = true
+                                        }
                                     }
                                 },
                                 onPrevChapter = if (hasPrev) {
