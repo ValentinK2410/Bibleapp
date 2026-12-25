@@ -45,6 +45,42 @@ fun timemarkPlaybackStopAfterMs(
     return chapterDurationMs?.takeIf { it > 0 }
 }
 
+/** Окно воспроизведения одного стиха: начало, конец и есть ли таймкоды. */
+data class VerseCopyAudioWindow(
+    val startMs: Int?,
+    val stopMs: Int?,
+    val usedTimemarks: Boolean,
+)
+
+/**
+ * Считает начало стиха и момент остановки (начало следующего стиха).
+ * Без меток окно пустое: плеер тогда играет главу целиком.
+ */
+fun verseCopyAudioWindow(
+    cues: List<TimemarkCue>,
+    verse: Int,
+    chapterDurationMs: Int? = null,
+): VerseCopyAudioWindow {
+    if (cues.isEmpty() || verse < 1) {
+        return VerseCopyAudioWindow(startMs = null, stopMs = null, usedTimemarks = false)
+    }
+    val start = timeMsForTimemarkVerse(verse, cues)?.toInt() ?: 0
+    val project = TimemarkProject(
+        translationCode = "",
+        bookId = "",
+        chapter = 0,
+        title = "",
+        audioFilePath = "",
+        cues = cues,
+    )
+    val stop = timemarkPlaybackStopAfterMs(project, verse, chapterDurationMs)
+    return VerseCopyAudioWindow(
+        startMs = start,
+        stopMs = stop,
+        usedTimemarks = true,
+    )
+}
+
 /** Оценка начала стиха без таймкодов: равномерное распределение по главе. */
 fun estimatedPlaybackStartMs(
     startVerse: Int,

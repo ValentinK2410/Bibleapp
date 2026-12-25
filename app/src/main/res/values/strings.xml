@@ -570,6 +570,11 @@
     <string name="verse_copy_translations_failed">Не удалось загрузить текст выбранных переводов</string>
     <string name="verse_copy_translations_missing_verse">(нет стиха)</string>
     <string name="verse_copy_translations_missing_chapter">(текст недоступен)</string>
+    <string name="verse_copy_translations_listen_verse">Прослушать стих</string>
+    <string name="verse_copy_translations_listen">Прослушать стих %1$d</string>
+    <string name="verse_copy_translations_stop">Остановить озвучку</string>
+    <string name="verse_copy_translations_no_timemarks">Таймкоды недоступны — играет вся глава</string>
+    <string name="verse_copy_translations_add_audio_links">Добавить ссылки на озвучку</string>
     <string name="verse_multi_select_copy_translations">В переводах</string>
     <string name="verse_action_share">Поделиться</string>
     <string name="verse_action_commentary">Комментарий</string>

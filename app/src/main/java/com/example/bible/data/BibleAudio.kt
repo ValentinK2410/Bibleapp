@@ -144,6 +144,49 @@ fun narratorForReading(
         narratorForTranslation(translation, preferredNarratorId)
     }
 
+/** Дикторы Синодального перевода — для компактного переключения в листе копирования. */
+val synodalNarratorIds: List<String> = listOf("bondarenko", "kozlov", "efimov", "jbl")
+
+/**
+ * Озвучка перевода в листе «Скопировать в переводах»:
+ * текстовые переводы звучат своей дорожкой, подстрочник — языком оригинала.
+ * Глобальный выбор иврита/греческого здесь не подменяет русские и английский переводы.
+ */
+fun narratorForCopySheet(
+    translation: TranslationId,
+    bookId: String,
+    preferredNarratorId: String,
+    synodalNarratorId: String? = null,
+): AudioNarrator? {
+    if (translation.isInterlinear) {
+        return originalLanguageNarratorForBook(bookId)
+    }
+    if (translation == TranslationId.SYNODAL) {
+        val requested = synodalNarratorId?.takeIf { it in synodalNarratorIds }
+            ?: preferredNarratorId.takeIf { it in synodalNarratorIds }
+            ?: "bondarenko"
+        return BibleAudioNarrators.byId(requested)
+    }
+    return narratorForTranslation(translation, "bondarenko")
+}
+
+/** Есть ли рабочий адрес озвучки главы для перевода в листе копирования. */
+fun translationHasCopySheetAudio(
+    translation: TranslationId,
+    bookId: String,
+    chapter: Int,
+    preferredNarratorId: String = "bondarenko",
+    synodalNarratorId: String? = null,
+): Boolean {
+    val narrator = narratorForCopySheet(
+        translation = translation,
+        bookId = bookId,
+        preferredNarratorId = preferredNarratorId,
+        synodalNarratorId = synodalNarratorId,
+    ) ?: return false
+    return chapterAudioUrlCandidates(narrator, bookId, chapter).isNotEmpty()
+}
+
 /**
  * Озвучка главы WEB (англ.): публичные MP3 WordProject (KJV), нумерация книг **1…66 в классическом протестантском порядке**
  * (НЗ: Евангелия → Деяния → послания Павла → Евреям → соборные → Откр.), **не** как порядок в сетке [BibleCanon].

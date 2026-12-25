@@ -1,6 +1,10 @@
 package com.example.bible
 
+import com.example.bible.data.TimemarkCue
 import com.example.bible.data.TranslationId
+import com.example.bible.data.narratorForCopySheet
+import com.example.bible.data.translationHasCopySheetAudio
+import com.example.bible.data.verseCopyAudioWindow
 import com.example.bible.ui.TranslationCopyBlock
 import com.example.bible.ui.VerseCopyRange
 import com.example.bible.ui.VerseMultiTranslationCopy
@@ -160,6 +164,139 @@ class VerseMultiTranslationCopyTest {
                 listOf(TranslationCopyBlock(TranslationId.RBO, verseTexts = null)),
                 VerseCopyRange(33, 35),
             ),
+        )
+    }
+
+    @Test
+    fun format_withoutAudioLinks_staysPlainText() {
+        val text = VerseMultiTranslationCopy.format(
+            bookName = "От Матфея",
+            chapter = 5,
+            range = VerseCopyRange(33, 33),
+            blocks = listOf(
+                TranslationCopyBlock(TranslationId.SYNODAL, mapOf(33 to "Еще слышали вы")),
+            ),
+            missingVerseText = "(нет стиха)",
+            missingChapterText = "(текст недоступен)",
+            bookId = "matthew",
+            includeAudioLinks = false,
+        )
+        assertEquals(
+            """
+            От Матфея 5:33
+
+            Синодальный
+            Еще слышали вы
+            """.trimIndent(),
+            text,
+        )
+        assertFalse(text.contains("🔊"))
+    }
+
+    @Test
+    fun format_withAudioLinks_addsLinksOnlyForTranslationsWithAudio() {
+        val text = VerseMultiTranslationCopy.format(
+            bookName = "От Матфея",
+            chapter = 5,
+            range = VerseCopyRange(33, 35),
+            blocks = listOf(
+                TranslationCopyBlock(
+                    TranslationId.SYNODAL,
+                    mapOf(33 to "Еще слышали вы", 34 to "А Я говорю вам", 35 to "ни землею"),
+                ),
+                TranslationCopyBlock(
+                    TranslationId.INTERLINEAR_ALEXEEV,
+                    mapOf(33 to "Ἠκούσατε", 34 to "ἐγὼ", 35 to "μήτε"),
+                ),
+            ),
+            missingVerseText = "(нет стиха)",
+            missingChapterText = "(текст недоступен)",
+            bookId = "matthew",
+            includeAudioLinks = true,
+        )
+        assertTrue(text.contains("🔊"))
+        assertTrue(text.contains("@SYN"))
+        assertTrue(text.contains("5:33-35"))
+        assertTrue(text.contains("@PODSTR_ALEX"))
+        val synLink = VerseMultiTranslationCopy.audioLinkForCopy(
+            bookId = "matthew",
+            chapter = 5,
+            range = VerseCopyRange(33, 35),
+            translation = TranslationId.SYNODAL,
+        )
+        assertEquals("🔊 Мат 5:33-35@SYN", synLink)
+        assertTrue(text.contains(synLink!!))
+    }
+
+    @Test
+    fun audioLink_skipsUnknownBookAndEmptyRange() {
+        assertNull(
+            VerseMultiTranslationCopy.audioLinkForCopy(
+                bookId = "",
+                chapter = 5,
+                range = VerseCopyRange(33, 33),
+                translation = TranslationId.SYNODAL,
+            ),
+        )
+        assertTrue(translationHasCopySheetAudio(TranslationId.SYNODAL, "matthew", 5))
+        assertTrue(translationHasCopySheetAudio(TranslationId.WEB, "matthew", 5))
+        assertTrue(translationHasCopySheetAudio(TranslationId.INTERLINEAR, "matthew", 1))
+        assertFalse(translationHasCopySheetAudio(TranslationId.INTERLINEAR, "unknown-book", 1))
+        assertNull(narratorForCopySheet(TranslationId.INTERLINEAR, "unknown-book", "bondarenko"))
+        assertNull(
+            VerseMultiTranslationCopy.audioLinkForCopy(
+                bookId = "unknown-book",
+                chapter = 1,
+                range = VerseCopyRange(1, 1),
+                translation = TranslationId.INTERLINEAR,
+            ),
+        )
+    }
+
+    @Test
+    fun verseCopyAudioWindow_usesTimemarksAndFallsBackWithoutThem() {
+        val cues = listOf(
+            TimemarkCue(timeMs = 1_000, verseStart = 33),
+            TimemarkCue(timeMs = 8_000, verseStart = 34),
+            TimemarkCue(timeMs = 15_000, verseStart = 35),
+        )
+        val middle = verseCopyAudioWindow(cues, 34, chapterDurationMs = 40_000)
+        assertTrue(middle.usedTimemarks)
+        assertEquals(8_000, middle.startMs)
+        assertEquals(15_000, middle.stopMs)
+
+        val last = verseCopyAudioWindow(cues, 35, chapterDurationMs = 40_000)
+        assertEquals(15_000, last.startMs)
+        assertEquals(40_000, last.stopMs)
+
+        val missing = verseCopyAudioWindow(emptyList(), 33, chapterDurationMs = 40_000)
+        assertFalse(missing.usedTimemarks)
+        assertNull(missing.startMs)
+        assertNull(missing.stopMs)
+    }
+
+    @Test
+    fun copySheetNarrator_keepsSynodalChoiceAndOriginalForInterlinear() {
+        assertEquals(
+            "kozlov",
+            narratorForCopySheet(
+                TranslationId.SYNODAL,
+                "matthew",
+                preferredNarratorId = "bondarenko",
+                synodalNarratorId = "kozlov",
+            )?.id,
+        )
+        assertEquals(
+            "new-russian",
+            narratorForCopySheet(TranslationId.NRT, "matthew", "kozlov")?.id,
+        )
+        assertEquals(
+            "greek-nt",
+            narratorForCopySheet(TranslationId.INTERLINEAR, "matthew", "bondarenko")?.id,
+        )
+        assertEquals(
+            "hebrew-ot",
+            narratorForCopySheet(TranslationId.INTERLINEAR_ZHUROMSKY, "genesis", "bondarenko")?.id,
         )
     }
 }

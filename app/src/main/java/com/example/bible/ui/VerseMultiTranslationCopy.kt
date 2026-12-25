@@ -1,7 +1,10 @@
 package com.example.bible.ui
 
 import android.content.Context
+import com.example.bible.data.NoteScriptureLinks
+import com.example.bible.data.ScriptureAudioPlayMode
 import com.example.bible.data.TranslationId
+import com.example.bible.data.translationHasCopySheetAudio
 
 /** Диапазон стихов внутри одной главы: от [from] до [to] включительно. */
 data class VerseCopyRange(
@@ -100,13 +103,49 @@ object VerseMultiTranslationCopy {
         blocks: List<TranslationCopyBlock>,
         missingVerseText: String,
         missingChapterText: String,
+        bookId: String = "",
+        includeAudioLinks: Boolean = false,
     ): String {
         if (blocks.isEmpty() || range.count <= 0) return ""
         val header = referenceLabel(bookName, chapter, range)
         val body = blocks.joinToString("\n\n") { block ->
-            formatBlock(block, range, missingVerseText, missingChapterText)
+            formatBlock(
+                block = block,
+                range = range,
+                missingVerseText = missingVerseText,
+                missingChapterText = missingChapterText,
+                bookId = bookId,
+                chapter = chapter,
+                includeAudioLinks = includeAudioLinks,
+            )
         }
         return "$header\n\n$body"
+    }
+
+    /** Ссылка на озвучку в том же виде, что пункт «Скопировать ссылку на озвучку». */
+    fun audioLinkForCopy(
+        bookId: String,
+        chapter: Int,
+        range: VerseCopyRange,
+        translation: TranslationId,
+    ): String? {
+        if (bookId.isBlank() || range.count <= 0) return null
+        if (!translationHasCopySheetAudio(translation, bookId, chapter)) return null
+        val mode = if (range.from == range.to) {
+            ScriptureAudioPlayMode.VERSE
+        } else {
+            ScriptureAudioPlayMode.RANGE
+        }
+        val spec = if (range.from == range.to) null else "${range.from}-${range.to}"
+        val link = NoteScriptureLinks.formatAudioLinkText(
+            bookId = bookId,
+            chapter = chapter,
+            verses = range.verseNumbers.toSet(),
+            mode = mode,
+            translation = translation,
+            segmentSpec = spec,
+        )
+        return link.takeIf { it.isNotBlank() }
     }
 
     fun hasAnyVerseText(blocks: List<TranslationCopyBlock>, range: VerseCopyRange): Boolean =
@@ -120,21 +159,29 @@ object VerseMultiTranslationCopy {
         range: VerseCopyRange,
         missingVerseText: String,
         missingChapterText: String,
+        bookId: String,
+        chapter: Int,
+        includeAudioLinks: Boolean,
     ): String {
         val title = block.translation.labelRu
         val texts = block.verseTexts
-        if (texts == null) {
-            return "$title\n$missingChapterText"
+        val body = when {
+            texts == null -> "$title\n$missingChapterText"
+            range.from == range.to -> {
+                val text = texts[range.from].orEmpty().trim()
+                if (text.isEmpty()) "$title\n$missingVerseText" else "$title\n$text"
+            }
+            else -> {
+                val lines = range.verseNumbers.joinToString("\n") { n ->
+                    val text = texts[n].orEmpty().trim()
+                    if (text.isEmpty()) "$n. $missingVerseText" else "$n. $text"
+                }
+                "$title\n$lines"
+            }
         }
-        if (range.from == range.to) {
-            val text = texts[range.from].orEmpty().trim()
-            return if (text.isEmpty()) "$title\n$missingVerseText" else "$title\n$text"
-        }
-        val lines = range.verseNumbers.joinToString("\n") { n ->
-            val text = texts[n].orEmpty().trim()
-            if (text.isEmpty()) "$n. $missingVerseText" else "$n. $text"
-        }
-        return "$title\n$lines"
+        if (!includeAudioLinks) return body
+        val link = audioLinkForCopy(bookId, chapter, range, block.translation) ?: return body
+        return "$body\n$link"
     }
 
     private fun maxVerse(chapterVerseCount: Int, fallbackVerse: Int): Int =
@@ -144,6 +191,7 @@ object VerseMultiTranslationCopy {
 internal object VerseMultiTranslationCopyPrefs {
     private const val PREFS = "verse_multi_translation_copy"
     private const val KEY_TRANSLATIONS = "translations"
+    private const val KEY_AUDIO_LINKS = "include_audio_links"
 
     fun load(context: Context): Set<TranslationId> {
         val raw = context.applicationContext
@@ -159,6 +207,20 @@ internal object VerseMultiTranslationCopyPrefs {
             .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
             .edit()
             .putString(KEY_TRANSLATIONS, codes)
+            .apply()
+    }
+
+    fun loadIncludeAudioLinks(context: Context): Boolean {
+        val prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        if (!prefs.contains(KEY_AUDIO_LINKS)) return true
+        return prefs.getBoolean(KEY_AUDIO_LINKS, true)
+    }
+
+    fun saveIncludeAudioLinks(context: Context, enabled: Boolean) {
+        context.applicationContext
+            .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .edit()
+            .putBoolean(KEY_AUDIO_LINKS, enabled)
             .apply()
     }
 }
