@@ -1856,6 +1856,7 @@ internal fun BiblePaneColumn(
                             },
                             onPlayChapterFromVerse = onPlayChapterFromVerse,
                             viewModel = viewModel,
+                            library = library,
                             onOpenDeepSeekSettings = onOpenDeepSeekSettings,
                     onOpenGigaChatSettings = onOpenGigaChatSettings,
                             initialScrollVerse = initialScrollVerse,
@@ -2118,6 +2119,7 @@ private fun ReaderPane(
     onNavigateToVerse: ((String, Int, Int) -> Unit)? = null,
     onPlayChapterFromVerse: ((ScriptureAudioPlayRequest) -> Unit)? = null,
     viewModel: BibleViewModel? = null,
+    library: BibleLibrary,
     onOpenDeepSeekSettings: () -> Unit = {},
     onOpenGigaChatSettings: () -> Unit = onOpenDeepSeekSettings,
     initialScrollVerse: Int = 0,
@@ -2136,6 +2138,7 @@ private fun ReaderPane(
     var selectionInfo by remember { mutableStateOf<VerseHighlightSelection?>(null) }
     var clearSelectionSignal by remember { mutableIntStateOf(0) }
     var verseActionsTarget by remember { mutableStateOf<VerseActionTarget?>(null) }
+    var multiCopyLaunch by remember { mutableStateOf<VerseMultiTranslationCopyLaunch?>(null) }
     var deepSeekTarget by remember { mutableStateOf<VerseActionTarget?>(null) }
     var gigaChatTarget by remember { mutableStateOf<VerseActionTarget?>(null) }
     var gigaChatInitialScope by remember { mutableStateOf<com.example.bible.data.DeepSeekPassageScope?>(null) }
@@ -2751,6 +2754,19 @@ private fun ReaderPane(
                             multiSelect.clear()
                         }
                     },
+                    onCopyInTranslations = {
+                        val selected = multiSelect.selectedVerses ?: return@VerseMultiSelectBottomBar
+                        if (selected.isEmpty()) return@VerseMultiSelectBottomBar
+                        multiCopyLaunch = VerseMultiTranslationCopyLaunch(
+                            bookId = bookId,
+                            bookName = bookName,
+                            chapter = chapterNum,
+                            currentVerse = selected.min(),
+                            chapterVerseCount = verses.size,
+                            selectedVerses = selected,
+                        )
+                        multiSelect.clear()
+                    },
                     onCancel = { multiSelect.clear() },
                     modifier = Modifier.align(Alignment.BottomCenter),
                 )
@@ -2850,6 +2866,9 @@ private fun ReaderPane(
                 paneRepeatInitialEnd = (ref.verse + 2).coerceAtMost(verses.size.coerceAtLeast(ref.verse))
                 paneRepeatInitialSpec = ""
             },
+            library = library,
+            multiCopyLaunch = multiCopyLaunch,
+            onMultiCopyLaunchConsumed = { multiCopyLaunch = null },
         )
         val dsVm = viewModel
         if (dsVm != null) {

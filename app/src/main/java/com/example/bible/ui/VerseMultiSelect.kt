@@ -130,6 +130,7 @@ fun VerseMultiSelectBottomBar(
     onReflectGigaChat: (() -> Unit)? = null,
     onListenSelected: (() -> Unit)? = null,
     onRepeatSelected: (() -> Unit)? = null,
+    onCopyInTranslations: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     Surface(
@@ -209,6 +210,19 @@ fun VerseMultiSelectBottomBar(
                     style = MaterialTheme.typography.labelLarge,
                     maxLines = 1,
                 )
+            }
+            if (onCopyInTranslations != null) {
+                TextButton(
+                    onClick = onCopyInTranslations,
+                    modifier = compactMod,
+                    contentPadding = compactPad,
+                ) {
+                    Text(
+                        stringResource(R.string.verse_multi_select_copy_translations),
+                        style = MaterialTheme.typography.labelLarge,
+                        maxLines = 1,
+                    )
+                }
             }
         }
     }
