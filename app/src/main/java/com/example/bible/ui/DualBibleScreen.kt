@@ -124,6 +124,7 @@ import com.example.bible.data.DictResult
 import com.example.bible.data.DictionaryManager
 import com.example.bible.data.InterlinearTts
 import com.example.bible.data.TextHighlight
+import com.example.bible.data.NoteAudioPlayGate
 import com.example.bible.data.NoteScriptureLinks
 import com.example.bible.data.ParsedScriptureNavigation
 import com.example.bible.data.ScriptureAudioNavigation
@@ -138,10 +139,12 @@ import com.example.bible.data.verseNumbersWithNotesInChapter
 import com.example.bible.data.AttachmentKind
 import com.example.bible.data.VerseAttachment
 import com.example.bible.data.VerseAttachmentStore
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.windowInsetsTopHeight
 import androidx.compose.foundation.layout.asPaddingValues
@@ -162,6 +165,8 @@ data class ScriptureAudioPlayRequest(
     val chapterVerseCount: Int = 0,
     val allSegments: List<com.example.bible.data.ScriptureAudioSegment> = emptyList(),
     val startSegmentIndex: Int = 0,
+    val translationCode: String? = null,
+    val nonce: Long = 0L,
 )
 
 /** Запрос открыть место Писания во встроенной Библии редактора заметок. */
@@ -1373,6 +1378,70 @@ private fun PaneTopBar(
     }
 }
 
+/** Запуск озвучки ссылки из заметки без ожидания, пока ReaderPane снова появится на экране. */
+private suspend fun startNoteBibleAudioPlayback(
+    context: android.content.Context,
+    library: BibleLibrary,
+    request: NoteBibleNavigation,
+    translation: TranslationId,
+    preferredNarratorId: String,
+) {
+    if (!request.playAudio) return
+    val chapter = withContext(Dispatchers.IO) {
+        library.loadChapter(translation, request.bookId, request.chapter)
+    }
+    val verses = chapter?.verses.orEmpty()
+    if (verses.isEmpty()) {
+        skipFailedNoteAudioPlayback(request.nonce)
+        return
+    }
+    if (!NoteAudioPlayGate.tryBegin(request.nonce)) return
+    val parsedNav = ParsedScriptureNavigation(
+        bookId = request.bookId,
+        chapter = request.chapter,
+        verses = request.verses,
+        audio = request.translationCode?.let { code ->
+            ScriptureAudioNavigation(
+                mode = request.audioPlayMode,
+                translationCode = code,
+                segmentSpec = request.audioSegmentSpec,
+            )
+        },
+    )
+    val audioSegment = NoteScriptureLinks.resolveAudioSegment(
+        parsedNav,
+        request.audioSegmentIndex,
+        verses.size,
+    )
+    val allSegments = NoteScriptureLinks.allAudioSegmentsForNavigation(parsedNav, verses.size)
+    val narrator = narratorForReading(translation, request.bookId, preferredNarratorId)
+    if (allSegments.size > 1) {
+        playReaderChapterAudioSegments(
+            context,
+            narrator,
+            request.bookId,
+            request.chapter,
+            translation,
+            allSegments,
+            verses.size,
+            startIndex = request.audioSegmentIndex,
+        )
+    } else {
+        playReaderChapterAudio(
+            context,
+            narrator,
+            request.bookId,
+            request.chapter,
+            audioSegment.startVerse,
+            translation,
+            forceVerseStart = true,
+            stopAfterVerse = audioSegment.endVerseInclusive,
+            playToChapterEnd = audioSegment.endVerseInclusive == null,
+            chapterVerseCount = verses.size,
+        )
+    }
+}
+
 @Composable
 fun NoteEditorBiblePane(
     modifier: Modifier = Modifier,
@@ -1434,6 +1503,18 @@ fun NoteEditorBiblePane(
             audioSegmentIndex = req.audioSegmentIndex,
             nonce = req.nonce,
         )
+        // Озвучку следующего перевода запускаем здесь, а не в ReaderPane:
+        // при смене SYN → NRT читалка снимается с композиции на время загрузки главы,
+        // и плеер иначе остаётся на паузе после первого стиха.
+        if (req.playAudio) {
+            startNoteBibleAudioPlayback(
+                context = dualContext,
+                library = library,
+                request = req,
+                translation = targetTranslation,
+                preferredNarratorId = narratorId,
+            )
+        }
         onNavigationConsumed()
     }
     Column(modifier.fillMaxSize()) {
@@ -1477,10 +1558,15 @@ fun NoteEditorBiblePane(
                 navController?.navigate("gigachat_settings")
             },
             onPlayChapterFromVerse = { playReq ->
+                if (playReq.nonce > 0L && !NoteAudioPlayGate.tryBegin(playReq.nonce)) {
+                    return@BiblePaneColumn
+                }
                 val bid = paneState.bookId ?: return@BiblePaneColumn
                 val ch = paneState.chapter ?: return@BiblePaneColumn
-                val narrator = com.example.bible.data.narratorForReading(
-                    paneState.translation,
+                val translation = playReq.translationCode?.let { TranslationId.fromCode(it) }
+                    ?: paneState.translation
+                val narrator = narratorForReading(
+                    translation,
                     bid,
                     narratorId,
                 )
@@ -1490,7 +1576,7 @@ fun NoteEditorBiblePane(
                         narrator,
                         bid,
                         ch,
-                        paneState.translation,
+                        translation,
                         playReq.allSegments,
                         playReq.chapterVerseCount,
                         startIndex = playReq.startSegmentIndex,
@@ -1502,7 +1588,7 @@ fun NoteEditorBiblePane(
                         bid,
                         ch,
                         playReq.startVerse,
-                        paneState.translation,
+                        translation,
                         forceVerseStart = true,
                         stopAfterVerse = playReq.stopAfterVerse,
                         playToChapterEnd = playReq.playToChapterEnd,
@@ -1748,7 +1834,7 @@ internal fun BiblePaneColumn(
                     if (effectiveVerses != null && effectiveVerses.isNotEmpty()) return@LaunchedEffect
                     if (skippedNoteAudioNonce == req.nonce) return@LaunchedEffect
                     skippedNoteAudioNonce = req.nonce
-                    skipFailedNoteAudioPlayback()
+                    skipFailedNoteAudioPlayback(req.nonce)
                 }
                 val totalChapters = when (bookShell) {
                     is BibleBookShellState.Ready -> bookShell.book.chapters.size
@@ -2352,7 +2438,7 @@ private fun ReaderPane(
             if (verseIdx < 0) {
                 if (request.playAudio && verses.isNotEmpty() && skippedNoteAudioNonce != request.nonce) {
                     skippedNoteAudioNonce = request.nonce
-                    skipFailedNoteAudioPlayback()
+                    skipFailedNoteAudioPlayback(request.nonce)
                 }
                 return@LaunchedEffect
             }
@@ -2367,6 +2453,8 @@ private fun ReaderPane(
                         chapterVerseCount = verses.size,
                         allSegments = allSegments,
                         startSegmentIndex = request.audioSegmentIndex,
+                        translationCode = request.translationCode,
+                        nonce = request.nonce,
                     ),
                 )
             }

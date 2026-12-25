@@ -389,4 +389,28 @@ class NoteScriptureLinksTest {
         val fromJohn = NoteScriptureLinks.consecutiveAudioLinks(text, links[1].start)
         assertEquals(listOf("john", "romans"), fromJohn.map { it.bookId })
     }
+
+    @Test
+    fun consecutiveAudioLinks_exactUserHebrewsPaste() {
+        val text = """
+            К Евреям 2:7
+
+            Синодальный
+            Ты не много унизил его пред Ангелами; славою и честью увенчал его, и поставил его над делами рук Твоих,
+            🔊 Евр 2:7@SYN
+
+            Новый русский
+            Ты немногим умалил его ниже ангелов; Ты увенчал его славой и честью,
+            🔊 Евр 2:7@NRT
+
+            РБО
+            Ты на краткое время поставил его ниже ангелов, Ты увенчал его славой и честью...
+            🔊 Евр 2:7@RBO
+        """.trimIndent()
+        val links = NoteScriptureLinks.findInText(text).filter { it.isAudioLink }
+        assertEquals(listOf("SYN", "NRT", "RBO"), links.map { it.translationCode })
+        val chain = NoteScriptureLinks.consecutiveAudioLinks(text, links[0].start)
+        assertEquals(listOf("SYN", "NRT", "RBO"), chain.map { it.translationCode })
+        assertEquals(links[0].start, chain[0].start)
+    }
 }

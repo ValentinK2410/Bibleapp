@@ -606,6 +606,7 @@ data class BiblePlayerState(
     val bookId: String = "",
     val chapter: Int = 0,
     val narratorId: String = "",
+    val translationCode: String = "",
     val positionMs: Int = 0,
     val durationMs: Int = 0,
     val isLoading: Boolean = false,
@@ -633,6 +634,11 @@ object BibleAudioPlayer {
     private var segmentStopListener: (() -> Unit)? = null
     /** Не останавливать сразу после seek на границе предыдущего сегмента. */
     private var segmentStopGraceUntilElapsed: Long = 0L
+    /** Старт текущего стиха: позиция прошлого перевода не должна считаться концом нового. */
+    private var segmentStartMs: Int? = null
+    /** Проверку конца стиха включаем только после подготовки и seek новой дорожки. */
+    private var segmentStopChecksArmed: Boolean = false
+    private var currentTranslationCode: String = ""
 
     private val segmentStopPollRunnable = object : Runnable {
         override fun run() {
@@ -646,7 +652,7 @@ object BibleAudioPlayer {
                 }
             } catch (_: Exception) {
             }
-            if (stopAtPositionMs != null && _state.value.isPlaying) {
+            if (stopAtPositionMs != null && _state.value.isPlaying && segmentStopChecksArmed) {
                 mainHandler.postDelayed(this, 250)
             }
         }
@@ -830,7 +836,7 @@ object BibleAudioPlayer {
 
     fun setStopAtPositionMs(ms: Int?) {
         stopAtPositionMs = ms?.coerceAtLeast(0)
-        if (stopAtPositionMs != null && _state.value.isPlaying) {
+        if (stopAtPositionMs != null && _state.value.isPlaying && segmentStopChecksArmed) {
             startSegmentStopPolling()
         } else if (stopAtPositionMs == null) {
             stopSegmentStopPolling()
@@ -847,17 +853,31 @@ object BibleAudioPlayer {
         endVerse: Int?,
         chapterVerseCount: Int,
         timemarkStopMs: Int?,
+        chapterDurationMs: Int? = null,
+        startMs: Int? = null,
     ) {
         segmentStopEndVerse = endVerse
         segmentStopChapterVerseCount = chapterVerseCount.coerceAtLeast(0)
         segmentStopTimemarkMs = timemarkStopMs?.takeIf { it > 0 }
-        resolveSegmentStopMs(_state.value.durationMs)
+        segmentStartMs = startMs?.takeIf { it >= 0 }
+        segmentStopChecksArmed = false
+        // Длительность прошлого перевода нельзя подставлять: иначе стоп нового стиха считается по чужой шкале.
+        resolveSegmentStopMs(chapterDurationMs ?: 0)
+    }
+
+    fun armSegmentStopChecks() {
+        segmentStopChecksArmed = true
+        if (stopAtPositionMs != null && _state.value.isPlaying) {
+            startSegmentStopPolling()
+        }
     }
 
     fun clearSegmentStop() {
         segmentStopEndVerse = null
         segmentStopChapterVerseCount = 0
         segmentStopTimemarkMs = null
+        segmentStartMs = null
+        segmentStopChecksArmed = false
         clearStopAtPosition()
     }
 
@@ -882,6 +902,17 @@ object BibleAudioPlayer {
         }
     }
 
+    fun currentTrackId(): NoteAudioTrackId? {
+        val st = _state.value
+        if (st.bookId.isBlank() || st.chapter <= 0 || st.narratorId.isBlank()) return null
+        return NoteAudioTrackId(
+            translationCode = st.translationCode.ifBlank { currentTranslationCode },
+            narratorId = st.narratorId,
+            bookId = st.bookId,
+            chapter = st.chapter,
+        )
+    }
+
     private fun startSegmentStopPolling() {
         mainHandler.removeCallbacks(segmentStopPollRunnable)
         mainHandler.post(segmentStopPollRunnable)
@@ -893,6 +924,16 @@ object BibleAudioPlayer {
 
     private fun checkSegmentStopPosition(positionMs: Int) {
         val stop = stopAtPositionMs ?: return
+        if (
+            NoteAudioTrackSwitch.shouldIgnoreVerseEnd(
+                positionMs = positionMs,
+                newStartMs = segmentStartMs,
+                newTrackPrepared = _state.value.durationMs > 0 && !_state.value.isLoading,
+                stopChecksArmed = segmentStopChecksArmed,
+            )
+        ) {
+            return
+        }
         if (SystemClock.elapsedRealtime() < segmentStopGraceUntilElapsed) return
         if (positionMs < stop - 150) return
         try {
@@ -1157,11 +1198,13 @@ object BibleAudioPlayer {
         stopAtPositionMs: Int? = null,
         /** true после [applySegmentStop] — не сбрасывать сегмент при перезапуске MediaPlayer */
         preserveSegmentStop: Boolean = false,
+        translationCode: String = "",
     ) {
         if (!preserveSegmentStop) {
             clearSegmentStop()
         }
-        val key = "${narrator.id}/$bookId/$chapter"
+        val trackCode = translationCode.trim()
+        val key = "${narrator.id}/${trackCode.ifBlank { "_" }}/$bookId/$chapter"
         if (stopAtPositionMs != null) {
             setStopAtPositionMs(stopAtPositionMs)
         } else if (key != currentKey && segmentStopEndVerse == null) {
@@ -1170,7 +1213,10 @@ object BibleAudioPlayer {
         if (key != currentKey) {
             creditChapterIfAlmostFinished()
         }
-        if (key == currentKey && player != null) {
+        val playerReady = player != null &&
+            !_state.value.isLoading &&
+            _state.value.durationMs > 0
+        if (key == currentKey && playerReady) {
             appContext = context.applicationContext
             try {
                 val seekMs = startPositionMs
@@ -1180,6 +1226,7 @@ object BibleAudioPlayer {
                     noteListenDiscontinuity(at)
                     player!!.seekTo(at)
                     _state.value = _state.value.copy(positionMs = at)
+                    segmentStartMs = at
                 }
                 applyPlaybackSpeed(player!!)
                 player!!.start()
@@ -1187,6 +1234,7 @@ object BibleAudioPlayer {
                 applyPlaybackSpeed(player!!)
                 _state.value = _state.value.copy(isPlaying = true, error = null)
                 resolveSegmentStopMs(_state.value.durationMs)
+                armSegmentStopChecks()
                 AppMediaButtonSession.refreshPlaybackState()
             } catch (e: Exception) {
                 Log.e(TAG, "resume failed", e)
@@ -1197,10 +1245,13 @@ object BibleAudioPlayer {
         release(clearSegmentConfig = !preserveSegmentStop)
         appContext = context.applicationContext
         currentKey = key
+        currentTranslationCode = trackCode
+        segmentStopChecksArmed = false
         _state.value = BiblePlayerState(
             bookId = bookId,
             chapter = chapter,
             narratorId = narrator.id,
+            translationCode = trackCode,
             isLoading = true,
         )
 
@@ -1260,9 +1311,14 @@ object BibleAudioPlayer {
                     isLoading = false,
                     durationMs = prepared.duration,
                     positionMs = seekMs,
+                    translationCode = currentTranslationCode,
                 )
+                if (startPositionMs != null || startVerse > 0) {
+                    segmentStartMs = seekMs
+                }
                 stopAtPositionMs?.let { setStopAtPositionMs(it) }
                 resolveSegmentStopMs(prepared.duration)
+                armSegmentStopChecks()
                 AppMediaButtonSession.refreshPlaybackState()
             }
             mp.setOnCompletionListener {
@@ -1373,6 +1429,7 @@ object BibleAudioPlayer {
                 startListenTick()
                 _state.value = _state.value.copy(isPlaying = true)
                 resolveSegmentStopMs(_state.value.durationMs)
+                armSegmentStopChecks()
                 AppMediaButtonSession.refreshPlaybackState()
             }
         } catch (e: Exception) {
@@ -1406,6 +1463,7 @@ object BibleAudioPlayer {
                 startListenTick()
                 _state.value = _state.value.copy(isPlaying = true)
                 resolveSegmentStopMs(_state.value.durationMs)
+                armSegmentStopChecks()
                 AppMediaButtonSession.refreshPlaybackState()
             }
         } catch (e: Exception) {
@@ -1464,12 +1522,15 @@ object BibleAudioPlayer {
         cancelSleepTimerInternal()
         stopSegmentStopPolling()
         stopAtPositionMs = null
+        segmentStopChecksArmed = false
         if (clearSegmentConfig) {
             segmentStopListener = null
             segmentStopEndVerse = null
             segmentStopChapterVerseCount = 0
             segmentStopTimemarkMs = null
             segmentStopGraceUntilElapsed = 0L
+            segmentStartMs = null
+            currentTranslationCode = ""
             _verseRepeatConfig.value = null
             resetSegmentOffsets()
             resetRepeatCompletedCount()
