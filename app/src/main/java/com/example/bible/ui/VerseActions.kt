@@ -94,6 +94,7 @@ import com.example.bible.data.BibleUserImage
 import com.example.bible.deeplink.BibleDeepLinks
 import com.example.bible.data.BibleUserVideo
 import com.example.bible.data.BibleCanon
+import com.example.bible.data.BibleLibrary
 import com.example.bible.data.BibleDictionary
 import com.example.bible.data.CrossReferences
 import com.example.bible.data.DictionaryEntry
@@ -693,6 +694,9 @@ fun VerseActionsBottomSheet(
     chapterVerseTexts: Map<Int, String> = emptyMap(),
     onRepeatSingleVerse: ((VerseRef) -> Unit)? = null,
     onOpenVerseRangeRepeat: ((VerseRef) -> Unit)? = null,
+    library: BibleLibrary? = null,
+    multiCopyLaunch: VerseMultiTranslationCopyLaunch? = null,
+    onMultiCopyLaunchConsumed: () -> Unit = {},
 ) {
     val context = LocalContext.current
     var previewAttachment by remember { mutableStateOf<VerseAttachment?>(null) }
@@ -701,6 +705,20 @@ fun VerseActionsBottomSheet(
             attachment = att,
             onDismiss = { previewAttachment = null },
             onPauseMainAudio = onPauseMainAudioForAttachment,
+        )
+    }
+
+    var localMultiCopyLaunch by remember { mutableStateOf<VerseMultiTranslationCopyLaunch?>(null) }
+    val activeMultiCopyLaunch = multiCopyLaunch ?: localMultiCopyLaunch
+    activeMultiCopyLaunch?.let { launch ->
+        VerseMultiTranslationCopySheet(
+            launch = launch,
+            library = library,
+            onCopied = onVersesCopied,
+            onDismiss = {
+                localMultiCopyLaunch = null
+                onMultiCopyLaunchConsumed()
+            },
         )
     }
 
@@ -1067,6 +1085,25 @@ fun VerseActionsBottomSheet(
                         },
                 )
             }
+            ListItem(
+                headlineContent = { Text(stringResource(R.string.verse_copy_translations)) },
+                leadingContent = {
+                    Icon(Icons.Default.ContentCopy, contentDescription = null)
+                },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable {
+                        localMultiCopyLaunch = VerseMultiTranslationCopyLaunch(
+                            bookId = target.ref.bookId,
+                            bookName = target.bookName,
+                            chapter = target.ref.chapter,
+                            currentVerse = target.ref.verse,
+                            chapterVerseCount = chapterVerseCount.coerceAtLeast(target.ref.verse),
+                            selectedVerses = setOf(target.ref.verse),
+                        )
+                        onDismiss()
+                    },
+            )
             if (verseMenuShowsAudioLinkActions(onCreateNoteForVerse != null || onOpenExistingVerseNote != null)) {
                 ListItem(
                     headlineContent = { Text(stringResource(R.string.verse_copy_audio_link_verse)) },

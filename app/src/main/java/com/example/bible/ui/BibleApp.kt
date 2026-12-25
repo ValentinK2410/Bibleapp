@@ -3980,6 +3980,7 @@ private fun BibleNavHost(
                                             null
                                         },
                                         viewModel = viewModel,
+                                        library = library,
                                         onOpenDeepSeekSettings = { navController.navigate("ai_settings") },
                                         onOpenGigaChatSettings = { navController.navigate("gigachat_settings") },
                                         returnHighlightVerse = if (
@@ -6928,6 +6929,7 @@ private fun ReaderContent(
     /** Озвучка главы с позиции таймкода для выбранного стиха. */
     onPlayTimemarkVerseAudio: ((VerseRef) -> Unit)? = null,
     viewModel: BibleViewModel,
+    library: BibleLibrary,
     onOpenDeepSeekSettings: () -> Unit,
     onOpenGigaChatSettings: () -> Unit = onOpenDeepSeekSettings,
     /** Стих, который нужно подсветить после восстановления. 0 — без подсветки. */
@@ -6942,6 +6944,7 @@ private fun ReaderContent(
     var selectionInfo by remember { mutableStateOf<VerseHighlightSelection?>(null) }
     var clearSelectionSignal by remember { mutableIntStateOf(0) }
     var verseActionsTarget by remember { mutableStateOf<VerseActionTarget?>(null) }
+    var multiCopyLaunch by remember { mutableStateOf<VerseMultiTranslationCopyLaunch?>(null) }
     var deepSeekTarget by remember { mutableStateOf<VerseActionTarget?>(null) }
     var gigaChatTarget by remember { mutableStateOf<VerseActionTarget?>(null) }
     var gigaChatInitialScope by remember { mutableStateOf<com.example.bible.data.DeepSeekPassageScope?>(null) }
@@ -7543,6 +7546,19 @@ private fun ReaderContent(
                     gigaChatInitialRange = selected.min() to selected.max()
                     multiSelect.clear()
                 },
+                onCopyInTranslations = {
+                    val selected = multiSelect.selectedVerses ?: return@VerseMultiSelectBottomBar
+                    if (selected.isEmpty()) return@VerseMultiSelectBottomBar
+                    multiCopyLaunch = VerseMultiTranslationCopyLaunch(
+                        bookId = bookId,
+                        bookName = bookName,
+                        chapter = chapter,
+                        currentVerse = selected.min(),
+                        chapterVerseCount = verses.size,
+                        selectedVerses = selected,
+                    )
+                    multiSelect.clear()
+                },
                 onCancel = { multiSelect.clear() },
                 modifier = Modifier
                     .align(Alignment.BottomCenter)
@@ -7633,6 +7649,9 @@ private fun ReaderContent(
                 verseRangeRepeatInitialEnd = (ref.verse + 2).coerceAtMost(verses.size.coerceAtLeast(ref.verse))
                 verseRangeRepeatInitialSpec = ""
             },
+            library = library,
+            multiCopyLaunch = multiCopyLaunch,
+            onMultiCopyLaunchConsumed = { multiCopyLaunch = null },
         )
         deepSeekTarget?.let { t ->
             DeepSeekVerseDialog(
