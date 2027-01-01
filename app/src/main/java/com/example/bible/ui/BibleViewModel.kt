@@ -535,6 +535,16 @@ class BibleViewModel(
         viewModelScope.launch { preferences.setDualPanesLinked(linked) }
     }
 
+    val dualPaneSplit: StateFlow<Float> = preferences.dualPaneSplit.stateIn(
+        viewModelScope,
+        SharingStarted.WhileSubscribed(5000),
+        0.5f,
+    )
+
+    fun setDualPaneSplit(fraction: Float) {
+        viewModelScope.launch { preferences.setDualPaneSplit(fraction) }
+    }
+
     val songFontSize: StateFlow<Float> = preferences.songFontSize.stateIn(
         viewModelScope,
         SharingStarted.WhileSubscribed(5000),

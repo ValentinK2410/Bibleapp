@@ -5,6 +5,14 @@ import com.example.bible.data.BibleVerse
 /** Строка-заголовок перед списком стихов в читалке сравнения. */
 internal const val DUAL_READER_HEADER_ITEMS = 1
 
+internal const val DUAL_PANE_SPLIT_MIN = 0.2f
+internal const val DUAL_PANE_SPLIT_MAX = 0.8f
+internal const val DUAL_PANE_SPLIT_DEFAULT = 0.5f
+
+/** Доля высоты верхнего окна сравнения. */
+internal fun coerceDualPaneSplit(fraction: Float): Float =
+    fraction.coerceIn(DUAL_PANE_SPLIT_MIN, DUAL_PANE_SPLIT_MAX)
+
 /**
  * Маршрут сравнения переводов. Книга, глава и стих верхней панели
  * передаются явно, чтобы открытие «+» не сбрасывало место чтения.
@@ -95,6 +103,37 @@ internal fun verseAlignedListIndex(
     val target = nearestVerseNumber(verses, verseNumber) ?: return 0
     val verseIdx = verses.indexOfFirst { it.number == target }
     return if (verseIdx >= 0) verseIdx + headerItems else 0
+}
+
+/** Номер стиха по индексу LazyColumn. Заголовок списка стихом не считается. */
+internal fun verseNumberForListIndex(
+    verses: List<BibleVerse>,
+    listIndex: Int,
+    headerItems: Int = DUAL_READER_HEADER_ITEMS,
+): Int? {
+    val verseIdx = listIndex - headerItems
+    return verses.getOrNull(verseIdx)?.number
+}
+
+internal data class DualVisibleListItem(
+    val index: Int,
+    val offset: Int,
+)
+
+/**
+ * Стих у верхней границы окна. Частично уехавший вверх стих остаётся текущим:
+ * иначе нижняя панель встаёт на следующий стих.
+ */
+internal fun verseNumberAtViewportTop(
+    verses: List<BibleVerse>,
+    visibleItems: List<DualVisibleListItem>,
+    headerItems: Int = DUAL_READER_HEADER_ITEMS,
+): Int? {
+    if (verses.isEmpty() || visibleItems.isEmpty()) return null
+    for (item in visibleItems.sortedBy { it.index }) {
+        verseNumberForListIndex(verses, item.index, headerItems)?.let { return it }
+    }
+    return null
 }
 
 internal fun dualVerseScrollRequest(

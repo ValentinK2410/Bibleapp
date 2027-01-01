@@ -517,6 +517,8 @@
     <string name="dual_sync">Синхронно</string>
     <string name="dual_independent">Раздельно</string>
     <string name="dual_linked">Вместе</string>
+    <string name="dual_mode_linked_status">Сейчас: вместе</string>
+    <string name="dual_mode_independent_status">Сейчас: раздельно</string>
     <string name="dual_open_chapter">Открыть главу</string>
     <string name="dual_windows_2">2</string>
     <string name="dual_windows_3">3</string>
