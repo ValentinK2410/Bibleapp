@@ -34,6 +34,8 @@ private object Keys {
     val READER_FONT_SCALE = floatPreferencesKey("reader_font_scale")
     /** true — окна сравнения листаются вместе по стихам; false — независимо. */
     val DUAL_PANES_LINKED = booleanPreferencesKey("dual_panes_linked")
+    /** Доля высоты верхнего окна сравнения переводов. */
+    val DUAL_PANE_SPLIT = floatPreferencesKey("dual_pane_split")
     /** Абсолютный размер шрифта текста песен (sp). */
     val SONG_FONT_SIZE = floatPreferencesKey("song_font_size")
     /** Подсветка текущей строки текста при воспроизведении аудио (если есть таймкоды). */
@@ -837,6 +839,16 @@ class BiblePreferences(
 
     suspend fun setDualPanesLinked(linked: Boolean) {
         appContext.bibleDataStore.edit { it[Keys.DUAL_PANES_LINKED] = linked }
+    }
+
+    /** Высота верхнего окна сравнения. По умолчанию окна равны. */
+    val dualPaneSplit: Flow<Float> = appContext.bibleDataStore.data.map { prefs ->
+        prefs[Keys.DUAL_PANE_SPLIT] ?: 0.5f
+    }
+
+    suspend fun setDualPaneSplit(fraction: Float) {
+        val clamped = fraction.coerceIn(0.2f, 0.8f)
+        appContext.bibleDataStore.edit { it[Keys.DUAL_PANE_SPLIT] = clamped }
     }
 
     val songFontSize: Flow<Float> = appContext.bibleDataStore.data.map { prefs ->

@@ -213,24 +213,16 @@ data class VerseScrollRequest(
 /** Строка-заголовок перед списком стихов в [ReaderPane]. */
 private const val READER_LAZY_HEADER_ITEMS = 1
 
-/** Первый стих, который ещё не уехал за верхний край списка (как в обычной читалке). */
+/** Стих у верхней границы окна сравнения, включая частично видимый. */
 private fun topVisibleDualVerse(
     listState: LazyListState,
     verses: List<BibleVerse>,
-): Int? {
-    if (verses.isEmpty()) return null
-    val info = listState.layoutInfo
-    if (info.visibleItemsInfo.isEmpty()) return null
-    var fallback: Int? = null
-    for (item in info.visibleItemsInfo.sortedBy { it.index }) {
-        val verseIdx = item.index - READER_LAZY_HEADER_ITEMS
-        if (verseIdx !in verses.indices) continue
-        val number = verses[verseIdx].number
-        fallback = number
-        if (item.offset >= 0) return number
-    }
-    return fallback
-}
+): Int? = verseNumberAtViewportTop(
+    verses = verses,
+    visibleItems = listState.layoutInfo.visibleItemsInfo.map {
+        DualVisibleListItem(index = it.index, offset = it.offset)
+    },
+)
 
 data class ScrollSyncState(
     val sourcePane: Int = -1,
@@ -371,6 +363,7 @@ private fun DualPaneChapterHeader(
                             chapterNum,
                             visibleVerse.coerceAtLeast(1),
                             state.translation,
+                            forceVerseStart = hasChapterTimemarks,
                         )
                     },
                     showTimemarkBadge = hasChapterTimemarks,
@@ -588,17 +581,24 @@ fun DualBibleScreen(
         )
     }
     var syncMode by remember { mutableStateOf(true) }
+    var splitFraction by remember { mutableFloatStateOf(DUAL_PANE_SPLIT_DEFAULT) }
     LaunchedEffect(viewModel) {
-        val stored = viewModel?.dualPanesLinked?.first()
-        if (stored != null) syncMode = stored
+        val storedLinked = viewModel?.dualPanesLinked?.first()
+        if (storedLinked != null) syncMode = storedLinked
+        val storedSplit = viewModel?.dualPaneSplit?.first()
+        if (storedSplit != null) splitFraction = coerceDualPaneSplit(storedSplit)
     }
     fun setLinkedMode(linked: Boolean) {
         syncMode = linked
         viewModel?.setDualPanesLinked(linked)
     }
-    var splitFraction by remember { mutableFloatStateOf(0.5f) }
+    fun persistSplit(fraction: Float) {
+        val next = coerceDualPaneSplit(fraction)
+        splitFraction = next
+        viewModel?.setDualPaneSplit(next)
+    }
     var resizeMode by remember { mutableStateOf(false) }
-    var dragFraction by remember { mutableFloatStateOf(0.5f) }
+    var dragFraction by remember { mutableFloatStateOf(DUAL_PANE_SPLIT_DEFAULT) }
     var totalHeightPx by remember { mutableIntStateOf(1) }
     var scrollSync by remember { mutableStateOf(ScrollSyncState()) }
     var pane0Verse by remember { mutableIntStateOf(initialScrollVerse) }
@@ -752,9 +752,19 @@ fun DualBibleScreen(
                 )
             }
 
-            DualPaneSyncBar(
+            DualPaneSplitBar(
                 linked = syncMode,
                 onLinkedChange = { setLinkedMode(it) },
+                onDragDeltaPx = { dy ->
+                    if (totalHeightPx > 0) {
+                        splitFraction = coerceDualPaneSplit(splitFraction + dy / totalHeightPx)
+                    }
+                },
+                onDragEnd = { persistSplit(splitFraction) },
+                onLongPress = {
+                    dragFraction = splitFraction
+                    resizeMode = true
+                },
             )
 
             // Pane 2
@@ -834,14 +844,14 @@ fun DualBibleScreen(
             ResizeOverlay(
                 fraction = dragFraction,
                 totalHeightPx = totalHeightPx,
-                onFractionChange = { dragFraction = it.coerceIn(0.2f, 0.8f) },
+                onFractionChange = { dragFraction = coerceDualPaneSplit(it) },
                 onApply = {
-                    splitFraction = dragFraction
+                    persistSplit(dragFraction)
                     resizeMode = false
                 },
                 onReset = {
-                    dragFraction = 0.5f
-                    splitFraction = 0.5f
+                    dragFraction = DUAL_PANE_SPLIT_DEFAULT
+                    persistSplit(DUAL_PANE_SPLIT_DEFAULT)
                     resizeMode = false
                 },
                 onDismiss = { resizeMode = false },
@@ -852,30 +862,76 @@ fun DualBibleScreen(
 }
 
 @Composable
-internal fun DualPaneSyncBar(
+internal fun DualPaneSplitBar(
     linked: Boolean,
     onLinkedChange: (Boolean) -> Unit,
+    onDragDeltaPx: (Float) -> Unit,
+    onDragEnd: () -> Unit,
+    onLongPress: () -> Unit,
 ) {
-    Row(
+    val dragDelta by rememberUpdatedState(onDragDeltaPx)
+    val dragEnd by rememberUpdatedState(onDragEnd)
+    val longPress by rememberUpdatedState(onLongPress)
+    Column(
         modifier = Modifier
             .fillMaxWidth()
-            .height(40.dp)
-            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
-            .padding(horizontal = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.Center,
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh),
     ) {
-        FilterChip(
-            selected = !linked,
-            onClick = { onLinkedChange(false) },
-            label = { Text(stringResource(R.string.dual_independent)) },
-        )
-        Spacer(Modifier.width(8.dp))
-        FilterChip(
-            selected = linked,
-            onClick = { onLinkedChange(true) },
-            label = { Text(stringResource(R.string.dual_linked)) },
-        )
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(40.dp)
+                .padding(horizontal = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.Center,
+        ) {
+            FilterChip(
+                selected = !linked,
+                onClick = { onLinkedChange(false) },
+                label = { Text(stringResource(R.string.dual_independent)) },
+            )
+            Spacer(Modifier.width(8.dp))
+            Text(
+                text = stringResource(
+                    if (linked) R.string.dual_mode_linked_status else R.string.dual_mode_independent_status,
+                ),
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.primary,
+                fontWeight = FontWeight.SemiBold,
+            )
+            Spacer(Modifier.width(8.dp))
+            FilterChip(
+                selected = linked,
+                onClick = { onLinkedChange(true) },
+                label = { Text(stringResource(R.string.dual_linked)) },
+            )
+        }
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(20.dp)
+                .pointerInput(Unit) {
+                    detectVerticalDragGestures(
+                        onDragEnd = { dragEnd() },
+                        onDragCancel = { dragEnd() },
+                        onVerticalDrag = { change, dragAmount ->
+                            change.consume()
+                            dragDelta(dragAmount)
+                        },
+                    )
+                }
+                .pointerInput(Unit) {
+                    detectTapGestures(onLongPress = { longPress() })
+                },
+            contentAlignment = Alignment.Center,
+        ) {
+            Box(
+                Modifier
+                    .width(48.dp)
+                    .height(4.dp)
+                    .background(MaterialTheme.colorScheme.primary, RoundedCornerShape(2.dp)),
+            )
+        }
     }
 }
 
@@ -1722,8 +1778,17 @@ internal fun BiblePaneColumn(
     var quickNavScroll by remember { mutableStateOf<VerseScrollRequest?>(null) }
     var pendingVerseChapter by remember(state.bookId, state.chapter) { mutableStateOf<Int?>(null) }
     var skippedNoteAudioNonce by remember { mutableLongStateOf(-1L) }
+    var readerVisibleVerse by remember(state.bookId, state.chapter) { mutableIntStateOf(1) }
+    var appliedInitialVisibleVerse by remember { mutableStateOf(false) }
+    LaunchedEffect(initialScrollVerse) {
+        if (!appliedInitialVisibleVerse && initialScrollVerse > 0) {
+            readerVisibleVerse = initialScrollVerse
+            appliedInitialVisibleVerse = true
+        }
+    }
     fun openPickedVerse(bookId: String, chapter: Int, verse: Int) {
         pendingVerseChapter = null
+        readerVisibleVerse = verse.coerceAtLeast(1)
         onStateChange(state.copy(bookId = bookId, chapter = chapter))
         quickNavScroll = dualVerseScrollRequest(bookId, chapter, verse)
         onPassageNavigated?.invoke(bookId, chapter, verse)
@@ -1732,7 +1797,6 @@ internal fun BiblePaneColumn(
     var studyVerse by remember { mutableIntStateOf(1) }
     var showTextSizeDialog by remember { mutableStateOf(false) }
     var showNarratorPicker by remember { mutableStateOf(false) }
-    var readerVisibleVerse by remember(state.bookId, state.chapter) { mutableIntStateOf(1) }
 
     Column(modifier.fillMaxSize()) {
         if (state.chapter == null) {
@@ -2023,7 +2087,10 @@ internal fun BiblePaneColumn(
                             onOpenDeepSeekSettings = onOpenDeepSeekSettings,
                     onOpenGigaChatSettings = onOpenGigaChatSettings,
                             initialScrollVerse = initialScrollVerse,
-                            onTopVisibleVerse = onTopVisibleVerse,
+                            onTopVisibleVerse = { verse ->
+                                readerVisibleVerse = verse
+                                onTopVisibleVerse?.invoke(verse)
+                            },
                             returnHighlightVerse = returnHighlight.verseForPane(
                                 paneIndex = paneIndex,
                                 bookId = state.bookId,
@@ -2467,6 +2534,8 @@ private fun ReaderPane(
         )
 
         val isSyncScrolling = remember { mutableStateOf(false) }
+        val latestOnScrollSync by rememberUpdatedState(onScrollSync)
+        val latestSyncMode by rememberUpdatedState(syncMode)
         val activeLinkRequest = scrollToVerseRequest?.takeIf { it.matchesChapter(bookId, chapterNum) }
         val highlightVerses = activeLinkRequest?.verses.orEmpty()
         val displayVerses = remember(verses, activeLinkRequest, multiSelect.isActive) {
@@ -2589,30 +2658,43 @@ private fun ReaderPane(
             }
         }
 
-        // Receive sync from other pane: same verse, not the same pixel offset.
-        LaunchedEffect(scrollSync) {
-            if (!syncMode) return@LaunchedEffect
+        // Receive sync from other pane: same verse at the top, not the same pixel offset.
+        LaunchedEffect(scrollSync.version, latestSyncMode) {
+            if (!latestSyncMode) return@LaunchedEffect
             if (scrollSync.sourcePane == paneIndex) return@LaunchedEffect
             if (scrollSync.version == 0L) return@LaunchedEffect
             if (scrollSync.verse < 1) return@LaunchedEffect
             val idx = verseAlignedListIndex(displayVerses.ifEmpty { verses }, scrollSync.verse)
             isSyncScrolling.value = true
-            listState.scrollToItem(idx, scrollOffset = 0)
-            isSyncScrolling.value = false
+            try {
+                listState.scrollToItem(idx, scrollOffset = 0)
+            } finally {
+                isSyncScrolling.value = false
+            }
         }
 
-        // Emit the top visible verse so the other translation can follow the same place.
-        LaunchedEffect(listState, syncMode, displayVerses) {
-            if (!syncMode) return@LaunchedEffect
+        // Emit the top visible verse while the user scrolls this pane.
+        LaunchedEffect(listState, displayVerses) {
+            var userScrollActive = false
             snapshotFlow {
-                topVisibleDualVerse(listState, displayVerses) to listState.isScrollInProgress
+                Triple(
+                    topVisibleDualVerse(listState, displayVerses),
+                    listState.isScrollInProgress,
+                    isSyncScrolling.value,
+                )
             }
                 .distinctUntilChanged()
-                .collect { (verse, scrolling) ->
-                    if (isSyncScrolling.value) return@collect
-                    if (!scrolling) return@collect
+                .collect { (verse, scrolling, remoteScroll) ->
+                    if (!latestSyncMode) return@collect
+                    if (remoteScroll || isSyncScrolling.value) return@collect
                     if (verse == null || verse < 1) return@collect
-                    onScrollSync(verse)
+                    if (scrolling) {
+                        userScrollActive = true
+                        latestOnScrollSync(verse)
+                    } else if (userScrollActive) {
+                        userScrollActive = false
+                        latestOnScrollSync(verse)
+                    }
                 }
         }
 

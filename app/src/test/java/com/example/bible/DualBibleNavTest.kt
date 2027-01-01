@@ -2,12 +2,16 @@ package com.example.bible
 
 import com.example.bible.data.BibleVerse
 import com.example.bible.data.TranslationId
+import com.example.bible.ui.DualVisibleListItem
 import com.example.bible.ui.PaneState
 import com.example.bible.ui.applyDualPaneUpdate
+import com.example.bible.ui.coerceDualPaneSplit
 import com.example.bible.ui.dualReaderRoute
 import com.example.bible.ui.nearestVerseNumber
 import com.example.bible.ui.readerReturnRoute
 import com.example.bible.ui.verseAlignedListIndex
+import com.example.bible.ui.verseNumberAtViewportTop
+import com.example.bible.ui.verseNumberForListIndex
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -78,5 +82,33 @@ class DualBibleNavTest {
         assertEquals(5, nearestVerseNumber(shorter, 4))
         assertEquals(8, nearestVerseNumber(shorter, 20))
         assertNull(nearestVerseNumber(emptyList(), 1))
+    }
+
+    @Test
+    fun linkedPanesMapTheSameVerseThroughTheHeaderRow() {
+        val verses = (1..28).map { BibleVerse(it, "v $it") }
+        assertEquals(16, verseAlignedListIndex(verses, 16))
+        assertEquals(16, verseNumberForListIndex(verses, 16))
+        assertEquals(1, verseNumberForListIndex(verses, 1))
+        assertNull(verseNumberForListIndex(verses, 0))
+    }
+
+    @Test
+    fun viewportTopKeepsPartlyVisibleVerseInsteadOfTheNextOne() {
+        val verses = (1..28).map { BibleVerse(it, "v $it") }
+        val visible = listOf(
+            DualVisibleListItem(index = 16, offset = -24),
+            DualVisibleListItem(index = 17, offset = 40),
+        )
+        assertEquals(16, verseNumberAtViewportTop(verses, visible))
+        assertEquals(16, verseAlignedListIndex(verses, verseNumberAtViewportTop(verses, visible)!!))
+    }
+
+    @Test
+    fun splitRatioStaysBetweenPaneLimits() {
+        assertEquals(0.5f, coerceDualPaneSplit(0.5f))
+        assertEquals(0.2f, coerceDualPaneSplit(0.05f))
+        assertEquals(0.8f, coerceDualPaneSplit(0.95f))
+        assertEquals(0.35f, coerceDualPaneSplit(0.35f))
     }
 }
