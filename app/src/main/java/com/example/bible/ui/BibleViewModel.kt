@@ -525,6 +525,16 @@ class BibleViewModel(
         ReaderFontScaleDefaults.DEFAULT,
     )
 
+    val dualPanesLinked: StateFlow<Boolean> = preferences.dualPanesLinked.stateIn(
+        viewModelScope,
+        SharingStarted.WhileSubscribed(5000),
+        true,
+    )
+
+    fun setDualPanesLinked(linked: Boolean) {
+        viewModelScope.launch { preferences.setDualPanesLinked(linked) }
+    }
+
     val songFontSize: StateFlow<Float> = preferences.songFontSize.stateIn(
         viewModelScope,
         SharingStarted.WhileSubscribed(5000),
