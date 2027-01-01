@@ -1,0 +1,101 @@
+{
+  "id": "align-joshua-WEB-17",
+  "translationCode": "WEB",
+  "bookId": "joshua",
+  "chapter": 17,
+  "title": "Иисус Навин 17 · WEB (англ.)",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/web/06_17.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 2682,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 17272,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 36124,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 49653,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 67765,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 74850,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 84937,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 95464,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 103970,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 119280,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 132829,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 154603,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 161788,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 171755,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 184884,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 198373,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 213183,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 223790,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

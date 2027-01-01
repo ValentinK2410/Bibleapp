@@ -1,0 +1,47 @@
+{
+  "id": "gh_nrt_joshua_20",
+  "translationCode": "NRT",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "06_20.mp3",
+  "cues": [
+    {
+      "timeMs": 6645,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 8707,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 15833,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 24800,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 39812,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 49700,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 63051,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 72779,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 86270,
+      "verseStart": 9
+    }
+  ]
+}

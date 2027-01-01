@@ -1,0 +1,47 @@
+{
+  "id": "gh_bti_joshua_20",
+  "translationCode": "BTI",
+  "bookId": "joshua",
+  "chapter": 20,
+  "title": "Иисус Навин 20 · Кулаковых",
+  "narratorId": "bti",
+  "audioFileName": "06_20.mp3",
+  "cues": [
+    {
+      "timeMs": 3863,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 9527,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 20774,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 31082,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 52797,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 67247,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 92404,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 108856,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 127929,
+      "verseStart": 9
+    }
+  ]
+}

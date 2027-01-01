@@ -1,0 +1,107 @@
+{
+  "id": "gh_nrt_joshua_12",
+  "translationCode": "NRT",
+  "bookId": "joshua",
+  "chapter": 12,
+  "title": "Иисус Навин 12 · Новый русский",
+  "narratorId": "new-russian",
+  "audioFileName": "06_12.mp3",
+  "cues": [
+    {
+      "timeMs": 7245,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 20033,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 33522,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 44769,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 50693,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 62500,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 75449,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 90979,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 103427,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 107850,
+      "verseStart": 10
+    },
+    {
+      "timeMs": 111392,
+      "verseStart": 11
+    },
+    {
+      "timeMs": 114694,
+      "verseStart": 12
+    },
+    {
+      "timeMs": 118256,
+      "verseStart": 13
+    },
+    {
+      "timeMs": 121578,
+      "verseStart": 14
+    },
+    {
+      "timeMs": 124700,
+      "verseStart": 15
+    },
+    {
+      "timeMs": 127782,
+      "verseStart": 16
+    },
+    {
+      "timeMs": 131205,
+      "verseStart": 17
+    },
+    {
+      "timeMs": 134807,
+      "verseStart": 18
+    },
+    {
+      "timeMs": 138169,
+      "verseStart": 19
+    },
+    {
+      "timeMs": 141511,
+      "verseStart": 20
+    },
+    {
+      "timeMs": 145194,
+      "verseStart": 21
+    },
+    {
+      "timeMs": 148596,
+      "verseStart": 22
+    },
+    {
+      "timeMs": 153359,
+      "verseStart": 23
+    },
+    {
+      "timeMs": 159223,
+      "verseStart": 24
+    }
+  ]
+}

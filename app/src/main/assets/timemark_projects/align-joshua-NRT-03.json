@@ -1,0 +1,96 @@
+{
+  "id": "align-joshua-NRT-03",
+  "translationCode": "NRT",
+  "bookId": "joshua",
+  "chapter": 3,
+  "title": "Иисус Навин 3 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/06_03.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 6424,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 16411,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 18913,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 31321,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 45111,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 52375,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 60861,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 71849,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 80515,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 86399,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 99127,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 105171,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 110895,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 123684,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 131529,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 141816,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 160228,
+      "verseStart": 17,
+      "attachments": []
+    }
+  ]
+}

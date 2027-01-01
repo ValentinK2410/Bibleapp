@@ -1,0 +1,131 @@
+{
+  "id": "align-joshua-NRT-12",
+  "translationCode": "NRT",
+  "bookId": "joshua",
+  "chapter": 12,
+  "title": "Иисус Навин 12 · Новый русский",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/new-russian/06_12.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 7245,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 20033,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33522,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 44769,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 50693,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 62500,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 75449,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 90979,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 103427,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 107850,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 111392,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 114694,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 118256,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 121578,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 124700,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 127782,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 131205,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 134807,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 138169,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 141511,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 145194,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 148596,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 153359,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 159223,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gh_podstr_joshua_16",
+  "translationCode": "PODSTR",
+  "bookId": "joshua",
+  "chapter": 16,
+  "title": "Иисус Навин 16 · Иврит",
+  "narratorId": "hebrew-ot",
+  "audioFileName": "06_16.mp3",
+  "cues": [
+    {
+      "timeMs": 3543,
+      "verseStart": 1
+    },
+    {
+      "timeMs": 15293,
+      "verseStart": 2
+    },
+    {
+      "timeMs": 21117,
+      "verseStart": 3
+    },
+    {
+      "timeMs": 32046,
+      "verseStart": 4
+    },
+    {
+      "timeMs": 36129,
+      "verseStart": 5
+    },
+    {
+      "timeMs": 46678,
+      "verseStart": 6
+    },
+    {
+      "timeMs": 59949,
+      "verseStart": 7
+    },
+    {
+      "timeMs": 69176,
+      "verseStart": 8
+    },
+    {
+      "timeMs": 81707,
+      "verseStart": 9
+    },
+    {
+      "timeMs": 90374,
+      "verseStart": 10
+    }
+  ]
+}

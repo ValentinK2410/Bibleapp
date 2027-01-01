@@ -1,0 +1,101 @@
+{
+  "id": "align-joshua-SYN-01",
+  "translationCode": "SYN",
+  "bookId": "joshua",
+  "chapter": 1,
+  "title": "Иисус Навин 1 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/06_01.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 8186,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 18013,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 30762,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 38587,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 51396,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 64025,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 75353,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 94607,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 112460,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 126590,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 132154,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 152708,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 159253,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 170201,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 187213,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 210009,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 217934,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 228542,
+      "verseStart": 18,
+      "attachments": []
+    }
+  ]
+}

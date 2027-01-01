@@ -1,0 +1,131 @@
+{
+  "id": "align-joshua-SYN-02",
+  "translationCode": "SYN",
+  "bookId": "joshua",
+  "chapter": 2,
+  "title": "Иисус Навин 2 · Синодальный · Бондаренко",
+  "audioFilePath": "/data/user/0/com.example.bible.sqlite/files/bible_audio/bondarenko/06_02.mp3",
+  "updatedAt": 1796256000000,
+  "cues": [
+    {
+      "timeMs": 4083,
+      "verseStart": 1,
+      "attachments": []
+    },
+    {
+      "timeMs": 22917,
+      "verseStart": 2,
+      "attachments": []
+    },
+    {
+      "timeMs": 33504,
+      "verseStart": 3,
+      "attachments": []
+    },
+    {
+      "timeMs": 44372,
+      "verseStart": 4,
+      "attachments": []
+    },
+    {
+      "timeMs": 53459,
+      "verseStart": 5,
+      "attachments": []
+    },
+    {
+      "timeMs": 63366,
+      "verseStart": 6,
+      "attachments": []
+    },
+    {
+      "timeMs": 70691,
+      "verseStart": 7,
+      "attachments": []
+    },
+    {
+      "timeMs": 80779,
+      "verseStart": 8,
+      "attachments": []
+    },
+    {
+      "timeMs": 85582,
+      "verseStart": 9,
+      "attachments": []
+    },
+    {
+      "timeMs": 98191,
+      "verseStart": 10,
+      "attachments": []
+    },
+    {
+      "timeMs": 113502,
+      "verseStart": 11,
+      "attachments": []
+    },
+    {
+      "timeMs": 128133,
+      "verseStart": 12,
+      "attachments": []
+    },
+    {
+      "timeMs": 139821,
+      "verseStart": 13,
+      "attachments": []
+    },
+    {
+      "timeMs": 152871,
+      "verseStart": 14,
+      "attachments": []
+    },
+    {
+      "timeMs": 168682,
+      "verseStart": 15,
+      "attachments": []
+    },
+    {
+      "timeMs": 178329,
+      "verseStart": 16,
+      "attachments": []
+    },
+    {
+      "timeMs": 192599,
+      "verseStart": 17,
+      "attachments": []
+    },
+    {
+      "timeMs": 201446,
+      "verseStart": 18,
+      "attachments": []
+    },
+    {
+      "timeMs": 218498,
+      "verseStart": 19,
+      "attachments": []
+    },
+    {
+      "timeMs": 234590,
+      "verseStart": 20,
+      "attachments": []
+    },
+    {
+      "timeMs": 244037,
+      "verseStart": 21,
+      "attachments": []
+    },
+    {
+      "timeMs": 255185,
+      "verseStart": 22,
+      "attachments": []
+    },
+    {
+      "timeMs": 269935,
+      "verseStart": 23,
+      "attachments": []
+    },
+    {
+      "timeMs": 283986,
+      "verseStart": 24,
+      "attachments": []
+    }
+  ]
+}
