@@ -10,9 +10,12 @@ import com.example.bible.ui.dualReaderRoute
 import com.example.bible.ui.nearestVerseNumber
 import com.example.bible.ui.readerReturnRoute
 import com.example.bible.ui.verseAlignedListIndex
+import com.example.bible.ui.shouldFollowDualScroll
+import com.example.bible.ui.shouldPublishDualScroll
 import com.example.bible.ui.verseNumberAtViewportTop
 import com.example.bible.ui.verseNumberForListIndex
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -102,6 +105,24 @@ class DualBibleNavTest {
         )
         assertEquals(16, verseNumberAtViewportTop(verses, visible))
         assertEquals(16, verseAlignedListIndex(verses, verseNumberAtViewportTop(verses, visible)!!))
+    }
+
+    @Test
+    fun liveScrollPublishesOnlyFromThePaneTheUserIsMoving() {
+        assertTrue(shouldPublishDualScroll(linked = true, userScrollInProgress = true, applyingRemoteScroll = false, verse = 16))
+        assertFalse(shouldPublishDualScroll(linked = true, userScrollInProgress = false, applyingRemoteScroll = false, verse = 16))
+        assertFalse(shouldPublishDualScroll(linked = true, userScrollInProgress = true, applyingRemoteScroll = true, verse = 16))
+        assertFalse(shouldPublishDualScroll(linked = false, userScrollInProgress = true, applyingRemoteScroll = false, verse = 16))
+    }
+
+    @Test
+    fun followerMovesOnlyForTheOtherPaneAndKeepsVerseMapping() {
+        val verses = (1..28).map { BibleVerse(it, "v $it") }
+        assertTrue(shouldFollowDualScroll(linked = true, sourcePane = 0, paneIndex = 1, verse = 16))
+        assertTrue(shouldFollowDualScroll(linked = true, sourcePane = 1, paneIndex = 0, verse = 16))
+        assertFalse(shouldFollowDualScroll(linked = true, sourcePane = 0, paneIndex = 0, verse = 16))
+        assertFalse(shouldFollowDualScroll(linked = false, sourcePane = 0, paneIndex = 1, verse = 16))
+        assertEquals(16, verseAlignedListIndex(verses, 16))
     }
 
     @Test

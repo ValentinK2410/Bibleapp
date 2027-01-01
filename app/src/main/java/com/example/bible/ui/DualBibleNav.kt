@@ -136,6 +136,22 @@ internal fun verseNumberAtViewportTop(
     return null
 }
 
+/** Исходное окно сообщает стих только пока пользователь сам его листает. */
+internal fun shouldPublishDualScroll(
+    linked: Boolean,
+    userScrollInProgress: Boolean,
+    applyingRemoteScroll: Boolean,
+    verse: Int,
+): Boolean = linked && userScrollInProgress && !applyingRemoteScroll && verse >= 1
+
+/** Второе окно следует за чужим стихом и не повторяет собственную прокрутку. */
+internal fun shouldFollowDualScroll(
+    linked: Boolean,
+    sourcePane: Int,
+    paneIndex: Int,
+    verse: Int,
+): Boolean = linked && sourcePane >= 0 && sourcePane != paneIndex && verse >= 1
+
 internal fun dualVerseScrollRequest(
     bookId: String,
     chapter: Int,
