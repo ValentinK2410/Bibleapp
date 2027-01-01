@@ -43,6 +43,8 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Link
+import androidx.compose.material.icons.filled.LinkOff
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.automirrored.filled.StickyNote2
@@ -50,7 +52,6 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material.icons.filled.Headphones
 import androidx.compose.material.icons.filled.Pause
@@ -103,6 +104,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import android.widget.Toast
 import coil.compose.AsyncImage
 import com.example.bible.R
 import com.example.bible.data.ReadingAnchor
@@ -872,64 +874,62 @@ internal fun DualPaneSplitBar(
     val dragDelta by rememberUpdatedState(onDragDeltaPx)
     val dragEnd by rememberUpdatedState(onDragEnd)
     val longPress by rememberUpdatedState(onLongPress)
-    Column(
+    val context = LocalContext.current
+    val linkedMessage = stringResource(R.string.dual_mode_linked_toast)
+    val independentMessage = stringResource(R.string.dual_mode_independent_toast)
+    Box(
         modifier = Modifier
             .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.surfaceContainerHigh),
+            .height(28.dp)
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+            .pointerInput(Unit) {
+                detectVerticalDragGestures(
+                    onDragEnd = { dragEnd() },
+                    onDragCancel = { dragEnd() },
+                    onVerticalDrag = { change, dragAmount ->
+                        change.consume()
+                        dragDelta(dragAmount)
+                    },
+                )
+            }
+            .pointerInput(Unit) {
+                detectTapGestures(onLongPress = { longPress() })
+            },
+        contentAlignment = Alignment.Center,
     ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(40.dp)
-                .padding(horizontal = 8.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center,
-        ) {
-            FilterChip(
-                selected = !linked,
-                onClick = { onLinkedChange(false) },
-                label = { Text(stringResource(R.string.dual_independent)) },
-            )
-            Spacer(Modifier.width(8.dp))
-            Text(
-                text = stringResource(
-                    if (linked) R.string.dual_mode_linked_status else R.string.dual_mode_independent_status,
-                ),
-                style = MaterialTheme.typography.labelMedium,
-                color = MaterialTheme.colorScheme.primary,
-                fontWeight = FontWeight.SemiBold,
-            )
-            Spacer(Modifier.width(8.dp))
-            FilterChip(
-                selected = linked,
-                onClick = { onLinkedChange(true) },
-                label = { Text(stringResource(R.string.dual_linked)) },
-            )
-        }
         Box(
-            modifier = Modifier
+            Modifier
                 .fillMaxWidth()
-                .height(20.dp)
-                .pointerInput(Unit) {
-                    detectVerticalDragGestures(
-                        onDragEnd = { dragEnd() },
-                        onDragCancel = { dragEnd() },
-                        onVerticalDrag = { change, dragAmount ->
-                            change.consume()
-                            dragDelta(dragAmount)
-                        },
-                    )
-                }
-                .pointerInput(Unit) {
-                    detectTapGestures(onLongPress = { longPress() })
-                },
-            contentAlignment = Alignment.Center,
+                .height(2.dp)
+                .background(MaterialTheme.colorScheme.primary),
+        )
+        Box(
+            Modifier
+                .width(36.dp)
+                .height(4.dp)
+                .background(MaterialTheme.colorScheme.primary, RoundedCornerShape(2.dp)),
+        )
+        IconButton(
+            onClick = {
+                val next = !linked
+                onLinkedChange(next)
+                Toast.makeText(
+                    context,
+                    if (next) linkedMessage else independentMessage,
+                    Toast.LENGTH_SHORT,
+                ).show()
+            },
+            modifier = Modifier
+                .align(Alignment.CenterEnd)
+                .size(28.dp),
         ) {
-            Box(
-                Modifier
-                    .width(48.dp)
-                    .height(4.dp)
-                    .background(MaterialTheme.colorScheme.primary, RoundedCornerShape(2.dp)),
+            Icon(
+                imageVector = if (linked) Icons.Filled.Link else Icons.Filled.LinkOff,
+                contentDescription = stringResource(
+                    if (linked) R.string.dual_link_toggle_linked_cd else R.string.dual_link_toggle_independent_cd,
+                ),
+                tint = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.size(18.dp),
             )
         }
     }
