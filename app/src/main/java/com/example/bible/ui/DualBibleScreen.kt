@@ -144,6 +144,7 @@ import com.example.bible.data.VerseAttachment
 import com.example.bible.data.VerseAttachmentStore
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.first
@@ -647,6 +648,7 @@ fun DualBibleScreen(
 
     fun applyScrollSync(sourcePane: Int, verse: Int) {
         if (!syncMode || verse < 1) return
+        if (scrollSync.sourcePane == sourcePane && scrollSync.verse == verse) return
         scrollSync = ScrollSyncState(
             sourcePane = sourcePane,
             verse = verse,
@@ -2658,42 +2660,55 @@ private fun ReaderPane(
             }
         }
 
-        // Receive sync from other pane: same verse at the top, not the same pixel offset.
-        LaunchedEffect(scrollSync.version, latestSyncMode) {
-            if (!latestSyncMode) return@LaunchedEffect
-            if (scrollSync.sourcePane == paneIndex) return@LaunchedEffect
-            if (scrollSync.version == 0L) return@LaunchedEffect
-            if (scrollSync.verse < 1) return@LaunchedEffect
-            val idx = verseAlignedListIndex(displayVerses.ifEmpty { verses }, scrollSync.verse)
-            isSyncScrolling.value = true
-            try {
-                listState.scrollToItem(idx, scrollOffset = 0)
-            } finally {
-                isSyncScrolling.value = false
-            }
+        val latestScrollSync by rememberUpdatedState(scrollSync)
+        val latestDisplayVerses by rememberUpdatedState(displayVerses)
+        val latestVerses by rememberUpdatedState(verses)
+
+        // Follow the other pane for as long as this reader stays on screen.
+        // A new verse must not cancel the collector: otherwise scrollToItem
+        // is aborted on every tick and the second pane never moves.
+        LaunchedEffect(listState, paneIndex) {
+            snapshotFlow { latestScrollSync }
+                .collectLatest { sync ->
+                    if (!shouldFollowDualScroll(latestSyncMode, sync.sourcePane, paneIndex, sync.verse)) {
+                        return@collectLatest
+                    }
+                    if (sync.version == 0L) return@collectLatest
+                    val idx = verseAlignedListIndex(
+                        latestDisplayVerses.ifEmpty { latestVerses },
+                        sync.verse,
+                    )
+                    isSyncScrolling.value = true
+                    try {
+                        listState.scrollToItem(idx, scrollOffset = 0)
+                    } finally {
+                        isSyncScrolling.value = false
+                    }
+                }
         }
 
-        // Emit the top visible verse while the user scrolls this pane.
-        LaunchedEffect(listState, displayVerses) {
+        // Publish the top verse while this pane is dragged or flung.
+        LaunchedEffect(listState, paneIndex) {
             var userScrollActive = false
             snapshotFlow {
                 Triple(
-                    topVisibleDualVerse(listState, displayVerses),
+                    listState.firstVisibleItemIndex,
+                    listState.firstVisibleItemScrollOffset,
                     listState.isScrollInProgress,
-                    isSyncScrolling.value,
                 )
             }
-                .distinctUntilChanged()
-                .collect { (verse, scrolling, remoteScroll) ->
-                    if (!latestSyncMode) return@collect
-                    if (remoteScroll || isSyncScrolling.value) return@collect
+                .collect { (_, _, scrolling) ->
+                    val verse = topVisibleDualVerse(listState, latestDisplayVerses)
                     if (verse == null || verse < 1) return@collect
+                    if (isSyncScrolling.value) return@collect
                     if (scrolling) {
                         userScrollActive = true
-                        latestOnScrollSync(verse)
+                        if (shouldPublishDualScroll(latestSyncMode, true, false, verse)) {
+                            latestOnScrollSync(verse)
+                        }
                     } else if (userScrollActive) {
                         userScrollActive = false
-                        latestOnScrollSync(verse)
+                        if (latestSyncMode) latestOnScrollSync(verse)
                     }
                 }
         }
