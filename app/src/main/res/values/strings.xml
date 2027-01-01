@@ -516,6 +516,8 @@
     <string name="dual_split_label_middle">Доля среднего окна</string>
     <string name="dual_sync">Синхронно</string>
     <string name="dual_independent">Раздельно</string>
+    <string name="dual_linked">Вместе</string>
+    <string name="dual_open_chapter">Открыть главу</string>
     <string name="dual_windows_2">2</string>
     <string name="dual_windows_3">3</string>
     <string name="dual_close_pane">Закрыть этот перевод</string>

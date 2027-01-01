@@ -50,6 +50,7 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material.icons.filled.Headphones
 import androidx.compose.material.icons.filled.Pause
@@ -143,6 +144,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.debounce
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import androidx.compose.foundation.layout.WindowInsets
@@ -232,8 +234,7 @@ private fun topVisibleDualVerse(
 
 data class ScrollSyncState(
     val sourcePane: Int = -1,
-    val itemIndex: Int = 0,
-    val scrollOffset: Int = 0,
+    val verse: Int = 0,
     val version: Long = 0L,
 )
 
@@ -243,24 +244,6 @@ internal data class DualReaderChrome(
     val narratorId: String,
     val isDarkTheme: Boolean,
 )
-
-private fun openAppBookPicker(
-    navController: NavHostController?,
-    viewModel: BibleViewModel?,
-    fallback: () -> Unit,
-) {
-    val nav = navController
-    if (nav == null) {
-        fallback()
-        return
-    }
-    com.example.bible.data.BibleAudioPlayer.stopForNavigation()
-    viewModel?.passagePickerReset()
-    nav.navigate("books") {
-        popUpTo("books") { inclusive = false }
-        launchSingleTop = true
-    }
-}
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalFoundationApi::class)
 @Composable
@@ -361,7 +344,14 @@ private fun DualPaneChapterHeader(
                 if (onClosePane == null) {
                     ReaderTopIconButton(onClick = {
                         com.example.bible.data.BibleAudioPlayer.stopForNavigation()
-                        readerChrome.navController?.navigate("dual?bookId=$bookId&chapter=$chapterNum")
+                        readerChrome.navController?.navigate(
+                            dualReaderRoute(
+                                bookId = bookId,
+                                chapter = chapterNum,
+                                verse = visibleVerse.coerceAtLeast(1),
+                                primary = state.translation.code,
+                            ),
+                        )
                     }) {
                         Icon(
                             Icons.Default.Add,
@@ -555,7 +545,7 @@ fun DualBibleScreen(
     onPauseMainAudioForAttachment: () -> Unit = {},
     onExit: () -> Unit,
     /** Закрыть одну панель и открыть оставшийся перевод в обычной читалке. */
-    onClosePane: (keepPane: PaneState) -> Unit,
+    onClosePane: (keepPane: PaneState, verse: Int) -> Unit,
     mediaLibraryImages: List<BibleUserImage> = emptyList(),
     userNotes: List<UserNote> = emptyList(),
     semanticHighlightSession: SemanticHighlightSession? = null,
@@ -589,7 +579,7 @@ fun DualBibleScreen(
     returnHighlight: ReadingAnchor? = null,
     onReturnHighlightCleared: () -> Unit = {},
 ) {
-    var panes by remember(initialPanes) {
+    var panes by remember {
         mutableStateOf(
             initialPanes ?: listOf(
                 PaneState(TranslationId.SYNODAL),
@@ -598,6 +588,14 @@ fun DualBibleScreen(
         )
     }
     var syncMode by remember { mutableStateOf(true) }
+    LaunchedEffect(viewModel) {
+        val stored = viewModel?.dualPanesLinked?.first()
+        if (stored != null) syncMode = stored
+    }
+    fun setLinkedMode(linked: Boolean) {
+        syncMode = linked
+        viewModel?.setDualPanesLinked(linked)
+    }
     var splitFraction by remember { mutableFloatStateOf(0.5f) }
     var resizeMode by remember { mutableStateOf(false) }
     var dragFraction by remember { mutableFloatStateOf(0.5f) }
@@ -609,6 +607,8 @@ fun DualBibleScreen(
     val pane1Key = panes.getOrNull(1)?.let { "${it.bookId}/${it.chapter}" }
     var pane0ChapterKey by remember { mutableStateOf<String?>(null) }
     var pane1ChapterKey by remember { mutableStateOf<String?>(null) }
+    var pane0Jump by remember { mutableStateOf<VerseScrollRequest?>(null) }
+    var pane1Jump by remember { mutableStateOf<VerseScrollRequest?>(null) }
     LaunchedEffect(pane0Key) {
         if (pane0ChapterKey != null && pane0ChapterKey != pane0Key) pane0Verse = 0
         pane0ChapterKey = pane0Key
@@ -640,27 +640,22 @@ fun DualBibleScreen(
     }
 
     fun applyPaneUpdate(index: Int, newState: PaneState) {
-        panes = if (syncMode) {
-            panes.mapIndexed { i, p ->
-                if (i == index) newState
-                else p.copy(
-                    bookId = newState.bookId,
-                    chapter = newState.chapter,
-                )
-            }
-        } else {
-            panes.mapIndexed { i, p -> if (i == index) newState else p }
-        }
+        panes = applyDualPaneUpdate(panes, index, newState, linked = syncMode)
     }
 
-    fun applyScrollSync(sourcePane: Int, itemIndex: Int, scrollOffset: Int) {
-        if (!syncMode) return
+    fun applyScrollSync(sourcePane: Int, verse: Int) {
+        if (!syncMode || verse < 1) return
         scrollSync = ScrollSyncState(
             sourcePane = sourcePane,
-            itemIndex = itemIndex,
-            scrollOffset = scrollOffset,
+            verse = verse,
             version = scrollSync.version + 1,
         )
+    }
+
+    fun onPanePassageNavigated(sourcePane: Int, bookId: String, chapter: Int, verse: Int) {
+        if (!syncMode || verse < 1) return
+        val request = dualVerseScrollRequest(bookId, chapter, verse)
+        if (sourcePane == 0) pane1Jump = request else pane0Jump = request
     }
 
     val dualChrome = remember(navController, booksMainMenuOrder, narratorId, isDarkTheme) {
@@ -704,9 +699,9 @@ fun DualBibleScreen(
                     bookmarkKeys = bookmarkKeys,
                     onToggleBookmark = onToggleBookmark,
                     syncMode = syncMode,
-                    onSyncToggle = { syncMode = !syncMode },
+                    onSyncToggle = { setLinkedMode(!syncMode) },
                     scrollSync = scrollSync,
-                    onScrollSync = { idx, offset -> applyScrollSync(0, idx, offset) },
+                    onScrollSync = { verse -> applyScrollSync(0, verse) },
                     textHighlights = textHighlights,
                     onAddTextHighlight = onAddTextHighlight,
                     onRemoveTextHighlights = onRemoveTextHighlights,
@@ -716,7 +711,13 @@ fun DualBibleScreen(
                     readerFontScale = readerFontScale,
                     onAdjustReaderFontScale = onAdjustReaderFontScale,
                     onExit = onExit,
-                    onClosePane = { onClosePane(panes[1]) },
+                    onClosePane = {
+                        onClosePane(
+                            panes[1],
+                            pane1Verse.takeIf { it > 0 } ?: initialCompanionScrollVerse.takeIf { it > 0 }
+                                ?: initialScrollVerse,
+                        )
+                    },
                     onLongPressTopBar = {
                         dragFraction = splitFraction
                         resizeMode = true
@@ -742,17 +743,18 @@ fun DualBibleScreen(
                     readerChrome = dualChrome,
                     initialScrollVerse = initialScrollVerse,
                     onTopVisibleVerse = { pane0Verse = it },
+                    scrollToVerseRequest = pane0Jump,
+                    onPassageNavigated = { bookId, chapter, verse ->
+                        onPanePassageNavigated(0, bookId, chapter, verse)
+                    },
                     returnHighlight = returnHighlight,
                     onReturnHighlightCleared = onReturnHighlightCleared,
                 )
             }
 
-            // Divider bar
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(3.dp)
-                    .background(MaterialTheme.colorScheme.primary),
+            DualPaneSyncBar(
+                linked = syncMode,
+                onLinkedChange = { setLinkedMode(it) },
             )
 
             // Pane 2
@@ -769,9 +771,9 @@ fun DualBibleScreen(
                     bookmarkKeys = bookmarkKeys,
                     onToggleBookmark = onToggleBookmark,
                     syncMode = syncMode,
-                    onSyncToggle = { syncMode = !syncMode },
+                    onSyncToggle = { setLinkedMode(!syncMode) },
                     scrollSync = scrollSync,
-                    onScrollSync = { idx, offset -> applyScrollSync(1, idx, offset) },
+                    onScrollSync = { verse -> applyScrollSync(1, verse) },
                     textHighlights = textHighlights,
                     onAddTextHighlight = onAddTextHighlight,
                     onRemoveTextHighlights = onRemoveTextHighlights,
@@ -781,7 +783,12 @@ fun DualBibleScreen(
                     readerFontScale = readerFontScale,
                     onAdjustReaderFontScale = onAdjustReaderFontScale,
                     onExit = null,
-                    onClosePane = { onClosePane(panes[0]) },
+                    onClosePane = {
+                        onClosePane(
+                            panes[0],
+                            pane0Verse.takeIf { it > 0 } ?: initialScrollVerse,
+                        )
+                    },
                     onLongPressTopBar = {
                         dragFraction = splitFraction
                         resizeMode = true
@@ -805,8 +812,16 @@ fun DualBibleScreen(
                     onOpenGigaChatSettings = onOpenGigaChatSettings,
                     translationTabColors = translationTabColors,
                     readerChrome = dualChrome,
-                    initialScrollVerse = initialCompanionScrollVerse,
+                    initialScrollVerse = if (initialCompanionScrollVerse > 0) {
+                        initialCompanionScrollVerse
+                    } else {
+                        initialScrollVerse
+                    },
                     onTopVisibleVerse = { pane1Verse = it },
+                    scrollToVerseRequest = pane1Jump,
+                    onPassageNavigated = { bookId, chapter, verse ->
+                        onPanePassageNavigated(1, bookId, chapter, verse)
+                    },
                     returnHighlight = returnHighlight,
                     onReturnHighlightCleared = onReturnHighlightCleared,
                 )
@@ -833,6 +848,34 @@ fun DualBibleScreen(
             )
         }
 
+    }
+}
+
+@Composable
+internal fun DualPaneSyncBar(
+    linked: Boolean,
+    onLinkedChange: (Boolean) -> Unit,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(40.dp)
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+            .padding(horizontal = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.Center,
+    ) {
+        FilterChip(
+            selected = !linked,
+            onClick = { onLinkedChange(false) },
+            label = { Text(stringResource(R.string.dual_independent)) },
+        )
+        Spacer(Modifier.width(8.dp))
+        FilterChip(
+            selected = linked,
+            onClick = { onLinkedChange(true) },
+            label = { Text(stringResource(R.string.dual_linked)) },
+        )
     }
 }
 
@@ -1531,7 +1574,7 @@ fun NoteEditorBiblePane(
             syncMode = false,
             onSyncToggle = {},
             scrollSync = ScrollSyncState(),
-            onScrollSync = { _, _ -> },
+            onScrollSync = {},
             textHighlights = emptyList(),
             onAddTextHighlight = {},
             onRemoveTextHighlights = { _, _, _ -> },
@@ -1631,7 +1674,7 @@ internal fun BiblePaneColumn(
     syncMode: Boolean,
     onSyncToggle: () -> Unit,
     scrollSync: ScrollSyncState,
-    onScrollSync: (Int, Int) -> Unit,
+    onScrollSync: (Int) -> Unit,
     textHighlights: List<TextHighlight>,
     onAddTextHighlight: (TextHighlight) -> Unit,
     onRemoveTextHighlights: (VerseRef, Int, Int) -> Unit,
@@ -1662,6 +1705,7 @@ internal fun BiblePaneColumn(
     showInternalBack: Boolean = false,
     includeReaderStatusBar: Boolean? = null,
     scrollToVerseRequest: VerseScrollRequest? = null,
+    onPassageNavigated: ((String, Int, Int) -> Unit)? = null,
     onPlayChapterFromVerse: ((ScriptureAudioPlayRequest) -> Unit)? = null,
     viewModel: BibleViewModel? = null,
     onOpenDeepSeekSettings: () -> Unit = {},
@@ -1676,7 +1720,14 @@ internal fun BiblePaneColumn(
     val paneContext = LocalContext.current
     var showQuickNav by remember { mutableStateOf(false) }
     var quickNavScroll by remember { mutableStateOf<VerseScrollRequest?>(null) }
+    var pendingVerseChapter by remember(state.bookId, state.chapter) { mutableStateOf<Int?>(null) }
     var skippedNoteAudioNonce by remember { mutableLongStateOf(-1L) }
+    fun openPickedVerse(bookId: String, chapter: Int, verse: Int) {
+        pendingVerseChapter = null
+        onStateChange(state.copy(bookId = bookId, chapter = chapter))
+        quickNavScroll = dualVerseScrollRequest(bookId, chapter, verse)
+        onPassageNavigated?.invoke(bookId, chapter, verse)
+    }
     var showStudyTools by remember { mutableStateOf(false) }
     var studyVerse by remember { mutableIntStateOf(1) }
     var showTextSizeDialog by remember { mutableStateOf(false) }
@@ -1696,6 +1747,7 @@ internal fun BiblePaneColumn(
                 },
                 onBack = {
                     when {
+                        pendingVerseChapter != null -> pendingVerseChapter = null
                         state.chapter != null -> onStateChange(state.copy(chapter = null))
                         state.bookId != null -> onStateChange(state.copy(bookId = null, chapter = null))
                         else -> {}
@@ -1706,11 +1758,9 @@ internal fun BiblePaneColumn(
                 onAdjustFontScale = onAdjustReaderFontScale,
                 readerFontScale = readerFontScale,
                 onLongPress = onLongPressTopBar,
-                onTitleClick = onOpenQuickNav ?: {
-                    openAppBookPicker(readerChrome?.navController, viewModel) { showQuickNav = true }
-                },
+                onTitleClick = onOpenQuickNav ?: { showQuickNav = true },
                 showSyncControl = showSyncControl,
-                showInternalBack = showInternalBack,
+                showInternalBack = showInternalBack || pendingVerseChapter != null,
                 includeStatusBar = onExit != null && paneIndex == 0,
             )
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant, thickness = 0.5.dp)
@@ -1727,38 +1777,48 @@ internal fun BiblePaneColumn(
             }
             state.chapter == null -> {
                 val bid = state.bookId!!
-                when (val shellState = rememberBookShell(library, state.translation, bid)) {
-                    BibleBookShellState.Loading -> {
-                        Box(
-                            modifier = Modifier.weight(1f).fillMaxWidth(),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            CircularProgressIndicator()
+                val verseChapter = pendingVerseChapter
+                if (verseChapter != null) {
+                    VersePickerPane(
+                        modifier = Modifier.weight(1f),
+                        library = library,
+                        viewModel = viewModel,
+                        translation = state.translation,
+                        bookId = bid,
+                        chapterNum = verseChapter,
+                        onVerse = { verse -> openPickedVerse(bid, verseChapter, verse) },
+                        onBack = { pendingVerseChapter = null },
+                    )
+                } else {
+                    when (val shellState = rememberBookShell(library, state.translation, bid)) {
+                        BibleBookShellState.Loading -> {
+                            Box(
+                                modifier = Modifier.weight(1f).fillMaxWidth(),
+                                contentAlignment = Alignment.Center,
+                            ) {
+                                CircularProgressIndicator()
+                            }
                         }
-                    }
-                    is BibleBookShellState.Ready -> {
-                        ChapterPickerPane(
-                            modifier = Modifier.weight(1f),
-                            book = shellState.book,
-                            bookId = bid,
-                            isOnlineTranslation = false,
-                            onChapter = { ch ->
-                                onStateChange(state.copy(chapter = ch))
-                            },
-                            onBack = { onStateChange(state.copy(bookId = null, chapter = null)) },
-                        )
-                    }
-                    is BibleBookShellState.Fallback -> {
-                        ChapterPickerPane(
-                            modifier = Modifier.weight(1f),
-                            book = shellState.book,
-                            bookId = bid,
-                            isOnlineTranslation = shellState.isOnlineOnly,
-                            onChapter = { ch ->
-                                onStateChange(state.copy(chapter = ch))
-                            },
-                            onBack = { onStateChange(state.copy(bookId = null, chapter = null)) },
-                        )
+                        is BibleBookShellState.Ready -> {
+                            ChapterPickerPane(
+                                modifier = Modifier.weight(1f),
+                                book = shellState.book,
+                                bookId = bid,
+                                isOnlineTranslation = false,
+                                onChapter = { ch -> pendingVerseChapter = ch },
+                                onBack = { onStateChange(state.copy(bookId = null, chapter = null)) },
+                            )
+                        }
+                        is BibleBookShellState.Fallback -> {
+                            ChapterPickerPane(
+                                modifier = Modifier.weight(1f),
+                                book = shellState.book,
+                                bookId = bid,
+                                isOnlineTranslation = shellState.isOnlineOnly,
+                                onChapter = { ch -> pendingVerseChapter = ch },
+                                onBack = { onStateChange(state.copy(bookId = null, chapter = null)) },
+                            )
+                        }
                     }
                 }
             }
@@ -1879,9 +1939,7 @@ internal fun BiblePaneColumn(
                             onInternalBack = internalBack,
                             onClosePane = onClosePane,
                             onLongPress = onLongPressTopBar,
-                            onOpenQuickNav = onOpenQuickNav ?: {
-                                openAppBookPicker(chrome.navController, viewModel) { showQuickNav = true }
-                            },
+                            onOpenQuickNav = onOpenQuickNav ?: { showQuickNav = true },
                             translationTabColors = translationTabColors,
                             readerChrome = chrome,
                             readingAudioNarrator = readingAudioNarrator,
@@ -1912,9 +1970,7 @@ internal fun BiblePaneColumn(
                             onAdjustFontScale = onAdjustReaderFontScale,
                             readerFontScale = readerFontScale,
                             onLongPress = onLongPressTopBar,
-                            onTitleClick = onOpenQuickNav ?: {
-                    openAppBookPicker(readerChrome?.navController, viewModel) { showQuickNav = true }
-                },
+                            onTitleClick = onOpenQuickNav ?: { showQuickNav = true },
                             showSyncControl = showSyncControl,
                             showInternalBack = showInternalBack,
                         )
@@ -1959,14 +2015,7 @@ internal fun BiblePaneColumn(
                             onOpenVerseNote = onOpenVerseNote,
                             scrollToVerseRequest = quickNavScroll ?: scrollToVerseRequest,
                             onNavigateToVerse = { targetBookId, targetChapter, targetVerse ->
-                                onStateChange(state.copy(bookId = targetBookId, chapter = targetChapter))
-                                quickNavScroll = VerseScrollRequest(
-                                    bookId = targetBookId,
-                                    chapter = targetChapter,
-                                    verses = setOf(targetVerse),
-                                    showFullChapter = true,
-                                    nonce = System.currentTimeMillis(),
-                                )
+                                openPickedVerse(targetBookId, targetChapter, targetVerse)
                             },
                             onPlayChapterFromVerse = onPlayChapterFromVerse,
                             viewModel = viewModel,
@@ -2035,14 +2084,7 @@ internal fun BiblePaneColumn(
             translation = state.translation,
             currentBookId = state.bookId.orEmpty(),
             onNavigate = { bookId, chapter, verse ->
-                onStateChange(state.copy(bookId = bookId, chapter = chapter))
-                quickNavScroll = VerseScrollRequest(
-                    bookId = bookId,
-                    chapter = chapter,
-                    verses = setOf(verse),
-                    showFullChapter = true,
-                    nonce = System.currentTimeMillis(),
-                )
+                openPickedVerse(bookId, chapter, verse)
                 showQuickNav = false
             },
             onDismiss = { showQuickNav = false },
@@ -2086,6 +2128,93 @@ internal fun BiblePaneColumn(
             onSelect = { vm.setAudioNarrator(it) },
             onDismiss = { showNarratorPicker = false },
         )
+    }
+}
+
+@Composable
+private fun VersePickerPane(
+    modifier: Modifier = Modifier,
+    library: BibleLibrary,
+    viewModel: BibleViewModel?,
+    translation: TranslationId,
+    bookId: String,
+    chapterNum: Int,
+    onVerse: (Int) -> Unit,
+    onBack: () -> Unit,
+) {
+    var verseNumbers by remember(bookId, chapterNum, translation) { mutableStateOf<List<Int>?>(null) }
+    LaunchedEffect(bookId, chapterNum, translation, viewModel) {
+        verseNumbers = null
+        val fromVm = viewModel?.verseNumbersForPicker(bookId, chapterNum, translation).orEmpty()
+        verseNumbers = if (fromVm.isNotEmpty()) {
+            fromVm
+        } else {
+            withContext(Dispatchers.IO) {
+                library.loadChapter(translation, bookId, chapterNum)
+                    ?.verses
+                    ?.map { it.number }
+                    ?.filter { it > 0 }
+                    ?.distinct()
+                    ?.sorted()
+                    .orEmpty()
+            }
+        }
+    }
+    Column(modifier.fillMaxSize()) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            TextButton(onClick = onBack) {
+                Icon(
+                    Icons.AutoMirrored.Filled.ArrowBack,
+                    contentDescription = null,
+                    modifier = Modifier.size(18.dp),
+                )
+                Spacer(Modifier.width(4.dp))
+                Text(stringResource(R.string.back_to_chapters))
+            }
+            Spacer(Modifier.weight(1f))
+            Text(
+                "${BibleCanon.byId(bookId)?.abbrRu ?: bookId} $chapterNum",
+                style = MaterialTheme.typography.titleMedium,
+            )
+            Spacer(Modifier.weight(1f))
+        }
+        HorizontalDivider()
+        val numbers = verseNumbers
+        when {
+            numbers == null -> {
+                Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+                    CircularProgressIndicator()
+                }
+            }
+            numbers.isEmpty() -> {
+                Column(
+                    Modifier.fillMaxSize().padding(16.dp),
+                    verticalArrangement = Arrangement.Center,
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
+                    Text(
+                        stringResource(R.string.no_chapters_loaded),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    TextButton(onClick = { onVerse(1) }) {
+                        Text(stringResource(R.string.dual_open_chapter))
+                    }
+                }
+            }
+            else -> {
+                VerseGrid(
+                    modifier = Modifier.weight(1f).fillMaxWidth(),
+                    verses = numbers.map { BibleVerse(number = it, text = "") },
+                    bookId = bookId,
+                    onVerseClick = onVerse,
+                )
+            }
+        }
     }
 }
 
@@ -2200,7 +2329,7 @@ private fun ReaderPane(
     paneIndex: Int,
     verses: List<BibleVerse>,
     scrollSync: ScrollSyncState,
-    onScrollSync: (Int, Int) -> Unit,
+    onScrollSync: (Int) -> Unit,
     translation: TranslationId,
     bookId: String,
     bookName: String,
@@ -2460,27 +2589,30 @@ private fun ReaderPane(
             }
         }
 
-        // Receive sync from other pane
+        // Receive sync from other pane: same verse, not the same pixel offset.
         LaunchedEffect(scrollSync) {
             if (!syncMode) return@LaunchedEffect
             if (scrollSync.sourcePane == paneIndex) return@LaunchedEffect
             if (scrollSync.version == 0L) return@LaunchedEffect
-            val idx = scrollSync.itemIndex.coerceIn(0, (verses.size - 1).coerceAtLeast(0))
+            if (scrollSync.verse < 1) return@LaunchedEffect
+            val idx = verseAlignedListIndex(displayVerses.ifEmpty { verses }, scrollSync.verse)
             isSyncScrolling.value = true
-            listState.scrollToItem(idx, scrollSync.scrollOffset)
+            listState.scrollToItem(idx, scrollOffset = 0)
             isSyncScrolling.value = false
         }
 
-        // Emit scroll position to sync other pane
-        LaunchedEffect(listState, syncMode) {
+        // Emit the top visible verse so the other translation can follow the same place.
+        LaunchedEffect(listState, syncMode, displayVerses) {
             if (!syncMode) return@LaunchedEffect
             snapshotFlow {
-                listState.firstVisibleItemIndex to listState.firstVisibleItemScrollOffset
+                topVisibleDualVerse(listState, displayVerses) to listState.isScrollInProgress
             }
-                .collect { (idx, offset) ->
+                .distinctUntilChanged()
+                .collect { (verse, scrolling) ->
                     if (isSyncScrolling.value) return@collect
-                    if (!listState.isScrollInProgress) return@collect
-                    onScrollSync(idx, offset)
+                    if (!scrolling) return@collect
+                    if (verse == null || verse < 1) return@collect
+                    onScrollSync(verse)
                 }
         }
 

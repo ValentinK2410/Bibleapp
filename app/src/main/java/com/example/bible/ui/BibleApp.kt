@@ -1511,7 +1511,7 @@ private fun BibleNavHost(
                 onPauseMainAudioForAttachment = { viewModel.pauseAudioIfPlaying() },
                 onExit = { navController.navigateUp() },
                 translationTabColors = translationTabColors,
-                onClosePane = { keepPane ->
+                onClosePane = { keepPane, verse ->
                     scope.launch {
                         viewModel.setTranslation(keepPane.translation)
                     }
@@ -1519,7 +1519,7 @@ private fun BibleNavHost(
                     val chapter = keepPane.chapter
                     when {
                         bookId != null && chapter != null ->
-                            navController.navigate("read/$bookId/$chapter/0") {
+                            navController.navigate(readerReturnRoute(bookId, chapter, verse)) {
                                 popUpTo("dual") { inclusive = true }
                                 launchSingleTop = true
                             }
@@ -3270,7 +3270,14 @@ private fun BibleNavHost(
                             }
                             ReaderTopIconButton(onClick = {
                                 com.example.bible.data.BibleAudioPlayer.stopForNavigation()
-                                navController.navigate("dual?bookId=$bookId&chapter=$chapterNum")
+                                navController.navigate(
+                                    dualReaderRoute(
+                                        bookId = bookId,
+                                        chapter = chapterNum,
+                                        verse = readerVisibleVerse.coerceAtLeast(1),
+                                        primary = translation.code,
+                                    ),
+                                )
                             }) {
                                 Icon(
                                     Icons.Default.Add,
